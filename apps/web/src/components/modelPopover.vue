@@ -37,6 +37,17 @@
               </el-option>
             </el-option-group>
           </el-select>
+          <div class="modelUsageHint">
+            <div class="modelUsageHintTitle">Lưu ý sử dụng</div>
+            <ul class="modelUsageHintList">
+              <li><b>API Neuravibemmo</b>: Chỉ hỗ trợ chat đơn thuần (văn bản, ảnh, file đính kèm); chưa hỗ trợ thao tác vẽ hoặc nối node trên Canvas.</li>
+              <li><b>Chạy Agent đầy đủ</b>: Cần cấu hình Model Provider chuẩn (OpenAI / Anthropic / Gemini API Key) trong Cài đặt.</li>
+              <li>
+                <b>Hỗ trợ từ bên ngoài</b>: Mở thư mục dự án bằng Antigravity để đọc, phân tích, dịch hoặc chỉnh sửa trực tiếp file JSON của Canvas.
+                <code v-if="projectDirectory" class="projectDirectory">{{ projectDirectory }}</code>
+              </li>
+            </ul>
+          </div>
         </el-form-item>
         <el-form-item v-if="reasoningLevels.length" label="思考强度">
           <div class="reasoningSettings">
@@ -62,6 +73,7 @@ import { useNodeModelSelection } from "@toonflow/nodes-scaffold/nodeAi";
 import modelLabel from "@toonflow/node-shared/modelLabel";
 import type { ThinkingLevel } from "@toonflow/server/modelReasoning";
 import { modelChoices, multiTenantEnabled, refreshModelChoices, toonflowAccountToken } from "@/stores/settings";
+import { useWorkspaceStore } from "@/stores/workspace";
 import modelLoginGuide from "./modelLoginGuide.vue";
 
 const selectedModel = defineModel<string>({ default: "" });
@@ -69,6 +81,8 @@ const reasoningEffort = defineModel<string>("reasoningEffort", { default: "" });
 const props = withDefaults(defineProps<{ active?: boolean; disabled?: boolean }>(), { active: true, disabled: false });
 const visible = ref(false);
 const openSettingsPanel = inject<(id: string) => void>("openSettingsPanel");
+const workspaceStore = useWorkspaceStore();
+const projectDirectory = computed(() => workspaceStore.project?.directory ?? "");
 const reasoningId = useId();
 const reasoningLabels: Record<ThinkingLevel, string> = { off: "关闭", minimal: "最小", low: "低", medium: "中", high: "高", xhigh: "极高", max: "最高" };
 const selectedModelChoice = useNodeModelSelection(modelChoices, selectedModel);
@@ -219,6 +233,46 @@ watch(visible, value => { if (value) void refreshModelChoices().catch(() => {});
           color: var(--el-text-color-secondary);
           font-size: 12px;
           line-height: 18px;
+        }
+      }
+      .modelUsageHint {
+        width: 100%;
+        margin-top: 12px;
+        padding: 10px 12px;
+        border: 1px solid var(--el-border-color-lighter);
+        border-radius: var(--el-border-radius-base);
+        background: var(--el-fill-color-light);
+        color: var(--el-text-color-secondary);
+        font-size: 12px;
+        line-height: 18px;
+
+        .modelUsageHintTitle {
+          margin-bottom: 4px;
+          color: var(--el-text-color-primary);
+          font-weight: 600;
+        }
+        .modelUsageHintList {
+          margin: 0;
+          padding-left: 16px;
+
+          li + li {
+            margin-top: 4px;
+          }
+          b {
+            color: var(--el-text-color-primary);
+            font-weight: 500;
+          }
+          .projectDirectory {
+            display: block;
+            margin-top: 4px;
+            padding: 4px 6px;
+            border-radius: var(--el-border-radius-small);
+            background: var(--el-fill-color-darker);
+            color: var(--el-text-color-primary);
+            font-size: 11px;
+            word-break: break-all;
+            user-select: all;
+          }
         }
       }
     }
