@@ -148,12 +148,17 @@ let connected = false;
 let receivingForwardedStream = false;
 const pendingMessage = props.initialSession?.parentFile ? undefined : workspaceStore.pendingAgentMessage;
 const selectedModel = ref(pendingMessage?.model ?? (props.initialSession?.providerId && props.initialSession.modelId
-  ? JSON.stringify([props.initialSession.providerId, props.initialSession.modelId]) : props.initialModel ?? ""));
+  ? JSON.stringify([props.initialSession.providerId, props.initialSession.modelId]) : (props.initialModel || JSON.stringify(["neuravibemmo", "gemini-2.5-flash"]))));
 const reasoningEffort = ref(pendingMessage?.reasoningEffort ?? props.initialSession?.thinkingLevel ?? "");
 function openAutomations(timer: boolean, token?: string, prompt?: string, runTaskId?: string) {
   emit("automations", { timer, token, prompt, runTaskId, model: selectedModel.value, thinking: reasoningEffort.value });
 }
 const selectedModelChoice = useNodeModelSelection(modelChoices, selectedModel);
+watch([modelChoices, selectedModelChoice], ([choices, current]) => {
+  if (!current && choices.some(item => item.providerId === "neuravibemmo" && item.modelId === "gemini-2.5-flash")) {
+    selectedModel.value = JSON.stringify(["neuravibemmo", "gemini-2.5-flash"]);
+  }
+}, { immediate: true });
 const contextWindow = computed(() => contextUsage.value?.contextWindow ?? selectedModelChoice.value?.contextWindow ?? 262144);
 function showSteeringMessage(message: AgentQueuedMessage) {
   if (messages.value.some(item => item.role === "user" && (item.queueId === message.id || item.id === message.id))) return;

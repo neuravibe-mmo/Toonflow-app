@@ -1,3 +1,4 @@
+import { readFile } from "@toonflow/file";
 import { Router } from "express";
 import { z } from "zod";
 import type { CanvasInfo } from "@toonflow/tools-scaffold/runtime";
@@ -8,6 +9,9 @@ import { translateError, translateMessage } from "@/lib/i18n";
 import { thinkingLevels } from "@/lib/modelReasoning";
 import { getAgentModelConfiguration } from "@/agent/runtime/model";
 import { timeZoneSchema } from "@/agent/runtime/schedule";
+import { generateGeminiChat, type GeminiChatFile } from "@/utils/ai/geminiChat";
+
+const nodeOperationPattern = /(nối\s*(nút|dây|node)|tạo\s*(nút|node)|vẽ\s*(nút|node)|connect\s*nodes?|link\s*nodes?|add\s*nodes?)/i;
 
 const inputSchema = z.object({
   prompt: z.string().trim(), directory: z.string().min(1),
@@ -68,7 +72,8 @@ export default Router().post("/", validateFields(inputSchema.shape), async (req,
     unregister = u.agent.registerAgentRun(run);
     const cwd = await workspace;
     controller.signal.throwIfAborted();
-    if (options.operation !== "compact") await getAgentModelConfiguration(options.providerId, options.modelId, options.thinkingLevel);
+    const isNeuravibemmo = options.providerId === "neuravibemmo";
+    if (options.operation !== "compact" && !isNeuravibemmo) await getAgentModelConfiguration(options.providerId, options.modelId, options.thinkingLevel);
     res.set({ "Content-Type": "application/x-ndjson; charset=utf-8", "Cache-Control": "no-cache, no-transform", "X-Accel-Buffering": "no" });
     res.flushHeaders();
     send = (event: AgentEvent) => {
@@ -82,7 +87,45 @@ export default Router().post("/", validateFields(inputSchema.shape), async (req,
     heartbeat = setInterval(() => {
       if (!res.destroyed && !res.writableEnded && !res.writableNeedDrain) res.write("\n");
     }, 20000);
-    await u.agent.run({ ...options, runId, cwd, canvas: bridge?.context, question: questions.context, signal: controller.signal, onCancel: stop }, send);
+    if (isNeuravibemmo) {
+      send({
+        type: "userMessage",
+        id: crypto.randomUUID(),
+        content: options.prompt,
+        attachments: options.attachments,
+      });
+
+      let replyText = "";
+      if (nodeOperationPattern.test(options.prompt)) {
+        replyText = "Hệ thống hiện tại không hỗ trợ thao tác vẽ hoặc nối nút khi sử dụng API Neuravibemmo.";
+      } else {
+        const images: string[] = [];
+        const files: GeminiChatFile[] = [];
+
+        for (const attachment of options.attachments ?? []) {
+          const resolved = await u.workspaceFile.resolveWorkspaceFile(req, directory, attachment.path);
+          const buffer = await readFile(resolved.path);
+          if (attachment.mimeType.startsWith("image/")) {
+            images.push(`data:${attachment.mimeType};base64,${buffer.toString("base64")}`);
+          } else {
+            files.push({ name: attachment.name, content: buffer.toString("utf-8") });
+          }
+        }
+
+        const result = await generateGeminiChat({
+          prompt: options.prompt,
+          model: options.modelId,
+          images,
+          files,
+          signal: controller.signal,
+        });
+        replyText = result.text || "Không nhận được phản hồi từ API Neuravibemmo.";
+      }
+
+      send({ type: "text", blockId: crypto.randomUUID(), content: replyText, done: true });
+    } else {
+      await u.agent.run({ ...options, runId, cwd, canvas: bridge?.context, question: questions.context, signal: controller.signal, onCancel: stop }, send);
+    }
     send({ type: "done" });
   } catch (error) {
     if (!res.headersSent) throw error;

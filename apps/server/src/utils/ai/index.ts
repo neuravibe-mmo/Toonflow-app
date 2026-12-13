@@ -40,21 +40,35 @@ export async function getConfiguredModel(providerId: string, modelId: string) {
 
 export type ConfiguredModel = Awaited<ReturnType<typeof getConfiguredModel>>;
 
+const neuravibemmoChatModel = {
+  providerId: "neuravibemmo",
+  providerLabel: "API Neuravibemmo",
+  protocol: "openai-completions",
+  modelId: "gemini-2.5-flash",
+  label: "API Neuravibemmo",
+  contextWindow: 1000000,
+  maxOutputTokens: 8192,
+  reasoningLevels: [],
+};
+
 export async function listAiModels() {
-  if (modelGateway.enabled()) return modelGateway.catalog(["text"]);
-  return getConfiguredProviders().flatMap(item => {
-    const parsed = providerSchema.extend({ id: z.string().min(1), label: z.string() }).safeParse(item);
-    if (!parsed.success) return [];
-    const provider = parsed.data;
-    return provider.models.filter(model => model.id.trim()).map(model => {
-      const limits = getModelLimits(provider.id, model);
-      return {
-        providerId: provider.id, providerLabel: provider.label, protocol: provider.protocol, modelId: model.id, label: model.label,
-        contextWindow: limits.contextWindow, maxOutputTokens: limits.maxTokens,
-        reasoningLevels: getModelReasoning(provider.id, model, provider.protocol).reasoningLevels,
-      };
-    });
-  });
+  if (modelGateway.enabled()) return [neuravibemmoChatModel, ...(await modelGateway.catalog(["text"]))];
+  return [
+    neuravibemmoChatModel,
+    ...getConfiguredProviders().flatMap(item => {
+      const parsed = providerSchema.extend({ id: z.string().min(1), label: z.string() }).safeParse(item);
+      if (!parsed.success) return [];
+      const provider = parsed.data;
+      return provider.models.filter(model => model.id.trim()).map(model => {
+        const limits = getModelLimits(provider.id, model);
+        return {
+          providerId: provider.id, providerLabel: provider.label, protocol: provider.protocol, modelId: model.id, label: model.label,
+          contextWindow: limits.contextWindow, maxOutputTokens: limits.maxTokens,
+          reasoningLevels: getModelReasoning(provider.id, model, provider.protocol).reasoningLevels,
+        };
+      });
+    }),
+  ];
 }
 
 export function publicAiMessage(configured: ConfiguredModel, message: AssistantMessage, usageKnown = true) {
