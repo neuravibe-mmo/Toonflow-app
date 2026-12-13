@@ -22,7 +22,7 @@ export default Router().post("/", validateFields(inputSchema.shape), async (req,
   res.once("close", close);
   req.once("aborted", close);
   req.socket.once("close", close);
-  const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(300000)]);
+  const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(1800000)]);
   let directory: string | undefined;
   let created: Awaited<ReturnType<typeof lstat>> | undefined;
   let release: (() => void) | undefined;

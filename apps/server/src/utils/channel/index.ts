@@ -1,5 +1,6 @@
 import { Toonflow } from "./toonflow";
 import type { Channel } from "./types";
+export { getExploreCover, registerExploreCoverUrl } from "./exploreCoverCache";
 
 const channels = new Map<string, Channel>([["toonflow", new Toonflow()]]);
 

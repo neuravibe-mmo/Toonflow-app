@@ -2,6 +2,7 @@ import { Router } from "express";
 import { z } from "zod";
 import { validateFields } from "@/lib/middleware";
 import channelRequest from "@/lib/channelRequest";
+import u from "@/utils";
 
 const fields = {
   cursor: z.string().max(4096).optional(),
@@ -11,5 +12,10 @@ const fields = {
 };
 const schema = z.strictObject(fields);
 
-export default Router().post("/", validateFields(fields), (req, res) => channelRequest(req, res,
-  (source, options) => source.getExploreProjects(schema.parse(req.body), options)));
+export default Router().post("/", validateFields(fields), (req, res) => channelRequest(req, res, async (source, options) => {
+  const page = await source.getExploreProjects(schema.parse(req.body), options);
+  return {
+    ...page,
+    list: page.list.map((item) => ({ ...item, coverUrl: u.channel.registerExploreCoverUrl(item.coverUrl) })),
+  };
+}));
