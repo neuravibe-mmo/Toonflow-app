@@ -291,20 +291,22 @@ Nhập và phát tài nguyên video, đồng thời cung cấp video hoặc ản
   // === Tiện ích mở rộng cho tệp (5) ===
   "ext:ext-canvasNode": {
     displayName: "Nút bảng vẽ",
-    readme: `# Tiện ích mở rộng Nút bảng vẽ
+    readme: `# Tài liệu Nút bảng vẽ
 
-Hiển thị khay trên, nội dung và khay dưới của nút bảng vẽ ngay trong tab tài liệu, dùng chung thực thể đang chạy và trạng thái tạo của nút.
+Hiển thị khay trên, nội dung và khay dưới của nút bảng vẽ gốc ngay trong tab tài liệu, tái sử dụng thực thể đang chạy và trạng thái tạo sinh của nút.
 
-Chạy \`bun run build\` sẽ tạo tệp \`build/ext/canvasNode.ext.js\`, có thể xuất, cài đặt và cập nhật tại mục Đã cài đặt trong Thị trường plug-in.`,
+Chạy \`bun run build\` để tạo \`build/ext/canvasNode.ext.js\`, có thể xuất, cài đặt và cập nhật tại trang Đã cài đặt của Thị trường plug-in.`,
   },
 
   "ext:ext-image": {
     displayName: "Trình xem ảnh",
-    readme: `# Trình xem ảnh
+    readme: `# Xem trước hình ảnh
 
-Hỗ trợ các định dạng JPG, JPEG, PNG, WebP, GIF, BMP, SVG, AVIF và ICO. Đọc tệp qua URL dùng chung của ứng dụng và tự giải phóng khi chuyển hoặc đóng tab.
+Hỗ trợ JPG, JPEG, PNG, WebP, GIF, BMP, SVG, AVIF và ICO. Đọc tài nguyên thông qua URL tệp dùng chung của host và tự giải phóng URL khi chuyển hoặc đóng tab.
 
-Tùy chọn "Ảnh vừa khít cửa sổ" mặc định bật; khi tắt sẽ hiển thị theo kích thước gốc và hỗ trợ cuộn. Mã tiện ích là \`ext-image\`.`,
+Biểu tượng do tiện ích tự khai báo; thiết lập "Ảnh vừa khít cửa sổ" mặc định bật, khi tắt sẽ hiển thị theo kích thước gốc và hỗ trợ cuộn.
+
+ID tiện ích là \`ext-image\`, tên gói là \`@toonflow/ext-image\`. Chạy \`bun run --cwd packages/ext/image build\` tại thư mục gốc của kho mã nguồn, sản phẩm đầu ra là \`build/ext/image.ext.js\`. Hướng dẫn phát triển tiện ích và giao diện context xem tại \`packages/extScaffold/readme.md\`.`,
     configRules: {
       fitToWindow: { title: "Ảnh vừa khít cửa sổ" },
     },
@@ -314,27 +316,44 @@ Tùy chọn "Ảnh vừa khít cửa sổ" mặc định bật; khi tắt sẽ h
     displayName: "Markdown",
     readme: `# Tiện ích mở rộng tài liệu Markdown
 
-Hỗ trợ các tệp \`.md\` và \`.markdown\` với mã tiện ích \`ext-md\`.
+Hỗ trợ các tệp \`.md\`, \`.markdown\`, mã định danh tiện ích là \`ext-md\`.
 
-Tích hợp trình soạn thảo Tiptap mặc định ở chế độ văn bản định dạng (rich text) và hỗ trợ chuyển sang xem/sửa mã nguồn Markdown, đi kèm thanh công cụ, tìm kiếm, dán/kéo thả ảnh cùng liên kết tương đối. Việc tự động lưu, xử lý xung đột phiên bản và đóng tab do trình quản lý tài liệu của ứng dụng đảm nhiệm.`,
+Gói này tự cài đặt riêng trình soạn thảo Tiptap 3.31.3, mặc định ở chế độ văn bản định dạng (rich text) và có thể chuyển sang mã nguồn gốc. Thanh công cụ, tìm kiếm, dán và kéo thả ảnh, ảnh đường dẫn tương đối cùng liên kết đều do gói này quản lý. Tiptap, marked, DOMPurify tái sử dụng phụ thuộc của host qua \`external\` của scaffold, không đóng gói trùng lặp và không chia sẻ component trình soạn thảo.
+
+Nội dung chính ràng buộc với \`context.text\`, khi chỉnh sửa gọi đồng bộ \`context.updateText\`. Tự động lưu, xung đột phiên bản, thử lại khi lỗi và đóng tab vẫn do host tài liệu quản lý; gói này không giữ bản nháp độc lập hay trì hoãn gửi dữ liệu. Thao tác tệp, mở liên kết, clipboard, định vị tìm kiếm và trạng thái hiển thị chế độ xem đều dùng năng lực do host truyền vào.
+
+Sản phẩm biên dịch gồm metadata của tiện ích, trình soạn thảo riêng và style; host sẽ tải theo nhu cầu các phụ thuộc dùng chung trước khi chạy tiện ích. Các định dạng gạch chân, đánh dấu sáng, chỉ số trên/dưới, căn lề đoạn và bảng phức tạp của tài liệu cũ vẫn được lưu dưới dạng HTML kết hợp; chỉ mở tệp hoặc chuyển chế độ sẽ không tự động viết lại mã nguồn gốc.
+
+Sau khi cài đặt phụ thuộc tại thư mục gốc kho mã nguồn, có thể chạy \`bun run typecheck\` trong thư mục \`packages/ext/md\`; chạy \`bun run build\` ở môi trường production sẽ xuất sản phẩm tại \`build/ext/md.ext.js\` ở thư mục gốc. Bản build dev hoặc \`watch\` sẽ đồng bộ sản phẩm sang \`data/ext\`.`,
   },
 
   "ext:ext-media": {
     displayName: "Âm thanh & Video",
-    readme: `# Trình phát Âm thanh & Video
+    readme: `# Xem trước Âm thanh & Video
 
-Mở các tệp MP4, MP3, WAV, PCM và Opus ngay trên trang tài liệu (không phân biệt chữ hoa/thường). Hỗ trợ phát, tạm dừng, tua tiến độ, chỉnh âm lượng, xem video toàn màn hình và tự tạm dừng khi ẩn tab.
+Mở MP4, MP3, WAV, PCM và Opus trên trang tài liệu, phần mở rộng không phân biệt chữ hoa/thường. Cung cấp điều khiển phát, tạm dừng, tiến độ và âm lượng; video hỗ trợ toàn màn hình; tự động tạm dừng phát khi ẩn tab.
 
-Các định dạng MP4, MP3, WAV và Opus trong container Ogg dùng bộ giải mã gốc của trình duyệt. Với tệp PCM thô, mặc định dùng 24000 Hz, đơn kênh (mono), 16-bit little-endian và có thể chọn lại tần số mẫu, số kênh cùng định dạng ngay trên thanh phía trên (chỉ chuyển đổi trong bộ nhớ, không ghi đè tệp gốc).`,
+MP4, MP3, WAV và Opus trong container Ogg dùng khả năng giải mã gốc của client. Bộ mã hóa không hỗ trợ hoặc tệp hỏng sẽ hiển thị thông báo phát thất bại.
+
+PCM thô mặc định dùng 24000 Hz, đơn kênh (mono), số nguyên 16-bit little-endian; có thể chọn ở phía trên khung xem trước tần số mẫu thực tế, đơn/đôi kênh, 8-bit không dấu hoặc số nguyên 16/24/32-bit, dấu phẩy động 32-bit và thứ tự byte (endianness). Dữ liệu đa kênh phải sắp xếp xen kẽ (interleaved) và phải chứa trọn khung mẫu. Các định dạng có dấu và dấu phẩy động được chuyển sang WAV 16-bit để phát, giá trị dấu phẩy động không hữu hạn được xử lý như im lặng. Việc xem trước chỉ chuyển đổi trong bộ nhớ, không ghi đè tệp gốc.
+
+\`\`\`sh
+bun run --cwd packages/ext/media typecheck
+bun run --cwd packages/ext/media build --mode development
+\`\`\`
+
+Bản build dev đồng bộ sang \`data/ext/media.ext.js\`; bản build production xuất ra \`build/ext/media.ext.js\` và phát hành cùng quy trình đóng gói tiện ích hiện có.`,
   },
 
   "ext:ext-txt": {
     displayName: "Trình soạn thảo văn bản",
     readme: `# Trình soạn thảo văn bản
 
-Hỗ trợ chỉnh sửa các tệp văn bản thuần túy (\`.txt\`, \`.log\`, \`.json\`, \`.csv\`, \`.yaml\`, \`.xml\`, \`.toml\`, \`.ini\`...). Hàng đợi lưu và tự lưu trước khi đóng do trình quản lý tài liệu đảm nhiệm.
+Cung cấp tính năng chỉnh sửa tệp văn bản thuần túy; việc đọc tệp, hàng đợi lưu và lưu trước khi đóng do host tài liệu quản lý. Component nhận văn bản qua \`context.text\` và gửi thay đổi qua \`context.updateText(text)\`.
 
-Hỗ trợ tùy chỉnh cỡ chữ và tự động xuống dòng trong phần cấu hình tiện ích.`,
+Tiện ích tự khai báo biểu tượng tệp, thiết lập cỡ chữ và tự động xuống dòng, đồng thời đọc cấu hình hiện tại qua \`context.config\`.
+
+Chạy \`bun run --cwd packages/ext/txt build\` tại thư mục gốc kho mã nguồn, sản phẩm đầu ra là \`build/ext/txt.ext.js\`. Hướng dẫn phát triển tiện ích và giao diện context xem tại \`packages/extScaffold/readme.md\`.`,
     configRules: {
       fontSize: { title: "Cỡ chữ" },
       wordWrap: { title: "Tự động xuống dòng" },

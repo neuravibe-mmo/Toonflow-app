@@ -516,14 +516,17 @@ const visibleLoadErrors = computed(() =>
     .filter(([type]) => selectedType.value === "all" || type === selectedType.value)
     .map(([, message]) => message)
 );
+function isInstalledLocalPlugin(plugin: Plugin) {
+  return !plugin.key.startsWith("market:");
+}
 function pluginDisplayName(plugin: Plugin) {
-  return plugin.id === undefined ? localizePluginName(plugin.type, plugin.name, plugin.displayName) : plugin.displayName;
+  return isInstalledLocalPlugin(plugin) ? localizePluginName(plugin.type, plugin.name, plugin.displayName) : plugin.displayName;
 }
 function pluginDescription(plugin: Plugin) {
-  return plugin.id === undefined ? localizePluginDescription(plugin.type, plugin.name, plugin.description) : (plugin.description ?? "");
+  return isInstalledLocalPlugin(plugin) ? localizePluginDescription(plugin.type, plugin.name, plugin.description) : (plugin.description ?? "");
 }
 function pluginReadme(plugin: Plugin) {
-  return plugin.id === undefined ? localizePluginReadme(plugin.type, plugin.name, plugin.readme) : (plugin.readme ?? "");
+  return isInstalledLocalPlugin(plugin) ? localizePluginReadme(plugin.type, plugin.name, plugin.readme) : (plugin.readme ?? "");
 }
 const visiblePlugins = computed(() => {
   if (isMarketTab.value) return marketPlugins.value;
