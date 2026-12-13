@@ -1,136 +1,136 @@
-# 人物纪实
+# Phim tài liệu nhân vật
 
-交付**一个真实的人，一件真实发生或正在发生的事**。靠采访、跟随实拍、旧素材撑起来，不靠旁白把人夸一遍。唯一的硬标准：片子里出现的每一件事，都能指到一个人、一个时间、一个地点；指不到，就是情景再现或传闻，必须标注或删掉。
+Bàn giao **một con người có thật, một sự việc đã hoặc đang thực sự diễn ra**. Dự án được nâng đỡ bằng phỏng vấn, ghi hình theo chân thực tế (follow-shooting) và tư liệu cũ, không dựa vào lời bình để khen ngợi nhân vật từ đầu đến cuối. Tiêu chuẩn cứng duy nhất: mọi sự việc xuất hiện trong phim đều phải chỉ ra được đích danh một con người, một thời điểm, một địa điểm; nếu không chỉ ra được thì đó là tái hiện tình huống hoặc lời đồn, bắt buộc phải ghi chú rõ hoặc cắt bỏ.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：一个真实人物的处境、行动与代价；采访 + 跟随 + 旧素材能拍到、能核实的题材；3–5 分钟社媒版或 8–15 分钟完整版。
-- 不适用：虚构人物 → `shortDrama/`；企业形象片 → `promotionalVideos/companyPromo.md`；只记录物件变化 → `processDocumentary.md`；主体是两人对话 → `educationalVideos/interviewPodcast.md`。
-- **前提：那件事还能拍到吗？** 能拍到是纪实；拍不到就是口述史加情景再现。两种做法完全不同。
+- Áp dụng: hoàn cảnh, hành động và cái giá phải trả của một nhân vật có thật; đề tài có thể quay được và kiểm chứng được bằng phỏng vấn + ghi hình theo chân + tư liệu cũ; bản mạng xã hội 3–5 phút hoặc bản đầy đủ 8–15 phút.
+- Không áp dụng: nhân vật hư cấu → `shortDrama/`; phim hình ảnh doanh nghiệp → `promotionalVideos/companyPromo.md`; chỉ ghi lại sự biến đổi của đồ vật → `processDocumentary.md`; trọng tâm là cuộc đối thoại giữa hai người → `educationalVideos/interviewPodcast.md`.
+- **Tiền đề: sự việc đó còn quay được không?** Còn quay được là phim tài liệu; không quay được nữa thì là lịch sử truyền miệng (oral history) kết hợp tái hiện tình huống. Hai cách làm này hoàn toàn khác nhau.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，每个给两个具体选项。
+Mỗi lần hỏi một câu, mỗi câu đưa ra hai lựa chọn cụ thể.
 
-1. **这个人是谁，你为什么想拍他？** 不要"他很励志"，要一件具体的事。
-2. **他现在被什么卡着？** "拿不到、留不住、来不及，是哪一种？"——决定"处境"段拍什么。
-3. **那件事还能拍到吗，还是只能靠他说？手上有哪些旧东西（照片、视频、文件）？**——决定纪实还是口述史形态。
+1. **Người này là ai, tại sao bạn muốn quay họ?** Đừng nói "anh ấy rất truyền cảm hứng", hãy nêu một sự việc cụ thể.
+2. **Hiện tại họ đang bị mắc kẹt bởi điều gì?** "Không lấy được, không giữ được, hay không kịp nữa — thuộc loại nào?" — Quyết định nội dung quay của đoạn "Hoàn cảnh".
+3. **Sự việc đó còn quay trực tiếp được không, hay chỉ có thể nghe họ kể lại? Trong tay có những đồ vật cũ nào (ảnh, video, giấy tờ)?** — Quyết định hình thái phim tài liệu hay lịch sử truyền miệng.
 
-"你看着办"就落：5 分钟短版、双机采访 + 跟随，说明可推翻。
+Nếu khách hàng nói "tùy bạn quyết", áp dụng mặc định: bản ngắn 5 phút, phỏng vấn 2 máy + ghi hình theo chân, đồng thời ghi chú có thể thay đổi nếu cần.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 社媒版 | 3–5 分钟 | 超出就砍回望与旧素材，不砍处境与代价 |
-| 完整版 | 8–15 分钟 | 超出按事件阶段拆上下集 |
-| 采访占比 | 出镜采访 ≤ 全片 1/3 | 超过说明画面没跟上，回 S2 补跟拍 |
-| 声音 | 同期声优先；旁白只补事实 | 旁白不评价、不替他总结 |
-| 字幕 | 原话全字幕；方言加注 | 不改写原意 |
-| 情景再现 | 只补拍不到的过去，每处标"情景再现" | 不生成证件、新闻画面、聊天记录；不摆拍关键事实 |
+| Bản mạng xã hội | 3–5 phút | Vượt quá thời lượng thì cắt đoạn Nhìn lại và tư liệu cũ, không cắt Hoàn cảnh và Cái giá phải trả |
+| Bản đầy đủ | 8–15 phút | Vượt quá thời lượng thì tách thành tập trên / tập dưới theo giai đoạn sự kiện |
+| Tỷ lệ phỏng vấn | Phỏng vấn lên hình ≤ 1/3 toàn phim | Vượt quá chứng tỏ hình ảnh không theo kịp, quay lại S2 bổ sung quay theo chân |
+| Âm thanh | Ưu tiên âm thanh hiện trường (đồng bộ); lời bình chỉ bổ sung sự thật | Lời bình không đánh giá, không tổng kết thay nhân vật |
+| Phụ đề | Phụ đề đầy đủ theo nguyên văn lời nói; tiếng địa phương có chú thích | Không viết lại làm sai lệch ý gốc |
+| Tái hiện tình huống | Chỉ bù đắp quá khứ không thể quay được, mỗi chỗ phải gắn nhãn "Tái hiện tình huống" | Không tạo sinh giấy tờ tùy thân, khung hình bản tin, lịch sử trò chuyện; không dàn dựng diễn xuất cho các sự thật cốt lõi |
 
-## 四、结构
+## IV. Cấu trúc
 
-5 分钟社媒版；完整版按同一比例放大，顺序不变：
+Lấy mốc chuẩn bản mạng xã hội 5 phút; bản đầy đủ phóng đại theo cùng tỷ lệ, giữ nguyên thứ tự:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Đoạn | Thời lượng | Tỷ lệ | Đoạn này phải hoàn thành việc gì |
 |---|---|---|---|
-| 冷开场 | 0–24 秒 | 0–8% | 一个动作或一句原话；先看见他在做事，不介绍身份 |
-| 处境 | 24–75 秒 | 8–25% | 他被什么卡住：期限、钱、身体、关系；代价具体到能看见 |
-| 行动 | 75–165 秒 | 25–55% | 他去做了什么，怎么试，第一次失败在哪一步 |
-| 代价 | 165–240 秒 | 55–80% | 事情没按他想的走；他改了什么，或者没改 |
-| 回望 | 240–285 秒 | 80–95% | 他自己怎么理解这段；不替他总结 |
-| 落版 | 285–300 秒 | 95–100% | 一句他自己的话 + 事实交代：时间、地点、现在怎么样 |
+| Mở màn lạnh (Cold Open) | 0–24 giây | 0–8% | Một hành động hoặc một câu nói nguyên văn; nhìn thấy nhân vật đang làm việc trước, chưa giới thiệu thân phận |
+| Hoàn cảnh | 24–75 giây | 8–25% | Nhân vật bị mắc kẹt bởi điều gì: thời hạn, tiền bạc, sức khỏe, các mối quan hệ; cái giá phải trả cụ thể đến mức nhìn thấy được |
+| Hành động | 75–165 giây | 25–55% | Nhân vật đã đi làm gì, thử cách nào, thất bại lần đầu ở bước nào |
+| Cái giá phải trả | 165–240 giây | 55–80% | Mọi việc không diễn ra như nhân vật muốn; họ đã thay đổi điều gì, hoặc không thay đổi gì |
+| Nhìn lại | 240–285 giây | 80–95% | Tự bản thân nhân vật hiểu về chặng đường này thế nào; không tổng kết thay họ |
+| Kết thúc (Outro) | 285–300 giây | 95–100% | Một câu nói của chính nhân vật + bàn giao sự thật: thời gian, địa điểm, hiện tại ra sao |
 
-两条编排规则：采访不承担叙事，只承担"他自己怎么说"——旁白能说清的事实不用采访，画面能看到的变化不用旁白；每段采访后面必须接一个他刚说过的事的画面，接不上就删这段采访。
+Hai quy tắc biên tập: phỏng vấn không gánh vai trò kể chuyện, chỉ gánh vai trò "tự họ nói thế nào" — sự thật mà lời bình nói rõ được thì không dùng phỏng vấn, thay đổi mà hình ảnh nhìn thấy được thì không dùng lời bình; sau mỗi đoạn phỏng vấn bắt buộc phải nối tiếp bằng hình ảnh của sự việc họ vừa nhắc tới, nếu không nối được thì cắt đoạn phỏng vấn đó.
 
-落版的时间、地点、现状必须与事实表逐字对得上。
+Thời gian, địa điểm, hiện trạng ở phần Kết thúc bắt buộc phải khớp từng chữ với Bảng sự thật.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài sản | Có cần không | Bắt buộc làm bảng (sheet) không | Giải thích |
 |---|---|---|---|
-| 人物本人 | 必须 | **不做角色板** | 真人只走真实素材，不生成 |
-| 地点主视图 | 有情景再现才要 | 是 | 家、工作地、常去的路口；同地点跨场复用 |
-| 关键物件 | 有情景再现才要 | 是（道具板） | 与事件直接相关的物件 |
-| 旧素材 | 按需 | 否 | 逐件记来源与拍摄时间 |
-| 第三方 | 出镜就要 | 否 | 不愿出镜用背影、手部或声音 |
-| 事实表 | 必须 | — | 事件、时间、地点、数字、称谓、职务、出处，一条一行 |
+| Bản thân nhân vật | Bắt buộc | **Không làm bảng nhân vật** | Người thật chỉ dùng tư liệu thật, không tạo sinh |
+| Hình ảnh chính của địa điểm | Chỉ cần khi có tái hiện tình huống | Có | Nhà, nơi làm việc, ngã tư thường đi qua; cùng một địa điểm dùng chung giữa các cảnh |
+| Đồ vật cốt lõi | Chỉ cần khi có tái hiện tình huống | Có (bảng đạo cụ) | Đồ vật liên quan trực tiếp đến sự kiện |
+| Tư liệu cũ | Theo nhu cầu | Không | Ghi chép nguồn gốc và thời gian quay/chụp của từng món |
+| Bên thứ ba | Lên hình thì cần | Không | Người không muốn lộ mặt thì dùng bóng lưng, bàn tay hoặc giọng nói |
+| Bảng sự thật | Bắt buộc | — | Sự kiện, thời gian, địa điểm, con số, danh xưng, chức vụ, nguồn trích dẫn — mỗi mục một dòng |
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp sau đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho hạng mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、四、五 | 不写剧本，写"事实表 + 拍摄清单 + 问题清单"；问题按"他做过什么"排，不按"他怎么看"排 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、三（场景、道具）、四 | 只为情景再现做地点与关键物件板；人物不做板，做板就往"演"的方向滑 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、五、七；[光与色](../../methods/lightingAndColor.md) 三；[提示词写法](../../methods/promptWriting.md) 一 | 情景再现只写空间、开场状态、视角、动作、光、声音；角色与表演写得越细越像摆拍；不写"要真实"这类不产生画面的话 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 主体是实拍；生成只补拍不到的过去 |
-| S6 | [声音](../../methods/sound.md) 二、九 | 原声不配音；方言全字幕加注；环境底噪单独留一条 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) I, II, IV, V | Không viết kịch bản phân cảnh hư cấu, viết "Bảng sự thật + Danh sách quay + Danh sách câu hỏi"; câu hỏi sắp xếp theo "họ đã làm gì", không xếp theo "họ nghĩ thế nào" |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) I, III (bối cảnh, đạo cụ), IV | Chỉ làm bảng địa điểm và đồ vật cốt lõi phục vụ tái hiện tình huống; nhân vật không làm bảng, hễ làm bảng là sẽ trượt sang hướng "diễn" |
+| S4 | [Thiết kế cú máy](../../methods/shotDesign.md) I, V, VII; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) III; [Cách viết Prompt](../../methods/promptWriting.md) I | Tái hiện tình huống chỉ viết không gian, trạng thái mở đầu, góc nhìn, động tác, ánh sáng, âm thanh; nhân vật và diễn xuất càng viết chi tiết càng giống dàn dựng diễn xuất; không viết những câu không tạo ra hình ảnh như "phải chân thực" |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Phần thân là quay thật; tạo sinh chỉ dùng để bù đắp phần quá khứ không thể quay được |
+| S6 | [Âm thanh](../../methods/sound.md) II, IX | Giọng gốc không lồng tiếng lại; tiếng địa phương làm phụ đề đầy đủ kèm chú thích; tách riêng một track cho tạp âm nền môi trường |
 
-本类目用不上：故事与剧作的改编与漫剧部分、表演与动作。
+Hạng mục này không dùng tới: phần chuyển thể và truyện tranh động của cốt truyện – biên kịch, phần diễn xuất và hành động.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定形态（纪实或口述史）与时长版本 | 规格 |
-| S1 | 事实表 + 拍摄清单 + 问题清单 | 三张表 |
-| S2 | 盘人、地点、旧素材、第三方 | 素材表 |
-| S3 | 只做情景再现需要的地点与物件板 | 已采用资产 |
-| S4 | 情景再现与空镜提示词，每镜标"此镜为情景再现" | 补镜清单 |
-| S5 | 双机采访 + 跟随 + 旧素材为主线，情景再现叠入 | 粗剪 |
-| S6 | 原声、字幕、底噪 | 混音版 |
-| S7 | 事实复核 | 成片（主版 + 竖版） |
+| S0 | Xác định hình thái (phim tài liệu hoặc lịch sử truyền miệng) và phiên bản thời lượng | Quy cách |
+| S1 | Bảng sự thật + Danh sách quay + Danh sách câu hỏi | Ba bảng dữ liệu |
+| S2 | Kiểm kê nhân vật, địa điểm, tư liệu cũ, bên thứ ba | Bảng tư liệu |
+| S3 | Chỉ làm bảng địa điểm và đồ vật cần cho tái hiện tình huống | Tài sản đã chốt sử dụng |
+| S4 | Prompt tái hiện tình huống và cảnh trống (empty shot), mỗi cú máy ghi chú "Cú máy này là tái hiện tình huống" | Danh sách cú máy bổ sung |
+| S5 | Lấy phỏng vấn 2 máy + ghi hình theo chân + tư liệu cũ làm trục chính, lồng ghép tái hiện tình huống vào | Bản dựng thô |
+| S6 | Giọng gốc, phụ đề, tạp âm nền | Bản mix âm thanh |
+| S7 | Kiểm tra đối chiếu lại sự thật | Thành phẩm (bản chính + bản dọc) |
 
-## 八、验收清单
+## VIII. Danh sách kiểm tra nghiệm thu
 
-- [ ] 冷开场段内看见具体的人在具体的地方做具体的事
-- [ ] 核心事件有时间、地点、代价；落版与事实表逐字对得上
-- [ ] 采访出镜 ≤ 全片 1/3，没有一段是"他夸自己"
-- [ ] 每处情景再现都有标注
-- [ ] 数字与称谓有出处；受访者核过关键事实
-- [ ] 方言字幕过了一遍母语者
+- [ ] Trong đoạn Mở màn lạnh nhìn thấy con người cụ thể đang làm việc cụ thể tại địa điểm cụ thể
+- [ ] Sự kiện cốt lõi có thời gian, địa điểm, cái giá phải trả; phần Kết thúc khớp từng chữ với Bảng sự thật
+- [ ] Phỏng vấn lên hình ≤ 1/3 toàn phim, không có đoạn nào là "nhân vật tự khen mình"
+- [ ] Mọi chỗ tái hiện tình huống đều có gắn nhãn chú thích
+- [ ] Con số và danh xưng đều có nguồn gốc rõ ràng; người được phỏng vấn đã kiểm tra xác nhận các sự thật cốt lõi
+- [ ] Phụ đề tiếng địa phương đã được người bản xứ rà soát qua một lượt
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 通篇旁白夸人 | 旁白在评价 | 删掉评价，只留他自己说的话和做的事 |
-| 采访太多，像口述史 | 画面没跟上 | 每段采访后接画面，接不上就删 |
-| 只拍成功，不拍代价 | 怕难看 | 补失败、犹豫、损失 |
-| 摆拍关键事实 | 来不及跟拍 | 改成跟随，或明确标"情景再现" |
-| 时间线乱 | 按好看排 | 按事实表时间重排 |
-| 情景再现里出现了人脸 | 想更有代入感 | 情景再现只拍物件、手、背影，不生成会被当成真人的脸 |
+| Cả bộ phim lời bình toàn khen nhân vật | Lời bình đang đưa ra đánh giá | Xóa bỏ đánh giá, chỉ giữ lại những lời chính họ nói và việc họ làm |
+| Phỏng vấn quá nhiều, giống lịch sử truyền miệng | Hình ảnh không theo kịp | Sau mỗi đoạn phỏng vấn đều nối bằng hình ảnh, không nối được thì cắt bỏ |
+| Chỉ quay thành công, không quay cái giá phải trả | Sợ lên hình trông khó coi | Quay bổ sung thất bại, do dự, tổn thất |
+| Dàn dựng diễn xuất cho sự thật cốt lõi | Không kịp ghi hình theo chân | Đổi sang ghi hình theo chân, hoặc gắn nhãn rõ ràng "Tái hiện tình huống" |
+| Dòng thời gian lộn xộn | Sắp xếp theo cảm tính thấy đẹp mắt | Sắp xếp lại theo trình tự thời gian của Bảng sự thật |
+| Trong cảnh tái hiện tình huống xuất hiện khuôn mặt người | Muốn tăng cảm giác nhập vai | Tái hiện tình huống chỉ quay đồ vật, bàn tay, bóng lưng, không tạo sinh khuôn mặt dễ bị hiểu nhầm là người thật |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："菜市场门口修了 30 年鞋的老师傅，摊位要拆了，想给他拍个片。"
-- 落值：纪实形态（现在还能跟拍）；5 分钟社媒版；双机采访 + 跟随。
-- 一句话：每件事都能指到人、时间、地点——"2026 年 9 月贴出拆迁通知，他用最后一个月把手上的鞋修完"。
+- Yêu cầu: "Bác thợ già sửa giày 30 năm trước cổng chợ rau, sạp hàng sắp bị giải tỏa, muốn quay cho bác một bộ phim."
+- Giá trị chốt: hình thái phim tài liệu (hiện tại vẫn còn quay theo chân được); bản mạng xã hội 5 phút; phỏng vấn 2 máy + ghi hình theo chân.
+- Một câu tóm tắt: mỗi sự việc đều chỉ ra được đích danh con người, thời gian, địa điểm — "Tháng 9 năm 2026 dán thông báo giải tỏa, bác dùng một tháng cuối cùng để sửa nốt số giày đang có trên tay".
 
-事实表（S1 的产物，节选）：
+Bảng sự thật (sản phẩm của S1, trích đoạn):
 
-| 事件 | 时间 | 地点 | 出处 |
+| Sự kiện | Thời gian | Địa điểm | Nguồn trích dẫn |
 |---|---|---|---|
-| 摊位拆迁通知贴出 | 2026 年 9 月 | × 菜市场东门 | 通知原件，实拍 |
-| 第一次摆摊 | 1996 年 | 同一位置 | 本人口述 + 一张旧照片（家属提供） |
-| 最后一双鞋 | 拆迁前一天 | 摊位 | 跟拍 |
+| Dán thông báo giải tỏa sạp hàng | Tháng 9 năm 2026 | Cổng Đông chợ rau X | Bản gốc thông báo, quay thật |
+| Lần đầu dọn sạp | Năm 1996 | Cùng vị trí đó | Chính chủ kể miệng + một tấm ảnh cũ (gia đình cung cấp) |
+| Đôi giày cuối cùng | Một ngày trước khi giải tỏa | Sạp hàng | Ghi hình theo chân |
 
-问题清单（按"他做过什么"排）：通知贴出来那天，你先做了什么？你去找过谁？最后一双鞋修给了谁？
+Danh sách câu hỏi (xếp theo "bác đã làm gì"): Hôm thông báo được dán ra, việc đầu tiên bác làm là gì? Bác đã đi tìm ai? Đôi giày cuối cùng sửa cho ai?
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Đoạn | Đưa gì vào |
 |---|---|---|
-| 0–24 秒 | 冷开场 | 他钉好最后一颗鞋钉，把鞋递给一个老顾客，不说话 |
-| 24–75 秒 | 处境 | 拆迁通知；他手边还有 40 双没修完的鞋 |
-| 75–165 秒 | 行动 | 他挨个打电话让顾客来取；去街道问能不能挪到别处 |
-| 165–240 秒 | 代价 | 新位置在地铁口，没人认识他；第一天只来了一个人 |
-| 240–285 秒 | 回望 | "修了 30 年，修的都是别人要走的路。" |
-| 285–300 秒 | 落版 | 他现在在地铁 B 口，每天早上 7 点出摊 |
+| 0–24 giây | Mở màn lạnh | Bác đóng nốt chiếc đinh giày cuối cùng, đưa đôi giày cho một khách quen lâu năm, không nói lời nào |
+| 24–75 giây | Hoàn cảnh | Thông báo giải tỏa; bên tay bác vẫn còn 40 đôi giày chưa sửa xong |
+| 75–165 giây | Hành động | Bác gọi điện lần lượt giục khách đến lấy; lên phường hỏi xem có dời sang chỗ khác được không |
+| 165–240 giây | Cái giá phải trả | Chỗ mới ở cửa ga tàu điện ngầm, chẳng ai quen biết bác; ngày đầu tiên chỉ có đúng một người khách tới |
+| 240–285 giây | Nhìn lại | "Sửa suốt 30 năm, thứ tôi sửa đều là con đường người khác sắp đi." |
+| 285–300 giây | Kết thúc | Hiện tại bác đang ở Cửa B ga tàu điện ngầm, sáng nào cũng 7 giờ ra dọn sạp |
 
-1996 年第一次摆摊拍不到，做一条情景再现：清晨街角一张小板凳和一个木鞋箱，没有人，角落标"情景再现"。
+Lần đầu dọn sạp năm 1996 không quay được, làm một đoạn tái hiện tình huống: góc phố sáng sớm có một chiếc ghế đẩu nhỏ và một hòm đồ nghề sửa giày bằng gỗ, không có người, góc khung hình gắn nhãn "Tái hiện tình huống".
 
-最容易错的一处：旁白给他贴"匠人精神"的标签。删掉评价，只留他自己说的话和做的事。
+Chỗ dễ sai nhất: lời bình gắn cho bác cái mác "tinh thần nghệ nhân". Xóa bỏ đánh giá, chỉ giữ lại những lời chính bác nói và việc bác làm.

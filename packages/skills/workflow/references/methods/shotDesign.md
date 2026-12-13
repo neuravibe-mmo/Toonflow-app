@@ -1,133 +1,133 @@
-# 镜头设计
+# Thiết kế cú máy
 
-S4 每一镜的画面决定：这一镜让观众看懂什么、用什么景别和焦段、构图先写什么、要不要动、人在空间里怎么站。和模型无关。
+Các quyết định hình ảnh cho từng cú máy ở S4: cú máy này giúp khán giả hiểu điều gì, dùng cỡ cảnh và tiêu cự nào, viết gì trước trong bố cục, có cần chuyển động hay không, và nhân vật đứng ở đâu trong không gian. Không phụ thuộc vào model.
 
-## 一、先给这一镜一个观看任务
+## I. Trước tiên hãy giao cho cú máy một nhiệm vụ quan sát
 
-镜头的第一个决定不是景别或运镜，而是**观众这一刻必须看懂什么**：先于还是晚于人物知道、该靠近还是保持观察距离。写出这一句，再去找承担它的动作、脸、物件或空间关系。
+Quyết định đầu tiên của một cú máy không phải là cỡ cảnh hay chuyển động máy, mà là **khán giả phải hiểu được điều gì vào khoảnh khắc này**: biết trước hay biết sau nhân vật, nên tiến lại gần hay giữ khoảng cách quan sát. Hãy viết ra câu này trước, rồi mới tìm động tác, gương mặt, đồ vật hoặc mối quan hệ không gian đảm nhận nhiệm vụ đó.
 
-每镜要能归到三种变化之一：剧情发生了新事件；人物改变理解或策略；观众获得新信息。没有增加信息的镜头必须说清在等什么——等一个结果落地、等一次迟疑出现；说不出就是白拍。
+Mỗi cú máy phải quy về được một trong ba kiểu thay đổi: một sự kiện mới xảy ra trong cốt truyện; nhân vật thay đổi nhận thức hoặc chiến lược; khán giả thu được thông tin mới. Cú máy không tăng thêm thông tin thì phải nói rõ đang chờ điều gì — chờ một kết quả ngã ngũ, chờ một khoảnh khắc do dự xuất hiện; nếu không nói ra được thì là quay thừa.
 
-从画面构想倒着来也可以，但要回查六步：观看对象 → 必须同时看见的内容 → 景别与机位 → 构图 → 要不要动 → 从哪个可见状态结束。写满景别与运镜却说不出观众该看懂什么，等于没决定。
+Đi ngược từ ý tưởng hình ảnh cũng được, nhưng phải rà soát lại sáu bước: đối tượng quan sát → nội dung bắt buộc phải thấy cùng lúc → cỡ cảnh và vị trí đặt máy → bố cục → có chuyển động hay không → kết thúc ở trạng thái khả kiến nào. Viết kín cỡ cảnh và chuyển động máy mà không nói được khán giả cần hiểu gì thì coi như chưa quyết định gì cả.
 
-## 二、按信息范围选景别
+## II. Chọn cỡ cảnh theo phạm vi thông tin
 
-景别是信息范围的开关，依据是本镜要容纳的任务，不是情绪强度。
+Cỡ cảnh là công tắc điều chỉnh phạm vi thông tin, căn cứ vào nhiệm vụ mà cú máy này cần chứa đựng, không phải theo cường độ cảm xúc.
 
-| 景别 | 优先解决 | 使用时核对 |
+| Cỡ cảnh | Ưu tiên giải quyết | Kiểm tra khi sử dụng |
 |---|---|---|
-| 大远景 | 地理、规模、人与环境的比例 | 小人物仍可定位；不同时要求读表情或文字 |
-| 远景 | 行动路线、处境、接近或离开 | 环境信息真的影响本段 |
-| 全景 | 完整身体动作、站位、空间限制 | 手脚、目标、动作结果都在画内 |
-| 中景 | 对话、双人关系、身体与物件互动 | 要看的手与道具没被裁掉 |
-| 近景 | 反应、视线、呼吸、言语变化 | 空间已建立，不用近景掩盖人物换位 |
-| 特写 | 脸、手或关键物件的决定性细节 | 明确部位与要读出的信息，留够辨认时间 |
-| 大特写 | 极少信息的集中观看，或有意隐藏整体 | 局部不承担全场空间说明 |
+| Đại viễn cảnh | Địa lý, quy mô, tỷ lệ giữa người và môi trường | Nhân vật nhỏ vẫn định vị được; không đồng thời yêu cầu đọc biểu cảm hoặc chữ viết |
+| Viễn cảnh | Lộ trình di chuyển, tình thế, tiến lại gần hoặc rời đi | Thông tin môi trường thực sự tác động đến đoạn này |
+| Toàn cảnh | Toàn bộ động tác cơ thể, vị trí đứng, giới hạn không gian | Tay chân, mục tiêu và kết quả động tác đều nằm trong khung hình |
+| Trung cảnh | Đối thoại, quan hệ hai người, tương tác giữa cơ thể và đồ vật | Bàn tay và đạo cụ cần xem không bị cắt mất |
+| Cận cảnh | Phản ứng, ánh nhìn, hơi thở, biến đổi trong lời nói | Không gian đã được thiết lập, không dùng cận cảnh để che giấu việc nhân vật đổi vị trí |
+| Đặc tả | Chi tiết mang tính quyết định của khuôn mặt, bàn tay hoặc đồ vật then chốt | Xác định rõ bộ phận và thông tin cần đọc, chừa đủ thời gian để nhận diện |
+| Đại đặc tả | Quan sát tập trung vào lượng thông tin cực ít, hoặc cố ý che giấu tổng thể | Chi tiết cục bộ không gánh nhiệm vụ giải thích không gian toàn cảnh |
 
-两个动作必须同时证明因果时，不要为"情绪强烈"切成孤立特写——把"谁把东西交给谁"的手裁出画面，就是选错了。也不强制所有场景先远后近。
+Khi hai động tác phải cùng lúc chứng minh quan hệ nhân quả, đừng vì "cảm xúc mạnh" mà cắt thành đặc tả cô lập — cắt mất bàn tay của "ai đưa thứ gì cho ai" ra khỏi khung hình là chọn sai. Cũng không bắt buộc mọi cảnh đều phải đi từ xa đến gần.
 
-竖屏片子默认中近景与特写，用前后景关系代替横向铺陈，慎用大远景。
+Phim khung hình dọc mặc định dùng trung cận cảnh và đặc tả, dùng quan hệ tiền cảnh – hậu cảnh thay cho việc dàn trải theo chiều ngang, thận trọng khi dùng đại viễn cảnh.
 
-## 三、构图：先写一份不带术语的草案
+## III. Bố cục: viết trước một bản nháp không chứa thuật ngữ
 
-先写：哪些人和物必须同时出现，各在哪个锚点，观众要从它们之间看懂什么。然后改三遍：
+Viết trước: những người và vật nào bắt buộc phải xuất hiện cùng lúc, mỗi thứ nằm ở điểm neo nào, khán giả cần hiểu được gì từ mối quan hệ giữa chúng. Sau đó sửa lại ba lượt:
 
-1. **检验相互关系**：要看两人争同一物件，就不能把关键的手裁掉；一人挡住另一人的去路，前后层次与通道必须可辨。用间距、朝向、大小、遮挡说明关系。
-2. **模拟观众视线**：缩小画面时哪个对象最突出，下一眼能否找到动作目标，线索会不会过早暴露。
-3. **让动作在画框里走一遍**：空处容不容得下下一步路线，移动后主体会不会出画，停下时关系是否已经改变。
+1. **Kiểm chứng mối quan hệ tương hỗ**: muốn cho thấy hai người đang giằng co cùng một món đồ, thì không thể cắt mất bàn tay then chốt; một người chặn đường đi của người kia, thì tầng lớp trước sau và lối đi phải phân biệt rõ ràng. Dùng khoảng cách, hướng xoay mặt, kích thước và sự che khuất để diễn đạt quan hệ.
+2. **Mô phỏng ánh nhìn của khán giả**: khi thu nhỏ khung hình lại thì đối tượng nào nổi bật nhất, ánh mắt tiếp theo có tìm thấy mục tiêu của động tác không, manh mối có bị lộ quá sớm không.
+3. **Cho động tác đi hết một lượt trong khung hình**: khoảng trống có đủ chỗ cho lộ trình tiếp theo không, sau khi di chuyển chủ thể có bị lọt ra ngoài khung hình không, lúc dừng lại mối quan hệ đã thay đổi chưa.
 
-三遍走完才选居中、对称、三分或别的布局。位置本身没有固定寓意：画面左侧不天然代表过去，倾斜不天然代表悬疑。为凑构图让人物无故搬家，或把重要东西摆成一排指望观众依次读，都是把构图当摆拍。
+Đi hết ba lượt mới chọn bố cục chính giữa, đối xứng, 1/3 hay các kiểu bố cục khác. Bản thân vị trí không mang ngụ ý cố định: phía bên trái khung hình không mặc nhiên đại diện cho quá khứ, khung hình nghiêng không mặc nhiên đại diện cho sự hồi hộp. Vì gượng ép bố cục mà bắt nhân vật dời chỗ vô cớ, hoặc xếp những thứ quan trọng thành một hàng ngang rồi trông chờ khán giả đọc lần lượt, đều là biến bố cục thành sắp đặt chụp ảnh.
 
-## 四、运动：先判断要不要动
+## IV. Chuyển động: phán đoán trước xem có cần động hay không
 
-固定镜头能完整呈现这次变化时，固定就是正确答案。要动，必须说清三件事：运动新增了什么信息、怎样改变观看关系、开始与结束画面。
+Khi cú máy cố định đã truyền tải trọn vẹn sự thay đổi lần này, cố định chính là đáp án đúng. Nếu muốn động, phải nói rõ ba việc: chuyển động mang lại thông tin mới nào, làm thay đổi quan hệ quan sát ra sao, hình ảnh bắt đầu và kết thúc là gì.
 
-**一镜一个运动主轴**（只从 X 到 Y）。确需组合要写清先后阶段与转折依据，不同时要求互斥的推拉与摇移。运动质感（手持、稳定跟随）写"轻微自然晃动""平稳侧向跟随"就够，不堆设备名。
+**Mỗi cú máy một trục chuyển động chính** (chỉ đi từ X đến Y). Nếu thực sự cần kết hợp thì phải viết rõ giai đoạn trước sau và căn cứ chuyển tiếp, không đồng thời yêu cầu đẩy/kéo và lia/di chuyển ngang xung đột nhau. Chất cảm chuyển động (cầm tay, bám theo ổn định) chỉ cần viết "rung nhẹ tự nhiên", "bám theo ngang êm ái" là đủ, không nhồi nhét tên thiết bị.
 
-十种运动各自最容易写错的地方：
+Những chỗ dễ viết sai nhất của mười kiểu chuyển động:
 
-- **摇（水平 / 上 / 下）**：观察位置不平移，不能借摇镜穿过遮挡。
-- **横移**：观察位置真的改变，和原地摇不是一回事。
-- **推近 / 拉远**：说明起止景别与新露出的内容，不只写"情绪慢推"。
-- **跟随 / 在人物前方后退**：跟谁、从哪一侧、走到哪里；路径不能穿墙。
-- **升降**：说明高度变化与可见结果；不为每场加宏大航拍。
-- **环绕**：需要已建立的空间支撑；结束时银幕方向不能丢。
-- **变焦**：观察位置不变；不能当机位移动，也不能借此看到被挡住的物件。
-- **移动并反向变焦**：主体大小稳定、背景关系明显变化；只在确需时用。
-- **快摇**：模糊过程不能吞掉必须看清的动作或线索。
-- **轴向旋转**：不是环绕，也不是固定倾斜构图。
+- **Lia máy (ngang / lên / xuống)**: vị trí quan sát không dịch chuyển tịnh tiến, không thể mượn cú lia máy để nhìn xuyên qua vật che chắn.
+- **Di chuyển ngang**: vị trí quan sát thực sự thay đổi, không phải chuyện giống như lia máy tại chỗ.
+- **Đẩy vào / Kéo ra**: nói rõ cỡ cảnh đầu – cuối và nội dung mới lộ ra, không chỉ viết mỗi "đẩy chậm theo cảm xúc".
+- **Bám theo / Lùi lại phía trước nhân vật**: theo ai, từ phía nào, đi đến đâu; lộ trình không thể xuyên tường.
+- **Lên / Xuống (Crane)**: nói rõ sự thay đổi độ cao và kết quả nhìn thấy; không thêm cảnh quay từ trên không hoành tráng cho mọi phân cảnh.
+- **Quay vòng quanh**: cần có không gian đã được thiết lập từ trước để nâng đỡ; khi kết thúc không được làm mất phương hướng màn hình.
+- **Zoom**: vị trí quan sát không đổi; không thể coi là dịch chuyển vị trí máy, cũng không thể mượn thao tác này để nhìn thấy đồ vật bị che khuất.
+- **Di chuyển kết hợp zoom ngược chiều (Dolly Zoom)**: kích thước chủ thể giữ ổn định, quan hệ hậu cảnh thay đổi rõ rệt; chỉ dùng khi thực sự cần thiết.
+- **Lia nhanh**: quá trình nhòe chuyển động không được nuốt mất động tác hoặc manh mối bắt buộc phải nhìn rõ.
+- **Xoay quanh trục (Roll)**: không phải quay vòng quanh, cũng không phải bố cục nghiêng cố định.
 
-镜内推拉、变焦在不同模型里能力不同：Seedance 正文里改成硬切加机位前后移，或拆成两次生成；MiniMax H3 可直接用词表里的运镜词。
+Khả năng đẩy/kéo và zoom trong cùng một cú máy ở các model khác nhau là khác nhau: trong nội dung chính của Seedance, đổi thành cắt cứng kết hợp dịch chuyển vị trí máy tiến/lùi, hoặc tách thành hai lần tạo; MiniMax H3 có thể dùng trực tiếp các từ khóa vận động máy trong bảng từ vựng.
 
-## 五、空间地图先于分镜
+## V. Bản đồ không gian có trước phân cảnh
 
-**顺序不能反：先有平面图，才有走位；先有走位，才有分镜。** 地图是镜间契约：每场写一次，本场每一镜逐字粘贴；改写一次，等于给模型换了一张地图。
+**Trình tự không được đảo ngược: có mặt bằng trước, rồi mới có di chuyển vị trí (blocking); có di chuyển vị trí trước, rồi mới có phân cảnh.** Bản đồ là khế ước giữa các cú máy: mỗi phân cảnh viết một lần, từng cú máy trong cảnh đó dán lại nguyên văn từng chữ; sửa lại một lần đồng nghĩa với việc đổi cho model một tấm bản đồ khác.
 
-**地图九项**：机位、朝向、前景、中景、背景、地标位置、人物位置、移动路径、光向。缺一项不算写完。地图的字数靠点名堆，不靠形容词——每件家具、每段距离、每条影子方向都是可检查的事实。
+**Chín mục của bản đồ**: vị trí đặt máy, hướng nhìn, tiền cảnh, trung cảnh, hậu cảnh, vị trí mốc địa điểm, vị trí nhân vật, lộ trình di chuyển, hướng ánh sáng. Thiếu một mục coi như chưa viết xong. Số lượng chữ của bản đồ dựa vào việc gọi tên cụ thể, không dựa vào tính từ — mỗi món đồ nội thất, mỗi đoạn khoảng cách, mỗi hướng đổ bóng đều là những dữ kiện có thể kiểm chứng.
 
-**真实落位先于画面左右**：先从地标建立人物、道具、光源、路线的实际关系，再定本镜从哪看，最后才换算成画面左右、前后。反打或移动后重新核对视线、进入方向与遮挡：画面位置可以因观看方向改变，真实落位不能无故重排。区分人物自身的左手与画面左侧；物件换手要有动作，伤处和服装不能随反打镜像。
+**Vị trí thực tế có trước trái – phải khung hình**: thiết lập mối quan hệ thực tế giữa nhân vật, đạo cụ, nguồn sáng và lộ trình từ các mốc địa điểm trước, sau đó định xem cú máy này nhìn từ đâu, cuối cùng mới quy đổi thành trái – phải, trước – sau trên khung hình. Sau khi đảo góc hoặc di chuyển, phải kiểm tra lại ánh nhìn, hướng đi vào khung hình và sự che khuất: vị trí trên khung hình có thể thay đổi theo hướng quan sát, vị trí thực tế không thể tự ý sắp xếp lại vô cớ. Phân biệt rõ tay trái của bản thân nhân vật với bên trái khung hình; đồ vật đổi tay phải có động tác chuyển tay, vị trí vết thương và trang phục không được bị lật gương theo cú đảo góc.
 
-## 六、方位、轴线、距离
+## VI. Phương vị, trục hành động, khoảng cách
 
-- **机位用世界锚点 + 人物自身的侧来写**："在吧台远离入口的那一端""从他的右前方"。不写"左下角"——模型分不清人物的左和观众的左，会镜像。
-- **轴线一句话定死**：机位始终在哪一侧、甲永远画面左、乙永远画面右、绝不越轴。需要越轴时，用可见移动或重新建立空间让观众理解。
-- **躯干和视线分两条写**："躯干朝窗；眼睛锁在她身上；台词落完，头才转"。合成一句，模型会把两件事缠成一件。
-- **距离写约束，不写分布**："1 米以内""背靠墙"能被检查；"附近""旁边"不能。
+- **Vị trí đặt máy viết bằng điểm neo không gian thực + phía của bản thân nhân vật**: "ở đầu quầy bar phía xa lối vào", "từ phía trước bên phải của anh ta". Không viết "góc dưới bên trái" — model không phân biệt được bên trái của nhân vật và bên trái của khán giả, sẽ bị lật gương.
+- **Chốt cứng trục hành động bằng một câu**: máy quay luôn đặt ở phía nào, A vĩnh viễn ở bên trái khung hình, B vĩnh viễn ở bên phải khung hình, tuyệt đối không vượt trục. Khi cần vượt trục, dùng sự di chuyển có thể nhìn thấy hoặc tái thiết lập không gian để khán giả hiểu.
+- **Thân mình và ánh nhìn tách thành hai dòng riêng**: "Thân mình hướng về phía cửa sổ; mắt khóa chặt vào cô ấy; nói dứt câu thoại, đầu mới quay lại". Gộp thành một câu thì model sẽ xoắn hai việc lại làm một.
+- **Khoảng cách viết thành ràng buộc, không viết theo kiểu phân bố chung chung**: "trong phạm vi 1 mét", "lưng tựa tường" có thể kiểm tra được; "gần đó", "bên cạnh" thì không.
 
-人与人的距离按四区取值，**距离一变＝节拍一变**：
+Khoảng cách giữa người với người lấy giá trị theo bốn vùng, **khoảng cách đổi = nhịp điệu đổi**:
 
-| 区 | 距离 | 用在 |
+| Vùng | Khoảng cách | Dùng cho |
 |---|---|---|
-| 亲密 | < 0.5 米 | 爱或暴力 |
-| 个人 | 0.5–1.2 米 | 信任 |
-| 社交 | 1.2–3.5 米 | 公事、戒备 |
-| 公共 | > 3.5 米 | 疏离、等级 |
+| Thân mật | < 0.5 mét | Tình yêu hoặc bạo lực |
+| Cá nhân | 0.5–1.2 mét | Sự tin tưởng |
+| Xã giao | 1.2–3.5 mét | Công việc, sự đề phòng |
+| Công cộng | > 3.5 mét | Xa cách, đẳng cấp |
 
-**一人七事实**：屏幕位置、世界位置、与地标或他人的距离、躯干朝向、视线方向、移动方向、所在层（前 / 中 / 后景）。缺一项，模型就补一个默认值。群像、口播、产品特写这类没人走位的镜，写到位置、朝向、视线三项就够。
+**Bảy dữ kiện của một người**: vị trí trên màn hình, vị trí trong không gian thực, khoảng cách tới mốc địa điểm hoặc người khác, hướng thân mình, hướng ánh nhìn, hướng di chuyển, tầng lớp đang đứng (tiền / trung / hậu cảnh). Thiếu một mục, model sẽ tự điền một giá trị mặc định. Với những cú máy không ai di chuyển như cảnh quần chúng, đọc thoại (talking-head), đặc tả sản phẩm, chỉ cần viết đến ba mục là vị trí, hướng xoay mặt và ánh nhìn là đủ.
 
-## 七、焦段：先选用途，再写结果
+## VII. Tiêu cự: chọn mục đích trước, viết kết quả sau
 
-焦段六档是用途菜单，不是可以随意取中间值的刻度。先定用途，再选档；落进提示词写**看得见的结果**，不写镜头型号或光圈参数（视频模型对器材词几乎不响应）。
+Sáu mức tiêu cự là thực đơn mục đích sử dụng, không phải thang đo có thể tùy tiện lấy giá trị ở giữa. Xác định mục đích trước, rồi chọn mức; khi đưa vào prompt thì viết **kết quả có thể nhìn thấy**, không viết mã ống kính hay thông số khẩu độ (model video hầu như không phản hồi với từ khóa thiết bị).
 
-| 档（对角视角） | 用途 | 机位距离 | 可写的结果 |
+| Mức (góc nhìn chéo) | Mục đích | Khoảng cách máy | Kết quả có thể viết |
 |---|---|---|---|
-| 约 107° | 大尺度地理、沉浸 | 0.5–0.8 米 | 极大景深、全程清晰；前景物体巨大逼近；直线保持笔直、无鱼眼 |
-| 约 84° | 环境里的动作、贴身人物 | 1–1.5 米 | 相机贴近，环境始终围着主体可见；画面边缘直线笔直 |
-| 约 47° | 纪实、中性 | 3–5 米 | 自然人眼透视；景别差异只靠机位远近 |
-| 约 29° | 中景肖像 | 4–6 米 | 浅景深，主体锐利，背景化开 |
-| 约 18° | 情绪特写、窥视 | 6–8 米 | 只剩一层薄焦平面，其余化进浓重虚化；背景被压缩 |
-| 约 8° | 远观、偷看 | 20–25 米 | 纵深被压扁；虚化的前景遮挡占画面下方三到四成，把主体框在远处 |
+| Khoảng 107° | Địa lý quy mô lớn, nhập vai | 0.5–0.8 mét | Độ sâu trường ảnh cực lớn, rõ nét suốt toàn cảnh; vật thể tiền cảnh to lớn áp sát; đường thẳng giữ thẳng tắp, không biến dạng mắt cá |
+| Khoảng 84° | Hành động trong môi trường, nhân vật áp sát | 1–1.5 mét | Máy quay áp sát, môi trường luôn hiện hữu bao quanh chủ thể; đường thẳng ở rìa khung hình thẳng tắp |
+| Khoảng 47° | Tài liệu, trung tính | 3–5 mét | Phối cảnh tự nhiên như mắt người; khác biệt cỡ cảnh chỉ dựa vào độ xa gần của vị trí máy |
+| Khoảng 29° | Chân dung trung cảnh | 4–6 mét | Độ sâu trường ảnh nông, chủ thể sắc nét, hậu cảnh tan mờ |
+| Khoảng 18° | Đặc tả cảm xúc, nhìn lén | 6–8 mét | Chỉ còn một lớp mặt phẳng lấy nét mỏng, phần còn lại tan vào độ xóa phông dày đặc; hậu cảnh bị nén lại |
+| Khoảng 8° | Quan sát từ xa, nhìn trộm | 20–25 mét | Chiều sâu bị ép phẳng; vật che chắn bị làm mờ ở tiền cảnh chiếm ba đến bốn phần phía dưới khung hình, đóng khung chủ thể ở đằng xa |
 
-- **内容决定视角**：细节塞进超广角、人群塞进长焦，不是不够好看，是整镜立不住。
-- **一镜一个内容类型**：一镜里同时要人脸、地理、微距，镜头必然漂；拆成插入镜。
-- **47° 是"无风格"，不是默认**：全片默认 47°，出来就是全片没有镜头性格。只在确实要中性纪实感时用。
-- **8° 必带前景遮挡**；不写遮挡，只得到一个模糊的长镜头，不是远观。
-- **广角必配相机距离**；不写距离，相机不会走近，空间不扩张。
-- 一稿只用一种角度口径（统一写对角视角），或者删掉度数只留结果。
+- **Nội dung quyết định góc nhìn**: nhồi nhét chi tiết vào góc siêu rộng, nhồi nhét đám đông vào ống kính tele, không phải là không đủ đẹp, mà là cả cú máy không đứng vững được.
+- **Một cú máy một loại nội dung**: trong cùng một cú máy vừa muốn có mặt người, vừa muốn thấy địa lý, vừa muốn cận vi mô (macro), ống kính chắc chắn bị trôi; hãy tách thành cảnh chèn.
+- **47° là "không phong cách", không phải mặc định**: cả phim mặc định dùng 47°, kết quả ra là cả phim không có cá tính ống kính. Chỉ dùng khi thực sự cần cảm giác tài liệu trung tính.
+- **8° bắt buộc phải có vật che chắn ở tiền cảnh**; không viết vật che chắn thì chỉ thu được một cú máy tele mờ nhòe, không phải cảm giác quan sát từ xa.
+- **Góc rộng bắt buộc phải đi kèm khoảng cách máy quay**; không viết khoảng cách thì máy quay sẽ không tiến lại gần, không gian không mở rộng ra.
+- Một bản thảo chỉ dùng một hệ quy chiếu góc nhìn (thống nhất viết theo góc nhìn chéo), hoặc xóa bỏ số độ chỉ giữ lại phần kết quả.
 
-自相矛盾或空洞的镜头词一律改成"视角 + 距离 + 结果"：`广角特写`（脸被拉弯）、`长焦全景`（模型二选一）、`超广角拍脸`、`一颗镜头从全景推到特写`（镜内变焦）、裸写"大全景""建立镜头"（画面变空、人被推远）。只写"不要广角"不算指令，必须同时给出想要的视角。
+Những từ chỉ cú máy tự mâu thuẫn hoặc sáo rỗng đều phải sửa thành "góc nhìn + khoảng cách + kết quả": `góc rộng đặc tả` (khuôn mặt bị kéo cong), `toàn cảnh ống kính tele` (model chọn một trong hai), `góc siêu rộng quay mặt người`, `một cú máy đẩy từ toàn cảnh vào đặc tả` (zoom trong cùng cú máy), viết trơ trọi "đại toàn cảnh", "cảnh thiết lập" (khung hình bị trống, người bị đẩy ra xa). Chỉ viết "không dùng góc rộng" không phải là chỉ dẫn, mà phải đưa ra góc nhìn mong muốn cùng lúc.
 
-## 八、尺度
+## VIII. Tỷ lệ kích thước
 
-尺度只有一个来源时，模型会自己发明一个，而且每镜不一样。**尺度三件套同写**：真实尺寸、占画面比例、对照物。
+Khi tỷ lệ kích thước chỉ có một nguồn tham chiếu, model sẽ tự bịa ra một kích thước khác, và mỗi cú máy lại một kiểu. **Viết cùng lúc bộ ba thông số tỷ lệ**: kích thước thực tế, tỷ lệ chiếm khung hình, vật đối chiếu.
 
-- 身高两端夹住："不比他高一厘米；拿不准时宁可画矮一点"。
-- 非人尺度四件套：绝对尺寸（"三十米高"）、部件类比（"张开的手掌有一辆家用车宽"）、相对剪影（"每帧至少是旁边那人的五倍高"）、取景测试（"画框装不下他的头和脚"）。只写"巨大"没有用。
-- 室内用厘米加身体部位："栏杆 110 厘米，对 185 厘米的人，上沿落在腰带稍上"。
-- **同框超过 15 人**换写法：人群做成一个资产，加前景几个配角，写"画面边缘都是身体"，不写人数——写"上百人"会生成五个人。
-- 动作里的道具逐帧写数量；多余元素点名排除并写精确数量（"只有两条铁轨，没有站台和雨棚"）。
+- Kẹp chặt chiều cao từ hai đầu: "không cao hơn anh ta một centimet nào; khi không chắc chắn thì thà vẽ thấp hơn một chút".
+- Bộ bốn thông số cho tỷ lệ phi nhân loại: kích thước tuyệt đối ("cao ba mươi mét"), đối sánh bộ phận ("bàn tay xòe rộng bằng một chiếc ô tô gia đình"), bóng dáng tương đối ("mỗi khung hình ít nhất cao gấp năm lần người đứng bên cạnh"), phép thử khung hình ("khung hình không chứa nổi đầu và chân của nó"). Chỉ viết "khổng lồ" là vô dụng.
+- Trong nhà dùng centimet cộng với bộ phận cơ thể: "lan can cao 110 centimet, với người cao 185 centimet, mép trên nằm ngay phía trên thắt lưng một chút".
+- **Cùng khung hình vượt quá 15 người** thì đổi cách viết: làm đám đông thành một tài sản (asset), thêm vài diễn viên phụ ở tiền cảnh, viết "rìa khung hình toàn là thân người", không viết số lượng người — viết "hàng trăm người" sẽ tạo ra năm người.
+- Đạo cụ trong hành động phải viết rõ số lượng theo từng khung hình; yếu tố dư thừa phải gọi tên loại trừ và viết số lượng chính xác ("chỉ có hai đường ray sắt, không có sân ga và mái che mưa").
 
-## 九、常见失败
+## IX. Các lỗi thường gặp
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 镜头自己滑回中景 | 视角没锁 | 一镜一视角，只在硬切时换 |
-| 脸被拉弯变形 | 写了"超广角 / 极广角"去拍脸 | 按用途选档，写度数加距离 |
-| 画面变空，人被推远 | 裸写"大全景""建立镜头" | 视角、距离、结果三样齐写 |
-| 运镜被平均，不成立 | 一镜复合运镜 | 只留一条主轴 |
-| 机位一动空间就散 | 单张正面参考撑不起体积 | 补另一侧机位的角度；地点板用 3/4 视角 |
-| 人物瞬移、换位、越轴 | 每场没有一份不变的空间地图 | 同一份地图，本场每镜原样粘 |
-| 反打后沙发跑到同一边、门消失 | 反打没重写机位关系 | 重写该镜观察关系，不搬整个场景 |
-| 只写"他在左边"，前后景乱跳 | 七事实缺项 | 补齐位置、朝向、视线、所在层 |
-| 同一物件各镜大小不同 | 尺度只有一个来源 | 尺度三件套 |
-| 人群塌成三五个人 | 人群被当成可数个体 | 人群当资产，写边缘身体不写人数 |
+| Cú máy tự trượt về trung cảnh | Chưa khóa góc nhìn | Mỗi cú máy một góc nhìn, chỉ đổi khi cắt cứng |
+| Khuôn mặt bị kéo cong biến dạng | Viết "góc siêu rộng / cực rộng" để quay mặt | Chọn mức theo mục đích, viết số độ kèm khoảng cách |
+| Khung hình bị trống, người bị đẩy ra xa | Viết trơ trọi "đại toàn cảnh", "cảnh thiết lập" | Viết đủ cả ba yếu tố: góc nhìn, khoảng cách, kết quả |
+| Chuyển động máy bị bình quân hóa, không thành hình | Chuyển động phức hợp trong một cú máy | Chỉ giữ lại một trục chính |
+| Vị trí máy vừa động là không gian bị vỡ | Một ảnh tham chiếu chính diện không gánh nổi khối tích | Bổ sung góc độ từ phía máy đối diện; bảng địa điểm dùng góc nhìn 3/4 |
+| Nhân vật dịch chuyển tức thời, đổi chỗ, vượt trục | Mỗi phân cảnh không có một bản đồ không gian bất biến | Dùng cùng một bản đồ, dán nguyên văn cho mỗi cú máy trong cảnh đó |
+| Sau khi đảo góc ghế sofa chạy sang cùng một bên, cửa biến mất | Đảo góc nhưng không viết lại quan hệ vị trí máy | Viết lại quan hệ quan sát của cú máy đó, không bê cả bối cảnh đi chỗ khác |
+| Chỉ viết "anh ta ở bên trái", tiền cảnh hậu cảnh nhảy loạn | Thiếu mục trong bảy dữ kiện | Bổ sung đủ vị trí, hướng thân mình, ánh nhìn, tầng lớp đang đứng |
+| Cùng một đồ vật mà kích thước mỗi cú máy mỗi khác | Tỷ lệ chỉ có một nguồn tham chiếu | Dùng bộ ba thông số tỷ lệ |
+| Đám đông bị sụp thành ba đến năm người | Đám đông bị coi như các cá thể đếm được | Làm đám đông thành tài sản, viết thân người ở rìa khung hình, không viết số lượng |

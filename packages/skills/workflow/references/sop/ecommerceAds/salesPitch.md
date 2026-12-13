@@ -1,126 +1,126 @@
-# 带货口播
+# Video dẫn nói bán hàng
 
-卖的不是参数，是**"我信这个人"**：我为什么用它、我踩过什么坑、你现在该不该买。人是主角，产品是证据。判据：把产品换成同类竞品，这条脚本还成立吗？成立，写的是人；不成立，写的是参数，回 `productVideo.md`。
+Thứ bán ra không phải thông số, mà là **"tôi tin con người này"**: tại sao tôi dùng nó, tôi từng vấp phải hố nào, lúc này bạn có nên mua hay không. Con người là nhân vật chính, sản phẩm là bằng chứng. Tiêu chí phán đoán: nếu thay sản phẩm bằng đối thủ cùng loại, kịch bản này còn đứng vững không? Đứng vững được thì đang viết về con người; không đứng vững được thì đang viết về thông số, hãy quay về `productVideo.md`.
 
-## 一、适用 / 不适用
+## 1. Phù hợp / Không phù hợp
 
-- 适用：达人、店主、素人对镜头口播带货；短视频挂车、私域推荐；一个主讲人 + 1–3 件产品。
-- 不适用：无真人的纯产品展示 → `productVideo.md`；以 3 秒拦截为唯一目标的投流素材 → `feedAds.md`；品牌定调 → `brandAds.md`；不带货的知识输出 → `educationalVideos/scienceExplainer.md`；从直播回放里剪 → `livestreamClips.md`。
-- **前提：主讲人是真人还是数字人，先定死。** 数字人要在前 3 秒让人看出这是账号的固定形象，不能像某位真人，也不能声称"亲测""我用了三年"。
+- Phù hợp: KOL/KOC, chủ shop, người bình thường nói trực tiếp trước ống kính để bán hàng; video ngắn gắn giỏ hàng, giới thiệu trong cộng đồng riêng (private traffic); một người nói chính + 1–3 sản phẩm.
+- Không phù hợp: Trình diễn sản phẩm thuần túy không có người thật → `productVideo.md`; tư liệu chạy quảng cáo với mục tiêu duy nhất là giữ chân trong 3 giây → `feedAds.md`; định vị tông giọng thương hiệu → `brandAds.md`; chia sẻ kiến thức không bán hàng → `educationalVideos/scienceExplainer.md`; cắt từ bản phát lại livestream → `livestreamClips.md`.
+- **Tiền đề: Người nói chính là người thật hay người ảo (digital human) phải chốt cứng trước.** Người ảo phải khiến người xem nhận ra ngay trong 3 giây đầu đây là hình tượng cố định của tài khoản, không được giống một người thật cụ thể nào, cũng không được tuyên bố "tự mình trải nghiệm" hay "tôi đã dùng ba năm".
 
-## 二、开工必问
+## 2. Những câu hỏi bắt buộc trước khi khởi công
 
-一次一个，每个给两个具体选项。
+Mỗi lần hỏi một câu, mỗi câu đưa ra hai phương án cụ thể.
 
-1. **谁在说？** "你本人出镜，还是账号的固定主播或数字人？"——决定做不做人物板，也决定"亲测"能不能说。
-2. **说给谁听？** "经常加班到凌晨的运营，还是娃刚上幼儿园、手头紧的宝妈？"——身份越具体，前 5 秒越抓人。
-3. **只推一件，还是几件里挑一件重点讲？**——超过 3 件必须拆条，一条只卖一个决定。
-4. **有什么能当场验证的东西？** "温度计、秒表、称、检测报告——哪个能拍进画面？"——没有可验证证据，只能靠喊。
-5. **落地动作是什么？** "小黄车、评论区暗号，还是直播间几点？"——只能有一个。
+1. **Ai đang nói?** "Chính bạn lên hình, hay MC cố định / người ảo của tài khoản?" —— Quyết định có làm bảng nhân vật hay không, và quyết định có được nói "tự mình trải nghiệm" hay không.
+2. **Nói cho ai nghe?** "Nhân viên vận hành hay tăng ca đến rạng sáng, hay mẹ bỉm sữa có con mới đi mẫu giáo, chi tiêu eo hẹp?" —— Danh tính càng cụ thể, 5 giây đầu càng giữ chân được người xem.
+3. **Chỉ đẩy một món, hay chọn một món trong vài món để nói trọng tâm?** —— Quá 3 món bắt buộc phải tách video, một video chỉ bán một quyết định mua.
+4. **Có thứ gì kiểm chứng được ngay tại chỗ không?** "Nhiệt kế, đồng hồ bấm giờ, cái cân, báo cáo kiểm định —— thứ nào quay đưa vào khung hình được?" —— Không có bằng chứng kiểm chứng được thì chỉ còn cách gào to.
+5. **Hành động chốt đơn là gì?** "Giỏ hàng góc dưới, mật mã ở phần bình luận, hay mấy giờ vào phòng livestream?" —— Chỉ được có một lựa chọn.
 
-"你看着办"就落：本人出镜、单一身份标签、一件主推、一个可验证证据、一个购物车指令，说明可推翻。
+Nếu khách bảo "tùy bạn quyết" thì chốt: chính chủ lên hình, một nhãn danh tính duy nhất, một sản phẩm chủ lực, một bằng chứng kiểm chứng được, một lệnh bấm giỏ hàng, kèm ghi chú có thể điều chỉnh lại.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi đầu | Ghi chú |
 |---|---|---|
-| 时长 | 30–90 秒，常见 30–60 秒 | 低于 20 秒讲不完 |
-| 单条产品数 | 1 件（最多 3 件，须同一决策） | 多品拆条 |
-| 台词密度 | 每秒 4–5 字 | 超过 6 字每秒，听不清也看不过来 |
-| 字幕 | 全程硬字幕，一屏一行 | 静音可读 |
+| Thời lượng | 30–90 giây, phổ biến 30–60 giây | Dưới 20 giây không nói hết ý |
+| Số sản phẩm mỗi video | 1 món (tối đa 3 món, phải cùng một quyết định mua) | Nhiều món thì tách video |
+| Mật độ lời thoại | 4–5 chữ mỗi giây | Vượt quá 6 chữ mỗi giây sẽ vừa nghe không rõ vừa đọc không kịp |
+| Phụ đề | Phụ đề cứng xuyên suốt, một dòng trên màn hình | Tắt tiếng vẫn đọc hiểu |
 
-## 四、结构
+## 4. Cấu trúc
 
-60 秒基准，前 8 秒决定生死：
+Mức chuẩn 60 giây, 8 giây đầu quyết định sống còn:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này cần hoàn thành điều gì |
 |---|---|---|---|
-| 认知冲突 | 0–3 秒 | 0–5% | 一句反常识的话或一个反常画面，破掉"广告"预期；不说"大家好、今天推荐" |
-| 身份锚定 | 3–8 秒 | 5–13.3% | 点名一个人群标签（职业 + 状态 + 痛点细节），让目标人认领自己 |
-| 痛点三连 | 8–25 秒 | 13.3–41.7% | "你有没有…→ 结果导致…→ 现在终于…"，用场景不用参数 |
-| 可验证证据 | 25–52 秒 | 41.7–86.7% | 一个能当场看见的测试（读数、计时、称重、对比）；小而真胜过大而空 |
-| 零思考指令 | 52–60 秒 | 86.7–100% | 一个动作 + 一个可见利益，路径唯一 |
+| Xung đột nhận thức | 0–3 giây | 0–5% | Một câu nói trái lẽ thường hoặc một khung hình khác thường, phá vỡ tâm lý đề phòng "đây là quảng cáo"; không nói "chào mọi người, hôm nay xin giới thiệu" |
+| Neo danh tính | 3–8 giây | 5–13.3% | Điểm tên một nhãn nhóm người (nghề nghiệp + trạng thái + chi tiết điểm đau), để người xem mục tiêu tự nhận diện bản thân |
+| Chuỗi ba điểm đau | 8–25 giây | 13.3–41.7% | "Bạn có từng… → kết quả dẫn đến… → giờ cuối cùng đã…", dùng bối cảnh chứ không dùng thông số |
+| Bằng chứng kiểm chứng được | 25–52 giây | 41.7–86.7% | Một bài kiểm tra nhìn thấy ngay tại chỗ (đọc chỉ số, bấm giờ, cân đo, đối chiếu); nhỏ mà thật thắng lớn mà rỗng |
+| Lệnh không cần suy nghĩ | 52–60 giây | 86.7–100% | Một động tác + một lợi ích nhìn thấy ngay, đường dẫn duy nhất |
 
-30 秒版：0–2 / 2–5 / 5–12 / 12–26 / 26–30 秒。
+Bản 30 giây: 0–2 / 2–5 / 5–12 / 12–26 / 26–30 giây.
 
-变体策略：痛点、证据、指令三段不动，只换前两段做 3–5 个开头测人群。
+Chiến lược biến thể: Giữ nguyên ba đoạn điểm đau, bằng chứng, lệnh hành động, chỉ đổi hai đoạn đầu để làm 3–5 phần mở đầu nhằm kiểm thử nhóm đối tượng.
 
-## 五、资产清单
+## 5. Danh mục tài sản
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài sản | Có cần không | Bắt buộc làm bảng | Giải thích |
 |---|---|---|---|
-| 主讲人 | 必须 | 是（角色板） | 真人出镜时实拍；数字人做原创形象板，跨条复用 |
-| 主讲人服装变体 | 换季、换人设才要 | 每变体一板 | 从上一状态改 |
-| 产品 | 必须 | 是（2×2 道具板） | 证据镜头要看清结构 |
-| 验证工具 | 有证据段就要 | 否 | **证据镜头必须实拍，读数不得由生成产出** |
-| 生活场景 | 至少 1 个 | 建议 | 家、工位、车内；真实环境光 |
+| Người nói chính | Bắt buộc | Có (bảng nhân vật) | Quay thật khi người thật lên hình; với người ảo thì làm bảng hình tượng nguyên bản, tái sử dụng qua nhiều video |
+| Biến thể trang phục của người nói chính | Chỉ cần khi đổi mùa, đổi hình tượng | Mỗi biến thể một bảng | Sửa từ trạng thái liền trước |
+| Sản phẩm | Bắt buộc | Có (bảng đạo cụ 2×2) | Cảnh bằng chứng phải nhìn rõ kết cấu |
+| Công cụ kiểm chứng | Cần khi có đoạn bằng chứng | Không | **Cảnh bằng chứng bắt buộc phải quay thật, chỉ số đọc được không được tạo ra bằng tạo sinh** |
+| Bối cảnh đời sống | Tối thiểu 1 | Khuyến nghị | Ở nhà, bàn làm việc, trong xe; ánh sáng môi trường thật |
 
-## 六、方法论调用
+## 6. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Hạng mục này dùng thế nào |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、三、四、八 | 先写逐字稿，再标时间码，再决定切几镜；拆成 8–15 字短句，念一遍计时，超时砍句子不砍信息 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 四（角色板）、五、六 | 数字人板重点测"不同动作、景别下认不认得出" |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 四（一个说话人一个切分点）；[表演与动作](../../methods/actingAndMovement.md) 四、五、六；[声音](../../methods/sound.md) 四、五；[结构规则/minimax_h3](../../methods/formatRules/minimaxH3.md) 六 | 一句台词一镜；口型镜不做大动作；每镜 2–5 个微动作（抬眼、点头、手抬起）；产品特写单独出，不和人脸同镜抢焦；锁死同一张脸、同一件衣、同一间屋 |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) 一、三 | 先出前 8 秒，不对就停，别往下批量 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 真声优先；TTS 逐句调停顿与重音；字幕与台词逐字对齐；音乐压在人声下 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) phần 1, 3, 4, 8 | Viết bản thoại từng chữ (verbatim) trước, rồi đánh dấu mã thời gian, sau đó mới quyết định cắt bao nhiêu cảnh; tách thành câu ngắn 8–15 chữ, đọc thử một lượt để bấm giờ, quá giờ thì cắt câu chứ không cắt thông tin |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) phần 4 (bảng nhân vật), 5, 6 | Bảng người ảo tập trung kiểm tra "ở các động tác và cỡ cảnh khác nhau có nhận ra cùng một người không" |
+| S4 | [Phân đoạn và lắp ráp](../../methods/segmentationAndAssembly.md) phần 4 (một người nói một điểm cắt); [Diễn xuất và động tác](../../methods/actingAndMovement.md) phần 4, 5, 6; [Âm thanh](../../methods/sound.md) phần 4, 5; [Quy tắc cấu trúc/minimax_h3](../../methods/formatRules/minimaxH3.md) phần 6 | Một câu thoại một cảnh; cảnh khớp khẩu hình không làm động tác lớn; mỗi cảnh 2–5 vi động tác (ngước mắt, gật đầu, giơ tay lên); cảnh đặc tả sản phẩm tách riêng, không chung khung hình với mặt người để tránh tranh điểm lấy nét; khóa chặt cùng một khuôn mặt, cùng một bộ quần áo, cùng một căn phòng |
+| S5 | [Tạo sinh và sửa lại](../../methods/generationAndRevision.md) phần 1, 3 | Xuất 8 giây đầu trước, không ổn thì dừng ngay, đừng chạy hàng loạt xuống dưới |
+| S6 | [Âm thanh](../../methods/sound.md) phần 9; [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) phần 6 | Ưu tiên giọng thật; dùng TTS thì chỉnh nhịp ngắt và trọng âm theo từng câu; phụ đề khớp từng chữ với lời thoại; nhạc nền nén dưới giọng nói |
 
-本类目用不上：故事与剧作。
+Hạng mục này không dùng tới: Câu chuyện và kịch tác.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定主讲人身份、时长与证据方式 | 规格 + 约束 |
-| S1 | 逐字稿 → 时间码 → 开头变体 | 逐字稿 + 开头矩阵 |
-| S2 | 主讲人、产品、验证工具、场景盘点 | 资产表 |
-| S3 | 人物板 + 产品板 | 已采用资产 |
-| S4 | 一句一镜，口型镜与产品镜分开 | 分镜提示词 |
-| S5 | 前 8 秒先跑通再批量；证据镜实拍叠入 | 粗剪 |
-| S6 | 配音、字幕、混音 | 混音版 |
-| S7 | 按第八节验收；静音只看字幕测一遍 | 主版 + 开头变体 |
+| S0 | Chốt thân phận người nói chính, thời lượng và cách thức bằng chứng | Quy cách + ràng buộc |
+| S1 | Bản thoại từng chữ → mã thời gian → biến thể mở đầu | Bản thoại từng chữ + ma trận mở đầu |
+| S2 | Kiểm kê người nói chính, sản phẩm, công cụ kiểm chứng, bối cảnh | Bảng tài sản |
+| S3 | Bảng nhân vật + bảng sản phẩm | Tài sản đã được duyệt dùng |
+| S4 | Một câu một cảnh, cảnh khẩu hình và cảnh sản phẩm tách riêng | Prompt storyboard |
+| S5 | Cho chạy thông 8 giây đầu trước rồi mới làm hàng loạt; cảnh bằng chứng quay thật lồng ghép vào | Bản dựng thô |
+| S6 | Lồng tiếng, phụ đề, trộn âm | Bản trộn âm |
+| S7 | Nghiệm thu theo Mục 8; tắt tiếng chỉ nhìn phụ đề kiểm tra lại một lượt | Bản chính + biến thể mở đầu |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 前 3 秒没有"大家好、今天给大家推荐"
-- [ ] 3–8 秒里有一个具体到职业和状态的人群标签
-- [ ] 痛点段是场景，不是参数罗列
-- [ ] 有一个能当场看见读数的证据镜头，且是实拍
-- [ ] 结尾只有一个动作指令
-- [ ] 全程同一张脸、同一件衣服、同一间屋
-- [ ] 台词与口型对得上
-- [ ] 静音看字幕能看懂在卖什么、卖给谁
-- [ ] 字幕无错字（人名、品牌名、规格数字重点核）
+- [ ] 3 giây đầu không có "chào mọi người, hôm nay xin giới thiệu với mọi người"
+- [ ] Trong khoảng 3–8 giây có một nhãn nhóm người cụ thể đến tận nghề nghiệp và trạng thái
+- [ ] Đoạn điểm đau là bối cảnh đời sống, không phải liệt kê thông số
+- [ ] Có một cảnh bằng chứng nhìn thấy ngay chỉ số tại chỗ, và phải là quay thật
+- [ ] Phần kết chỉ có duy nhất một lệnh hành động
+- [ ] Xuyên suốt video là cùng một khuôn mặt, cùng một bộ quần áo, cùng một căn phòng
+- [ ] Lời thoại và khẩu hình khớp nhau
+- [ ] Tắt tiếng chỉ đọc phụ đề vẫn hiểu được đang bán gì, bán cho ai
+- [ ] Phụ đề không sai chính tả (tên người, tên thương hiệu, con số quy cách phải rà kỹ)
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 前 3 秒就掉人 | 开头在自我介绍或报产品名 | 换成反常识断言或反常画面；把"我"换成"你" |
-| 像念稿不像说话 | 逐字稿是书面语、句子太长 | 拆短句，加口语连接词，念一遍删拗口处 |
-| 有流量没转化 | 证据太虚，或指令太绕 | 换可验证证据；指令压到一个动作 + 一个可见利益 |
-| 一条塞三件货 | 想一次讲完 | 拆条，每条一个决策 |
-| 读数镜被快切切没了 | 节奏太快 | 读数镜停留 ≥ 2 秒，字幕同步打出数字 |
-| 口播只喊空话"最健康""零涂层最安全" | 没给可见证据 | 换成能当场验证、而且真的当场验证过的事实，比如把测试过程完整拍进画面 |
+| Rớt người xem ngay trong 3 giây đầu | Phần mở đầu đang tự giới thiệu hoặc đọc tên sản phẩm | Đổi sang khẳng định trái lẽ thường hoặc khung hình khác thường; đổi "tôi" thành "bạn" |
+| Nghe như đọc bài văn chứ không giống nói chuyện | Bản thoại viết theo văn viết, câu quá dài | Tách câu ngắn, thêm từ nối khẩu ngữ, đọc thành tiếng một lượt rồi xóa chỗ vấp miệng |
+| Có lượt xem nhưng không ra đơn | Bằng chứng quá mơ hồ, hoặc lệnh hành động quá vòng vo | Đổi sang bằng chứng kiểm chứng được; nén lệnh hành động còn một động tác + một lợi ích thấy ngay |
+| Nhồi nhét ba món hàng vào một video | Muốn nói một lần cho xong | Tách video, mỗi video một quyết định mua |
+| Cảnh đọc chỉ số bị cắt nhanh làm mất | Nhịp dựng quá nhanh | Cảnh đọc chỉ số giữ lại ≥ 2 giây, phụ đề bật đồng bộ con số lên màn hình |
+| Nói miệng toàn lời sáo rỗng "tốt cho sức khỏe nhất", "không lớp phủ an toàn nhất" | Không đưa ra bằng chứng nhìn thấy được | Đổi sang sự thật kiểm chứng được ngay tại chỗ và thực sự đã kiểm chứng tại chỗ, ví dụ quay trọn vẹn quá trình thử nghiệm vào khung hình |
 
-## 十、示例
+## 10. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："我是店主，自己出镜卖一口不粘炒锅。"
-- 落值：店主本人出镜（可以说亲测）；60 秒；一件主推；证据是"钢丝球擦 100 下后煎蛋不粘"；落地动作是购物车。
-- 一句话：把锅换成别家的，这条脚本就不成立——因为证据是她当场擦的那 100 下。
+- Yêu cầu: "Tôi là chủ shop, tự lên hình bán một chiếc chảo chống dính."
+- Chốt thông số: Chính chủ shop lên hình (có thể nói tự mình trải nghiệm); 60 giây; một sản phẩm chủ lực; bằng chứng là "chà 100 lần bằng búi sắt rồi chiên trứng không dính"; hành động chốt đơn là giỏ hàng.
+- Một câu tóm gọn: Đổi chiếc chảo sang hãng khác thì kịch bản này không còn đứng vững —— vì bằng chứng chính là 100 lần cô ấy chà trực tiếp tại chỗ.
 
-逐字稿（节选，一句一镜）：
+Bản thoại từng chữ (trích đoạn, một câu một cảnh):
 
-| 时间 | 镜号 | 台词 | 画面 |
+| Thời gian | Số cảnh | Lời thoại | Hình ảnh |
 |---|---|---|---|
-| 0–3 秒 | 1 | "我拿钢丝球擦了这口锅一百下。" | 她举着钢丝球，锅在灶上 |
-| 3–8 秒 | 2 | "一个人租房、下班只想十分钟搞定晚饭的，听我说完。" | 中景，她看镜头 |
-| 8–25 秒 | 3–5 | "煎个蛋粘一锅底——洗锅洗到不想做饭——后来我换了这口。" | 三镜：粘锅的旧锅、水池里的碗、她把新锅放上灶 |
-| 25–52 秒 | 6–9 | "擦完一百下，不放油，打个蛋……你看，自己滑出来了。" | 计数字幕从 1 跳到 100；蛋滑出锅的特写停留 2 秒 |
-| 52–60 秒 | 10 | "左下角小黄车，今天下单送一把木铲。" | 她指向画面左下角 |
+| 0–3 giây | 1 | "Tôi đã lấy búi sắt chà chiếc chảo này một trăm lần." | Cô ấy giơ búi sắt lên, chiếc chảo đặt trên bếp |
+| 3–8 giây | 2 | "Ai đang thuê trọ một mình, tan làm chỉ muốn mười phút xong bữa tối, nghe tôi nói hết đã." | Trung cảnh, cô ấy nhìn vào ống kính |
+| 8–25 giây | 3–5 | "Chiên quả trứng dính cả đáy chảo —— rửa chảo đến mức chẳng buồn nấu cơm —— sau đó tôi đổi sang chiếc này." | Ba cảnh: chiếc chảo cũ bị dính, bát đĩa trong bồn rửa, cô ấy đặt chiếc chảo mới lên bếp |
+| 25–52 giây | 6–9 | "Chà xong một trăm lần, không đổ dầu, đập quả trứng vào…… nhìn đi, tự trượt ra ngoài luôn." | Phụ đề đếm số nhảy từ 1 đến 100; cảnh đặc tả quả trứng trượt khỏi chảo dừng lại 2 giây |
+| 52–60 giây | 10 | "Giỏ hàng vàng góc dưới bên trái, hôm nay đặt đơn tặng thêm một chiếc xẻng gỗ." | Cô ấy chỉ tay về góc dưới bên trái khung hình |
 
-最容易错的一处：为了显得自然把擦锅的过程剪成三秒快切。观众要看见擦了很多下，计数字幕和停留时间都不能省。
+Chỗ dễ sai nhất: Vì muốn trông tự nhiên mà cắt quá trình chà chảo thành đoạn dựng nhanh 3 giây. Người xem cần nhìn thấy rõ đã chà rất nhiều lần, phụ đề đếm số và thời gian dừng hình đều không được cắt bỏ.

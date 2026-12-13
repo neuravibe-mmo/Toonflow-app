@@ -1,127 +1,127 @@
-# 美食制作
+# Video nấu ăn
 
-只回答一件事：**这道菜现在能不能做出来，看起来有多好吃。** 步骤是骨架，食欲是证据。每一步都要看见"状态变了"，每一个"好吃"都要给得出可拍证据——拉丝、流心、爆汁、热汽、夹起来会抖。
+Chỉ trả lời một việc duy nhất: **Món này hiện tại có làm theo được không, nhìn ngon đến mức nào.** Các bước là bộ khung, cảm giác thèm ăn là bằng chứng. Mỗi bước đều phải thấy được "trạng thái đã thay đổi", mỗi chữ "ngon" đều phải đưa ra được bằng chứng quay được thành hình — kéo sợi, nhân chảy, mọng nước, bốc hơi nóng, gắp lên rung rinh.
 
-## 一、适用 / 不适用
+## I. Phạm vi áp dụng / Không áp dụng
 
-- 适用：一道菜、一杯饮品、一份主食从生到熟，中间有看得见的步骤；快版 15–60 秒，教程版 60–180 秒。
-- 不适用：讲一家店 → `venueVisit.md`；讲一件厨具 → `productUnboxing.md`；只讲原理 → `educationalVideos/scienceExplainer.md`；成品已做好只拍好看 → `ecommerceAds/productVideo.md`。
-- **一句话判据：拍到从原料到成菜之间至少两步可见变化了吗？** 只有成品和摆盘，属于商品视频。
+- Áp dụng: Một món ăn, một ly đồ uống, một phần món chính từ sống đến chín, ở giữa có các bước nhìn thấy được; bản nhanh 15–60 giây, bản hướng dẫn 60–180 giây.
+- Không áp dụng: Nói về một quán ăn → `venueVisit.md`; nói về một dụng cụ bếp → `productUnboxing.md`; chỉ giải thích nguyên lý → `educationalVideos/scienceExplainer.md`; thành phẩm đã làm xong chỉ quay cho đẹp → `ecommerceAds/productVideo.md`.
+- **Tiêu chí nhận định trong một câu: Đã quay được ít nhất hai bước thay đổi nhìn thấy được từ nguyên liệu đến thành phẩm chưa?** Chỉ có thành phẩm và bày đĩa thì thuộc về video sản phẩm.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-一次一个。第 3 题决定形态，第 5 题决定观众会不会照着做。
+Mỗi lần hỏi một câu. Câu số 3 quyết định hình thái video, câu số 5 quyết định khán giả có làm theo hay không.
 
-1. **这道菜最勾人的一下是什么？** "切开流心、下锅那声爆响，还是出锅拉丝？"——决定开场。
-2. 一共几步，哪一步最容易翻车？——决定难点段给多少时间。
-3. **能拍到"手 + 锅 + 火"吗，还是只有成品和生食材？**——只有成品就只能做食欲片，做不了教程。
-4. 有没有明火、大量油烟、高温油、刀具？场地有没有抽油烟与灭火条件？——安全先于好看。
-5. 配方给到什么程度：只给决定成败的比例，还是克数、火候、时间全给？
+1. **Khoảnh khắc cuốn hút nhất của món ăn này là gì?** "Cắt ra nhân chảy, tiếng xèo vang lên lúc thả vào chảo, hay lúc gắp ra kéo sợi?" — Quyết định cảnh mở đầu.
+2. Tổng cộng có mấy bước, bước nào dễ hỏng nhất? — Quyết định thời lượng dành cho đoạn khó.
+3. **Có quay được cảnh "tay + chảo + lửa" không, hay chỉ có thành phẩm và nguyên liệu sống?** — Nếu chỉ có thành phẩm thì chỉ làm được video kích thích vị giác, không làm được video hướng dẫn.
+4. Có lửa trần, nhiều khói dầu, dầu nhiệt độ cao, dao kéo không? Địa điểm quay có máy hút mùi và điều kiện chữa cháy không? — An toàn quan trọng hơn đẹp mắt.
+5. Công thức đưa ra đến mức độ nào: chỉ đưa tỷ lệ quyết định thành bại, hay đưa đầy đủ định lượng (gram), mức lửa và thời gian?
 
-答不上来落保守值：60 秒快版、关键配比给克数、明火高温加一句安全提示，说明可推翻。
+Nếu không trả lời được thì áp dụng giá trị bảo toàn: bản nhanh 60 giây, tỷ lệ cốt lõi ghi rõ số gram, phần lửa trần và nhiệt độ cao thêm một câu nhắc nhở an toàn, đồng thời nêu rõ có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 快版 | 15–60 秒 | 一条只讲一道菜 |
-| 教程版 | 60–180 秒 | 步骤与判断标准都要留 |
-| 声音 | 现场声为主：油、水、刀、锅铲；解说克制，配乐压低 | 静音看一遍也要看得懂 |
-| 安全 | 生熟分开、隔夜与保存条件上屏；明火与高温油给一句提示 | |
+| Bản nhanh | 15–60 giây | Mỗi video chỉ hướng dẫn một món |
+| Bản hướng dẫn | 60–180 giây | Cần giữ cả các bước và tiêu chuẩn đánh giá |
+| Âm thanh | Lấy âm thanh hiện trường làm chính: tiếng dầu, nước, dao, xẻng nấu ăn; lời bình tiết chế, nhạc nền hạ nhỏ | Tắt tiếng xem một lượt vẫn phải hiểu được |
+| An toàn | Tách riêng đồ sống chín, đưa điều kiện bảo quản và dùng qua đêm lên màn hình; có một câu nhắc nhở khi dùng lửa trần và dầu nhiệt độ cao | |
 
-## 四、结构
+## IV. Cấu trúc
 
-快版 60 秒与教程版 180 秒共用同一套比例：
+Bản nhanh 60 giây và bản hướng dẫn 180 giây dùng chung một bộ tỷ lệ:
 
-| 段落 | 快版 | 教程版 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Bản nhanh | Bản hướng dẫn | Tỷ lệ | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|---|
-| 出锅那一下 | 0–3 秒 | 0–9 秒 | 0–5% | 最强的食欲证据：拉丝、爆汁、脆壳裂开、热汽；不从洗菜开始 |
-| 这是什么、要什么 | 3–9 秒 | 9–27 秒 | 5–15% | 菜名 + 分量 + 一次关键选择（用哪种酱油、要不要焯水） |
-| 步骤 | 9–42 秒 | 27–126 秒 | 15–70% | 2–4 步，每步一个"状态变了"的证据，配一条字幕写火候或时间 |
-| 判断标准 | 42–51 秒 | 126–153 秒 | 70–85% | 怎么知道好了：声音变闷、边缘起泡、汤汁挂勺、筷子能穿透 |
-| 入口与收尾 | 51–60 秒 | 153–180 秒 | 85–100% | 咬开、夹起、浇汁；最后一句给失败点或替代食材 |
+| Khoảnh khắc ra món | 0–3 giây | 0–9 giây | 0–5% | Bằng chứng thèm ăn mạnh nhất: kéo sợi, tứa nước, lớp vỏ giòn nứt ra, bốc hơi nóng; không bắt đầu từ cảnh rửa rau |
+| Đây là món gì, cần gì | 3–9 giây | 9–27 giây | 5–15% | Tên món + khẩu phần + một lựa chọn then chốt (dùng loại nước tương nào, có cần chần qua nước sôi không) |
+| Các bước thực hiện | 9–42 giây | 27–126 giây | 15–70% | 2–4 bước, mỗi bước có một bằng chứng "trạng thái đã thay đổi", kèm một dòng phụ đề ghi mức lửa hoặc thời gian |
+| Tiêu chuẩn nhận biết | 42–51 giây | 126–153 giây | 70–85% | Làm sao biết đã đạt: tiếng xèo trầm xuống, viền sủi bọt, nước sốt sánh bám thìa, đũa xuyên qua được |
+| Thưởng thức và kết thúc | 51–60 giây | 153–180 giây | 85–100% | Cắn mở ra, gắp lên, rưới nước sốt; câu cuối cùng nêu điểm dễ hỏng hoặc nguyên liệu thay thế |
 
-三条硬约束：步骤颗粒度按"能不能看见变化"定（腌两小时没画面就压成一次，下锅三秒油花四溅就给足）；难点必须留；成品与过程是同一道菜。
+Ba ràng buộc cứng: Độ chi tiết của từng bước định theo tiêu chí "có nhìn thấy sự thay đổi không" (ướp 2 tiếng không có hình ảnh thay đổi thì nén thành một lần, thả vào chảo 3 giây dầu bắn tung tóe thì giữ đủ thời lượng); phần khó bắt buộc phải giữ lại; thành phẩm và quá trình phải là cùng một món ăn.
 
-## 五、资产清单
+## V. Danh mục tài sản
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài sản | Có cần không | Bắt buộc làm bảng tham chiếu | Giải thích |
 |---|---|---|---|
-| 食材（生） | 必须 | 补拍时做 | 切法、大小、颜色，决定观众能不能照做 |
-| 成品（熟） | 必须 | 补拍时做 | 与过程同一道菜，颜色与分量不许变 |
-| 锅具与台面 | 必须 | 补拍时做地点板 | 固定机位在哪、火在哪侧、手从哪进画 |
-| 手 | 必须 | 固定 | 同一个人、同一副袖口 |
-| 调料与量具 | 教程版必须 | 否 | 有刻度的量勺比"适量"可信 |
+| Nguyên liệu (sống) | Bắt buộc | Làm khi cần bù cảnh | Cách cắt thái, kích thước, màu sắc — quyết định khán giả có làm theo được không |
+| Thành phẩm (chín) | Bắt buộc | Làm khi cần bù cảnh | Là cùng một món với quá trình chế biến, không được thay đổi màu sắc và định lượng |
+| Dụng cụ nấu và mặt bếp | Bắt buộc | Làm bảng tham chiếu địa điểm khi cần bù cảnh | Máy cố định đặt ở đâu, lửa ở phía nào, tay đi vào khung hình từ hướng nào |
+| Bàn tay | Bắt buộc | Cố định | Cùng một người, cùng một kiểu tay áo |
+| Gia vị và dụng cụ đong | Bản hướng dẫn bắt buộc | Không | Thìa đong có vạch chia đáng tin cậy hơn ghi "vừa đủ" |
 
-**真实烹饪过程一律实拍**；生成只补拍不到的角度：剖面、微观变化、没法复现的瞬间。温度、时间、重量读数必须实拍，仪器屏幕或秤面入画。
+**Quá trình nấu nướng thực tế nhất loạt phải quay thật**; tạo sinh AI chỉ dùng để bù những góc không quay được: mặt cắt dọc, biến đổi vi mô, khoảnh khắc không thể tái hiện. Các chỉ số nhiệt độ, thời gian, trọng lượng bắt buộc phải quay thật, màn hình thiết bị đo hoặc mặt cân phải lọt vào khung hình.
 
-## 六、方法论调用
+## VI. Gọi dùng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、五、八 | 不按菜谱排，按"状态变化"排：每步一行，写变了什么、配什么镜头 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、七；[结构规则/资产](../../methods/formatRules/assets.md) 五、六 | 生熟两态用变体写法，不新建两件 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 二、七；[表演与动作](../../methods/actingAndMovement.md) 十一；[光与色](../../methods/lightingAndColor.md) 一、六 | 只写补拍镜；液体、热汽、油花写逐材质行为；食物单独定白平衡，冷调环境不当食物本色 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 双轨：固定机位拍全过程 + 手持补特写，每步至少一个特写 |
-| S6 | [声音](../../methods/sound.md) 二、三 | 下锅、翻炒、收汁、装盘的声音逐段贴；配乐只做底 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) I, II, V, VIII | Không sắp xếp theo công thức nấu ăn mà sắp theo "biến đổi trạng thái": mỗi bước một dòng, ghi rõ đã biến đổi gì, phối hợp với góc máy nào |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) I, VII; [Quy tắc cấu trúc / Tài sản](../../methods/formatRules/assets.md) V, VI | Hai trạng thái sống và chín dùng cách viết biến thể, không tạo mới thành hai tài sản riêng |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) II, VII; [Diễn xuất và động tác](../../methods/actingAndMovement.md) XI; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) I, VI | Chỉ viết Prompt cho shot bù; chất lỏng, hơi nóng, tia dầu viết rõ hành vi theo từng chất liệu; đồ ăn phải cân bằng trắng riêng, không lấy màu môi trường ánh sáng lạnh làm màu gốc của món ăn |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Song song hai tuyến: máy cố định quay toàn bộ quá trình + máy cầm tay quay bù cận cảnh, mỗi bước ít nhất một cú cận cảnh |
+| S6 | [Âm thanh](../../methods/sound.md) II, III | Ghép khớp theo từng đoạn các âm thanh thả vào chảo, đảo xào, cô sốt, bày đĩa; nhạc nền chỉ làm lớp đệm |
 
-本类目用不上：故事与剧作、表演与动作的表演部分。
+Danh mục này không dùng đến: Câu chuyện và kịch tác, phần diễn xuất trong Diễn xuất và động tác.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 问清下锅那一下能不能拍到；查场地安全条件 | 规格表 |
-| S1 | 状态变化表 + 节拍表 | 两张表 |
-| S2 | 食材生熟两态、锅具台面、手、量具 | 资产表 |
-| S3 | 补拍时做成品板与台面主视图 | 已采用资产 |
-| S4 | 补拍镜提示词（可空） | 补镜清单 |
-| S5 | 实拍为主线，补拍叠入 | 粗剪 |
-| S6 | 现场声、配比与火候字幕、配乐 | 混音版 |
-| S7 | 第八节清单 | 成片 |
+| S0 | Hỏi rõ khoảnh khắc thả nguyên liệu vào chảo có quay được không; kiểm tra điều kiện an toàn tại điểm quay | Bảng quy cách |
+| S1 | Bảng biến đổi trạng thái + bảng nhịp điệu | Hai bảng |
+| S2 | Trạng thái sống và chín của nguyên liệu, dụng cụ và mặt bếp, bàn tay, dụng cụ đong | Bảng tài sản |
+| S3 | Khi cần bù cảnh thì làm bảng tham chiếu thành phẩm và góc nhìn chính mặt bếp | Tài sản đã chốt |
+| S4 | Prompt cho shot bù (có thể để trống) | Danh sách shot bù |
+| S5 | Quay thật làm mạch chính, ghép xen cảnh bù vào | Bản dựng thô |
+| S6 | Âm thanh hiện trường, phụ đề định lượng và mức lửa, nhạc nền | Bản phối âm |
+| S7 | Danh sách ở mục VIII | Thành phẩm hoàn chỉnh |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 时长对版
-- [ ] 前 3 秒看见成品最勾人的一下
-- [ ] 每一步都有可见状态变化
-- [ ] 关键配比、火候、时间上屏且与实物一致；不确定的写成范围
-- [ ] 成品与过程是同一道菜
-- [ ] 现场声在，静音也看得懂
-- [ ] 生熟分开、保存条件、明火高温有提示
-- [ ] 读数全部实拍
+- [ ] Thời lượng đúng với bản quy cách
+- [ ] Trong 3 giây đầu thấy được khoảnh khắc cuốn hút nhất của thành phẩm
+- [ ] Mỗi bước đều có sự thay đổi trạng thái nhìn thấy được
+- [ ] Định lượng cốt lõi, mức lửa, thời gian hiển thị trên màn hình và khớp với thực tế; phần không chắc chắn ghi theo khoảng
+- [ ] Thành phẩm và quá trình là cùng một món ăn
+- [ ] Có âm thanh hiện trường, tắt tiếng vẫn xem hiểu được
+- [ ] Có nhắc nhở về tách biệt sống chín, điều kiện bảo quản, lửa trần và nhiệt độ cao
+- [ ] Toàn bộ chỉ số đo đạc đều quay thật
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách khắc phục
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách khắc phục |
 |---|---|---|
-| 像菜谱 PPT，不像吃的 | 只有步骤，没有食欲证据 | 补咬开、拉丝、浇汁三个入口镜；开头换成下锅那一下 |
-| 菜发灰发白 | 白平衡按环境走 | 食物单独定白平衡 |
-| 照做失败 | 只写"适量" | 关键项给克数与时间 |
-| 手换人了 | 中途换人拍 | 固定一双手 |
-| 没有锅气声 | 全靠配乐 | 单独补录关键声音 |
-| 关键一步在锅里看不见 | 机位太高、热汽挡住 | 关键步骤加一个低角度侧机位，热汽大时稍后再拍 |
-| 字幕写"小火"，画面里火很大 | 字幕和实拍对不上 | 字幕按实拍的火候写，或者重拍 |
+| Giống slide PPT công thức, không giống đồ ăn ngon | Chỉ có các bước, không có bằng chứng kích thích vị giác | Bù thêm 3 cú máy thưởng thức: cắn mở, kéo sợi, rưới nước sốt; đổi cảnh mở đầu thành khoảnh khắc thả vào chảo |
+| Món ăn bị xám xịt, nhợt nhạt | Cân bằng trắng chạy theo môi trường | Cân bằng trắng riêng cho món ăn |
+| Làm theo bị hỏng | Chỉ ghi "vừa đủ" | Các mục then chốt phải ghi rõ số gram và thời gian |
+| Bàn tay bị đổi người | Giữa chừng đổi người quay | Cố định một đôi tay duy nhất |
+| Không có tiếng xèo hơi chảo | Phó mặc hoàn toàn cho nhạc nền | Thu bổ sung riêng các âm thanh then chốt |
+| Bước quan trọng trong chảo không nhìn thấy | Góc máy quá cao, hơi nóng che khuất | Thêm một góc máy phụ đặt thấp bên hông ở bước quan trọng, đợi bớt hơi nóng rồi quay tiếp |
+| Phụ đề ghi "lửa nhỏ", nhưng trong hình lửa rất to | Phụ đề và cảnh quay thật không khớp nhau | Viết phụ đề đúng theo mức lửa quay thật, hoặc quay lại |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ dùng để minh họa cách áp dụng, không phải khuôn mẫu; nội dung dự án viết theo thực tế.
 
-- 需求："教一个一人份的番茄炒蛋，要蛋嫩的那种。"
-- 落值：60 秒快版；能拍到手、锅、火；家用燃气灶，有抽油烟机；关键配比给到克数。
-- 一句话：看完能做出来，而且知道"蛋嫩"是什么样。
+- Yêu cầu: "Hướng dẫn làm món trứng xào cà chua cho một người ăn, loại trứng phải mềm mọng."
+- Chốt thông số: Bản nhanh 60 giây; quay được tay, chảo, lửa; bếp gas gia đình, có máy hút mùi; tỷ lệ cốt lõi ghi rõ số gram.
+- Tóm tắt trong một câu: Xem xong là làm theo được, đồng thời biết thế nào là "trứng mềm".
 
-状态变化表（S1 的产物）：
+Bảng biến đổi trạng thái (đầu ra của S1):
 
-| 步 | 这一步变了什么 | 字幕 | 镜头 |
+| Bước | Bước này đã biến đổi gì | Phụ đề | Góc máy |
 |---|---|---|---|
-| 1 | 番茄划十字烫 10 秒，皮卷起来 | "先去皮，汤汁才融得进蛋" | 手剥皮特写 |
-| 2 | 两个蛋加 10 克水打匀，蛋液起细泡 | "2 个蛋 + 10 克水" | 碗里打蛋，秤入画 |
-| 3 | 热油下蛋，凝到七成就盛出 | "七成熟就出锅" | 锅里蛋液边缘起褶的特写 |
-| 4 | 番茄炒到塌下去、汤变红，蛋回锅翻两下 | "番茄出汁再放蛋" | 低角度侧机位 |
+| 1 | Khứa chữ thập lên cà chua, chần nước sôi 10 giây, vỏ cà chua cuộn lại | "Bóc vỏ trước, nước sốt mới quyện vào trứng" | Cận cảnh tay bóc vỏ |
+| 2 | Hai quả trứng thêm 10 g nước đánh đều, hỗn hợp trứng nổi bọt mịn | "2 quả trứng + 10 g nước" | Đánh trứng trong bát, cân lọt vào khung hình |
+| 3 | Dầu nóng thả trứng vào, trứng đông khoảng 7 phần thì múc ra | "Chín khoảng 7 phần là vớt ra ngay" | Cận cảnh viền trứng trong chảo bắt đầu xếp nếp |
+| 4 | Xào cà chua đến khi mềm nhũn, nước sốt chuyển đỏ, trút trứng lại vào chảo đảo hai lượt | "Cà chua ra nước rồi mới cho trứng vào" | Góc máy phụ đặt thấp bên hông |
 
-结构落地：0–3 秒筷子夹起一块蛋，裹着红汁抖一下；3–9 秒"一人份番茄炒蛋，关键是先去皮"；9–42 秒四步；42–51 秒判断：汤汁能挂在勺背上、蛋块按下去还会回弹；51–60 秒浇在米饭上咬一口，最后一句"番茄不熟就先别放蛋"。
+Triển khai cấu trúc: 0–3 giây đũa gắp một miếng trứng đẫm nước sốt đỏ rung nhẹ một cái; 3–9 giây "Trứng xào cà chua cho một người, mấu chốt là bóc vỏ trước"; 9–42 giây bốn bước thực hiện; 42–51 giây tiêu chuẩn nhận biết: nước sốt sánh bám được trên lưng thìa, ấn vào miếng trứng thấy có độ đàn hồi bật lại; 51–60 giây chan lên cơm trắng cắn một miếng, câu kết "Cà chua chưa chín nhũn thì đừng vội cho trứng vào".
 
-最容易错的一处：灶台冷白灯把蛋拍得发灰。食物单独定白平衡，让黄是黄、红是红。
+Lỗi dễ mắc nhất: Đèn ánh sáng trắng lạnh trên bếp làm trứng quay lên bị xám. Phải cân bằng trắng riêng cho món ăn, để màu vàng ra vàng, màu đỏ ra đỏ.

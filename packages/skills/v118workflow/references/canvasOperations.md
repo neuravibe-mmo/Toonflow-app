@@ -1,72 +1,72 @@
-# 画布执行
+# Thực thi Canvas
 
-所有操作以本轮实际暴露的工具与节点 schema 为准。以下是当前宿主的已核对用法；工具缺失时说明缺项，不把旧版 XML、旧数据库或手写画布 JSON 当替代执行路径。
+Mọi thao tác đều lấy schema công cụ và node thực tế được cung cấp trong lượt này làm chuẩn. Dưới đây là cách sử dụng đã được kiểm chứng trên host hiện tại; khi thiếu công cụ cần nêu rõ phần thiếu, không lấy XML bản cũ, cơ sở dữ liệu cũ hay việc tự viết tay JSON của Canvas làm đường dẫn thực thi thay thế.
 
-## 读取与定位
+## Đọc và định vị
 
-1. `getCanvas({ include: ["canvases"] })` 列举画布，按分页结果匹配项目索引中的真实 ID。ID 与文件路径有关，不按标题猜 ID；用文件读取/列目录能力核对真实相对路径。
-2. 仅当前激活/本轮绑定画布可操作。到其他画布先 `switchCanvas({ canvasId })`，等待保存并使用返回的新 ID；五个读取工具的 `canvasId` 是校验目标，不能用它直接读取未激活画布。
-3. 用 `findCanvasNodes` 查已有节点；已知 ID 时直接 `getCanvasNodes({ nodeIds, fields: ["label", "data", "outputs", "ports"] })`。节点详情一次最多 20 个，避免拉整图。
-4. `hasMore/nextCursor` 表示继续同一查询。节点值的 `truncated` 需按返回 `path/nextOffset` 分段读取，不能把截断剧本或提示词当全文。长文本可用 `path: ["outputs", "text", "value"]` 和返回偏移续读，以实际节点输出为准。
+1. `getCanvas({ include: ["canvases"] })` liệt kê các Canvas, đối chiếu ID thực tế trong chỉ mục dự án theo kết quả phân trang. ID có liên quan đến đường dẫn tệp, không đoán ID theo tiêu đề; dùng khả năng đọc tệp/liệt kê thư mục để đối chiếu đường dẫn tương đối thực tế.
+2. Chỉ có thể thao tác trên Canvas đang kích hoạt/được gắn kết trong lượt này. Muốn sang Canvas khác trước tiên gọi `switchCanvas({ canvasId })`, chờ lưu xong và sử dụng ID mới được trả về; `canvasId` của năm công cụ đọc là mục tiêu đối chiếu kiểm tra, không thể dùng nó để đọc trực tiếp Canvas chưa được kích hoạt.
+3. Dùng `findCanvasNodes` để tra cứu node có sẵn; khi đã biết ID thì gọi trực tiếp `getCanvasNodes({ nodeIds, fields: ["label", "data", "outputs", "ports"] })`. Mỗi lần lấy chi tiết tối đa 20 node, tránh kéo toàn bộ đồ thị.
+4. `hasMore/nextCursor` biểu thị tiếp tục cùng một truy vấn. Giá trị `truncated` của node cần đọc phân đoạn theo `path/nextOffset` trả về, không được coi kịch bản hay Prompt bị cắt đoạn là toàn văn. Văn bản dài có thể dùng `path: ["outputs", "text", "value"]` và offset trả về để đọc tiếp, lấy đầu ra thực tế của node làm chuẩn.
 
-工具成功创建/切换后，本轮后续调用重定向到返回画布。用户手动改项目、移文件或重载导致上下文失效时，停止沿用旧 ID，请其在目标画布重新发送消息。正常切换显示不等于生成取消，仍需查询真实状态。
+Sau khi công cụ tạo/chuyển đổi thành công, các lệnh gọi tiếp theo trong lượt này sẽ chuyển hướng sang Canvas vừa trả về. Khi ngữ cảnh bị vô hiệu do người dùng tự sửa dự án, di chuyển tệp hoặc tải lại trang, hãy ngừng dùng tiếp ID cũ và mời người dùng gửi lại tin nhắn ngay trên Canvas mục tiêu. Việc chuyển hiển thị bình thường không đồng nghĩa với hủy tạo sinh, vẫn cần truy vấn trạng thái thực tế.
 
-## 画布创建与归档
+## Tạo và lưu trữ Canvas
 
-`addCanvas({ name: "剧本" })` 创建空白画布并切换到它，当前实现写在**工作区根目录**。名称不带 `.json`，不能包含路径分隔符；没有 `path/directory` 参数。`renameCanvas` 只改名，不能搬到子目录，且改名后 ID 变化。
+`addCanvas({ name: "剧本" })` tạo Canvas trống và chuyển sang đó, cách triển khai hiện tại sẽ ghi vào **thư mục gốc của workspace**. Tên không kèm `.json`, không được chứa dấu phân cách đường dẫn; không có tham số `path/directory`. `renameCanvas` chỉ đổi tên, không thể chuyển sang thư mục con, và sau khi đổi tên thì ID sẽ thay đổi.
 
-当前内置工作区工具有读取、列目录、写文本等能力，未提供受画布宿主协调的目录移动工具。MCP 的原始 `workspaceFiles.rename` 也不等于文件树移动：切走的画布可能仍在内存中，直接改文件名不会同步其 ID/保存实例。**禁止用原始文件移动、shell 或直接写 JSON 绕过画布宿主。**
+Công cụ workspace tích hợp sẵn hiện có các khả năng đọc, liệt kê thư mục, ghi văn bản..., chưa cung cấp công cụ di chuyển thư mục được điều phối bởi host của Canvas. `workspaceFiles.rename` nguyên bản của MCP cũng không đồng nghĩa với di chuyển trên cây tệp: Canvas vừa chuyển ra ngoài có thể vẫn nằm trong bộ nhớ, đổi tên tệp trực tiếp sẽ không đồng bộ được ID/thực thể lưu của nó. **Nghiêm cấm dùng thao tác di chuyển tệp thô, shell hoặc ghi thẳng JSON để đi vòng qua host của Canvas.**
 
-可靠流程：
+Quy trình đáng tin cậy:
 
-1. 查重后创建本阶段需要的空画布，记录工具返回的根目录文件及 ID。
-2. 展示具体归档清单，例如 `剧本.json → 画布/剧本.json`、`资产.json → 画布/资产.json`、`第001集.json → 画布/分集/第001集.json`。
-3. 如果本轮确有公开且明确协调画布实例/保存状态的归档能力，按其 schema 操作并验证；当前内置工具没有此能力时，请用户从左上角画布下拉新建目录，在画布的“更多”或右键菜单选择“移动到”，再打开本阶段目标画布回复完成。文件树操作会等待保存并同步画布路径。
-4. 重新列目录、查询画布列表，登记移动后的真实路径和 ID，再写入节点。未核验归位时保持初始化未完成，不创建临时正式内容或偷偷退回根目录布局。
+1. Sau khi kiểm tra trùng lặp, tạo các Canvas trống cần cho giai đoạn này, ghi lại tệp ở thư mục gốc cùng ID do công cụ trả về.
+2. Trình bày danh sách lưu trữ cụ thể vào thư mục, ví dụ `剧本.json → 画布/剧本.json`, `资产.json → 画布/资产.json`, `第001集.json → 画布/分集/第001集.json`.
+3. Nếu trong lượt này thực sự có sẵn năng lực lưu trữ công khai và được điều phối rõ ràng với thực thể Canvas/trạng thái lưu, hãy thao tác và kiểm chứng theo schema của nó; khi công cụ tích hợp hiện tại chưa có năng lực này, hãy mời người dùng tạo thư mục mới từ danh sách thả xuống Canvas ở góc trên bên trái, chọn "Di chuyển đến" trong menu "Thêm" hoặc menu chuột phải của Canvas, sau đó mở Canvas mục tiêu của giai đoạn này rồi phản hồi đã hoàn tất. Thao tác trên cây tệp sẽ chờ lưu xong và đồng bộ đường dẫn Canvas.
+4. Liệt kê lại thư mục, truy vấn lại danh sách Canvas, đăng ký đường dẫn thực tế và ID sau khi di chuyển, rồi mới ghi node. Khi chưa kiểm chứng việc đưa vào đúng vị trí thì giữ trạng thái khởi tạo chưa hoàn tất, không tạo nội dung chính thức tạm thời hoặc âm thầm quay về bố cục thư mục gốc.
 
-已有正确归位画布直接复用，不为本流程再建一套。用户明确指定其他目录时记录实际结构；不要将技能文档的 `references/` 当作项目文件夹。
+Canvas đã được đưa vào đúng vị trí sẵn thì tái sử dụng trực tiếp, không tạo thêm một bộ mới cho quy trình này. Khi người dùng chỉ định rõ thư mục khác thì ghi nhận cấu trúc thực tế; không coi thư mục `references/` của tài liệu Skill là thư mục dự án.
 
-## 新增和填写节点
+## Thêm mới và điền nội dung node
 
-需要新节点时才调用 `getCanvas({ include: ["nodeTypes"] })`，从 `availableNodeTypes` 取真实类型；用 `addNode({ type, position: { x, y }, label })` 创建并保存返回的节点 ID。
+Chỉ khi cần node mới thì mới gọi `getCanvas({ include: ["nodeTypes"] })`, lấy loại thực tế từ `availableNodeTypes`; dùng `addNode({ type, position: { x, y }, label })` để tạo và lưu lại ID node trả về.
 
-先 `getNodeTools({ nodeIds: [nodeId] })` 读取完整函数定义，再 `nodeTools({ nodeId, name, args })`。保留返回的 `node:` 前缀，参数按该函数 schema 填写。当前常见能力如下，不能假设第三方节点也有这些函数：
+Gọi `getNodeTools({ nodeIds: [nodeId] })` để đọc định nghĩa hàm đầy đủ trước, rồi mới gọi `nodeTools({ nodeId, name, args })`. Giữ nguyên tiền tố `node:` được trả về, điền tham số theo schema của hàm đó. Các năng lực phổ biến hiện tại như sau, không được giả định node bên thứ ba cũng có các hàm này:
 
-| 目的 | 发现后使用的函数 |
+| Mục đích | Hàm sử dụng sau khi phát hiện |
 | --- | --- |
-| 剧本、方案、阶段记录 | 文本节点 `node:setText`；通过文本输出回读，不能仅改标签 |
-| 同工作区图片引用 | 图片素材节点 `node:setImage`，传真实工作区 `path` 与匹配的 `mimeType` |
-| 图像/视频提示词 | 对应生成节点 `node:setPrompt` |
-| 配置与模型能力 | `node:getConfig`、`node:setConfig`；变更后再次核对配置 |
-| 发起并追踪生成 | 图片 `node:generateImage`、视频 `node:generateVideo`，状态 `node:getGenerationStatus`；只在该节点实际提供时调用 |
+| Kịch bản, phương án, ghi chép giai đoạn | Node văn bản `node:setText`; đọc lại qua đầu ra văn bản, không chỉ sửa nhãn |
+| Tham chiếu hình ảnh cùng workspace | Node tư liệu hình ảnh `node:setImage`, truyền `path` thực tế trong workspace và `mimeType` khớp tương ứng |
+| Prompt hình ảnh/video | Node tạo sinh tương ứng `node:setPrompt` |
+| Cấu hình và năng lực model | `node:getConfig`, `node:setConfig`; sau khi thay đổi cần đối chiếu lại cấu hình |
+| Khởi chạy và theo dõi tạo sinh | Hình ảnh `node:generateImage`, video `node:generateVideo`, trạng thái `node:getGenerationStatus`; chỉ gọi khi node đó thực sự cung cấp |
 
-原生文本函数参数为 `{ text: "完整正文" }`，提示词函数为 `{ prompt: "专用提示词" }`。`node:setText` 回执不含文件路径；需定位正文文件时再读实际 `data.textPath`。通过已有生成节点的 `node:getConfig` 查询模型能力；生成时仍须核对目标节点的实际配置。配置中的 `providerId/modelId` 成对设置，`mode`、时长和分辨率使用实时回执支持的值，不自己拼模式名称。
+Tham số của hàm văn bản nguyên bản là `{ text: "完整正文" }`, của hàm Prompt là `{ prompt: "专用提示词" }`. Kết quả trả về của `node:setText` không chứa đường dẫn tệp; khi cần định vị tệp nội dung chính thì đọc thêm `data.textPath` thực tế. Truy vấn năng lực model thông qua `node:getConfig` của node tạo sinh có sẵn; lúc tạo sinh vẫn phải đối chiếu cấu hình thực tế của node mục tiêu. Các cặp `providerId/modelId` trong cấu hình được thiết lập theo cặp; `mode`, thời lượng và độ phân giải sử dụng các giá trị được hỗ trợ trong phản hồi trực tiếp, không tự ghép tên chế độ.
 
-确认写入结果后按需 `fitCanvas({ nodeIds })`。局部流程仅摆放本批节点，不自动整理用户整个画布；`arrangeCanvas` 是整图整理，不接受局部节点范围。
+Sau khi xác nhận kết quả ghi, dùng `fitCanvas({ nodeIds })` khi cần thiết. Quy trình cục bộ chỉ sắp xếp vị trí cho đợt node hiện tại, không tự động sắp xếp lại toàn bộ Canvas của người dùng; `arrangeCanvas` là lệnh sắp xếp toàn đồ thị, không nhận phạm vi node cục bộ.
 
-## 跨画布资产复用
+## Tái sử dụng asset xuyên Canvas
 
-资产总画布是正式设定及采用版本的唯一来源。分集内只建立供连线使用的素材引用：
+Canvas asset tổng là nguồn duy nhất cho thiết lập chính thức và phiên bản được chọn dùng. Bên trong từng tập chỉ tạo tham chiếu tư liệu để phục vụ nối dây:
 
-1. 切到资产画布，读取已确认资产节点的实际 `outputs`，取得采用图片的工作区路径（通常在 `outputs.image.value.url`）及 MIME。记录来源画布路径/ID、资产节点 ID、版本、使用集数；工作流资产编号只是文字索引，不能冒充真实节点 ID。
-2. 切回目标集，查找已有相同来源/版本引用。需要新建时增加图片素材节点，再按实际 schema 调用 `node:setImage({ path, mimeType })`，引用同一文件，不重新生成或复制正式设定。
-3. 回读本集引用节点的图片输出，确认路径对应所选版本。在本集的文本索引记录「规范资产名 → 资产画布/源节点 → 本集引用节点 → 文件路径」。
-4. 外部素材先使用宿主公开导入能力。若通过 `assetOperator` 从全局库 `import`，使用返回的 **`workspacePath`** 作为节点输入；返回的 `path` 是全局库来源，不能混用。用户没要求全局共享时不额外创建全局库副本。
+1. Chuyển sang Canvas asset, đọc `outputs` thực tế của node asset đã xác nhận, lấy đường dẫn trong workspace của hình ảnh được chọn dùng (thường nằm tại `outputs.image.value.url`) và MIME. Ghi nhận đường dẫn/ID Canvas nguồn, ID node asset, phiên bản, số tập sử dụng; mã số asset trong Workflow chỉ là chỉ mục bằng chữ, không thể mạo danh làm ID node thực tế.
+2. Chuyển về tập mục tiêu, tìm xem đã có tham chiếu cùng nguồn/phiên bản hay chưa. Khi cần tạo mới thì thêm node tư liệu hình ảnh, rồi gọi `node:setImage({ path, mimeType })` theo schema thực tế để tham chiếu tới cùng một tệp, không tạo sinh lại hay sao chép thiết lập chính thức.
+3. Đọc lại đầu ra hình ảnh của node tham chiếu trong tập này, xác nhận đường dẫn tương ứng với phiên bản đã chọn. Ghi vào chỉ mục văn bản của tập này theo mẫu "Tên asset chuẩn → Canvas asset/node nguồn → node tham chiếu của tập này → đường dẫn tệp".
+4. Tư liệu bên ngoài trước tiên dùng năng lực nhập công khai của host. Nếu dùng `assetOperator` để `import` từ kho toàn cục, hãy sử dụng **`workspacePath`** trả về làm đầu vào của node; `path` trả về là nguồn gốc trong kho toàn cục, không được dùng lẫn lộn. Khi người dùng không yêu cầu chia sẻ toàn cục thì không tạo thêm bản sao trong kho toàn cục.
 
-剧本同理：正式文本只在剧本总画布维护；单集工作快照须标来源节点、版本和范围。局部改剧情应回正式剧本确认，再更新受影响的工作快照。
+Kịch bản cũng tương tự: văn bản chính thức chỉ bảo trì trên Canvas kịch bản tổng; ảnh chụp làm việc của từng tập phải ghi rõ node nguồn, phiên bản và phạm vi. Khi sửa cốt truyện cục bộ cần quay về xác nhận trên kịch bản chính thức trước, rồi mới cập nhật các ảnh chụp làm việc bị ảnh hưởng.
 
-## 连线与参考顺序
+## Nối dây và thứ tự tham chiếu
 
-用 `getCanvasNodes` 的 `ports` 取得真实端口，`connectNodes({ connections: [{ source, sourceHandle, target, targetHandle }] })` 只连接本画布的输出端口到输入端口。用 `getCanvasEdges` 回读连接，不能跨画布引用源节点来造边。
+Dùng `ports` của `getCanvasNodes` để lấy cổng thực tế, `connectNodes({ connections: [{ source, sourceHandle, target, targetHandle }] })` chỉ nối từ cổng đầu ra đến cổng đầu vào trong cùng một Canvas. Dùng `getCanvasEdges` để đọc lại kết nối, không được tham chiếu node nguồn xuyên Canvas để tạo cạnh.
 
-连接本次真正使用的媒体，再核对目标真实输入序列，按实际 `{{ref N}}` 映射写提示词。当前原生生成节点的顺序可按以下方式核验：读取目标全部入边，按实际目标端口筛选；对每条边读取源节点的 `outputs[sourceHandle]`，用 `encodeURIComponent(JSON.stringify([sourceId, sourceHandle]))` 得到引用键，按目标 `data.referenceOrder[targetHandle]` 排序，未登记项保持入边顺序追加。不同媒体类型共用该输入序列的编号，未就绪项仍占位并阻止生成。
+Kết nối các media thực sự sử dụng đợt này, sau đó đối chiếu lại trình tự đầu vào thực tế của mục tiêu, rồi mới viết Prompt theo ánh xạ `{{ref N}}` thực tế. Thứ tự của node tạo sinh nguyên bản hiện tại có thể kiểm chứng theo cách sau: đọc toàn bộ cạnh đi vào mục tiêu, lọc theo cổng mục tiêu thực tế; với mỗi cạnh đọc `outputs[sourceHandle]` của node nguồn, dùng `encodeURIComponent(JSON.stringify([sourceId, sourceHandle]))` để lấy khóa tham chiếu, sắp xếp theo `data.referenceOrder[targetHandle]` của mục tiêu, các mục chưa đăng ký được nối thêm theo đúng thứ tự cạnh đi vào. Các loại media khác nhau dùng chung đánh số của trình tự đầu vào này, mục chưa sẵn sàng vẫn chiếm chỗ và chặn quá trình tạo sinh.
 
-仅在实际工具提供顺序调整能力时使用其 schema；不能只改提示词编号却不改实际参考。缺失参考不可悄悄过滤后继续使用旧编号。故事/完整剧本节点用于审阅，不将长剧本连到图像/视频输入代替专门提示词；当前生成节点会将连接的 STRING 文本全文追加到提示词中。
+Chỉ sử dụng schema của công cụ điều chỉnh thứ tự khi công cụ thực tế có cung cấp năng lực đó; không được chỉ sửa số thứ tự trong Prompt mà không sửa tham chiếu thực tế. Không được âm thầm lọc bỏ tham chiếu bị thiếu rồi tiếp tục dùng số thứ tự cũ. Node câu chuyện/kịch bản hoàn chỉnh dùng để rà soát, không nối văn bản kịch bản dài vào đầu vào hình ảnh/video để thay thế Prompt chuyên dụng; node tạo sinh hiện tại sẽ nối thêm toàn văn STRING được kết nối vào trong Prompt.
 
-## 生成与验收
+## Tạo sinh và nghiệm thu
 
-生成前回读实际配置、提示词、参考路径与顺序，核对当前批次已获确认。`node:generateImage` / `node:generateVideo` 返回 `{ status: "generating" }` 仅表示启动；通过该节点的 `node:getGenerationStatus` 查询，其状态为 `idle/running/succeeded/failed`，同时返回 `outputs` 和可能的 `error`。完成后再读真实输出并查看媒体。没有状态函数时按真实可用输出或界面核验，不能猜接口。
+Trước khi tạo sinh cần đọc lại cấu hình thực tế, Prompt, đường dẫn và thứ tự tham chiếu, đối chiếu xem đợt hiện tại đã được xác nhận hay chưa. `node:generateImage` / `node:generateVideo` trả về `{ status: "generating" }` chỉ biểu thị đã khởi chạy; kiểm tra qua `node:getGenerationStatus` của node đó, trạng thái của nó gồm `idle/running/succeeded/failed`, đồng thời trả về `outputs` và `error` nếu có. Sau khi hoàn tất mới đọc đầu ra thực tế và kiểm tra media. Khi không có hàm trạng thái thì kiểm chứng theo đầu ra thực tế khả dụng hoặc trên giao diện, không được đoán interface.
 
-状态可能只属于本次打开节点后的会话。重载后 `idle` 不证明从未生成，历史输出存在也不证明本次任务成功；联合任务状态、开始/结束时间、输出路径、当前请求和选用记录判断。超时后先查状态，避免重复发起；失败保留先前采用版本，报告具体失败，不把旧图旧视频当新结果。
+Trạng thái có thể chỉ thuộc về phiên làm việc sau khi mở node lần này. Sau khi tải lại trang, `idle` không chứng minh chưa từng tạo sinh, và việc có sẵn đầu ra lịch sử cũng không chứng minh tác vụ lần này thành công; cần kết hợp trạng thái tác vụ, thời gian bắt đầu/kết thúc, đường dẫn đầu ra, yêu cầu hiện tại và bản ghi chọn dùng để phán đoán. Sau khi hết thời gian chờ cần kiểm tra trạng thái trước, tránh khởi chạy lặp lại; khi thất bại vẫn giữ lại phiên bản đã chọn dùng trước đó, báo cáo lỗi cụ thể, không lấy ảnh cũ hay video cũ làm kết quả mới.
 
-只报告已核实层级：提示词就绪、生成中、生成成功待审、已采用、片段交付或成片交付。没有实际合成和成片文件时，不能声称已完成全片。
+Chỉ báo cáo đúng cấp độ đã kiểm chứng: Prompt sẵn sàng, đang tạo sinh, tạo sinh thành công chờ rà soát, đã chọn dùng, bàn giao đoạn hoặc bàn giao thành phẩm hoàn chỉnh. Khi chưa có tệp ghép nối thực tế và tệp thành phẩm hoàn chỉnh thì không được tuyên bố đã hoàn thành toàn phim.

@@ -1,151 +1,151 @@
-# 从剧情事实推导视觉设计
+# Suy luận thiết kế thị giác từ sự kiện kịch bản
 
-在角色外观尚不完整、空间难以用于行动、关键道具结构不清或续作需要核对状态时使用。
-已有资产足以完成本次拍摄时，直接复用；本方法不要求补人物生平、独立概念册或未使用的视角。
-把结论写入[资产制作](../assets.md)的对应条目。进入 Seedance PART A 后，本方法只在 A1.2/A4 明确需要设计提案时提供资产/空间锚点，不定义镜头、表演或提示词结构。
-色彩、材质受光和最终观感的推导见[色彩与用光](colorAndLight.md)。
+Sử dụng khi ngoại hình nhân vật chưa hoàn chỉnh, không gian khó phục vụ cho hành động, cấu trúc đạo cụ then chốt chưa rõ ràng hoặc phần tiếp theo cần đối chiếu lại trạng thái.
+Khi tài sản hiện có đã đủ để hoàn thành lần quay này, hãy tái sử dụng trực tiếp; phương pháp này không yêu cầu bổ sung tiểu sử nhân vật, tập concept độc lập hoặc các góc nhìn không sử dụng.
+Ghi kết luận vào mục tương ứng trong [Chế tác tài sản](../assets.md). Sau khi vào Seedance PART A, phương pháp này chỉ cung cấp điểm neo tài sản/không gian khi A1.2/A4 yêu cầu rõ đề xuất thiết kế, không định nghĩa cú máy, diễn xuất hay cấu trúc prompt.
+Phần suy luận về màu sắc, khả năng bắt sáng của chất liệu và cảm quan thị giác cuối cùng xem tại [Màu sắc và ánh sáng](colorAndLight.md).
 
-## 1. 先分清事实、约束与提案
+## 1. Phân biệt rõ sự thật, ràng buộc và đề xuất trước tiên
 
-设计的入口是本次剧情需要观众认出什么、人物实际要做什么，不是先给每个人填满外貌字段。
-按“已有事实 → 当前行动约束 → 必要可见提案”逐项推导，已确认内容不因审美偏好被覆盖。
+Điểm xuất phát của thiết kế là trong tình tiết lần này khán giả cần nhận ra điều gì và nhân vật thực tế phải làm gì, chứ không phải điền kín các trường ngoại hình cho từng người trước.
+Suy luận từng mục theo trình tự “Sự thật đã có → Ràng buộc hành động hiện tại → Đề xuất khả kiến tất yếu”, nội dung đã xác nhận không bị ghi đè vì sở thích thẩm mỹ.
 
-| 层次 | 从材料中找什么 | 如何使用 |
+| Cấp độ | Tìm gì từ tài liệu | Cách sử dụng |
 | --- | --- | --- |
-| 事实 | 已写明的年龄或生长阶段、外貌、服装、物件、伤势、空间与事件 | 直接继承，保留出处与适用状态 |
-| 约束 | 时代、地域、媒介、身份关系、行动方式、能力边界 | 排除不相容方案，不把约束扩写成新经历 |
-| 提案 | 为辨认、行动或制作必须补足的轮廓、结构、配色与材质 | 标明设计提案及理由，不能新增能力、秘密或剧情线索 |
+| Sự thật | Độ tuổi hoặc giai đoạn phát triển, ngoại hình, trang phục, đồ vật, vết thương, không gian và sự kiện đã viết rõ | Kế thừa trực tiếp, giữ nguyên nguồn gốc và trạng thái áp dụng |
+| Ràng buộc | Thời đại, địa phương, phương tiện truyền đạt, quan hệ thân phận, phương thức hành động, giới hạn năng lực | Loại trừ các phương án không tương thích, không viết mở rộng ràng buộc thành trải nghiệm mới |
+| Đề xuất | Đường nét, cấu trúc, phối màu và chất liệu bắt buộc phải bổ sung để nhận diện, hành động hoặc chế tác | Ghi rõ đề xuất thiết kế và lý do, không được thêm mới năng lực, bí mật hoặc manh mối cốt truyện |
 
-先摘出确定项，再列会影响本次画面的缺项，只为后者设计。
-一句“她守在站台”不能推出职业、籍贯和身世；可以在允许设计的范围内补能适应当场天气的服装。
-必要身份、人数或关键功能相互冲突时，保留差异；普通纽扣样式无需升级成剧情澄清。
-每项设计保留一句短依据即可，例如“短衣摆：便于已写明的攀爬，设计提案”。
-输出去向：资产条目的外观或结构锚点、保持项与允许变化；不把推导过程全部塞进生成提示词。
+Trích xuất các hạng mục chắc chắn trước, sau đó liệt kê các hạng mục còn thiếu có ảnh hưởng đến khung hình lần này, và chỉ thiết kế cho phần còn thiếu đó.
+Một câu “cô ấy túc trực ở sân ga” không thể suy ra nghề nghiệp, quê quán hay thân thế; có thể bổ sung trang phục phù hợp với thời tiết tại hiện trường trong phạm vi được phép thiết kế.
+Khi thân phận thiết yếu, số lượng người hoặc công năng then chốt xung đột lẫn nhau, hãy giữ lại sự khác biệt; kiểu dáng cúc áo thông thường không cần nâng cấp thành phần giải thích cốt truyện.
+Mỗi hạng mục thiết kế chỉ cần giữ một câu căn cứ ngắn, ví dụ: “Vạt áo ngắn: thuận tiện cho việc leo trèo đã viết rõ, đề xuất thiết kế”.
+Đầu ra: điểm neo ngoại hình hoặc cấu trúc, hạng mục duy trì và thay đổi được phép của mục tài sản; không nhồi toàn bộ quá trình suy luận vào prompt tạo sinh.
 
-## 2. 角色功能怎样变成造型
+## 2. Chức năng nhân vật chuyển hóa thành tạo hình như thế nào
 
-适用：新角色缺少可见形态，或现有造型妨碍剧情动作、身份辨认和同场区分。
-先用一句话描述角色在当前戏里的功能，例如“负责带路，却不肯交出钥匙”；不以好人、坏人决定长相。
-再按以下顺序设计，后一步必须能够解释前一步的需要。
+Áp dụng: nhân vật mới thiếu hình thái khả kiến, hoặc tạo hình hiện có gây cản trở động tác kịch bản, nhận diện thân phận và phân biệt trong cùng cảnh.
+Trước tiên dùng một câu mô tả chức năng của nhân vật trong cảnh hiện tại, ví dụ “chịu trách nhiệm dẫn đường nhưng không chịu giao chìa khóa”; không lấy người tốt hay kẻ xấu để quyết định diện mạo.
+Sau đó thiết kế theo trình tự sau, bước sau bắt buộc phải giải thích được nhu cầu của bước trước:
 
-1. **行为需求**：角色需要奔跑、攀爬、隐蔽、久坐还是精细操作；检查衣摆、袖口、鞋履与携带位置是否允许。
-2. **远处辨认**：先定身体比例、轮廓、发型或头部特征，确保常用景别下仍能认出角色。
-3. **近处辨认**：选择少量稳定面部、表皮或毛发特征；不靠堆叠首饰、伤疤来制造身份。
-4. **身份与环境**：服装层次、制作工艺和使用痕迹符合已知时代、生活方式及当地环境。
-5. **同场关系**：并看经常同框的人物，检查轮廓、体量、明度或色块是否互相混淆。
-6. **媒介适配**：二维保留清晰轮廓与色块；风格化三维强调体积与材质差异；真人方向考虑可信剪裁与佩戴。
+1. **Nhu cầu hành vi**: nhân vật cần chạy, leo trèo, ẩn nấp, ngồi lâu hay thao tác tinh xảo; kiểm tra xem vạt áo, cổ tay áo, giày dép và vị trí mang theo đồ vật có cho phép hay không.
+2. **Nhận diện từ xa**: xác định tỷ lệ cơ thể, đường nét, kiểu tóc hoặc đặc điểm vùng đầu trước, đảm bảo vẫn nhận ra nhân vật ở các cỡ cảnh thường dùng.
+3. **Nhận diện ở gần**: chọn một số ít đặc điểm ổn định trên khuôn mặt, bề mặt da hoặc lông/tóc; không dựa vào việc chất đống trang sức, sẹo để tạo dựng thân phận.
+4. **Thân phận và môi trường**: các lớp trang phục, kỹ nghệ chế tác và dấu vết sử dụng phải phù hợp với thời đại, lối sống đã biết và môi trường địa phương.
+5. **Quan hệ trong cùng cảnh**: đặt cạnh nhau để xem các nhân vật thường xuất hiện chung khung hình, kiểm tra xem đường nét, khối lượng, độ sáng hoặc mảng màu có bị lẫn vào nhau không.
+6. **Tương thích phương tiện thể hiện**: 2D giữ đường nét và mảng màu rõ ràng; 3D cách điệu nhấn mạnh sự khác biệt về khối tích và chất liệu; hướng người thật cân nhắc đường cắt may và cách đeo/mặc đáng tin cậy.
 
-不必每次同时扩大轮廓、拉高饱和度、增加饰物；通常先改善最影响识别的一项。
-人物性格用于约束选择和行为，不直接等于身体特征；谨慎不必瘦削，强硬不必方脸。
-职业相同也可共享衣料和工艺，再通过身形、穿着方式或磨损位置区分，避免人人一套无关风格。
-行动习惯中稳定且有材料支持的部分可留在角色说明；当场紧张、怒视或弯腰归入镜头表演。
-输出去向：角色基础态中的身份锚点、服装结构和固定携带物；简洁的可见描述进入资产提示词。
+Không cần mỗi lần đều đồng thời phóng đại đường nét, tăng độ bão hòa và thêm phụ kiện; thông thường hãy cải thiện hạng mục ảnh hưởng nhiều nhất đến khả năng nhận diện trước.
+Tính cách nhân vật dùng để ràng buộc lựa chọn và hành vi, không trực tiếp đồng nhất với đặc điểm cơ thể; thận trọng không nhất thiết phải gầy gò, cứng rắn không nhất thiết phải mặt vuông.
+Cùng nghề nghiệp cũng có thể dùng chung chất liệu vải và kỹ nghệ chế tác, sau đó phân biệt qua vóc dáng, cách mặc hoặc vị trí sờn rách, tránh việc mỗi người một phong cách không liên quan.
+Phần ổn định và có tài liệu hỗ trợ trong thói quen hành động có thể giữ lại trong phần mô tả nhân vật; biểu hiện căng thẳng, trừng mắt hay khom lưng tại hiện trường đưa vào diễn xuất của cú máy.
+Đầu ra: điểm neo thân phận, cấu trúc trang phục và vật mang theo cố định trong trạng thái cơ sở của nhân vật; mô tả khả kiến ngắn gọn đưa vào prompt tài sản.
 
-**教学例**：剧本只确认“年长修钟师、要钻入钟楼狭窄检修口、腰间有工具袋”。
-可提案短而合体的外衣、收紧袖口、贴身工具袋；工具袋仍在原定位置，不凭职业新增机械义手。
-辨认锚点可选较宽的鼻梁与梳向后侧的灰发，但均标作提案；不补“战场受伤”的虚构经历。
-误用是先写“神秘大师”再堆披风、发光纹章和大武器，导致动作做不了、身份也被擅改。
+**Ví dụ minh họa**: Kịch bản chỉ xác nhận “thợ sửa đồng hồ lớn tuổi, phải chui vào cửa bảo trì hẹp của tháp đồng hồ, bên hông có túi dụng cụ”.
+Có thể đề xuất áo khoác ngoài ngắn và vừa vặn, cổ tay áo bó gọn, túi dụng cụ ôm sát người; túi dụng cụ vẫn ở vị trí đã định, không dựa vào nghề nghiệp mà thêm tay giả cơ khí.
+Điểm neo nhận diện có thể chọn sống mũi khá rộng và mái tóc hoa râm chải ngược ra sau, nhưng đều đánh dấu là đề xuất; không bịa thêm trải nghiệm “bị thương ngoài chiến trường”.
+Cách dùng sai là viết “bậc thầy bí ẩn” trước rồi chất thêm áo choàng, huy hiệu phát sáng và vũ khí lớn, dẫn đến không thực hiện được động tác và thân phận cũng bị tự ý thay đổi.
 
-## 3. 基础态与累积变体
+## 3. Trạng thái cơ sở và biến thể tích lũy
 
-适用：换装、持续伤势、明显污损、身体变化或固定物件遗失会影响后续辨认。
-基础态取本次剧情实际入场状态，不等于健康、整洁或完整；旧角色可以从上次已采用的变体入场。
-沿剧情顺序追踪“原状态 → 触发事件 → 新状态 → 持续区间”，只有事件或明确设定允许变化。
+Áp dụng: thay trang phục, vết thương kéo dài, vết bẩn/hư hại rõ rệt, biến đổi cơ thể hoặc mất vật dụng cố định sẽ ảnh hưởng đến việc nhận diện về sau.
+Trạng thái cơ sở lấy theo trạng thái vào cảnh thực tế trong tình tiết lần này, không đồng nghĩa với khỏe mạnh, sạch sẽ hay nguyên vẹn; nhân vật cũ có thể vào cảnh từ biến thể đã được chọn dùng ở lần trước.
+Theo dõi dọc theo trình tự cốt truyện “Trạng thái gốc → Sự kiện kích hoạt → Trạng thái mới → Khoảng duy trì”, chỉ khi có sự kiện hoặc thiết lập rõ ràng mới cho phép thay đổi.
 
-| 检查项 | 需要说清的差异 | 通常仍归镜头的内容 |
+| Hạng mục kiểm tra | Khác biệt cần nêu rõ | Nội dung thường vẫn thuộc về cú máy |
 | --- | --- | --- |
-| 身体与样貌 | 哪个部位、何种变化、程度、是否延续 | 皱眉、转头、呼吸与短暂表情 |
-| 服装 | 哪件衣物、哪个部位、更换或污损结果 | 衣摆随动作摆动、落座形成的褶皱 |
-| 固定携带物 | 哪件物品新增、失去、破损及可见结果 | 同一物件换手、举起、短暂遮挡 |
+| Cơ thể và diện mạo | Bộ phận nào, thay đổi loại gì, mức độ, có kéo dài hay không | Nhíu mày, quay đầu, nhịp thở và biểu cảm thoáng qua |
+| Trang phục | Món đồ nào, bộ phận nào, kết quả thay mới hoặc bẩn/hư hại | Vạt áo bay theo động tác, nếp nhăn hình thành khi ngồi xuống |
+| Vật mang theo cố định | Món đồ nào được thêm mới, mất đi, hư hỏng và kết quả khả kiến | Cùng một món đồ đổi tay, giơ lên, bị che khuất tạm thời |
 
-每个变体先确定真实参考图所处的状态，再写相对该参考的完整有效差异。
-引用基础态时，要包含此前仍有效的伤势和损坏；引用最近变体时，要明确继承哪些变化。
-写差异后再列少量不变量，不能用“服装不变”抵消本次明确换装，也不能借污损重画面孔。
-同一资产图只表示一个状态，不能将受伤前后、两套衣服混成一张基础板。
-状态区间相邻但外观完全相同可合并复用；不用每一场都生成一张。
-输出去向：资产表状态与适用场次、变体提示词；触发动作和状态切换点写入片段起止状态。
+Mỗi biến thể trước tiên phải xác định trạng thái của ảnh tham chiếu thực tế, sau đó viết đầy đủ các khác biệt còn hiệu lực so với ảnh tham chiếu đó.
+Khi tham chiếu trạng thái cơ sở, phải bao gồm cả những vết thương và hư hại trước đó vẫn còn hiệu lực; khi tham chiếu biến thể gần nhất, phải nêu rõ kế thừa những thay đổi nào.
+Sau khi viết các khác biệt thì liệt kê một ít yếu tố bất biến, không được dùng “trang phục không đổi” để triệt tiêu việc thay đồ đã nêu rõ lần này, cũng không được mượn cớ vết bẩn để vẽ lại khuôn mặt.
+Cùng một ảnh tài sản chỉ biểu thị một trạng thái, không được gộp chung trước và sau khi bị thương hay hai bộ quần áo vào một bảng tham chiếu cơ sở.
+Các khoảng trạng thái liền kề nhưng ngoại hình giống hệt nhau có thể gộp lại để tái sử dụng; không cần mỗi cảnh đều tạo một ảnh.
+Đầu ra: trạng thái bảng tài sản cùng các cảnh áp dụng, prompt biến thể; động tác kích hoạt và điểm chuyển đổi trạng thái ghi vào trạng thái đầu-cuối của phân đoạn.
 
-**教学例**：第 2 场左袖撕裂，第 4 场徽章掉落，第 6 场才更衣。
-第 4—5 场若引用基础图，写“左袖裂口保留，胸前徽章已缺失”；不能只去徽章而把袖子复原。
-第 6 场更衣能解除衣物破损，却不能自动治愈同时存在的手背伤口。
+**Ví dụ minh họa**: Cảnh 2 rách tay áo trái, cảnh 4 rơi huy hiệu, đến cảnh 6 mới thay trang phục.
+Cảnh 4–5 nếu tham chiếu ảnh cơ sở, ghi “giữ nguyên vết rách tay áo trái, huy hiệu trước ngực đã mất”; không được chỉ bỏ huy hiệu mà phục hồi lại tay áo.
+Cảnh 6 thay trang phục có thể loại bỏ phần hư hỏng của quần áo, nhưng không thể tự động chữa lành vết thương ở mu bàn tay đang tồn tại cùng lúc.
 
-## 4. 群像用共同规则和必要差异
+## 4. Quần thể nhân vật dùng quy tắc chung và khác biệt tất yếu
 
-适用：多人作为群体出现、共同构成画面力量，或大量群众需要稳定的造型范围。
-先从剧本判断是一个无名人物、确定人数的小群体，还是数量较大的群体；无名不等于群像。
-先记录剧情人数或规模，再单独记录为设计采用的样本数量，两者不互相替代。
-群体设计先定共同项：所属身份、衣着年代、材质工艺、配色范围及与主体的关系。
-再挑能覆盖真实差异的样本：年龄或生长阶段、体量、职责服装等；差异不足时不硬造更多人物。
-确定小群体逐人有独立动作或需持续辨认时，给成员稳定标识与必要个人资产。
-大群体样本只定义允许出现的外观范围，不让样本中的三个人变成剧情全部人数。
-画面层次可通过相近色块与简化细节形成整体，但不能为了突出主角抹去剧情要求的关键群众动作。
-输出去向：资产条目中的群体规则、样本与剧情人数说明；视频提示词另写本段实际人数及成员行动。
-误用：把“六名护送者”统一改成“一名典型护卫”，或者为每名背景行人编造姓名和小传。
+Áp dụng: nhiều người xuất hiện với tư cách một nhóm, cùng tạo thành lực lượng thị giác trong khung hình, hoặc số lượng lớn quần chúng cần một phạm vi tạo hình ổn định.
+Trước tiên căn cứ theo kịch bản để phán đoán đó là một nhân vật vô danh, một nhóm nhỏ có số lượng xác định, hay một đám đông số lượng lớn; vô danh không đồng nghĩa với quần chúng.
+Ghi nhận số lượng người hoặc quy mô theo kịch bản trước, sau đó ghi riêng số lượng mẫu áp dụng cho thiết kế, hai con số này không thay thế cho nhau.
+Thiết kế nhóm trước tiên xác định các hạng mục chung: thân phận trực thuộc, thời đại trang phục, chất liệu và kỹ nghệ, phạm vi phối màu và mối quan hệ với chủ thể.
+Sau đó chọn các mẫu có thể bao phủ sự khác biệt thực tế: độ tuổi hoặc giai đoạn phát triển, vóc dáng, trang phục theo nhiệm vụ, v.v.; khi sự khác biệt không đủ thì không gượng ép tạo thêm nhân vật.
+Khi nhóm nhỏ xác định từng người có động tác độc lập hoặc cần nhận diện liên tục, hãy cấp cho các thành viên dấu hiệu nhận biết ổn định và tài sản cá nhân cần thiết.
+Mẫu của đám đông lớn chỉ định nghĩa phạm vi ngoại hình được phép xuất hiện, không để ba người trong mẫu biến thành toàn bộ số người của kịch bản.
+Phân tầng khung hình có thể thông qua các mảng màu gần nhau và tối giản chi tiết để tạo thành tổng thể, nhưng không được vì làm nổi bật nhân vật chính mà xóa bỏ động tác quần chúng then chốt mà kịch bản yêu cầu.
+Đầu ra: quy tắc nhóm, mẫu và thuyết minh số lượng người kịch bản trong mục tài sản; prompt video viết riêng số lượng người thực tế và hành động của từng thành viên trong đoạn này.
+Cách dùng sai: gộp “sáu người hộ tống” thành “một vệ sĩ điển hình”, hoặc bịa tên tuổi và tiểu sử cho từng người đi đường làm nền.
 
-## 5. 场景先有空间母版，再有取景区域
+## 5. Bối cảnh cần có bản mẫu không gian tổng trước, rồi mới đến khu vực lấy khung
 
-适用：同一地点多次使用、取景变近、人物跨区域行动，或现有概念图只好看却不能支持剧情。
-空间母版固定地点的完整边界、结构与关系；子区域只选取母版中已有的一部分。
-场号、机位和构图改变都不自动产生新空间；独立房间也不能仅因同属一栋楼而强行合并。
+Áp dụng: cùng một địa điểm được sử dụng nhiều lần, góc lấy khung tiến lại gần, nhân vật di chuyển xuyên khu vực, hoặc ảnh concept hiện có chỉ đẹp mắt nhưng không hỗ trợ được kịch bản.
+Bản mẫu không gian tổng cố định ranh giới, cấu trúc và mối quan hệ hoàn chỉnh của địa điểm; khu vực con chỉ chọn một phần đã có sẵn trong bản mẫu tổng.
+Việc thay đổi số cảnh, góc máy và bố cục đều không tự động tạo ra không gian mới; các phòng độc lập cũng không thể chỉ vì cùng nằm trong một tòa nhà mà gượng ép gộp chung.
 
-1. 列出这场必须发生的进入、停留、交互和离开，找出空间承担的任务。
-2. 用稳定锚点确定空间：入口、窗、柜台、楼梯、地形边界；多扇门窗使用能区分的名称。
-3. 描述锚点的相邻、相对、连通和高差，再落位普通陈设，保留必要数量与尺度关系。
-4. 检查主行动路径和交互空间，不让家具把必经路线堵死，不为方便运镜凭空加门。
-5. 将同一母版中的局部命名为子区域，记录边界、父级状态、沿用陈设与独有的必要信息。
-6. 真正发生破损、陈设移动或天气影响时另记状态；取景外的物件继续存在。
+1. Liệt kê các hành vi đi vào, dừng lại, tương tác và rời đi bắt buộc phải xảy ra trong cảnh này để tìm ra nhiệm vụ mà không gian đảm nhận.
+2. Dùng các điểm neo ổn định để xác định không gian: lối vào, cửa sổ, quầy, cầu thang, ranh giới địa hình; nhiều cửa ra vào hoặc cửa sổ phải dùng tên gọi có thể phân biệt được.
+3. Mô tả vị trí liền kề, đối diện, kết nối và độ chênh cao của các điểm neo, sau đó bố trí đồ đạc thông thường, giữ lại số lượng và quan hệ tỷ lệ cần thiết.
+4. Kiểm tra tuyến hành động chính và không gian tương tác, không để đồ nội thất chắn kín lối đi bắt buộc, không tự ý thêm cửa chỉ để tiện chuyển động máy.
+5. Đặt tên cục bộ trong cùng bản mẫu tổng thành khu vực con, ghi nhận ranh giới, trạng thái cấp cha, đồ đạc kế thừa và thông tin thiết yếu riêng biệt.
+6. Khi thực sự xảy ra hư hỏng, xê dịch đồ đạc hoặc ảnh hưởng thời tiết thì ghi riêng trạng thái; các đồ vật nằm ngoài khung hình vẫn tiếp tục tồn tại.
 
-以“入口正对柜台，侧窗下有长桌，桌与柜台间可供两人错身”表达关系，少用无参照的左右。
-相对尺度足以执行时不用虚构工程尺寸；剧本已经给出的尺寸、专名和必要地理关系仍须保留。
-子区域边界不是新墙体；窗下近景不能把原长桌换成更上镜的圆桌。
-输出去向：场景条目的空间锚点、母版与子区关系、状态；完整继承关系可留文字，不自动产生新图任务。
+Diễn đạt mối quan hệ theo kiểu “lối vào đối diện thẳng quầy, dưới cửa sổ bên hông có bàn dài, khoảng cách giữa bàn và quầy đủ cho hai người tránh nhau”, hạn chế dùng trái/phải không có vật tham chiếu.
+Khi tỷ lệ tương đối đã đủ để thực thi thì không bịa đặt kích thước kỹ thuật; các kích thước, tên riêng và quan hệ địa lý cần thiết mà kịch bản đã đưa ra vẫn phải giữ nguyên.
+Ranh giới khu vực con không phải là bức tường mới; cận cảnh dưới cửa sổ không được đổi chiếc bàn dài ban đầu thành bàn tròn chỉ vì lên hình đẹp hơn.
+Đầu ra: điểm neo không gian, quan hệ giữa bản mẫu tổng và khu vực con, trạng thái của mục bối cảnh; quan hệ kế thừa hoàn chỉnh có thể giữ bằng văn bản, không tự động phát sinh tác vụ tạo ảnh mới.
 
-**教学例**：车站候车厅包含售票窗前与长椅区，两场戏分别在这两处发生。
-二者继承同一厅的入口、售票窗和长椅落位；封闭的值班室另有边界与结构，才按独立空间判断。
-“长椅区变近”只改取景；“长椅被推至侧墙”才改变空间状态，后续全景也要沿用这个结果。
+**Ví dụ minh họa**: Sảnh chờ nhà ga bao gồm khu vực trước quầy vé và khu vực ghế dài, hai cảnh phim lần lượt diễn ra tại hai nơi này.
+Cả hai cùng kế thừa lối vào, quầy bán vé và vị trí đặt ghế dài của cùng một sảnh; phòng trực khép kín có ranh giới và cấu trúc riêng thì mới xét là không gian độc lập.
+“Khu vực ghế dài tiến lại gần” chỉ thay đổi góc lấy khung; “ghế dài bị đẩy sát tường bên” mới làm thay đổi trạng thái không gian, các toàn cảnh về sau cũng phải kế thừa kết quả này.
 
-## 6. 从行动动线推到构图里的可见空间
+## 6. Suy luận từ tuyến di chuyển hành động sang không gian khả kiến trong bố cục
 
-适用：要写自足的环境主视图，或要确认一个镜头能否看见动作、出口和线索。
-把人物路径暂用文字走一遍：从哪个锚点出发、经过哪里、在哪里停留、与什么发生接触。
-再选择能交代主要活动区与稳定地标的观察位置，说明“从入口看向售票窗”等观看关系。
-前景帮助进入空间，中景承载主要动作，后景交代边界或去向；不是每张图都要塞满三层装饰。
-分清“必须存在”与“本图必须可见”：门后区域可以被遮挡，但后续使用时不能声称图中已验证其细节。
-必要隐藏区域尚未定义时补文字提案；不透视重叠墙体以求一图显示一切。
-镜头换向后画面左右会改变，锚点的物理关系保持；移动机位不能移动窗光和家具。
-默认环境素材是一张自足的纯环境主视图，提示词写齐所需空间关系，不仅写“同母版”。
-图片不夹带人物、人影或故事动物；人物占位与行为由视频引用真实角色资产实现。
-输出去向：资产主视图提示词只记录可见结构与空间锚点。若用于 Seedance，机位、遮挡、视线与银幕方向全部由主 `SKILL.md` PART A A5/A7/A9 处理，本方法不得另写。
-误用：为让两个出入口同时入画而改建筑结构，或把每次换机位都变成四向补图任务。
+Áp dụng: khi cần viết góc nhìn chính môi trường tự đủ, hoặc cần xác nhận một cú máy có nhìn thấy được động tác, lối thoát và manh mối hay không.
+Đi thử lộ trình nhân vật bằng văn bản: xuất phát từ điểm neo nào, đi qua đâu, dừng lại ở đâu, tiếp xúc với vật gì.
+Sau đó chọn vị trí quan sát có thể truyền đạt rõ khu vực hoạt động chính và mốc địa hình ổn định, nêu rõ quan hệ nhìn như “nhìn từ lối vào hướng về phía quầy bán vé”.
+Tiền cảnh giúp dẫn vào không gian, trung cảnh gánh vác hành động chính, hậu cảnh thể hiện ranh giới hoặc hướng đi; không phải bức ảnh nào cũng phải nhồi nhét đủ ba lớp trang trí.
+Phân biệt rõ “bắt buộc tồn tại” và “bắt buộc phải nhìn thấy trong ảnh này”: khu vực phía sau cửa có thể bị che khuất, nhưng khi sử dụng về sau không được tuyên bố rằng chi tiết của nó đã được xác thực trong ảnh.
+Khi khu vực ẩn thiết yếu chưa được định nghĩa thì bổ sung đề xuất bằng văn bản; không vẽ xuyên thấu chồng chéo tường để cố hiển thị mọi thứ trong một ảnh.
+Sau khi đảo hướng máy quay, trái phải trên khung hình sẽ thay đổi, nhưng quan hệ vật lý của các điểm neo vẫn giữ nguyên; di chuyển góc máy không được làm dịch chuyển ánh sáng cửa sổ và đồ nội thất.
+Tư liệu môi trường mặc định là một ảnh góc nhìn chính thuần môi trường tự đủ, prompt phải viết đủ các quan hệ không gian cần thiết, không chỉ viết “giống bản mẫu tổng”.
+Hình ảnh không kèm theo nhân vật, bóng người hoặc động vật trong cốt truyện; vị trí đứng và hành vi của nhân vật do video tham chiếu tài sản nhân vật thật thực hiện.
+Đầu ra: prompt ảnh góc nhìn chính của tài sản chỉ ghi nhận cấu trúc khả kiến và điểm neo không gian. Nếu dùng cho Seedance, góc máy, che khuất, đường nhìn và hướng màn ảnh toàn bộ do `SKILL.md` chính PART A A5/A7/A9 xử lý, phương pháp này không được viết riêng.
+Cách dùng sai: sửa cấu trúc kiến trúc để hai lối ra vào cùng lọt vào khung hình, hoặc biến mỗi lần đổi góc máy thành tác vụ vẽ bù ảnh bốn hướng.
 
-## 7. 关键道具从功能推到形制
+## 7. Đạo cụ then chốt suy luận từ công năng sang hình chế
 
-适用：剧情靠物件传递信息、触发事件或完成关键交互，现有资产又不足以清楚覆盖。
-先查它是否已属于角色固定造型或场景陈设，沿用同一设计；独立放大细节也不能另造第二版。
-普通杯子不会因为被拿起就自动成为新资产，关键性由本次剧情用途与复用需求判断。
+Áp dụng: cốt truyện dựa vào đồ vật để truyền đạt thông tin, kích hoạt sự kiện hoặc hoàn thành tương tác then chốt, mà tài sản hiện có chưa đủ bao phủ rõ ràng.
+Trước tiên kiểm tra xem nó đã thuộc về tạo hình cố định của nhân vật hoặc đồ bài trí bối cảnh chưa để kế thừa cùng một thiết kế; dù phóng đại chi tiết độc lập cũng không được chế tạo thêm phiên bản thứ hai.
+Một chiếc cốc thông thường không tự động trở thành tài sản mới chỉ vì bị cầm lên; tính then chốt được đánh giá dựa trên công dụng trong tình tiết lần này và nhu cầu tái sử dụng.
 
-1. 摘出已确定功能：观众要认出什么，人物必须如何使用，哪个状态变化会推动事件。
-2. 从使用动作倒推结构：抓握位置、开合关系、连接方式、可见信息区与必要尺度。
-3. 选择与时代、环境和操作相容的材质工艺，区分主体、连接件和表面处理。
-4. 将使用痕迹放在有理由的部位，如反复按动的按钮或经常握持的边缘；不均匀撒满划痕。
-5. 写清完整态与必要变化态，保持其余轮廓、连接和文字信息一致。
+1. Trích xuất công năng đã xác định: khán giả cần nhận ra điều gì, nhân vật bắt buộc phải sử dụng ra sao, sự thay đổi trạng thái nào sẽ thúc đẩy sự kiện.
+2. Suy ngược cấu trúc từ động tác sử dụng: vị trí cầm nắm, quan hệ đóng mở, cách thức liên kết, vùng thông tin khả kiến và tỷ lệ kích thước cần thiết.
+3. Chọn chất liệu và kỹ nghệ tương thích với thời đại, môi trường và thao tác, phân biệt rõ phần thân chính, chi tiết kết nối và xử lý bề mặt.
+4. Đặt dấu vết sử dụng ở những bộ phận có lý do hợp lý, như nút bấm được ấn lặp đi lặp lại hoặc cạnh viền thường xuyên cầm nắm; không rải đều vết xước khắp nơi.
+5. Viết rõ trạng thái nguyên vẹn và trạng thái biến đổi tất yếu, giữ nguyên sự nhất quán của đường nét, khớp nối và thông tin chữ viết còn lại.
 
-只在剧情已经提供时写入密码、铭文、印章和符号；未知信件内容不能由美术设计补成答案。
-材质用可见响应描述：拉丝金属保留定向纹理，粗布偏哑光，磨砂玻璃透光但不清楚透视。
-避免把不明口径的反光百分比当作材质事实；无需术语即可说清高光、透明度与表面粗细。
-物件色彩可融入环境、轻微呼应或突出，但显眼程度服从揭示时机，不提前暴露本应隐藏的证据。
-输出去向：道具结构锚点和资产提示词；持有人、开合动作、传递过程与结束位置归入视频片段。
+Chỉ viết mật mã, minh văn, ấn chương và ký hiệu khi kịch bản đã cung cấp; nội dung bức thư chưa biết không thể do thiết kế mỹ thuật tự điền thành đáp án.
+Chất liệu được mô tả bằng phản ứng khả kiến: kim loại xước giữ vân có hướng, vải thô thiên về bề mặt lì, kính mờ cho ánh sáng xuyên qua nhưng không nhìn rõ xuyên thấu.
+Tránh lấy phần trăm phản xạ không rõ tiêu chuẩn làm sự thật chất liệu; không cần thuật ngữ phức tạp vẫn có thể nói rõ điểm sáng (highlight), độ trong suốt và độ thô mịn bề mặt.
+Màu sắc đồ vật có thể hòa vào môi trường, cộng hưởng nhẹ hoặc nổi bật, nhưng mức độ bắt mắt phải phục tùng thời điểm tiết lộ, không làm lộ sớm bằng chứng vốn cần giấu kín.
+Đầu ra: điểm neo cấu trúc đạo cụ và prompt tài sản; người cầm, động tác đóng mở, quá trình trao truyền và vị trí kết thúc đưa vào phân đoạn video.
 
-**教学例**：剧情确认一只证据盒“滑开侧扣后才能取出纸条”。
-先设计可辨的侧扣、滑动方向与盒盖接缝，再配合时代选择木盒与金属扣；不添加指纹锁或神秘刻纹。
-若纸条内容未给出，只确保它能从盒内取出，不替编剧补文字；盒内外状态分别记录。
+**Ví dụ minh họa**: Kịch bản xác nhận một chiếc hộp chứng cứ “chỉ sau khi trượt mở chốt bên hông mới lấy được mảnh giấy ra”.
+Trước tiên thiết kế chốt bên hông dễ nhận biết, hướng trượt và khe ghép nắp hộp, sau đó kết hợp với thời đại để chọn hộp gỗ và chốt kim loại; không thêm khóa vân tay hay hoa văn khắc bí ẩn.
+Nếu nội dung mảnh giấy chưa được đưa ra, chỉ đảm bảo nó có thể được lấy ra từ trong hộp, không viết thay chữ cho biên kịch; trạng thái bên trong và bên ngoài hộp được ghi nhận riêng.
 
-## 8. 把设计压缩成可使用的资产依据
+## 8. Cô đọng thiết kế thành căn cứ tài sản có thể sử dụng
 
-先删不可见的赞美和重复形容词，再保留“对象身份、识别锚点、结构关系、当前状态、允许变化”。
-新角色图沿用完整头部特写、正面全身、右侧 90° 全身、背面全身；头顶、身体与脚部完整。
-同一板上的视角保持同一身份和状态；动物按真实设定适配，不因模板增添器官。
-场景沿用自足单图；道具按[资产制作](../assets.md)的默认展示方式或用户已确认版式组织。
-所需画幅由完整展示与实际能力决定，不把本方法变成固定比例或型号要求。
-最后用剧情反查：角色做得了动作，场景走得通，道具用得起来，观众能在需要时认出来。
-只将必要结论带入提示词；采用图片后再核对实际身份、结构和状态，不把设计意图当成图像已实现。
+Trước tiên xóa bỏ các lời khen ngợi không nhìn thấy được và tính từ lặp lại, sau đó giữ lại “danh tính đối tượng, điểm neo nhận diện, quan hệ cấu trúc, trạng thái hiện tại, thay đổi được phép”.
+Ảnh nhân vật mới kế thừa bố cục gồm: ảnh đặc tả trọn vẹn vùng đầu, toàn thân chính diện, toàn thân nghiêng phải 90°, toàn thân mặt sau; đỉnh đầu, cơ thể và bàn chân phải trọn vẹn.
+Các góc nhìn trên cùng một bảng tham chiếu phải giữ cùng một danh tính và trạng thái; động vật điều chỉnh theo thiết lập thực tế, không vì khuôn mẫu mà thêm thắt bộ phận.
+Bối cảnh dùng ảnh đơn tự đủ; đạo cụ sắp xếp theo cách hiển thị mặc định của [Chế tác tài sản](../assets.md) hoặc bố cục đã được người dùng xác nhận.
+Khung hình cần thiết do yêu cầu hiển thị trọn vẹn và năng lực thực tế quyết định, không biến phương pháp này thành yêu cầu cứng về tỷ lệ hoặc dòng model.
+Cuối cùng đối chiếu ngược lại với kịch bản: nhân vật thực hiện được động tác, bối cảnh di chuyển thông suốt, đạo cụ dùng được đúng công năng, khán giả có thể nhận ra vào lúc cần thiết.
+Chỉ đưa các kết luận cần thiết vào prompt; sau khi chọn dùng ảnh cần đối chiếu lại danh tính, cấu trúc và trạng thái thực tế, không coi ý đồ thiết kế là hình ảnh đã tự động đạt được.

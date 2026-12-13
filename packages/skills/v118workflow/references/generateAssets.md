@@ -1,53 +1,53 @@
-# 资产提示词与图片生成
+# Prompt tài sản & Tạo hình ảnh
 
-基础资产和衍生资产都在 `画布/资产.json` 完成。具体节点、连接、生成及状态操作见 [canvasOperations.md](canvasOperations.md)。
+Tài sản cơ bản và tài sản phái sinh đều được hoàn thành tại `画布/资产.json`. Xem thao tác node, kết nối, tạo và trạng thái cụ thể tại [canvasOperations.md](canvasOperations.md).
 
-## 输入与准备
+## Đầu vào & Chuẩn bị
 
-- 使用已确认的资产清单、描述、风格和本次生成范围，核对真实资产节点与现有图片。
-- 执行前读取 [资产设计方法](knowledge/assetDesign.md) 中对应类别、变体、提示词模板和验收章节，再读 [画风与视觉规则](knowledge/visualStyles.md) 的共通规则与所选分支；从资产画布回读已确认“项目视觉约定”，落实为本次具体设计，不能只加风格标签。
-- 角色身份、年龄、常规服装及世界设定来自确认剧本和资产设计，不能套用某个旧风格的固定审美。
-- 读取当前图像模型能力、可用比例、分辨率和参考图限制；参数已在本次范围获确认时沿用授权。
-- 未确认的参数或范围变化先展示并确认；不能把对提示词的确认解释为无限量生成授权。
-- 衍生资产必须读取其确认父图，将父图作为实际图片输入，只写父图路径文字不算绑定参考。
+- Sử dụng danh sách tài sản, mô tả, phong cách và phạm vi tạo lần này đã được xác nhận để đối chiếu với các node tài sản thực tế và hình ảnh hiện có.
+- Trước khi thực hiện, hãy đọc các mục về phân loại, biến thể, mẫu Prompt và nghiệm thu tương ứng trong [Phương pháp thiết kế tài sản](knowledge/assetDesign.md), sau đó đọc quy tắc chung và nhánh đã chọn trong [Phong cách vẽ & Quy tắc thị giác](knowledge/visualStyles.md); đọc lại "Quy ước thị giác dự án" đã được xác nhận từ canvas tài sản để cụ thể hóa thành thiết kế cho lần này, không được chỉ gắn nhãn phong cách.
+- Danh tính nhân vật, độ tuổi, trang phục thường nhật và thiết lập thế giới phải lấy từ kịch bản đã xác nhận và thiết kế tài sản, không được áp dụng máy móc gu thẩm mỹ cố định của một phong cách cũ nào đó.
+- Đọc năng lực của model hình ảnh hiện tại, tỷ lệ khả dụng, độ phân giải và giới hạn ảnh tham chiếu; tiếp tục sử dụng quyền ủy quyền khi các tham số đã được xác nhận trong phạm vi lần này.
+- Các tham số chưa xác nhận hoặc thay đổi về phạm vi phải được trình bày và xác nhận trước; không được diễn giải việc xác nhận Prompt là quyền ủy quyền tạo không giới hạn.
+- Tài sản phái sinh bắt buộc phải đọc ảnh gốc đã xác nhận của nó, đưa ảnh gốc vào làm đầu vào hình ảnh thực tế; chỉ ghi văn bản đường dẫn ảnh gốc không được tính là gắn kết tham chiếu.
 
-## 设计方法
+## Phương pháp thiết kế
 
-| 资产 | 画面内容 | 可验要求 |
+| Tài sản | Nội dung khung hình | Yêu cầu có thể kiểm chứng |
 |---|---|---|
-| 基础角色 | 面部特写，加正面、侧面、背面三个完整全身视图 | 沿用多数旧风格的四角度方法；国风赛博在旧面部种子上补全资料。身份、发型、体型、服装一致；全身不裁头脚，面部清楚 |
-| 基础场景 | 通常为单画面主视图；国风赛博使用同中心点前/右/后/左的 2×2 四方向设定图 | 空间主体清楚，有可读纵深；无角色、人影或人体轮廓。国风赛博四向结构、视点高度、世界光源一致，其他画风不拼多视图 |
-| 基础道具 | 按风格选独立单张静物或正侧背加细节；真人都市电影默认单张实物摄影 | 材质、尺寸关系和功能可辨；不出现握持、佩戴的人体或手部；摄影静物有真实承载面与投影 |
-| 角色衍生 | 以父图保持身份，只改变确认的换装、变身或形态 | 新旧角色可辨为同一身份，变化范围与清单一致 |
-| 场景衍生 | 以父图保持空间结构与展示布局，改变确认时段；国风赛博沿用四方向设定图 | 地点、主体布局及核心陈设连续，时段变化明确；四向变体同步改变时段，不能只改其中一格 |
-| 明确追加的变体 | 仅在用户已另行确认时设计天气/机位/场景状态、道具状态等 | 使用相应知识方法，锁定未改变部分；不能据知识库有模板就扩大默认生成范围 |
+| Nhân vật cơ bản | Cận cảnh (CU) khuôn mặt, cộng thêm ba góc nhìn toàn thân hoàn chỉnh gồm chính diện, góc nghiêng và phía sau | Áp dụng phương pháp bốn góc nhìn của đa số phong cách cũ; phong cách Cổ phong Cyberpunk bổ sung tư liệu trên nền seed khuôn mặt cũ. Danh tính, kiểu tóc, vóc dáng, trang phục nhất quán; toàn thân không bị cắt đầu hay chân, khuôn mặt rõ nét |
+| Bối cảnh cơ bản | Thông thường là góc nhìn chính một khung hình đơn; phong cách Cổ phong Cyberpunk sử dụng bản thiết lập bốn hướng 2×2 trước/phải/sau/trái cùng một tâm điểm | Chủ thể không gian rõ ràng, có chiều sâu dễ đọc; không có nhân vật, bóng người hay đường nét cơ thể người. Bốn hướng của Cổ phong Cyberpunk phải thống nhất về cấu trúc, cao độ điểm nhìn và nguồn sáng thế giới; các phong cách vẽ khác không ghép nhiều góc nhìn |
+| Đạo cụ cơ bản | Tùy theo phong cách mà chọn ảnh tĩnh vật đơn lẻ độc lập hoặc chính diện/nghiêng/sau kèm chi tiết; phim điện ảnh đô thị người thật mặc định dùng một ảnh chụp vật thật đơn lẻ | Chất liệu, tỷ lệ kích thước và công năng có thể nhận diện được; không xuất hiện cơ thể hay bàn tay cầm nắm, đeo giữ; ảnh chụp tĩnh vật có bề mặt nâng đỡ và bóng đổ chân thực |
+| Phái sinh nhân vật | Dùng ảnh gốc để giữ nguyên danh tính, chỉ thay đổi phần đổi trang phục, biến thân hoặc hình thái đã xác nhận | Nhân vật mới và cũ có thể nhận diện là cùng một danh tính, phạm vi thay đổi khớp với danh sách |
+| Phái sinh bối cảnh | Dùng ảnh gốc để giữ nguyên cấu trúc không gian và bố cục trưng bày, thay đổi khung thời gian đã xác nhận; Cổ phong Cyberpunk tiếp tục dùng bản thiết lập bốn hướng | Địa điểm, bố cục chủ thể và bài trí cốt lõi liên tục, thay đổi khung thời gian rõ ràng; biến thể bốn hướng phải thay đổi khung thời gian đồng bộ, không được chỉ sửa một ô |
+| Biến thể bổ sung rõ ràng | Chỉ thiết kế thời tiết/góc máy/trạng thái bối cảnh, trạng thái đạo cụ, v.v. khi người dùng đã xác nhận riêng | Sử dụng phương pháp tri thức tương ứng, khóa các phần không thay đổi; không được dựa vào việc kho tri thức có sẵn mẫu mà tự ý mở rộng phạm vi tạo mặc định |
 
-角色多视图和国风赛博场景四方向图是资产识别资料，不等于成片比例；按当前模型能力选择合适资产图比例。四方向方法与模型无法清晰容纳时的处理见 [场景四方向设定](knowledge/assetDesign.md#国风赛博场景四方向设定)。
-提示词分别写主体、结构/材质、必要风格和禁止项，避免长篇风格词掩盖资产本身。
-角色、场景、道具按知识中的设计卡与模板具体化；保留真人电影的自然肤感/适量细颗粒、黏土手工痕迹或扁平纯色块等分支差异。只在当前模型支持时使用独立负向词，并检查正负冲突。
-光照与色调在场景资产中统一确认，后续分镜沿用，不能每镜重新定义一套视觉基础。
+Ảnh đa góc nhìn nhân vật và ảnh bốn hướng bối cảnh Cổ phong Cyberpunk là tư liệu nhận diện tài sản, không tương đương với tỷ lệ khung hình thành phẩm; hãy chọn tỷ lệ ảnh tài sản phù hợp theo năng lực model hiện tại. Cách xử lý khi phương pháp bốn hướng và model không thể chứa rõ nét xem tại [Thiết lập bốn hướng bối cảnh](knowledge/assetDesign.md#国风赛博场景四方向设定).
+Prompt viết tách biệt phần chủ thể, cấu trúc/chất liệu, phong cách cần thiết và các mục cấm, tránh dùng từ ngữ mô tả phong cách dài dòng làm lu mờ bản thân tài sản.
+Nhân vật, bối cảnh, đạo cụ được cụ thể hóa theo thẻ thiết kế và mẫu trong tài liệu tri thức; giữ nguyên các điểm khác biệt theo nhánh như cảm giác da tự nhiên/hạt nhiễu mịn vừa phải của phim người thật, vết nặn thủ công của đất sét hoặc mảng màu bệt thuần túy. Chỉ sử dụng từ khóa phủ định riêng biệt khi model hiện tại hỗ trợ, đồng thời kiểm tra xung đột giữa khẳng định và phủ định.
+Ánh sáng và tông màu được xác nhận thống nhất ở tài sản bối cảnh, các Storyboard sau này sẽ kế thừa sử dụng lại, không được định nghĩa lại một bộ nền tảng thị giác mới cho từng cảnh quay.
 
-## 提示词确认与生成
+## Xác nhận Prompt & Tạo ảnh
 
-1. 把每项核心辨识、色盘/光源/材质/展示方式等设计决定、最终提示词、参考图来源和本次参数写入资产画布，并关联视觉约定版本；已有确认内容优先复用。
-2. 回读并展示提示词与生成范围；缺少确认时停在这里，已有明确授权则不重复索要同一许可。
-3. 按实时节点工具信息建立或更新图像生成节点及实际参考输入，不编造插件字段。
-4. 仅启动已确认范围中的待生成项目；保留已有选用图和候选，不默认全量重跑。
-5. 记录实际任务/节点标识和「生成中」状态；发起请求不代表图片已经成功。
-6. 按实时工具查询终态并回读结果；失败只报告对应项目和原因，修订范围后再决定重试。
-7. 切换到其他画布不等于取消任务；按记录定位原节点查询，不重复启动同一个待完成任务。
+1. Ghi các đặc điểm nhận diện cốt lõi của từng mục, các quyết định thiết kế như bảng màu/nguồn sáng/chất liệu/cách thức thể hiện, Prompt cuối cùng, nguồn ảnh tham chiếu và tham số lần này vào canvas tài sản, đồng thời liên kết với phiên bản quy ước thị giác; ưu tiên tái sử dụng các nội dung đã được xác nhận.
+2. Đọc lại và trình bày Prompt cùng phạm vi tạo; dừng lại ở đây nếu thiếu xác nhận, còn nếu đã có ủy quyền rõ ràng thì không xin lại cùng một sự cho phép.
+3. Tạo mới hoặc cập nhật node tạo hình ảnh và đầu vào tham chiếu thực tế dựa theo thông tin công cụ node thời gian thực, không tự bịa ra trường dữ liệu plugin.
+4. Chỉ khởi chạy các hạng mục chờ tạo nằm trong phạm vi đã xác nhận; giữ nguyên các ảnh đã chọn dùng và ảnh ứng viên hiện có, không mặc định chạy lại toàn bộ.
+5. Ghi nhận định danh tác vụ/node thực tế và trạng thái "Đang tạo"; việc gửi yêu cầu không đồng nghĩa với hình ảnh đã thành công.
+6. Truy vấn trạng thái cuối cùng qua công cụ thời gian thực và đọc lại kết quả; nếu thất bại chỉ báo cáo hạng mục tương ứng cùng nguyên nhân, sau khi điều chỉnh lại phạm vi mới quyết định thử lại.
+7. Chuyển sang canvas khác không đồng nghĩa với việc hủy tác vụ; định vị lại node gốc theo ghi chép để truy vấn, không khởi chạy lặp lại cùng một tác vụ đang chờ hoàn thành.
 
-## 图片验收与确认
+## Nghiệm thu & Xác nhận hình ảnh
 
-- 实际查看成功图片，检查表中要求、风格一致性、参考身份和明确缺陷；不能只依据提示词判断质量。
-- 按知识文件的类别验收检查视图、材料、光源和状态变化；“清楚”不能误判为要消除所有真实毛孔、衣物褶皱、手工纹理或有意摄影颗粒。
-- 回读确认图片已保存且可访问，生成结果与资产条目、父子关系对应。
-- 展示每项候选及发现的问题，让用户选择采用、局部重做或暂留；未选用版本仍是候选。
-- 用户确认后记录选用图片的真实引用、适用范围和确认状态；本集画布仅引用这些资产。
-- 本阶段结束于资产验收，不自动生成分镜或视频；后续由主流程逐步推进。
+- Trực tiếp xem các hình ảnh tạo thành công, kiểm tra yêu cầu trong bảng, tính nhất quán về phong cách, danh tính tham chiếu và các lỗi rõ ràng; không được chỉ dựa vào Prompt để đánh giá chất lượng.
+- Nghiệm thu kiểm tra góc nhìn, chất liệu, nguồn sáng và thay đổi trạng thái theo phân loại trong tài liệu tri thức; tiêu chí "rõ nét" không được hiểu nhầm là phải xóa bỏ toàn bộ lỗ chân lông thật, nếp nhăn quần áo, vân thủ công hoặc hạt nhiễu nhiếp ảnh có chủ đích.
+- Đọc lại để xác nhận hình ảnh đã được lưu và có thể truy cập, kết quả tạo ra khớp với mục tài sản và quan hệ cha-con.
+- Trình bày từng phương án ứng viên và các vấn đề phát hiện được để người dùng chọn áp dụng, làm lại cục bộ hoặc giữ tạm; các phiên bản chưa được chọn dùng vẫn giữ vai trò là ứng viên.
+- Sau khi người dùng xác nhận, ghi lại tham chiếu thực tế của hình ảnh được chọn dùng, phạm vi áp dụng và trạng thái xác nhận; canvas của tập này chỉ tham chiếu các tài sản đó.
+- Giai đoạn này kết thúc ở bước nghiệm thu tài sản, không tự động tạo Storyboard hay video; các bước tiếp theo sẽ do quy trình chính thúc đẩy từng bước.
 
-## 完成标准
+## Tiêu chuẩn hoàn thành
 
-确认范围内每项都有真实可读图片和明确状态，或明确列出失败/跳过项。
-衍生资产可追溯到父资产及实际父图输入，复用资产没有被无意覆盖。
-完整方法来源见 [sourceMap.md](sourceMap.md) 的资产设计和生成映射。
+Mỗi hạng mục trong phạm vi xác nhận đều có hình ảnh thực tế đọc được và trạng thái rõ ràng, hoặc liệt kê rõ các hạng mục thất bại/bỏ qua.
+Tài sản phái sinh có thể truy xuất ngược về tài sản gốc và đầu vào ảnh gốc thực tế, tài sản tái sử dụng không bị ghi đè ngoài ý muốn.
+Nguồn phương pháp đầy đủ xem tại mục ánh xạ thiết kế và tạo tài sản trong [sourceMap.md](sourceMap.md).

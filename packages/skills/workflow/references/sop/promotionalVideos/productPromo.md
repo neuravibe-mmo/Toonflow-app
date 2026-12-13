@@ -1,145 +1,145 @@
-# 产品宣传片
+# Video quảng bá sản phẩm
 
-解决一个具体的购买阻力：不知道、不信、怕麻烦、怕买错。时长 30–90 秒，横竖双版本，常需静音可看。
+Giải quyết một rào cản mua hàng cụ thể: chưa biết, chưa tin, ngại phiền phức, sợ mua nhầm. Thời lượng 30–90 giây, có cả hai phiên bản ngang và dọc, thường cần xem được khi tắt tiếng.
 
-## 一、适用 / 不适用
+## 1. Phạm vi áp dụng / Không áp dụng
 
-- 适用：新品发布、电商详情页主视频、众筹预热、展会演示、门店循环。
-- 不适用：讲公司整体实力 → `companyPromo.md`；真人出镜口播 → `ecommerceAds/salesPitch.md`；纯商品展示 → `ecommerceAds/productVideo.md`；没有样机、没有测试资料、也不打算补证据 → 先补证据，别先做片。
-- **一句话判据：看完，买方少了一个具体的顾虑吗？** 少的是"我还不了解这家公司"，去 `companyPromo.md`；少的必须是"怕它不行、怕装不上、怕买错"里的一个。
+- Áp dụng: ra mắt sản phẩm mới, video chính trên trang chi tiết thương mại điện tử, khởi động gọi vốn cộng đồng (crowdfunding), trình chiếu tại triển lãm, phát lặp lại tại cửa hàng.
+- Không áp dụng: nói về thực lực tổng thể của công ty → `companyPromo.md`; người thật xuất hiện nói trực tiếp trước ống kính → `ecommerceAds/salesPitch.md`; trưng bày sản phẩm thuần túy → `ecommerceAds/productVideo.md`; không có máy mẫu, không có tài liệu kiểm thử, cũng không định bổ sung bằng chứng → bổ sung bằng chứng trước, đừng vội làm video.
+- **Tiêu chí phán đoán một câu: Xem xong, người mua có bớt đi một mối lo ngại cụ thể nào không?** Nếu thứ bớt đi là "tôi chưa hiểu về công ty này", hãy sang `companyPromo.md`; thứ bớt đi bắt buộc phải là một trong các nỗi lo "sợ nó không ổn, sợ không lắp được, sợ mua nhầm".
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。第一个问题决定整条片的结构。
+Mỗi lần hỏi một câu. Câu hỏi đầu tiên quyết định cấu trúc của cả video.
 
-1. 目标买方此刻因为什么还不能决定：不知道这个品类、不信性能、怕装不上，还是嫌贵？——决定主主张。
-2. 只能留一条主主张，是哪条？——其余信息只能当证据。
-3. 样机能不能在真实条件下稳定复现这个结果？——决定主张是"可直接拍"还是"需补证据"。
-4. 有没有测试报告、对比数据或实测记录？——没有就降级表述。
-5. 要不要同时出静音可看版（如展会循环、详情页静音播放）？——决定版本与字幕密度。
+1. Hiện tại người mua mục tiêu còn chần chừ chưa chốt đơn vì lý do gì: chưa biết đến dòng sản phẩm này, chưa tin vào hiệu năng, sợ lắp đặt phiền phức, hay chê đắt? —— Quyết định luận điểm chính (main claim).
+2. Nếu chỉ được giữ lại một luận điểm chính, đó là luận điểm nào? —— Tất cả thông tin còn lại chỉ được làm bằng chứng.
+3. Máy mẫu có thể tái hiện ổn định kết quả này trong điều kiện thực tế hay không? —— Quyết định luận điểm là "quay trực tiếp được" hay "cần bổ sung bằng chứng".
+4. Có báo cáo kiểm thử, số liệu đối chiếu hay bản ghi đo đạc thực tế không? —— Không có thì phải hạ cấp cách diễn đạt.
+5. Có cần xuất đồng thời phiên bản xem được khi tắt tiếng không (như phát lặp tại triển lãm, tự động phát tắt tiếng trên trang chi tiết)? —— Quyết định số phiên bản và mật độ phụ đề.
 
-答不上来落保守值：60 秒、横竖双版、一条主主张 + 两条证据、静音可看，说明可推翻。
+Nếu không trả lời được thì chốt về giá trị bảo thủ: 60 giây, hai bản ngang và dọc, một luận điểm chính + hai bằng chứng, xem được khi tắt tiếng, có ghi chú để có thể điều chỉnh lại sau.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 时长 | 30 / 60 / 90 秒三档 | 详情页主视频常见 30–60 秒 |
-| 版本 | 横竖双版 + 静音可看版 | 竖版重新构图并保留条件字幕 |
-| 证据配比 | 一条主主张 + 两条证据 | 证据超过两条，一条都记不住 |
-| 字幕 | 单行 ≤ 16 字 | 不遮产品与手；生效条件进画面 |
+| Thời lượng | Ba mức 30 / 60 / 90 giây | Video chính trang chi tiết thường là 30–60 giây |
+| Phiên bản | Bản ngang và dọc + bản xem tắt tiếng | Bản dọc bố cục lại khung hình và giữ lại phụ đề điều kiện |
+| Tỷ lệ bằng chứng | Một luận điểm chính + hai bằng chứng | Bằng chứng vượt quá hai ý thì người xem không nhớ nổi ý nào |
+| Phụ đề | Mỗi dòng ≤ 16 chữ | Không che sản phẩm và bàn tay; điều kiện có hiệu lực phải đưa vào khung hình |
 
-## 四、结构
+## 4. Cấu trúc
 
-60 秒版：
+Phiên bản 60 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Đoạn này cần hoàn thành gì |
 |---|---|---|---|
-| 结果或冲突 | 0–3 秒 | 0–5% | 使用后的状态，或使用前的麻烦；不出现 logo |
-| 品类与用途 | 3–10 秒 | 5–16.7% | 这是什么、给谁用、替代什么 |
-| 主主张 | 10–20 秒 | 16.7–33.3% | 一个可观察的连续动作，看到起始状态与结果 |
-| 证据一 | 20–30 秒 | 33.3–50% | 换一种证据形式（场景、对比、动画、引证） |
-| 证据二 | 30–40 秒 | 50–66.7% | 最硬的一条，或换成"怕麻烦"那类阻力 |
-| 条件与边界 | 40–52 秒 | 66.7–86.7% | 兼容设备、环境、版本、设置；条件入画 |
-| 行动 | 52–60 秒 | 86.7–100% | 怎么买、怎么试、去哪看；回扣最硬的证据 |
+| Kết quả hoặc xung đột | 0–3 giây | 0–5% | Trạng thái sau khi dùng, hoặc rắc rối trước khi dùng; không xuất hiện logo |
+| Dòng sản phẩm và công dụng | 3–10 giây | 5–16.7% | Đây là cái gì, dành cho ai, thay thế cho cái gì |
+| Luận điểm chính | 10–20 giây | 16.7–33.3% | Một động tác liên tục có thể quan sát được, thấy rõ trạng thái ban đầu và kết quả |
+| Bằng chứng một | 20–30 giây | 33.3–50% | Đổi sang một hình thức bằng chứng khác (bối cảnh, so sánh, hoạt họa, trích dẫn) |
+| Bằng chứng hai | 30–40 giây | 50–66.7% | Bằng chứng đanh thép nhất, hoặc chuyển sang giải quyết rào cản kiểu "ngại phiền phức" |
+| Điều kiện và giới hạn | 40–52 giây | 66.7–86.7% | Thiết bị tương thích, môi trường, phiên bản, thiết lập; điều kiện phải vào hình |
+| Kêu gọi hành động | 52–60 giây | 86.7–100% | Mua thế nào, thử ra sao, xem ở đâu; hô ứng lại với bằng chứng đanh thép nhất |
 
-30 秒版：结果 0–3、品类 3–8、主主张 8–20（条件并入字幕）、证据一 20–26、行动 26–30 秒。90 秒版：0–4 / 4–13 / 13–28 / 28–43 / 43–58 / 58–80 / 80–90 秒。
+Bản 30 giây: Kết quả 0–3, Dòng sản phẩm 3–8, Luận điểm chính 8–20 (gộp điều kiện vào phụ đề), Bằng chứng một 20–26, Hành động 26–30 giây. Bản 90 giây: 0–4 / 4–13 / 13–28 / 28–43 / 43–58 / 58–80 / 80–90 giây.
 
-三种阻力对应三种开头：不知道品类 → 先给使用场景；不信性能 → 先给结果；怕麻烦 → 先给上手第一步。
+Ba loại rào cản tương ứng với ba cách mở đầu: chưa biết dòng sản phẩm → đưa ra bối cảnh sử dụng trước; chưa tin hiệu năng → đưa ra kết quả trước; ngại phiền phức → đưa ra bước đầu tiên khi bắt tay vào dùng trước.
 
-## 五、资产清单
+## 5. Danh mục Asset
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng (sheet) | Giải thích |
 |---|---|---|---|
-| 产品本体 | 1 | 是（2×2 板） | 材质、配色、丝印与实际一致 |
-| 界面 / 包装 | 按需 | 是 | 屏幕内容、包装文字逐字精确 |
-| 使用场景 | 3–5 | 是（母版） | 桌面、车内、户外、厨房；一个场景一张 |
-| 手部 / 人物 | 按需 | 否 | 只出现手时不立角色资产；出现脸才建 |
-| 对比样品 | 按需 | 否 | 竞品不露 logo、不指名，对比条件一致 |
-| 测试素材 | 按需 | 否 | 报告、仪表读数、录屏；只用真实的 |
+| Bản thể sản phẩm | 1 | Có (bảng 2×2) | Chất liệu, phối màu, in lụa khớp với thực tế |
+| Giao diện / Bao bì | Theo nhu cầu | Có | Nội dung màn hình, chữ trên bao bì chính xác từng chữ |
+| Bối cảnh sử dụng | 3–5 | Có (bản gốc - master) | Mặt bàn, trong xe, ngoài trời, nhà bếp; mỗi bối cảnh một ảnh |
+| Bàn tay / Nhân vật | Theo nhu cầu | Không | Khi chỉ xuất hiện bàn tay thì không lập asset nhân vật; xuất hiện khuôn mặt mới lập |
+| Mẫu đối chiếu | Theo nhu cầu | Không | Sản phẩm đối thủ không lộ logo, không chỉ đích danh, điều kiện so sánh đồng nhất |
+| Tư liệu kiểm thử | Theo nhu cầu | Không | Báo cáo, chỉ số đồng hồ đo, quay màn hình; chỉ dùng hàng thật |
 
-使用场景和质感镜可以生成；测试结果、读数、认证**绝不生成**。
+Bối cảnh sử dụng và cảnh quay chất cảm có thể tạo sinh (generate); kết quả kiểm thử, chỉ số đo, chứng nhận **tuyệt đối không tạo sinh**.
 
-## 六、方法论调用
+## 6. Triệu hồi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp sau đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、三、六、八 | 每条信息先分状态：可直接拍 / 需说明条件 / 需补证据 / 删除降级 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 三（道具）、四（道具板）、六；[结构规则/资产](../../methods/formatRules/assets.md) 五 | 产品就是道具：结构、材质、文字三样不能错；跨镜引用同一张板 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、二；[表演与动作](../../methods/actingAndMovement.md) 十、十一；[光与色](../../methods/lightingAndColor.md) 四、六；[提示词写法](../../methods/promptWriting.md) 四 | 演示镜写"起始状态 → 动作 → 可观察反馈 → 结果"；材质写可见响应（拉丝有方向、磨砂透光不透明） |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) | 先做能复现的那条主张；拍不出来的回去改表述，不靠跳切 |
-| S6 | [声音](../../methods/sound.md)；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 条件做成画面内字幕或旁白；出静音版 |
+| S1 | [Kịch bản và lời bình](../../methods/scriptsAndNarration.md) 1, 2, 3, 6, 8 | Mỗi thông tin phân trạng thái trước: quay trực tiếp được / cần giải thích điều kiện / cần bổ sung bằng chứng / xóa bỏ hoặc hạ cấp |
+| S2–S3 | [Thiết kế Asset](../../methods/assetDesign.md) 3 (Đạo cụ), 4 (Bảng đạo cụ), 6; [Quy tắc cấu trúc/Asset](../../methods/formatRules/assets.md) 5 | Sản phẩm chính là đạo cụ: kết cấu, chất liệu, chữ viết ba thứ này không được sai; các cảnh khác nhau tham chiếu cùng một bảng |
+| S4 | [Thiết kế cảnh quay](../../methods/shotDesign.md) 1, 2; [Diễn xuất và động tác](../../methods/actingAndMovement.md) 10, 11; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) 4, 6; [Cách viết Prompt](../../methods/promptWriting.md) 4 | Cảnh trình diễn viết theo "trạng thái ban đầu → động tác → phản hồi quan sát được → kết quả"; chất liệu viết phản ứng nhìn thấy được (kim loại phay xước có hướng vân, bề mặt mờ tán sáng nhưng không trong suốt) |
+| S5 | [Tạo sinh và chỉnh sửa lại](../../methods/generationAndRevision.md) | Làm luận điểm có thể tái hiện được trước; cái nào không quay được thì quay lại sửa cách diễn đạt, không dựa vào nhảy cắt (jump cut) |
+| S6 | [Âm thanh](../../methods/sound.md); [Kịch bản và lời bình](../../methods/scriptsAndNarration.md) 6 | Điều kiện làm thành phụ đề trong khung hình hoặc lời bình (VO); xuất bản tắt tiếng |
 
-每个演示镜先过六问：起始状态是什么、谁做了什么、产品给出什么反馈、结果变了什么、哪些条件决定成立、画面支持的是过程还是性能结论。
+Mỗi cảnh trình diễn phải qua sáu câu hỏi trước: trạng thái ban đầu là gì, ai đã làm gì, sản phẩm đưa ra phản hồi gì, kết quả đã thay đổi những gì, những điều kiện nào quyết định việc thành công, khung hình đang chứng minh cho quá trình hay kết luận về hiệu năng.
 
-本类目用不上：故事与剧作、表演与动作的角色主档与群戏。
+Thể loại này không dùng đến: Câu chuyện và kịch tác, Hồ sơ chính nhân vật và cảnh diễn tập thể trong Diễn xuất và động tác.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定购买阻力，再定时长与版本 | 规格表 + 版本表 |
-| S1 | 主张状态表 → 脚本 | 主张状态表 + 脚本 |
-| S2 | 按状态表盘点样机、配件、场景、测试资料 | 资产表 + 缺口 |
-| S3 | 产品板先做；界面与包装文字逐字校对 | 已采用资产 |
-| S4 | 主主张与两条证据各一组镜头卡：条件、动作、结果、限制 | 证据镜头卡 + 提示词 |
-| S5 | 实拍演示 + 生成场景镜拼接 | 素材库 + 粗剪 |
-| S6 | 字幕、旁白、音效 | 混音母版 |
-| S7 | 横竖版、静音版分别验收 | 各版本成片 |
+| S0 | Chốt rào cản mua hàng, sau đó chốt thời lượng và phiên bản | Bảng quy cách + Bảng phiên bản |
+| S1 | Bảng trạng thái luận điểm → Kịch bản | Bảng trạng thái luận điểm + Kịch bản |
+| S2 | Kiểm kê máy mẫu, phụ kiện, bối cảnh, tài liệu kiểm thử theo bảng trạng thái | Bảng Asset + Phần thiếu hụt |
+| S3 | Làm bảng sản phẩm trước; đối chiếu từng chữ trên giao diện và bao bì | Asset đã phê duyệt |
+| S4 | Luận điểm chính và hai bằng chứng mỗi thứ một nhóm thẻ cảnh quay (shot card): điều kiện, động tác, kết quả, giới hạn | Thẻ cảnh quay bằng chứng + Prompt |
+| S5 | Trình diễn quay thực tế + ghép cảnh bối cảnh tạo sinh | Kho tư liệu + Bản dựng thô (Rough cut) |
+| S6 | Phụ đề, lời bình, hiệu ứng âm thanh (SFX) | Bản gốc trộn âm (Mix master) |
+| S7 | Nghiệm thu riêng bản ngang dọc và bản tắt tiếng | Thành phẩm từng phiên bản |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 3 秒内出现使用后的状态或使用前的麻烦
-- [ ] 只有一条主主张；另外两条只是证据
-- [ ] 每条主张与证据都有可观察的镜头，不靠旁白断言
-- [ ] 条件在画面里，不在片尾小字
-- [ ] 所有数字、对比、"领先"表述有出处与范围
-- [ ] 静音看一遍，关键结论都在字幕上
-- [ ] 竖版重新构图，产品与手不被裁，条件字幕仍在
-- [ ] 样机在拍摄条件下能复现，没有靠剪辑省略步骤
-- [ ] 没有生成的测试读数；竞品不露 logo
-- [ ] 结尾有明确行动
+- [ ] Trong vòng 3 giây xuất hiện trạng thái sau khi sử dụng hoặc rắc rối trước khi sử dụng
+- [ ] Chỉ có một luận điểm chính; hai ý còn lại chỉ là bằng chứng
+- [ ] Mỗi luận điểm và bằng chứng đều có cảnh quay quan sát được, không dựa vào lời bình khẳng định suông
+- [ ] Điều kiện nằm ngay trong khung hình, không nằm ở dòng chữ nhỏ cuối phim
+- [ ] Mọi con số, phép so sánh, cách nói "dẫn đầu" đều có nguồn gốc và phạm vi
+- [ ] Tắt tiếng xem lại một lượt, các kết luận then chốt đều nằm trên phụ đề
+- [ ] Bản dọc bố cục lại khung hình, sản phẩm và bàn tay không bị cắt mất, phụ đề điều kiện vẫn còn
+- [ ] Máy mẫu tái hiện được trong điều kiện quay, không cắt ghép ăn gian lược bỏ các bước
+- [ ] Không có chỉ số kiểm thử được tạo sinh giả; sản phẩm đối thủ không lộ logo
+- [ ] Đoạn kết có lời kêu gọi hành động rõ ràng
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 12 条卖点塞进 60 秒 | 按资料页顺序写 | 只留一条主主张，其余降为证据或删 |
-| 用跳切假装"一秒装好" | 过程拍不出来 | 补真实步骤，或把主张降级为"几步完成" |
-| 大字主张 + 小字免责 | 条件没进叙事 | 条件做成画面内字幕或旁白 |
-| 生成画面伪造测试读数 | 没有真实素材 | 改用真实录屏或仪表，或改成体验表达 |
-| 产品旋转 30 秒 | 没有购买阻力判断 | 先回答"他为什么还不买" |
-| 90 秒版比 60 秒更散 | 只拉长时长没加证据 | 按 90 秒占比给主张、证据、条件各加时间 |
-| 演示在样板间里，用户不信 | 环境太干净 | 至少一个镜头在真实用户家里或真实使用环境 |
-| 条件字幕一闪而过 | 条件放在快切镜上 | 条件字幕跟着停留 ≥ 2 秒的镜头出 |
+| Nhét 12 điểm bán hàng vào 60 giây | Viết theo thứ tự trang tài liệu giới thiệu | Chỉ giữ lại một luận điểm chính, phần còn lại giáng xuống làm bằng chứng hoặc xóa |
+| Dùng nhảy cắt (jump cut) giả vờ "lắp xong trong một giây" | Không quay được quá trình | Bổ sung các bước thực tế, hoặc hạ cấp luận điểm thành "hoàn thành trong vài bước" |
+| Luận điểm chữ to + miễn trừ trách nhiệm chữ nhỏ | Điều kiện chưa đi vào mạch kể chuyện | Đưa điều kiện thành phụ đề trong khung hình hoặc lời bình |
+| Dùng hình ảnh tạo sinh làm giả chỉ số kiểm thử | Không có tư liệu thật | Chuyển sang dùng quay màn hình hoặc đồng hồ đo thật, hoặc đổi sang diễn đạt trải nghiệm |
+| Sản phẩm xoay tròn 30 giây | Chưa phán đoán được rào cản mua hàng | Trả lời trước câu hỏi "tại sao khách vẫn chưa mua" |
+| Bản 90 giây loãng hơn bản 60 giây | Chỉ kéo dài thời lượng mà không thêm bằng chứng | Tăng thời gian cho luận điểm, bằng chứng, điều kiện theo đúng tỷ trọng của bản 90 giây |
+| Trình diễn trong nhà mẫu, người dùng không tin | Môi trường quá sạch sẽ | Ít nhất một cảnh quay tại nhà người dùng thật hoặc môi trường sử dụng thật |
+| Phụ đề điều kiện lướt qua như chớp | Đặt điều kiện lên cảnh cắt nhanh | Phụ đề điều kiện phải đi kèm cảnh giữ hình ≥ 2 giây |
 
-## 十、示例
+## 10. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："我们出了一款免打孔的浴室置物架，要做详情页视频。"
-- 落值：60 秒；电商详情页（竖版、静音可看）；购买阻力是"怕粘不牢掉下来"。
-- 一句话：看完少了一个顾虑——"它在光滑瓷砖上真的挂得住"。
+- Yêu cầu: "Chúng tôi ra mắt một mẫu kệ nhà tắm dán tường không cần khoan đục, cần làm video trang chi tiết sản phẩm."
+- Chốt thông số: 60 giây; trang chi tiết thương mại điện tử (bản dọc, xem được khi tắt tiếng); rào cản mua hàng là "sợ dán không chắc rồi rơi xuống".
+- Tóm tắt một câu: Xem xong bớt được một mối lo ngại —— "nó thực sự treo chắc được trên gạch men trơn".
 
-主张状态表：
+Bảng trạng thái luận điểm:
 
-| 信息 | 状态 | 处理 |
+| Thông tin | Trạng thái | Xử lý |
 |---|---|---|
-| 贴合 24 小时后承重 5 公斤 | 需说明条件 | 实测 + 条件字幕"光滑瓷砖，贴合 24 小时后" |
-| 三步安装 | 可直接拍 | 撕膜、按压 10 秒、挂上，连续实拍 |
-| 撕下不伤墙 | 需补证据 | 补一段撕下后墙面无残胶的实拍；补不到就删 |
-| 防锈 | 删除降级 | 没有测试报告，不说 |
+| Chịu tải 5 kg sau khi dán 24 giờ | Cần giải thích điều kiện | Đo thực tế + phụ đề điều kiện "Gạch men trơn, sau khi dán 24 giờ" |
+| Lắp đặt ba bước | Quay trực tiếp được | Bóc màng, ấn giữ 10 giây, treo lên, quay thực tế liên tục |
+| Bóc ra không hại tường | Cần bổ sung bằng chứng | Quay bổ sung một đoạn thực tế mặt tường không còn vết keo sau khi bóc; không bổ sung được thì xóa |
+| Chống gỉ | Xóa bỏ hạ cấp | Không có báo cáo kiểm thử, không nói |
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Đưa vào nội dung gì |
 |---|---|---|
-| 0–3 秒 | 结果或冲突 | 一个旧置物架连同瓶瓶罐罐从墙上掉进浴缸 |
-| 3–10 秒 | 品类与用途 | 免打孔浴室置物架，租房也能装 |
-| 10–20 秒 | 主主张 | 挂上 5 公斤哑铃，静置 24 小时的实拍延时，计时器入画 |
-| 20–30 秒 | 证据一 | 三步安装的连续实拍 |
-| 30–40 秒 | 证据二 | 一位租房用户家里用了三个月的样子 |
-| 40–52 秒 | 条件与边界 | 字幕："只适用于光滑瓷砖、玻璃；墙砖有缝、墙纸不行；贴好 24 小时内别挂重物" |
-| 52–60 秒 | 行动 | 下单时备注墙面类型，回扣那 24 小时的计时器 |
+| 0–3 giây | Kết quả hoặc xung đột | Một chiếc kệ cũ cùng các chai lọ rơi từ trên tường xuống bồn tắm |
+| 3–10 giây | Dòng sản phẩm và công dụng | Kệ nhà tắm không cần khoan đục, nhà thuê cũng lắp được |
+| 10–20 giây | Luận điểm chính | Treo quả tạ 5 kg, tua nhanh (time-lapse) quay thực tế để yên 24 giờ, có đồng hồ đếm giờ trong khung hình |
+| 20–30 giây | Bằng chứng một | Quay thực tế liên tục quy trình lắp đặt ba bước |
+| 30–40 giây | Bằng chứng hai | Hình ảnh tại nhà một người thuê trọ đã sử dụng được ba tháng |
+| 40–52 giây | Điều kiện và giới hạn | Phụ đề: "Chỉ áp dụng cho gạch men trơn, kính; gạch tường có khe hở, giấy dán tường không dùng được; trong vòng 24 giờ sau khi dán không treo đồ nặng" |
+| 52–60 giây | Kêu gọi hành động | Khi đặt hàng ghi chú loại bề mặt tường, hô ứng lại với chiếc đồng hồ đếm 24 giờ kia |
 
-最容易错的一处：用生成画面拍"挂满东西的置物架"冒充承重测试。承重只能实测。
+Chỗ dễ sai nhất: dùng hình ảnh tạo sinh quay cảnh "chiếc kệ chất đầy đồ" để giả làm bài kiểm thử chịu tải. Chịu tải chỉ có thể đo thực tế.

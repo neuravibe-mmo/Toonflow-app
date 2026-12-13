@@ -1,133 +1,133 @@
-# 过程纪录
+# Phim tài liệu quá trình
 
-交付**一件东西从 A 状态变到 B 状态，中间有可见的步骤**：造、修、装、拆、上色、施工、布展、幕后。唯一的标准：观众能在画面里看见"变了"。没有变化的步骤直接合并。它记录过程，不教人复现。
+Bàn giao **một vật thể chuyển từ trạng thái A sang trạng thái B, ở giữa có các bước nhìn thấy được**: chế tạo, sửa chữa, lắp ráp, tháo dỡ, sơn màu, thi công, dàn dựng triển lãm, hậu trường. Tiêu chuẩn duy nhất: khán giả có thể nhìn thấy "đã thay đổi" ngay trong khung hình. Các bước không có sự thay đổi thì gộp thẳng. Thể loại này ghi lại quá trình, không dạy người xem làm theo.
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：有明确 A、B 两个状态，中间步骤能拍到、每一步变化能在画面上验证的过程；30–90 秒快版或 3–8 分钟完整版。
-- 不适用：讲一个人 → `personalDocumentary.md`；只讲卖点 → `ecommerceAds/productVideo.md`；没有可拍过程的纯概念 → `educationalVideos/scienceExplainer.md`；要人照着做 → `educationalVideos/skillTutorial.md`；做菜过程 → `foodAndLifestyle/cookingVideo.md`。
-- **前提：A 状态与 B 状态各要一张实物图。** 没有终点图不开工——终点不清，步骤就没有判据。
+- Áp dụng: có rõ hai trạng thái A và B, các bước trung gian quay được và sự thay đổi ở từng bước có thể kiểm chứng trên khung hình; bản nhanh 30–90 giây hoặc bản đầy đủ 3–8 phút.
+- Không áp dụng: kể về một người → `personalDocumentary.md`; chỉ nói điểm bán hàng → `ecommerceAds/productVideo.md`; khái niệm thuần túy không có quá trình quay được → `educationalVideos/scienceExplainer.md`; muốn người xem làm theo → `educationalVideos/skillTutorial.md`; quá trình nấu ăn → `foodAndLifestyle/cookingVideo.md`.
+- **Điều kiện tiên quyết: trạng thái A và trạng thái B mỗi trạng thái phải có một ảnh chụp vật thật.** Không có ảnh đích thì không khởi công — điểm kết thúc không rõ thì các bước sẽ không có tiêu chí đánh giá.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，每个给两个具体选项。
+Mỗi lần hỏi một câu, mỗi câu đưa ra hai lựa chọn cụ thể.
 
-1. **起点是什么样，终点是什么样？** 各给一张照片或一句话。
-2. **中间有几步？哪一步最容易翻车？**——难点决定时间分配。
-3. **能拍到"手"和"工具"吗，还是只能拍到成品？**——只能拍成品，改做商品视频或不拍。
-4. **有没有延时条件？** "固定机位、稳定光、能拍够时长，三样齐吗？"
-5. **品牌和价格露出到什么程度？** "全遮、露 logo，还是必须念出型号？"
+1. **Điểm bắt đầu trông như thế nào, điểm kết thúc trông như thế nào?** Mỗi bên đưa một bức ảnh hoặc một câu mô tả.
+2. **Ở giữa có mấy bước? Bước nào dễ hỏng nhất?** — Điểm khó quyết định cách phân bổ thời lượng.
+3. **Có quay được "bàn tay" và "dụng cụ" không, hay chỉ quay được thành phẩm?** — Nếu chỉ quay được thành phẩm, hãy chuyển sang làm video sản phẩm hoặc không quay.
+4. **Có đủ điều kiện quay time-lapse không?** "Góc máy cố định, ánh sáng ổn định, quay đủ thời lượng — có đủ cả ba thứ không?"
+5. **Thương hiệu và giá cả được xuất hiện ở mức độ nào?** "Che toàn bộ, lộ logo, hay bắt buộc phải đọc rõ model?"
 
-"你看着办"就落：拍 3–8 分钟完整版再剪 60 秒快版、固定机位延时 + 手持特写、品牌全遮、危险步骤加防护与提示卡，说明可推翻。
+Nếu khách hàng nói "tùy bạn quyết", chốt mặc định: quay bản đầy đủ 3–8 phút rồi dựng thêm bản nhanh 60 giây, time-lapse góc máy cố định + đặc tả (CU) cầm tay, che toàn bộ thương hiệu, các bước nguy hiểm thêm đồ bảo hộ và thẻ cảnh báo, đồng thời nói rõ rằng phương án này có thể điều chỉnh lại.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 快版 | 30–90 秒 | 前 3 秒必须是终点；只留 3–5 个关键变化 |
-| 完整版 | 3–8 分钟 | 超过 8 分钟按工序拆上下集，不靠加速硬塞 |
-| 声音 | 现场声为主（工具、材料、环境），解说克制 | 工具声与材料声分层 |
-| 字幕 | 每步一行：做什么 + 耗时 | 耗时是实测值 |
-| 安全 | 护具（口罩、护目镜、手套）与危险动作提示卡 | 电、切割、高空、粉尘、化学品各有对应防护；不用生成画面替代真实过程 |
+| Bản nhanh | 30–90 giây | 3 giây đầu bắt buộc là điểm kết thúc; chỉ giữ 3–5 thay đổi then chốt |
+| Bản đầy đủ | 3–8 phút | Quá 8 phút thì tách thành tập trên/dưới theo công đoạn, không tua nhanh nhồi nhét |
+| Âm thanh | Lấy âm thanh hiện trường làm chính (dụng cụ, vật liệu, môi trường), lời bình tiết chế | Tách lớp âm thanh dụng cụ và âm thanh vật liệu |
+| Phụ đề | Mỗi bước một dòng: làm gì + thời gian tiêu tốn | Thời gian tiêu tốn là giá trị đo thực tế |
+| An toàn | Đồ bảo hộ (khẩu trang, kính bảo hộ, găng tay) và thẻ cảnh báo thao tác nguy hiểm | Điện, cắt gọt, làm việc trên cao, bụi mịn, hóa chất đều có đồ bảo hộ tương ứng; không dùng hình ảnh AI tạo sinh thay thế quá trình thật |
 
-## 四、结构
+## 4. Cấu trúc
 
-3 分钟完整版：
+Bản đầy đủ 3 phút:
 
-| 段落 | 时长 | 占比 | 画面要交代什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Khung hình cần thể hiện gì |
 |---|---|---|---|
-| 结果前置 | 0–9 秒 | 0–5% | 先给终点：成品转一圈或一个关键特写 |
-| 起点 | 9–27 秒 | 5–15% | 原材料、空场地、未拆的箱；防护装备穿戴入画 |
-| 步骤 | 27–108 秒 | 15–60% | 按步分段，每步一个"变化证据"：切开了、装上了、变平了 |
-| 难点 | 108–135 秒 | 60–75% | 最容易翻车的那一步，给足时间，允许失败一次 |
-| 对照 | 135–171 秒 | 75–95% | 同机位、同光、同构图下 A 与 B 并置 |
-| 收尾 | 171–180 秒 | 95–100% | 一句"所以呢"：现在能干什么，或一共花了多久 |
+| Đưa kết quả lên đầu | 0–9 giây | 0–5% | Đưa ngay điểm kết thúc: xoay một vòng thành phẩm hoặc một cú máy đặc tả (CU) then chốt |
+| Điểm bắt đầu | 9–27 giây | 5–15% | Nguyên vật liệu thô, mặt bằng trống, thùng hàng chưa bóc; đeo đồ bảo hộ bước vào khung hình |
+| Các bước thực hiện | 27–108 giây | 15–60% | Chia đoạn theo từng bước, mỗi bước một "bằng chứng thay đổi": đã cắt rời, đã lắp vào, đã làm phẳng |
+| Điểm khó | 108–135 giây | 60–75% | Bước dễ hỏng nhất, dành đủ thời lượng, cho phép thất bại một lần |
+| Đối chiếu | 135–171 giây | 75–95% | Đặt song song trạng thái A và B trong cùng góc máy, cùng ánh sáng, cùng bố cục |
+| Kết thúc | 171–180 giây | 95–100% | Một câu trả lời "vậy thì sao": giờ dùng để làm gì, hoặc tổng cộng đã mất bao lâu |
 
-安全提示的三个位置：起点段防护装备与作业许可入画；第一次出现危险动作前 1.5–3 秒插提示卡；难点段若含危险动作，再上一次角标提示，不遮操作区。
+Ba vị trí đặt cảnh báo an toàn: ở đoạn Điểm bắt đầu, cho đồ bảo hộ và giấy phép thi công vào khung hình; trước lần đầu xuất hiện thao tác nguy hiểm 1.5–3 giây thì chèn thẻ cảnh báo; nếu đoạn Điểm khó có chứa thao tác nguy hiểm thì hiện lại nhãn cảnh báo ở góc màn hình một lần nữa, không che khuất vùng thao tác.
 
-三条硬约束：颗粒度按"能不能看见变化"定，不按工序表定；难点必须留；对照镜头同机位同光同构图。
+Ba ràng buộc cứng: độ chi tiết chia bước định theo tiêu chí "có nhìn thấy sự thay đổi không", không định theo bảng quy trình công đoạn; phần Điểm khó bắt buộc phải giữ lại; cảnh quay đối chiếu phải cùng góc máy, cùng ánh sáng, cùng bố cục.
 
-## 五、资产清单
+## 5. Danh sách Asset
 
-| 资产 | 要不要 | 做板 | 说明 |
+| Asset | Cần hay không | Tạo bảng thiết kế (sheet) | Giải thích |
 |---|---|---|---|
-| 物件本体 | 必须 | 前后状态（变体写法） | 同一件东西的两个状态，不是两件东西 |
-| 工作台与空间 | 必须 | 主视图 | 交代固定机位在哪、光从哪来 |
-| 工具 | 必须 | 只收反复出现的 | |
-| 手部 | 出镜就要 | 同一双手、同一副手套 | 前后不穿帮 |
-| 延时素材 | 有条件就要 | — | 固定机位、固定光 |
-| 防护装备 | 有危险步骤就要 | 道具板 | 与作业许可一起拍进起点段 |
+| Bản thể vật thể | Bắt buộc | Trạng thái trước và sau (viết theo kiểu biến thể) | Hai trạng thái của cùng một vật, không phải hai vật khác nhau |
+| Bàn làm việc và không gian | Bắt buộc | Góc nhìn chính (Master view) | Làm rõ vị trí góc máy cố định ở đâu, ánh sáng chiếu từ đâu tới |
+| Dụng cụ | Bắt buộc | Chỉ đưa những món xuất hiện lặp lại | |
+| Bàn tay | Có lên hình là cần | Cùng một đôi tay, cùng một đôi găng tay | Không để sai lệch liên tục (lỗi raccord) trước sau |
+| Tư liệu time-lapse | Có điều kiện là cần | — | Góc máy cố định, ánh sáng cố định |
+| Đồ bảo hộ | Có bước nguy hiểm là cần | Bảng đạo cụ (Prop sheet) | Quay cùng giấy phép thi công vào đoạn Điểm bắt đầu |
 
-真实过程一律实拍。生成只补拍不到的角度：微距、剖面、内部结构、原理动画，并标"示意"。
+Toàn bộ quá trình thật đều phải quay thực tế. Hình ảnh tạo sinh (AI) chỉ dùng để bù những góc không quay được: macro, mặt cắt, kết cấu bên trong, hoạt họa nguyên lý, và phải gắn nhãn "Minh họa".
 
-## 六、方法论调用
+## 6. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Thể loại này áp dụng thế nào |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、五 | 按步骤排，不按时间排：每步一行写"这一步变化了什么"，危险步骤单独标出；建事实单（实测耗时、材料型号、参数） |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、七；[结构规则/资产](../../methods/formatRules/assets.md) 五、六 | 前后状态用变体写法，参考指向基础图 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 七；[镜头设计](../../methods/shotDesign.md) 七；[表演与动作](../../methods/actingAndMovement.md) 十、十一 | 只写补拍镜；一条一个微事件；物理块写材质怎么响应工具；切法用插入切与匹配切（同位置跨时间） |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 双轨：固定机位全程延时 + 手持特写抓关键动作 |
-| S6 | [声音](../../methods/sound.md) 二、三 | 工具声、材料声逐段贴；切割、拧紧、贴合、落位单独补录；音乐不盖现场声 |
+| S1 | [Kịch bản & Lời thoại](../../methods/scriptsAndNarration.md) phần 1, 2, 5 | Xếp theo từng bước, không xếp theo thời gian: mỗi bước một dòng ghi "bước này đã thay đổi gì", các bước nguy hiểm đánh dấu riêng; lập bảng dữ kiện thực tế (thời gian đo thực tế, mã vật liệu, thông số) |
+| S2–S3 | [Thiết kế Asset](../../methods/assetDesign.md) phần 1, 7; [Quy tắc cấu trúc / Asset](../../methods/formatRules/assets.md) phần 5, 6 | Trạng thái trước và sau viết theo kiểu biến thể, tham chiếu trỏ về ảnh gốc |
+| S4 | [Phân đoạn & Lắp ráp](../../methods/segmentationAndAssembly.md) phần 7; [Thiết kế cảnh quay](../../methods/shotDesign.md) phần 7; [Diễn xuất & Chuyển động](../../methods/actingAndMovement.md) phần 10, 11 | Chỉ viết cho cảnh quay bù; mỗi cú máy một vi sự kiện (micro-event); khối vật lý mô tả vật liệu phản ứng thế nào với dụng cụ; cách cắt cảnh dùng Insert Cut và MATCH CUT (cùng vị trí xuyên thời gian) |
+| S5 | [Canvas & Bàn giao](../../methods/canvasAndDelivery.md) phần 3 | Song tuyến: góc máy cố định quay time-lapse toàn bộ quá trình + cầm tay đặc tả (CU) bắt các thao tác then chốt |
+| S6 | [Âm thanh](../../methods/sound.md) phần 2, 3 | Âm thanh dụng cụ, âm thanh vật liệu ghép khớp theo từng đoạn; thu âm bổ sung riêng tiếng cắt, siết chặt, dán áp, đặt khớp vị trí; nhạc nền không át âm thanh hiện trường |
 
-本类目用不上：故事与剧作、表演与动作的表演部分。
+Thể loại này không dùng đến: Kể chuyện & Kịch bản phim, và phần diễn xuất trong Diễn xuất & Chuyển động.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này cần làm gì | Đầu ra |
 |---|---|---|
-| S0 | 要 A、B 两张实物图；事实单落纸 | 规格 + 事实单 |
-| S1 | 步骤表 | 步骤表 |
-| S2 | 盘物件、工具、手部、延时素材、防护装备 | 素材表 |
-| S3 | 物件前后板、工作台主视图（仅当要补拍时） | 已采用资产 |
-| S4 | 补拍镜提示词（可空） | 补镜清单 |
-| S5 | 实拍延时 + 特写为主线，补拍叠入 | 粗剪 |
-| S6 | 现场声、字幕、加速与慢放交替 | 混音版 |
-| S7 | 快版与完整版分别验收；安全提示与防护镜头复核 | 两版成片 |
+| S0 | Yêu cầu hai ảnh chụp vật thật A và B; chốt bảng dữ kiện thực tế ra giấy | Quy cách + Bảng dữ kiện |
+| S1 | Bảng các bước | Bảng các bước |
+| S2 | Kiểm kê vật thể, dụng cụ, bàn tay, tư liệu time-lapse, đồ bảo hộ | Bảng tư liệu |
+| S3 | Bảng thiết kế trước/sau của vật thể, góc nhìn chính của bàn làm việc (chỉ làm khi cần quay bù bằng tạo sinh) | Asset đã chốt dùng |
+| S4 | Prompt cho các cảnh quay bù (có thể để trống) | Danh sách cảnh bù |
+| S5 | Time-lapse quay thật + đặc tả (CU) làm tuyến chính, chèn chồng cảnh quay bù vào | Bản dựng thô (Rough Cut) |
+| S6 | Âm thanh hiện trường, phụ đề, xen kẽ tua nhanh và quay chậm | Bản trộn âm (Mix) |
+| S7 | Nghiệm thu riêng bản nhanh và bản đầy đủ; kiểm tra lại cảnh báo an toàn và cảnh đồ bảo hộ | Hai bản thành phẩm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 前 3 秒看见终点（两版都要）
-- [ ] 每一步都有可见变化
-- [ ] 前后对照同机位、同光、同构图
-- [ ] 手部、工具、服装前后一致
-- [ ] 步骤字幕与画面同步，耗时是实测值
-- [ ] 难点段保留了失败或返工
-- [ ] 防护装备在起点段入画；首次危险动作前有提示卡
-- [ ] 没有用生成画面替代真实过程
+- [ ] 3 giây đầu nhìn thấy điểm kết thúc (cả hai bản đều phải có)
+- [ ] Mỗi bước đều có sự thay đổi nhìn thấy được
+- [ ] Đối chiếu trước và sau cùng góc máy, cùng ánh sáng, cùng bố cục
+- [ ] Bàn tay, dụng cụ, trang phục trước sau đồng nhất
+- [ ] Phụ đề từng bước đồng bộ với hình ảnh, thời gian tiêu tốn là giá trị đo thực tế
+- [ ] Đoạn Điểm khó giữ lại lần thất bại hoặc làm lại
+- [ ] Đồ bảo hộ lên hình ở đoạn Điểm bắt đầu; trước thao tác nguy hiểm lần đầu có thẻ cảnh báo
+- [ ] Không dùng hình ảnh tạo sinh thay thế quá trình thật
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 步骤平铺，没有重点 | 按工序表剪 | 找出最容易翻车的一步给足时长，其余压缩 |
-| 全程固定机位，像监控 | 只有延时 | 每步补一个手持特写，插入切 |
-| 前后对照机位不一致 | 没提前锁机位 | 重拍对照，或改用"同一位置摇过去" |
-| 只有环境声，没有工具声 | 没单独收声 | 补录关键声音 |
-| 结尾没有"所以呢" | 停在成品转圈 | 加一句用途或总耗时 |
-| 加速掩盖了步骤 | 关键步骤也加速 | 关键步骤常速，只压缩等待与重复 |
-| 延时段画面忽明忽暗 | 窗外自然光在变 | 延时用固定人工光，拉上窗帘 |
-| 成品和起点不像同一件东西 | 换了角度和背景 | 起点、终点同机位、同背景各拍一张 |
+| Các bước dàn trải đều, không có trọng tâm | Dựng máy móc theo bảng công đoạn | Tìm bước dễ hỏng nhất để dành đủ thời lượng, các bước còn lại nén gọn |
+| Toàn bộ phim là góc máy cố định, trông như camera giám sát | Chỉ có mỗi time-lapse | Mỗi bước quay thêm một cú máy đặc tả (CU) cầm tay, dùng Insert Cut |
+| Góc máy đối chiếu trước và sau không khớp nhau | Không khóa góc máy từ trước | Quay lại cảnh đối chiếu, hoặc đổi sang kiểu "lia máy (PAN) từ cùng một vị trí sang" |
+| Chỉ có âm thanh môi trường, không có tiếng dụng cụ | Không thu âm thanh riêng | Thu bổ sung các âm thanh then chốt |
+| Phần kết không có câu "vậy thì sao" | Chỉ dừng lại ở cảnh xoay vòng thành phẩm | Thêm một câu nêu công dụng hiện tại hoặc tổng thời gian thực hiện |
+| Tua nhanh che mất các bước quan trọng | Tua nhanh cả bước then chốt | Giữ tốc độ bình thường cho bước then chốt, chỉ nén thời gian chờ đợi và thao tác lặp lại |
+| Đoạn time-lapse sáng tối chập chờn | Ánh sáng tự nhiên ngoài cửa sổ thay đổi | Khi quay time-lapse dùng ánh sáng nhân tạo cố định, kéo kín rèm cửa |
+| Thành phẩm và điểm bắt đầu trông không giống cùng một món đồ | Đổi góc quay và bối cảnh | Chụp riêng một ảnh điểm đầu và một ảnh điểm cuối trên cùng góc máy, cùng bối cảnh |
 
-## 十、示例
+## 10. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写；耗时是实测示意。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu; nội dung dự án viết theo thực tế; thời gian tiêu tốn là minh họa giá trị đo thực tế.
 
-- 需求："我在翻新一把奶奶留下的老藤椅，想拍成视频。"
-- 落值：A 状态是藤面破洞、木框脱漆；B 状态是新藤面、上好清漆；3 分钟完整版 + 60 秒快版；固定机位延时 + 手持特写；无品牌露出。
-- 一句话：观众每一段都能看见"变了"——藤拆掉了、框变亮了、藤编回去了。
+- Yêu cầu: "Tôi đang tân trang một chiếc ghế mây cũ bà nội để lại, muốn quay thành video."
+- Chốt thông số: trạng thái A là mặt mây thủng lỗ, khung gỗ bong sơn; trạng thái B là mặt mây mới, đã sơn phủ bóng; bản đầy đủ 3 phút + bản nhanh 60 giây; time-lapse góc máy cố định + đặc tả (CU) cầm tay; không lộ thương hiệu.
+- Một câu chủ đạo: khán giả ở mỗi đoạn đều nhìn thấy "đã thay đổi" — sợi mây cũ đã tháo bỏ, khung gỗ đã sáng bóng lên, mặt mây mới đã được đan lại.
 
-步骤表（S1 的产物）：
+Bảng các bước (đầu ra của S1):
 
-| 步 | 这一步变了什么 | 实测耗时 | 镜头 | 危险 |
+| Bước | Bước này đã thay đổi gì | Thời gian đo thực tế | Cảnh quay | Nguy hiểm |
 |---|---|---|---|---|
-| 1 拆旧藤 | 破藤面变成光秃的木框 | 40 分钟 | 延时压到 6 秒 + 剪刀特写 | 剪刀 |
-| 2 打磨上漆 | 发灰的框变成发亮的木色 | 3 小时 | 打磨一次就剪，上漆给足 | 粉尘：口罩、护目镜；上漆：开窗通风 |
-| 3 编藤 | 一根根藤从框边织满整个座面 | 6 小时 | 延时 + 手部特写 | — |
-| 4 收口 | 最后一圈压边，藤面绷紧 | 30 分钟 | 难点，给足时间，含一次收松重来 | — |
+| 1 Tháo mây cũ | Mặt mây rách biến thành khung gỗ trơ trụi | 40 phút | Time-lapse nén xuống 6 giây + đặc tả (CU) kéo cắt | Kéo cắt |
+| 2 Chà nhám và sơn phủ | Khung gỗ xám xỉn biến thành màu gỗ sáng bóng | 3 giờ | Chà nhám chỉ cắt một cảnh tiêu biểu, sơn phủ dành đủ thời lượng | Bụi mịn: khẩu trang, kính bảo hộ; sơn phủ: mở cửa sổ thông gió |
+| 3 Đan mây | Từng sợi mây đan từ mép khung phủ kín toàn bộ mặt ghế | 6 giờ | Time-lapse + đặc tả (CU) bàn tay | — |
+| 4 Chốt mép | Vòng khóa viền cuối cùng, mặt mây căng phẳng | 30 phút | Điểm khó, dành đủ thời lượng, bao gồm một lần chốt bị lỏng phải làm lại | — |
 
-结构落地：0–9 秒新藤椅转一圈；9–27 秒破椅 + 戴上口罩护目镜入画，字幕"打磨前戴好防护"；27–108 秒步骤 1–3；108–135 秒收口，第一次收松了重来；135–171 秒同机位旧椅与新椅并置；171–180 秒"一共 10 个小时，奶奶坐了 30 年的椅子"。
+Triển khai cấu trúc: 0–9 giây xoay một vòng chiếc ghế mây mới; 9–27 giây ghế hỏng + đeo khẩu trang và kính bảo hộ bước vào khung hình, phụ đề "Đeo đủ đồ bảo hộ trước khi chà nhám"; 27–108 giây các bước 1–3; 108–135 giây bước chốt mép, lần đầu chốt bị lỏng nên làm lại; 135–171 giây đặt song song ghế cũ và ghế mới trên cùng góc máy; 171–180 giây câu kết "Tổng cộng 10 tiếng đồng hồ, chiếc ghế bà nội đã ngồi suốt 30 năm".
 
-最容易错的一处：打磨三小时全放。打磨没有可见变化就剪成一次，留给上漆那一下变亮。
+Điểm dễ sai nhất: đưa hết cả ba tiếng chà nhám vào phim. Chà nhám không có thay đổi rõ rệt thì chỉ cắt gọn thành một cảnh, dành thời lượng cho khoảnh khắc quét sơn làm gỗ sáng bừng lên.

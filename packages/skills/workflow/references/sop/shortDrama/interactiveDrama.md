@@ -1,145 +1,145 @@
-# 互动剧
+# Phim tương tác
 
-观众在播放中做选择、选完立刻看到不同后果的剧：主干 + 选择节点 + 若干结局。分支必须承重，不是把一条线剪成几段。
+Thể loại phim để khán giả đưa ra lựa chọn ngay trong lúc phát, chọn xong lập tức thấy hậu quả khác nhau: trục chính + nút chọn + một số kết cục. Nhánh rẽ phải gánh được sức nặng cốt truyện, chứ không phải cắt một tuyến thẳng thành vài đoạn.
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：互动剧（剧情自然发展、交互弱）与互动影游（选择驱动、交互强、可带解谜）。
-- 不适用：只有一条线 → 按体量走 `portraitDrama.md` / `landscapeDrama.md`；只是弹幕吐槽、评论区投票、不改剧情 → 单元剧或竖屏短剧，别套互动壳；操作、关卡、数值成长是主体的小游戏 → 超出本 skill，先划边界。
-- **一句话判据：把"选择"删掉，故事还完整吗？** 完整，互动是装饰；不完整，分支才承重。
+- Phù hợp: phim tương tác (cốt truyện phát triển tự nhiên, tương tác nhẹ) và game điện ảnh tương tác (dẫn dắt bằng lựa chọn, tương tác mạnh, có thể kèm giải đố).
+- Không phù hợp: chỉ có một tuyến duy nhất → đi theo quy mô của `portraitDrama.md` / `landscapeDrama.md`; chỉ là bình luận chạy trên màn hình trêu đùa hoặc bỏ phiếu ở khu bình luận mà không đổi cốt truyện → làm phim theo đơn nguyên hoặc phim ngắn màn hình dọc, đừng khoác vỏ tương tác; mini-game lấy thao tác, vượt ải, tăng trưởng chỉ số làm trọng tâm → vượt ngoài phạm vi của `skill` này, cần vạch ranh giới trước.
+- **Tiêu chí phán đoán trong một câu: Xóa bỏ "lựa chọn" đi thì câu chuyện có còn trọn vẹn không?** Trọn vẹn thì tương tác chỉ là vật trang trí; không trọn vẹn thì nhánh rẽ mới thực sự gánh cốt truyện.
 
-**先定一件事**：做互动剧还是互动影游。两者的节点密度、制作量都不一样，中途改就是重做。
+**Chốt một việc trước tiên**: làm phim tương tác hay game điện ảnh tương tác. Mật độ nút chọn và khối lượng sản xuất của hai loại này khác hẳn nhau, đổi giữa chừng đồng nghĩa với làm lại từ đầu.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，已知的跳过。
+Mỗi lần hỏi một câu, bỏ qua những câu đã biết.
 
-1. 观众什么时候做选择：**一个**关键抉择，还是每 1–2 分钟一次？——决定互动剧还是互动影游，也决定成本。
-2. 主干多长、每个结局多长？——由此算出单条路径、分支总时长、结局数，缺一个就估不出钱。
-3. 这个选择的**代价**是什么：失去谁、失去什么、暴露什么？——没有代价，观众选哪个都无所谓。
-4. 分支要"换一条路"还是"换一个结果"？——换路要重做整套素材，换结果只多做一段。
+1. Khán giả đưa ra lựa chọn khi nào: **một** quyết định then chốt, hay cứ mỗi 1–2 phút một lần? — Quyết định làm phim tương tác hay game điện ảnh tương tác, đồng thời quyết định chi phí.
+2. Trục chính dài bao lâu, mỗi kết cục dài bao lâu? — Từ đó mới tính được độ dài một lộ trình đơn, tổng thời lượng các nhánh và số lượng kết cục; thiếu một thông số là không dự toán được ngân sách.
+3. **Cái giá** của lựa chọn này là gì: mất ai, mất thứ gì, làm lộ điều gì? — Không có cái giá phải trả, khán giả chọn phương án nào cũng thấy như nhau.
+4. Nhánh rẽ là để "đổi sang một con đường khác" hay "đổi sang một kết quả khác"? — Đổi đường phải sản xuất lại trọn bộ tư liệu, còn đổi kết quả chỉ cần làm thêm một đoạn.
 
-问两次还是"都行"：做互动剧还是互动影游，各说一句会是什么样让他挑；其余落保守值：主干占比 ≥ 70%、3 个结局、单条路径 ≥ 30 分钟，说明可推翻。
+Hỏi hai lần vẫn trả lời "sao cũng được": giữa phim tương tác và game điện ảnh tương tác, hãy mô tả mỗi loại một câu xem chúng sẽ như thế nào để họ chọn; các thông số còn lại chốt theo mức bảo thủ: tỷ trọng trục chính ≥ 70%, 3 kết cục, lộ trình đơn ≥ 30 phút, đồng thời ghi chú là có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 单条路径时长 | ≥ 30 分钟 | 走完一个结局的时长 |
-| 分支总时长 | 所有分支段相加 ≥ 60 分钟 | 与单条路径是两个数，别混算 |
-| 主干占比 | ≥ 70% | 共用段 ÷ 单条路径时长；分叉越晚，这个数越高 |
-| 节点时长 | 10–30 秒 | 讲清一个动作或一句关键台词 |
-| 单次选择 | 2–3 个选项 | 超过 3 个，观众开始瞎点 |
-| 结局数 | 3–6 个 | 所有结局回答同一个问题 |
+| Thời lượng một lộ trình đơn | ≥ 30 phút | Thời lượng đi trọn vẹn tới một kết cục |
+| Tổng thời lượng nhánh rẽ | Tổng cộng các đoạn rẽ nhánh ≥ 60 phút | Là hai con số khác với lộ trình đơn, đừng tính lẫn |
+| Tỷ trọng trục chính | ≥ 70% | Đoạn dùng chung ÷ thời lượng lộ trình đơn; phân nhánh càng muộn, con số này càng cao |
+| Thời lượng nút chọn | 10–30 giây | Nói rõ một hành động hoặc một câu thoại then chốt |
+| Số phương án mỗi lần chọn | 2–3 lựa chọn | Quá 3 lựa chọn, khán giả sẽ bắt đầu bấm bừa |
+| Số lượng kết cục | 3–6 kết cục | Tất cả kết cục cùng trả lời một câu hỏi duy nhất |
 
-**先算钱再写剧本**：物理总长 = 主干 + 各分支独有段之和。例：主干 30 分钟 + 3 个结局各 10 分钟独有段 = 物理总长 60 分钟；单条路径 40 分钟；主干占比 30 ÷ 40 = 75%。一条分支多 30 秒，整部多出的是 30 秒乘以分支数。
+**Tính tiền trước rồi mới viết kịch bản**: Tổng thời lượng vật lý = trục chính + tổng các đoạn độc quyền của từng nhánh. Ví dụ: trục chính 30 phút + 3 kết cục mỗi kết cục có 10 phút đoạn độc quyền = tổng thời lượng vật lý 60 phút; một lộ trình đơn dài 40 phút; tỷ trọng trục chính 30 ÷ 40 = 75%. Một nhánh kéo dài thêm 30 giây thì toàn bộ dự án tăng thêm 30 giây nhân với số nhánh.
 
-## 四、结构
+## IV. Cấu trúc
 
-30 分钟主干：
+Trục chính 30 phút:
 
-| 段落 | 时间轴 | 占主干 | 这一段要完成什么 |
+| Phân đoạn | Trục thời gian | Tỷ trọng trục chính | Nhiệm vụ cần hoàn thành của đoạn này |
 |---|---|---|---|
-| 冷开场 | 0:00–1:00 | 0–3.3% | 一个"马上要出事"的具体处境，让人知道自己在替谁做决定 |
-| 处境成立 | 1:00–3:00 | 3.3–10% | 谁想要什么、谁拦着、代价是什么；答不完，后面全是瞎选 |
-| 主干推进 | 3:00–26:00 | 10–86.7% | 事件与信息并行；每 60–90 秒一个"这件事还没完"的钩；每 3–5 分钟一个选择节点 |
-| 收束 | 26:00–30:00 | 86.7–100% | 汇合到主问题；留一句"如果当初选另一个"的回味，再进结局 |
+| Mở đầu lạnh (Cold Open) | 0:00–1:00 | 0–3.3% | Một tình thế cụ thể "sắp sửa xảy ra chuyện", khiến người xem biết mình đang thay ai đưa ra quyết định |
+| Thiết lập tình thế | 1:00–3:00 | 3.3–10% | Ai muốn gì, ai đang cản trở, cái giá phải trả là gì; không trả lời rõ thì phía sau toàn là chọn bừa |
+| Đẩy tiến trục chính | 3:00–26:00 | 10–86.7% | Sự việc và thông tin đi song song; cứ 60–90 giây đặt một cái móc "chuyện này vẫn chưa xong"; cứ 3–5 phút đặt một nút chọn |
+| Hội tụ | 26:00–30:00 | 86.7–100% | Quy tụ về câu hỏi chính; để lại một dư vị "giá như lúc đó chọn phương án kia" rồi mới đi vào kết cục |
 
-分叉层（不计入主干占比）：
+Tầng phân nhánh (không tính vào tỷ trọng trục chính):
 
-| 段落 | 时长 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Nhiệm vụ cần hoàn thành của đoạn này |
 |---|---|---|
-| 选择节点 | 每 3–5 分钟一次（互动影游 1–2 分钟） | 节点前 3 秒把代价摆出来；选项文案只写动作，不剧透结果 |
-| 分叉段 | 每个分叉点 30 秒–3 分钟 | 每条只改一个变量：一个人、一件物、一句台词、一个空间角落 |
-| 结局 | 每条 30–60 秒 | 回答同一个问题；每个结局都能独立看懂 |
+| Nút chọn | Mỗi 3–5 phút một lần (game điện ảnh tương tác 1–2 phút) | 3 giây trước khi vào nút phải bày sẵn cái giá ra trước mắt; văn bản lựa chọn chỉ viết hành động, không tiết lộ trước kết quả |
+| Đoạn phân nhánh | Mỗi điểm rẽ 30 giây–3 phút | Mỗi nhánh chỉ đổi một biến số: một con người, một món đồ, một câu thoại hoặc một góc không gian |
+| Kết cục | Mỗi nhánh 30–60 giây | Trả lời cùng một câu hỏi; mỗi kết cục đều có thể xem hiểu độc lập |
 
-省钱的分叉策略：选择放中段（放开头观众对人物没感觉，放结尾看不到后果）；结局只在最后分叉；节点长度按"讲得清、留得住"定，不平均分配。
+Chiến lược phân nhánh tiết kiệm chi phí: đặt lựa chọn ở đoạn giữa (đặt ở đầu thì khán giả chưa có cảm xúc với nhân vật, đặt ở cuối thì không kịp thấy hậu quả); kết cục chỉ rẽ nhánh ở phần cuối cùng; độ dài nút chọn căn cứ theo mức "kể rõ ràng, giữ chân được người xem", không chia đều máy móc.
 
-三条硬约束：不能有死路；不能有假分支（选 A 和选 B 不能看到同一段）；每个节点都能独立看懂。
+Ba ràng buộc cứng: không được có ngõ cụt; không được có nhánh giả (chọn A và chọn B không thể xem ra cùng một đoạn); mỗi nút đều phải xem hiểu độc lập.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng thiết kế | Mô tả |
 |---|---|---|---|
-| 主干人物 | 2–4 | 是 | 含"常态 + 关键变体" |
-| 分支专属人物 | 每条 0–1 | 否 | 只在那条分支出现，不做板 |
-| 主干空间 | 1–3 | 是（母版） | 分支共用母版，只换角落与陈设状态 |
-| 分支空间变体 | 按分支数 | 从母版改 | 只改一处（门开、灯灭、桌子挪了） |
-| 关键道具 | 2–3 | 是 | 分支的变量多半落在道具上：信在谁手里、杯子碎没碎 |
-| 选择界面素材 | 1 套 | 否 | 选项卡、倒计时、返回、重看；后期做，不进生成 |
+| Nhân vật trục chính | 2–4 | Có | Gồm "trạng thái thường + biến thể then chốt" |
+| Nhân vật riêng của nhánh | 0–1 mỗi nhánh | Không | Chỉ xuất hiện ở nhánh đó, không làm bảng thiết kế |
+| Không gian trục chính | 1–3 | Có (bản mẫu) | Các nhánh dùng chung bản mẫu, chỉ đổi góc máy và trạng thái bài trí |
+| Biến thể không gian nhánh | Theo số nhánh | Sửa từ bản mẫu | Chỉ sửa một chỗ (cửa mở, đèn tắt, bàn bị dịch đi) |
+| Đạo cụ then chốt | 2–3 | Có | Biến số của nhánh phần lớn rơi lên đạo cụ: bức thư nằm trong tay ai, chiếc cốc vỡ hay chưa |
+| Tư liệu giao diện lựa chọn | 1 bộ | Không | Thẻ lựa chọn, đếm ngược, quay lại, xem lại; làm ở khâu hậu kỳ, không đưa vào khâu tạo sinh |
 
-资产表多一栏"分支"：哪个资产被哪几条分支引用，一眼看出复用率。
+Bảng tài sản thêm một cột "Nhánh": tài sản nào được những nhánh nào tham chiếu, nhìn qua là thấy ngay tỷ lệ tái sử dụng.
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Thể loại này áp dụng như thế nào |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 一、四至七、九、十一；[结构规则/剧本](../../methods/formatRules/script.md) | 先画节点树再写剧本；分支段当"独立一场"写：进场带着代价，离场留下后果；选项文案单独写一稿 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一至七；[结构规则/资产](../../methods/formatRules/assets.md) 六 | 分支变体从母版改，未变项写进保留项 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 八至十；[镜头设计](../../methods/shotDesign.md) 五、六；[提示词写法](../../methods/promptWriting.md) 二 | 分支镜先抄主干镜的空间地图、照明、参考，再改那一处变量；分支第一镜与主干最后一镜同机位或同景别 |
-| S5 | [分段与装配](../../methods/segmentationAndAssembly.md) 九；[生成与返修](../../methods/generationAndRevision.md) | 顺序：主干 → 最贵的那条分支 → 其余；先验证汇合点接得上 |
-| S6 | [声音](../../methods/sound.md) | 一次选择要有听得出的反馈（一拍静默、一个低频、一声点击）；分支结尾音乐能回主菜单 |
+| S1 | [Phát triển câu chuyện & Kịch bản](../../methods/storyDevelopment.md) mục I, IV đến VII, IX, XI; [Quy tắc cấu trúc / Kịch bản](../../methods/formatRules/script.md) | Vẽ cây nút (node tree) trước rồi mới viết kịch bản; viết đoạn phân nhánh như "một cảnh độc lập": bước vào mang theo cái giá, rời đi để lại hậu quả; viết riêng một bản nháp cho văn bản các lựa chọn |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) mục I đến VII; [Quy tắc cấu trúc / Tài sản](../../methods/formatRules/assets.md) mục VI | Biến thể nhánh sửa từ bản mẫu, các hạng mục không đổi viết vào mục giữ nguyên |
+| S4 | [Phân đoạn & Lắp ráp](../../methods/segmentationAndAssembly.md) mục VIII đến X; [Thiết kế góc máy](../../methods/shotDesign.md) mục V, VI; [Cách viết Prompt](../../methods/promptWriting.md) mục II | Cảnh của nhánh chép nguyên bản đồ không gian, ánh sáng và ảnh tham chiếu của cảnh trục chính trước, rồi mới sửa một biến số đó; cảnh đầu tiên của nhánh phải cùng góc máy hoặc cùng cỡ cảnh với cảnh cuối cùng của trục chính |
+| S5 | [Phân đoạn & Lắp ráp](../../methods/segmentationAndAssembly.md) mục IX; [Tạo sinh & Chỉnh sửa](../../methods/generationAndRevision.md) | Thứ tự: trục chính → nhánh đắt tiền nhất → các nhánh còn lại; kiểm chứng trước xem điểm hội tụ có ghép nối khớp nhau được không |
+| S6 | [Âm thanh](../../methods/sound.md) | Một lần lựa chọn phải có phản hồi nghe thấy rõ (một nhịp im lặng, một âm trầm tần số thấp, một tiếng click); nhạc kết thúc nhánh có thể quay mượt về menu chính |
 
-本类目用不上：脚本与口播。界面不在生成里做，全部后期叠加。
+Thể loại này không dùng đến: kịch bản lời bình và đọc thoại dẫn chuyện. Giao diện không làm trong quá trình tạo sinh, toàn bộ đều ghép chồng ở khâu hậu kỳ.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定互动剧还是互动影游、单条路径、分支总时长、结局数；算制作量 | 规格 + 成本估算 |
-| S1 | 节点树：主干节点、选择点、分支、汇合点、结局，逐条编号；再写剧本 | 节点树 + 分支结构表 + 剧本 |
-| S2 | 按分支列复用表；先算哪条分支最贵 | 资产表（含分支引用） |
-| S3 | 主干人物与主干空间先做 | 已采用资产 |
-| S4 | 主干镜写全；分支镜只写"改哪一处 + 保留哪些项" | 分支编号的提示词（S01-A…） |
-| S5 | 主干 → 最贵分支 → 其余 | 已采用片段 + 拼接线表 |
-| S6 | 选择反馈音、分支音效、字幕 | 混音母版 + 分支音效表 |
-| S7 | 按第八节逐节点验收 | 成片 + 分支结构表 |
+| S0 | Chốt làm phim tương tác hay game điện ảnh tương tác, thời lượng lộ trình đơn, tổng thời lượng nhánh, số kết cục; tính khối lượng sản xuất | Quy cách + dự toán chi phí |
+| S1 | Cây nút: nút trục chính, điểm chọn, nhánh rẽ, điểm hội tụ, kết cục, đánh số từng mục một; sau đó mới viết kịch bản | Cây nút + bảng cấu trúc nhánh + kịch bản |
+| S2 | Lập bảng tái sử dụng theo từng nhánh; tính trước xem nhánh nào đắt nhất | Bảng tài sản (kèm tham chiếu nhánh) |
+| S3 | Làm nhân vật trục chính và không gian trục chính trước | Tài sản đã chốt duyệt |
+| S4 | Cảnh trục chính viết đủ hết; cảnh nhánh chỉ viết "sửa chỗ nào + giữ lại những mục nào" | Prompt đánh mã theo nhánh (S01-A…) |
+| S5 | Trục chính → nhánh đắt nhất → các nhánh còn lại | Các clip đã chốt duyệt + bảng đường ghép nối |
+| S6 | Âm thanh phản hồi lựa chọn, hiệu ứng âm thanh nhánh, phụ đề | Bản mix âm thanh tổng + bảng hiệu ứng âm thanh nhánh |
+| S7 | Nghiệm thu từng nút một theo mục VIII | Thành phẩm + bảng cấu trúc nhánh |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 把"选择"删掉后故事不成立
-- [ ] 单条路径 ≥ 30 分钟，主干占比 ≥ 70%；分支总时长 ≥ 60 分钟
-- [ ] 结局 3–6 个，回答同一个问题；每个节点 10–30 秒
-- [ ] 每个选择节点前 3 秒能看到代价，选项 2–3 个且不剧透结果
-- [ ] 没有死路，没有假分支
-- [ ] 分支段与主干段同一张脸、同一件衣、同一间屋、同一光向
-- [ ] 每个节点能独立看懂
+- [ ] Sau khi xóa bỏ "lựa chọn", câu chuyện không còn đứng vững
+- [ ] Lộ trình đơn ≥ 30 phút, tỷ trọng trục chính ≥ 70%; tổng thời lượng các nhánh ≥ 60 phút
+- [ ] Có 3–6 kết cục cùng trả lời một câu hỏi duy nhất; mỗi nút dài 10–30 giây
+- [ ] 3 giây trước mỗi nút chọn đều thấy rõ cái giá phải trả, có 2–3 lựa chọn và không tiết lộ trước kết quả
+- [ ] Không có ngõ cụt, không có nhánh giả
+- [ ] Đoạn phân nhánh và đoạn trục chính giữ nguyên cùng một khuôn mặt, cùng một bộ quần áo, cùng một căn phòng, cùng một hướng sáng
+- [ ] Mỗi nút đều có thể xem hiểu độc lập
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 观众选完没感觉 | 选择放在结尾，看不到后果 | 前移到中段，选完立刻播不同的下一段 |
-| 分支越做越像两个故事 | 分叉太早，共用段太少 | 把分叉往后挪 |
-| 选 A 选 B 看到同一段 | 假分支 | 至少改一样可见的东西 |
-| 补做的分支一眼看得出 | 光向和空间没抄主干 | 分支镜先抄主干镜的空间与光，再改变量 |
-| 成本失控 | 只算总时长没算分支独有段 | 按"主干 + 分支数 × 独有段"估，先做最便宜的结构 |
-| 三个结局只是换了句台词 | 结局没换代价 | 每个结局换一个"失去的东西"，用画面交代 |
-| 节点短到看不懂 | 按平均时长切节点 | 每个节点给 10–30 秒，先保证一句台词或一个动作讲完 |
-| 汇合点接不上 | 两条分支结束时人物位置、持物不同 | 汇合前写死同一个起态，两条分支都落到它 |
-| 选项文案剧透了结果 | 写成"报警后真相大白" | 选项只写动作："打 110" / "先翻监控" |
+| Khán giả chọn xong không có cảm giác gì | Đặt lựa chọn ở phần cuối nên không thấy được hậu quả | Dời lên đoạn giữa, chọn xong lập tức phát đoạn tiếp theo khác nhau |
+| Nhánh rẽ càng làm càng giống hai câu chuyện riêng biệt | Phân nhánh quá sớm, đoạn dùng chung quá ít | Đẩy điểm phân nhánh lùi về sau |
+| Chọn A hay chọn B đều xem thấy cùng một đoạn | Nhánh giả | Thay đổi ít nhất một thứ nhìn thấy được trên hình |
+| Nhánh làm bổ sung nhìn phát biết ngay là ghép vào | Hướng sáng và không gian không chép theo trục chính | Cảnh nhánh chép lại không gian và ánh sáng của cảnh trục chính trước, rồi mới sửa biến số |
+| Chi phí mất kiểm soát | Chỉ tính tổng thời lượng mà không tính các đoạn độc quyền của nhánh | Ước tính theo công thức "trục chính + số nhánh × đoạn độc quyền", làm cấu trúc rẻ nhất trước |
+| Ba kết cục thực chất chỉ đổi mỗi một câu thoại | Kết cục không đổi cái giá phải trả | Mỗi kết cục đổi một "thứ bị mất đi" và thể hiện bằng hình ảnh |
+| Nút ngắn đến mức không hiểu nổi | Cắt nút theo thời lượng trung bình | Cho mỗi nút 10–30 giây, trước hết bảo đảm kể trọn một câu thoại hoặc một hành động |
+| Điểm hội tụ không khớp nối được | Khi hai nhánh kết thúc, vị trí nhân vật hoặc đồ vật cầm trên tay khác nhau | Trước khi hội tụ phải chốt cứng cùng một trạng thái khởi đầu, cả hai nhánh đều hạ cánh đúng vào trạng thái đó |
+| Văn bản lựa chọn làm lộ trước kết quả | Viết thành "Báo công an rồi sự thật phơi bày" | Lựa chọn chỉ viết hành động: "Gọi 110" / "Kiểm tra camera trước" |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định; nội dung dự án viết theo thực tế.
 
-- 需求："想做个互动剧，让观众帮女主决定要不要报警。"
-- 落值：互动剧（交互弱）；主干 30 分钟，3 个结局各 10 分钟独有段 → 物理总长 60 分钟，单条路径 40 分钟，主干占比 30 ÷ 40 = 75%。
-- 一句话：三个结局都回答同一个问题——"她最后还住不住在这里？"
+- Yêu cầu: "Muốn làm một bộ phim tương tác, để khán giả giúp nữ chính quyết định có nên báo công an hay không."
+- Giá trị chốt: phim tương tác (tương tác nhẹ); trục chính 30 phút, 3 kết cục mỗi kết cục có 10 phút đoạn độc quyền → tổng thời lượng vật lý 60 phút, một lộ trình đơn 40 phút, tỷ trọng trục chính 30 ÷ 40 = 75%.
+- Tóm tắt một câu: cả ba kết cục đều trả lời cùng một câu hỏi — "Cuối cùng cô ấy còn ở lại đây nữa không?"
 
-节点树（节选）：
+Cây nút (trích đoạn):
 
 ```text
-S01 主干 0:00–4:00  她下班回到合租屋，发现门锁被撬，自己的抽屉被翻过
-N1  选择节点 4:00（20 秒）  代价先摆出来：报警就要交出房东违规合租的证据，自己也可能被赶走
-    A "打 110"      → S02-A 独有段 2 分钟：民警上门，房东当场翻脸
-    B "先翻监控"    → S02-B 独有段 2 分钟：她在楼道监控里看见室友的男朋友
-    A、B 都落到同一个起态：她坐在楼道台阶上，手机屏幕亮着，室友从楼下上来 → 汇合 M1
-M1  主干 4:20–8:30 ……
-N2  选择节点 8:30 ……（之后每 3–5 分钟一个节点）
-E1 / E2 / E3  结局各 10 分钟，都回答"她还住不住在这里"
+S01 Trục chính 0:00–4:00  Cô tan làm về đến nhà thuê chung, phát hiện khóa cửa bị cạy, ngăn kéo của mình đã bị lục tung
+N1  Nút chọn 4:00 (20 giây)  Bày cái giá ra trước: báo công an thì phải giao nộp bằng chứng chủ nhà cho thuê ghép trái phép, bản thân cũng có thể bị đuổi đi
+    A "Gọi 110"              → S02-A đoạn độc quyền 2 phút: công an đến tận nơi, chủ nhà trở mặt ngay tại chỗ
+    B "Kiểm tra camera trước" → S02-B đoạn độc quyền 2 phút: cô nhìn thấy bạn trai của bạn cùng phòng trong camera hành lang
+    Cả A và B đều hạ cánh về cùng một trạng thái khởi đầu: cô ngồi trên bậc cầu thang hành lang, màn hình điện thoại đang sáng, bạn cùng phòng đi từ dưới lầu lên → Hội tụ M1
+M1  Trục chính 4:20–8:30 ……
+N2  Nút chọn 8:30 …… (sau đó cứ 3–5 phút một nút)
+E1 / E2 / E3  Mỗi kết cục 10 phút, đều trả lời câu hỏi "Cô ấy còn ở lại đây nữa không"
 ```
 
-最容易错的一处：两条分支结束时她一个在家、一个在派出所，汇合点接不上。分叉前先定好汇合时的起态。
+Chỗ dễ sai nhất: khi hai nhánh kết thúc, một nhánh cô đang ở nhà còn nhánh kia cô đang ở đồn công an, điểm hội tụ sẽ không thể ghép nối được. Trước khi phân nhánh phải chốt sẵn trạng thái khởi đầu khi hội tụ.

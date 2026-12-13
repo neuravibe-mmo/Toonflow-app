@@ -1,136 +1,136 @@
-# 运动教学
+# Hướng dẫn tập luyện thể thao
 
-这是纠错题，不是演示题：观众来确认"我做的那个是不是错的"，核心交付是**正确与错误的同机位对照**。判据：找个没做过的人照做一遍，他能说出卡在第几步、卡在哪个关节；说不出，就是那一步没交代条件。
+Đây là bài toán sửa lỗi, không phải bài trình diễn: người xem tìm đến để xác nhận "động tác mình đang tập có bị sai không", sản phẩm bàn giao cốt lõi là **đối chiếu đúng và sai trên cùng một góc máy**. Tiêu chuẩn đánh giá: tìm một người chưa từng tập bao giờ làm theo một lượt, người đó có thể nói ra bị vướng ở bước thứ mấy, vướng ở khớp nào; nếu không nói được, nghĩa là bước đó chưa nêu rõ điều kiện thực hiện.
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：一个动作、一组训练、一次纠错、器械使用、热身与放松、跑姿与发力；单动作 120 秒、一组动作 180 秒。
-- 不适用：赛事高光 → `eventHighlights.md`；讲原理机制 → `educationalVideos/scienceExplainer.md`；带课时的系统课 → `educationalVideos/courseVideo.md`；医疗康复处方、用药与诊断 → 不属本 skill，指向专业人员。
-- **安全写在最前面，不写在最后一行**：
+- Áp dụng: Một động tác, một tổ hợp bài tập, một lần sửa lỗi, hướng dẫn dùng thiết bị, khởi động và giãn cơ, dáng chạy và cách phát lực; một động tác đơn 120 giây, một tổ hợp động tác 180 giây.
+- Không áp dụng: Khoảnh khắc nổi bật giải đấu → `eventHighlights.md`; giảng giải cơ chế nguyên lý → `educationalVideos/scienceExplainer.md`; khóa học hệ thống có chia buổi → `educationalVideos/courseVideo.md`; phác đồ phục hồi chức năng y tế, kê thuốc và chẩn đoán → không thuộc skill này, chuyển hướng tới nhân viên y tế chuyên môn.
+- **Cảnh báo an toàn viết lên đầu tiên, tuyệt đối không đẩy xuống dòng cuối cùng**:
 
-| 安全项 | 必须写成 | 出现位置 |
+| Hạng mục an toàn | Bắt buộc phải viết thành | Vị trí xuất hiện |
 |---|---|---|
-| 禁忌人群 | 具体到人：孕期、术后 6 个月内、膝关节急性疼痛期、未控制的高血压 | 片头安全段，字幕 + 口播 |
-| 停止信号 | 出现刺痛、眩晕、关节弹响伴痛、麻木就停 | 片头安全段 |
-| 疼痛处置 | 停练、冰敷 15 分钟、48 小时不缓解就医 | 结尾一屏，停留 ≥ 3 秒 |
-| 医疗边界 | 不诊断、不荐药、不给康复处方、不承诺疗效 | 全片 |
+| Nhóm đối tượng chống chỉ định | Cụ thể đến từng nhóm người: phụ nữ mang thai, trong vòng 6 tháng sau phẫu thuật, giai đoạn đau cấp tính khớp gối, huyết áp cao chưa kiểm soát | Đoạn an toàn đầu video, phụ đề + lời đọc |
+| Tín hiệu phải dừng tập | Xuất hiện đau nhói, chóng mặt, khớp kêu lụp cụp kèm đau, tê bì thì dừng ngay | Đoạn an toàn đầu video |
+| Xử lý khi bị đau | Dừng tập, chườm lạnh 15 phút, sau 48 giờ không thuyên giảm phải đi khám bác sĩ | Một màn hình cuối video, dừng lại ≥ 3 giây |
+| Ranh giới y tế | Không chẩn đoán, không khuyên dùng thuốc, không kê đơn phục hồi chức năng, không cam kết hiệu quả điều trị | Toàn bộ video |
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。
+Hỏi từng câu một.
 
-1. 教哪个动作，学完怎么算做到了？——答不出判断标准，先别开工。
-2. 谁学：零基础、有基础、青少年、中老年？——决定强度、幅度与禁忌。
-3. 有没有伤病、手术史、孕期、心血管问题？——有就只做保守版，开头挂"先问医生"。
-4. 场地器材有什么，缺什么能替代？
+1. Dạy động tác nào, tập xong đạt mức nào thì coi là làm đúng? — Nếu không trả lời được tiêu chuẩn đánh giá thì chưa được khởi công.
+2. Ai là người học: người mới hoàn toàn, người đã có nền tảng, thanh thiếu niên, hay người trung cao tuổi? — Quyết định cường độ, biên độ và chống chỉ định.
+3. Có tiền sử chấn thương, phẫu thuật, mang thai, vấn đề tim mạch không? — Nếu có thì chỉ làm phiên bản an toàn bảo thủ, đầu video gắn cảnh báo "hỏi ý kiến bác sĩ trước".
+4. Không gian và dụng cụ sẵn có những gì, thiếu món nào có thể thay thế bằng gì?
 
-"你看着办"就落：单动作 120 秒、3 个分解、1 个错误示范、正侧双机位、开头安全卡、只做自重不加负荷，说明可推翻。
+Nếu khách hàng nói "tùy bạn quyết định" thì chốt theo mức: một động tác đơn 120 giây, 3 bước phân tích, 1 minh họa lỗi sai, hai góc máy chính diện và nhìn nghiêng, thẻ an toàn ở đầu video, chỉ tập bằng trọng lượng cơ thể không thêm tạ, đồng thời ghi chú rõ là có thể điều chỉnh lại.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 短版（单动作） | 长版（一组动作） |
+| Hạng mục | Bản ngắn (một động tác) | Bản dài (một tổ hợp động tác) |
 |---|---|---|
-| 时长 | 120 秒 | 180 秒 |
-| 机位 | 正面 + 侧面固定；纠错镜与正确镜同机位、同景别、同距离 | 同左 |
-| 单镜 | 一步一镜，镜内"进入 → 执行 → 停在结果" | 同左 |
-| 变速 | 只对等待与重复段加速并标倍数；关键动作原速 | 同左 |
-| 安全段 | 0–6 秒 | 0–9 秒 |
+| Thời lượng | 120 giây | 180 giây |
+| Góc máy | Cố định chính diện + nhìn nghiêng; cảnh sửa lỗi và cảnh tập đúng phải cùng góc máy, cùng cỡ cảnh, cùng cự ly | Như bên trái |
+| Cảnh đơn | Mỗi bước một cảnh, trong cảnh đảm bảo "vào thế → thực hiện → dừng ở kết quả" | Như bên trái |
+| Tăng/giảm tốc | Chỉ tăng tốc ở đoạn chờ và đoạn lặp lại đồng thời ghi rõ hệ số tốc độ; động tác then chốt giữ nguyên tốc độ gốc | Như bên trái |
+| Đoạn an toàn | 0–6 giây | 0–9 giây |
 
-## 四、结构
+## 4. Cấu trúc
 
-| 段落 | 短版 | 长版 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Bản ngắn | Bản dài | Tỷ lệ | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|---|
-| 安全与准备 | 0–6 秒 | 0–9 秒 | 0–5% | 禁忌人群、停止信号、场地器材 |
-| 标准动作先行 | 6–18 秒 | 9–27 秒 | 5–15% | 先看做完什么样，一句"几步能学会" |
-| 分解 | 18–66 秒 | 27–99 秒 | 15–55% | 短版 3 步、每步 16 秒；长版 4 个动作、每个 18 秒 |
-| 完整串联 | 66–84 秒 | 99–126 秒 | 55–70% | 连起来原速做一遍，不切碎 |
-| 错误对照 | 84–108 秒 | 126–162 秒 | 70–90% | 短版 1 个错、长版 2 个；错一次给人看，再说怎么改 |
-| 自测与进阶 | 108–120 秒 | 162–180 秒 | 90–100% | 怎么知道做对了；加负荷的顺序 |
+| An toàn và chuẩn bị | 0–6 giây | 0–9 giây | 0–5% | Đối tượng chống chỉ định, tín hiệu dừng tập, sân tập và dụng cụ |
+| Động tác chuẩn đi trước | 6–18 giây | 9–27 giây | 5–15% | Cho xem tập xong trông như thế nào trước, kèm một câu "học trong mấy bước" |
+| Phân tích từng bước | 18–66 giây | 27–99 giây | 15–55% | Bản ngắn 3 bước, mỗi bước 16 giây; bản dài 4 động tác, mỗi động tác 18 giây |
+| Ghép chuỗi hoàn chỉnh | 66–84 giây | 99–126 giây | 55–70% | Nối liền tập một lượt ở tốc độ gốc, không cắt vụn |
+| Đối chiếu lỗi sai | 84–108 giây | 126–162 giây | 70–90% | Bản ngắn 1 lỗi, bản dài 2 lỗi; làm sai một lần cho người xem thấy, rồi mới nói cách sửa |
+| Tự kiểm tra và nâng cao | 108–120 giây | 162–180 giây | 90–100% | Làm sao biết mình tập đúng; thứ tự tăng mức độ nặng |
 
-每步三件套：做什么 → 变成什么样 → 怎么知道对了。例：「髋向后坐，膝盖对准第二脚趾 → 大腿接近与地面平行 → 从侧面看，膝盖朝着第二脚趾的方向、脚跟不离地、腰不塌」。
+Bộ ba bắt buộc ở mỗi bước: Làm gì → Biến thành trạng thái nào → Làm sao biết là đúng. Ví dụ: "Đẩy hông ra sau, đầu gối hướng thẳng theo ngón chân thứ hai → Đùi gần như song song với mặt đất → Nhìn từ cạnh bên, đầu gối hướng về phía ngón chân thứ hai, gót chân không nhấc khỏi sàn, lưng không võng".
 
-两条说明：只教一次健身里的一段（准备、基本、放松）时，开头说清教哪段；加负荷顺序是先加每天时长、再加每周天数、最后加强度。
+Hai lưu ý: Khi chỉ dạy một phần trong một buổi tập (khởi động, bài chính, thả lỏng), đầu video phải nói rõ đang dạy phần nào; thứ tự tăng tải là tăng thời lượng mỗi ngày trước, sau đó tăng số ngày mỗi tuần, cuối cùng mới tăng cường độ.
 
-## 五、资产清单
+## 5. Danh mục tài nguyên (Asset)
 
-| 资产 | 要不要 | 说明 |
+| Tài nguyên | Có cần không | Giải thích |
 |---|---|---|
-| 示范者 | 必须 | 真人实拍；同一个人、同一套衣服、同一双鞋 |
-| 场地 | 必须 | 地面材质、颜色、边界固定 |
-| 器械 | 关键器械必须 | 型号、重量、颜色一致 |
-| 安全卡 | 必须 | 后期模板：禁忌人群、停止信号、疼痛处置 |
+| Người thị phạm | Bắt buộc | Người thật quay thật; cùng một người, cùng một bộ trang phục, cùng một đôi giày |
+| Địa điểm tập | Bắt buộc | Chất liệu sàn, màu sắc, ranh giới khung hình cố định |
+| Dụng cụ tập | Bắt buộc đối với dụng cụ chủ chốt | Đồng nhất mẫu mã, trọng lượng, màu sắc |
+| Thẻ an toàn | Bắt buộc | Mẫu hậu kỳ: đối tượng chống chỉ định, tín hiệu dừng tập, xử lý khi đau |
 
-**示范动作一律真人实拍，不用生成替代**——生成的动作"看起来对、其实是错的"，会教人受伤。生成只补空镜与示意（如肌肉发力示意，标"示意"）。
+**Động tác thị phạm bắt buộc phải do người thật quay thật, tuyệt đối không dùng AI tạo sinh thay thế** — động tác do AI tạo sinh "trông có vẻ đúng nhưng thực chất bị sai lệch giải phẫu", sẽ hướng dẫn người tập bị chấn thương. Tạo sinh AI chỉ dùng để bổ sung cảnh phụ và hình minh họa (như minh họa nhóm cơ phát lực, phải gắn nhãn "Hình minh họa").
 
-## 六、方法论调用
+## 6. Vận dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、四、八 | 不写剧本，写步骤卡：每步一行动作、一行可见结果、一行判断标准 |
-| S2–S3 | — | 正确版与错误版同机位同场地准备；不做生成资产板 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 二、六 | 机位开工前定死，全身入画、关节不裁；只给示意与空镜写提示词 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先拍最难那一步，能看清再补简单步 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 四、六 | 字幕写动作指令，角度、次数、时长、组数单独一屏 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) Phần 1, 2, 4, 8 | Không viết kịch bản văn học, viết thẻ từng bước: mỗi bước một dòng hành động, một dòng kết quả nhìn thấy được, một dòng tiêu chuẩn đánh giá |
+| S2–S3 | — | Chuẩn bị bản đúng và bản sai trên cùng góc máy, cùng địa điểm; không làm bảng tài nguyên tạo sinh AI |
+| S4 | [Thiết kế cảnh quay](../../methods/shotDesign.md) Phần 2, 6 | Chốt cứng góc máy trước khi quay, lấy trọn toàn thân vào khung hình, không cắt mất khớp; chỉ viết Prompt cho cảnh minh họa và cảnh phụ |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) Phần 3 | Quay bước khó nhất trước, thấy rõ ràng rồi mới quay bổ sung các bước đơn giản |
+| S6 | [Âm thanh](../../methods/sound.md) Phần 9; [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) Phần 4, 6 | Phụ đề viết khẩu lệnh động tác; góc độ, số lần, thời lượng, số hiệp tách thành một màn hình riêng |
 
-本类目用不上：故事与剧作、资产设计、表演与动作、分段与装配。
+Thể loại này không dùng đến: Cốt truyện và biên kịch, Thiết kế tài nguyên, Diễn xuất và chuyển động, Phân đoạn và lắp ghép.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 判断标准与风险清单（禁忌、停止信号）先定，答不出就停 | 规格 + 风险清单 |
-| S1 | 步骤卡 | 步骤卡 |
-| S2 | 示范者、场地、器械盘点 | 素材表 |
-| S3 | 安全卡与字幕模板 | 模板 |
-| S4 | 示意镜提示词（可空） | 补镜清单 |
-| S5 | 实拍：最难一步先拍；正确与错误同机位 | 素材 |
-| S6 | 指令字幕、数字屏、口播 | 混音版 |
-| S7 | 第八节清单 + 跟做测试 | 成片 |
+| S0 | Chốt trước tiêu chuẩn đánh giá và danh sách rủi ro (chống chỉ định, tín hiệu dừng tập); không trả lời được thì dừng | Quy cách + danh sách rủi ro |
+| S1 | Thẻ từng bước | Thẻ từng bước |
+| S2 | Kiểm kê người thị phạm, địa điểm, dụng cụ | Bảng tư liệu |
+| S3 | Thẻ an toàn và mẫu phụ đề | Bộ mẫu (Template) |
+| S4 | Prompt cảnh minh họa (có thể để trống) | Danh sách cảnh bổ sung |
+| S5 | Quay thật: quay bước khó nhất trước; bản đúng và bản sai cùng góc máy | Tư liệu quay |
+| S6 | Phụ đề khẩu lệnh, màn hình thông số, lời đọc hướng dẫn | Bản hòa âm (mix) |
+| S7 | Danh sách Mục 8 + kiểm tra tập theo thực tế | Thành phẩm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 时长与六段占比按表
-- [ ] 安全四项齐，整段落在片头安全段内；疼痛处置在结尾停留 ≥ 3 秒
-- [ ] 每一步都有可见结果和判断标准
-- [ ] 错误示范数量够，且给了改法
-- [ ] 纠错镜与正确镜同机位、同景别、同距离
-- [ ] 全身可见，关节不被裁切
-- [ ] 关键动作原速，变速段标了倍数
-- [ ] 没有用生成替代示范动作
-- [ ] 跟做测试通过
+- [ ] Thời lượng và tỷ lệ sáu phân đoạn đúng theo bảng
+- [ ] Đủ bốn hạng mục an toàn, gói gọn hoàn toàn trong đoạn an toàn đầu video; phần xử lý khi đau ở cuối video dừng ≥ 3 giây
+- [ ] Mỗi bước đều có kết quả nhìn thấy được và tiêu chuẩn đánh giá
+- [ ] Số lượng minh họa lỗi sai đủ yêu cầu và đã đưa ra cách sửa
+- [ ] Cảnh sửa lỗi và cảnh tập đúng cùng góc máy, cùng cỡ cảnh, cùng cự ly
+- [ ] Nhìn rõ toàn thân, các khớp không bị cắt xén
+- [ ] Động tác then chốt giữ nguyên tốc độ gốc, đoạn tua nhanh có ghi rõ hệ số tốc độ
+- [ ] Không dùng AI tạo sinh thay thế động tác thị phạm
+- [ ] Đã vượt qua bài kiểm tra tập theo thực tế
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 照着做，做出来不一样 | 省略了角度、节奏、呼吸、起始位置 | 把隐含条件写成字幕数字 |
-| 只演对的 | 觉得错误示范不体面 | 补错误版，与正确版同机位 |
-| 动作看起来对其实错 | 用生成替代了示范 | 换真人实拍 |
-| 安全提示一闪而过 | 当片头 | 整段压进安全段，字幕与口播同时出 |
-| 竖版裁掉了脚 | 按横屏构图再裁 | 竖版重新取景，全身入画 |
-| 示范者动作太标准，新手做不到 | 只拍了专业版 | 补一个降低难度的版本（扶墙、减小幅度） |
-| 计数和口令对不上画面节奏 | 后期配口令 | 口令按示范实际节奏录，或现场同期录 |
+| Tập theo nhưng làm ra động tác khác | Bỏ sót góc độ, nhịp độ, nhịp thở, tư thế xuất phát | Viết các điều kiện ngầm đó thành con số hiển thị trên phụ đề |
+| Chỉ diễn mỗi động tác đúng | Nghĩ rằng làm mẫu lỗi sai trông không đẹp mắt | Quay bù bản làm sai, cùng góc máy với bản làm đúng |
+| Động tác trông có vẻ đúng nhưng thực ra sai | Dùng AI tạo sinh thay thế người thị phạm | Đổi sang người thật quay thật |
+| Cảnh báo an toàn lướt qua cái vèo | Coi như phần mở đầu intro | Nén trọn vẹn vào đoạn an toàn, phụ đề và lời đọc xuất hiện đồng thời |
+| Bản dọc bị cắt mất bàn chân | Bố cục theo khung ngang rồi mới cắt cúp | Đặt khung lại cho bản dọc, lấy trọn toàn thân vào khung hình |
+| Người thị phạm làm quá chuẩn, người mới không làm nổi | Chỉ quay phiên bản chuyên nghiệp | Quay bổ sung một phiên bản hạ độ khó (vịn tường, giảm biên độ) |
+| Nhịp đếm và khẩu lệnh không khớp tiết tấu hình ảnh | Thu âm khẩu lệnh ở khâu hậu kỳ | Thu khẩu lệnh theo đúng tiết tấu thực tế khi thị phạm, hoặc thu âm đồng bộ trực tiếp tại hiện trường |
 
-## 十、示例
+## 10. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："教零基础的人做徒手深蹲，别把膝盖做伤。"
-- 落值：单动作 120 秒；零基础成年人；自重不加负荷；正面 + 侧面双机位。
-- 判断标准："膝盖始终朝着第二脚趾的方向，脚跟不离地，背是一条直线，蹲到大腿接近与地面平行。"（膝盖略超过脚尖本身不算错，内扣和脚跟抬起才是）
+- Yêu cầu: "Dạy người mới hoàn toàn tập squat không tạ sao cho không làm hại đầu gối."
+- Giá trị chốt: Một động tác đơn 120 giây; người trưởng thành mới tập hoàn toàn; dùng trọng lượng cơ thể không thêm tạ; hai góc máy chính diện + nhìn nghiêng.
+- Tiêu chuẩn đánh giá: "Đầu gối luôn hướng về phía ngón chân thứ hai, gót chân không nhấc khỏi sàn, lưng thẳng thành một đường, hạ xuống tới khi đùi gần song song với mặt đất." (Đầu gối hơi vượt quá mũi chân bản thân nó không sai, đầu gối chụm vào trong và nhón gót mới là sai)
 
-安全段（0–6 秒）字幕：膝关节急性疼痛期、术后 6 个月内、孕期不做；出现刺痛、关节弹响伴痛就停。
+Phụ đề đoạn an toàn (0–6 giây): Không tập trong giai đoạn đau cấp tính khớp gối, trong vòng 6 tháng sau phẫu thuật, khi đang mang thai; xuất hiện đau nhói, khớp kêu lụp cụp kèm đau thì dừng ngay.
 
-步骤卡（分解 18–66 秒，3 步各 16 秒）：
+Thẻ từng bước (phân tích 18–66 giây, 3 bước mỗi bước 16 giây):
 
-| 步 | 做什么 | 变成什么样 | 怎么知道对了 |
+| Bước | Làm gì | Biến thành trạng thái nào | Làm sao biết là đúng |
 |---|---|---|---|
-| 1 | 双脚与肩同宽，脚尖略向外 | 两脚尖朝外约 15° | 低头看，膝盖和第二脚趾同一个方向 |
-| 2 | 髋向后坐，像要坐椅子 | 臀部后移，上身前倾 | 侧面看，背是一条直线 |
-| 3 | 蹲到大腿接近水平，脚跟发力站起 | 回到站立 | 全程脚跟没离地 |
+| 1 | Hai chân rộng bằng vai, mũi chân hơi xoay ra ngoài | Hai mũi chân hướng ra ngoài khoảng 15° | Cúi đầu nhìn, đầu gối và ngón chân thứ hai cùng một hướng |
+| 2 | Đẩy hông ra sau, như sắp ngồi xuống ghế | Mông lùi về sau, thân trên hơi nghiêng về trước | Nhìn từ cạnh bên, lưng thẳng thành một đường |
+| 3 | Hạ xuống tới khi đùi gần ngang bằng, phát lực từ gót chân đứng lên | Trở về tư thế đứng thẳng | Suốt quá trình gót chân không nhấc khỏi sàn |
 
-错误对照（84–108 秒）：膝盖内扣——同机位先做错一次，再做对一次，字幕"膝盖跟着脚尖走"。
+Đối chiếu lỗi sai (84–108 giây): Đầu gối chụm vào trong — cùng một góc máy làm sai một lần trước, sau đó làm đúng một lần, phụ đề "Đầu gối đi theo hướng mũi chân".
 
-最容易错的一处：安全提示放在片尾。禁忌人群和停止信号必须在前 6 秒，字幕和口播同时出。
+Chỗ dễ sai nhất: Đẩy cảnh báo an toàn xuống cuối video. Nhóm đối tượng chống chỉ định và tín hiệu dừng tập bắt buộc phải nằm trong 6 giây đầu tiên, phụ đề và lời đọc xuất hiện đồng thời.

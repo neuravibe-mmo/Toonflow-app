@@ -1,48 +1,48 @@
-# 单集导演规划
+# Kế hoạch đạo diễn theo tập
 
-只处理当前已确认的一集。完整顺序与阶段授权见 [SKILL.md](../SKILL.md)，画布操作见 [canvasOperations.md](canvasOperations.md)。
+Chỉ xử lý một tập hiện tại đã được xác nhận. Trình tự đầy đủ và phân quyền giai đoạn xem tại [SKILL.md](../SKILL.md), thao tác Canvas xem tại [canvasOperations.md](canvasOperations.md).
 
-开始前读取 [镜头知识](knowledge/shotCraft.md) 的“分场与表演依据”和 [叙事类型](knowledge/narrativeGenres.md) 中已确认的类型，回读剧本画布中的叙事方法决策与本集创作决策，用其方法完成下面的分场、情绪和表演规划。视觉风格只复用资产阶段已确认的 [风格条目](knowledge/visualStyles.md)，不在导演阶段重新选类型、画风或提前拆镜。已有定稿但没有方法记录时，只分析原文已有的线索、关系和情绪，不补造创作意图或剧情。
+Trước khi bắt đầu, đọc mục "Căn cứ phân cảnh và diễn xuất" trong [Tri thức ống kính](knowledge/shotCraft.md) và thể loại đã xác nhận trong [Thể loại tự sự](knowledge/narrativeGenres.md), đọc lại quyết định phương pháp tự sự và quyết định sáng tác của tập này trong Canvas kịch bản, vận dụng các phương pháp đó để hoàn thành kế hoạch phân cảnh, cảm xúc và diễn xuất bên dưới. Phong cách thị giác chỉ tái sử dụng [Mục phong cách](knowledge/visualStyles.md) đã xác nhận ở giai đoạn tài nguyên, không chọn lại thể loại, nét vẽ hay tách cảnh quay trước ở giai đoạn đạo diễn. Khi đã có bản chốt nhưng không có ghi chép phương pháp, chỉ phân tích manh mối, mối quan hệ và cảm xúc vốn có trong nguyên văn, không bịa đặt thêm ý đồ sáng tác hay tình tiết.
 
-## 输入与落点
+## Đầu vào và điểm lưu kết quả
 
-- 正式剧本来自 `画布/剧本.json` 中该集已确认节点，记录其实际节点标识和版本。
-- 从 `画布/资产.json` 读取该集可用资产及已确认状态；只核对真实名称和引用，不在此创建资产。
-- 导演规划、审阅意见和确认记录写入该集画布，例如 `画布/分集/第001集.json`。
-- 已有规划先读取再修改；保留未受本次修订影响的内容，不能凭聊天摘要覆盖画布。
+- Kịch bản chính thức lấy từ node đã xác nhận của tập đó trong `画布/剧本.json`, ghi lại mã định danh node và phiên bản thực tế của nó.
+- Đọc tài nguyên khả dụng và trạng thái đã xác nhận của tập này từ `画布/资产.json`; chỉ đối chiếu tên thực tế và tham chiếu, không tạo tài nguyên tại đây.
+- Kế hoạch đạo diễn, ý kiến thẩm định và biên bản xác nhận được ghi vào Canvas của tập đó, ví dụ `画布/分集/第001集.json`.
+- Nếu đã có kế hoạch thì đọc trước rồi mới sửa; giữ lại các nội dung không bị ảnh hưởng bởi lần chỉnh sửa này, không được dựa vào tóm tắt hội thoại để ghi đè Canvas.
 
-## 方法
+## Phương pháp
 
-1. 按剧本已有场标拆场；没有场标时，以地点改变、时间跳变或连续戏结束为界。
-2. 按叙事顺序编号 `Sc1、Sc2……`，覆盖全部场次，不新增场内情节。
-3. 逐场统计台词条数与字数，包含对白、独白、OS、VO 和需要传达的文字信息；无台词记零。
-4. 逐场记录 0～10 的情绪浓度与一句话情绪基调，有推进时写明起点和终点。
-5. 将关键情感瞬间转成剧本有依据的视线、呼吸、姿态与动作幅度；把一致性锚点、空间距离、具体环境声源和易错处写成下游可落实的注意事项，不以情绪词库增加摔物、哭泣或新对白。
-6. 只在时空跨度或情绪落差需要衔接时提出场间过渡；可直接相接的场次无需硬加过场。
-7. 新增的连接动作或空镜必须明确标为「拟增补过渡」，说明连接哪两场，等待用户确认。
+1. Tách cảnh theo tiêu đề cảnh đã có trong kịch bản; khi không có tiêu đề cảnh, lấy ranh giới là sự thay đổi địa điểm, bước nhảy thời gian hoặc kết thúc một trường đoạn diễn biến liên tục.
+2. Đánh số theo trình tự tự sự `Sc1、Sc2……`, bao phủ toàn bộ các cảnh, không thêm tình tiết mới trong cảnh.
+3. Thống kê theo từng cảnh số lượng câu thoại và số chữ, bao gồm đối thoại, độc thoại, OS, VO và thông tin văn bản cần truyền đạt; không có lời thoại thì ghi bằng không.
+4. Ghi nhận theo từng cảnh mức độ đậm đặc cảm xúc từ 0～10 và tông cảm xúc trong một câu, khi có sự phát triển thì ghi rõ điểm đầu và điểm cuối.
+5. Chuyển hóa các khoảnh khắc cảm xúc then chốt thành ánh mắt, nhịp thở, tư thế và biên độ động tác có căn cứ trong kịch bản; viết các điểm neo nhất quán, khoảng cách không gian, nguồn âm thanh môi trường cụ thể và điểm dễ sai sót thành lưu ý có thể triển khai cho khâu sau, không dùng kho từ vựng cảm xúc để thêm cảnh đập đồ, khóc lóc hay lời thoại mới.
+6. Chỉ đề xuất chuyển tiếp giữa các cảnh khi bước nhảy thời gian - không gian hoặc độ chênh cảm xúc cần sự kết nối; các cảnh có thể nối tiếp trực tiếp thì không cần gượng ép thêm cảnh chuyển.
+7. Động tác kết nối hoặc cảnh trống mới thêm vào bắt buộc phải đánh dấu rõ là "Chuyển tiếp dự kiến bổ sung", giải thích kết nối hai cảnh nào và chờ người dùng xác nhận.
 
-导演规划负责分场、台词统计、情绪和注意事项，不提前写分镜表或启动媒体生成。
-光照与视觉风格沿用已确认资产；本阶段不另造冲突光影，不安排未经要求的配乐。
-台词原文仍以正式剧本为准，统计结果不能成为删改台词或压缩剧情的依据。
+Kế hoạch đạo diễn phụ trách phân cảnh, thống kê lời thoại, cảm xúc và các lưu ý, không viết trước bảng phân cảnh hay khởi chạy tạo sinh media.
+Ánh sáng và phong cách thị giác dùng tiếp theo tài nguyên đã xác nhận; giai đoạn này không tự tạo ánh sáng - bóng đổ đối lập mới, không sắp xếp nhạc nền chưa được yêu cầu.
+Nguyên văn lời thoại vẫn lấy kịch bản chính thức làm chuẩn, kết quả thống kê không thể trở thành căn cứ để cắt sửa lời thoại hay nén gọn tình tiết.
 
-## 写入的成果
+## Thành quả cần ghi
 
-在本集画布建立或更新可阅读的导演规划，至少包含以下三部分：
+Thiết lập hoặc cập nhật kế hoạch đạo diễn dễ đọc trên Canvas của tập này, tối thiểu bao gồm ba phần sau:
 
-| 场次 | 场景名 | 台词条数 | 台词字数 | 情绪浓度 | 情绪基调 |
+| Cảnh | Tên cảnh | Số câu thoại | Số chữ thoại | Mức độ cảm xúc | Tông cảm xúc |
 |---|---|---|---|---|---|
-| Sc1 | 剧本中的地点与当前戏 | 实际计数 | 实际计数 | 0～10 | 起点→终点 |
+| Sc1 | Địa điểm và cảnh diễn hiện tại trong kịch bản | Số đếm thực tế | Số đếm thực tế | 0～10 | Điểm đầu→Điểm cuối |
 
-- 逐场注意事项：场次编号、情感瞬间及其可见表演依据、一致性锚点、空间距离、环境声源、易错提示；按本集实际内容写清类型方法如何落实，例如观众此时能知道哪条已有线索、喜剧反应需要何种停顿、家庭关系由哪个日常动作表达，没有的项可省略。
-- 场间过渡表：前后场次、过渡方式、具体衔接内容、是否属于拟增补；无需过渡时写「无」。
-- 来源记录：正式剧本节点及版本、涉及资产的真实引用、本次修订范围。
+- Lưu ý theo từng cảnh: mã số cảnh, khoảnh khắc cảm xúc và căn cứ diễn xuất hữu hình của nó, điểm neo nhất quán, khoảng cách không gian, nguồn âm thanh môi trường, cảnh báo lỗi dễ mắc; viết rõ theo nội dung thực tế của tập này xem phương pháp thể loại được triển khai ra sao, ví dụ lúc này khán giả có thể biết manh mối sẵn có nào, phản ứng hài hước cần khoảng dừng như thế nào, quan hệ gia đình được biểu đạt qua động tác thường nhật nào, các mục không có có thể lược bỏ.
+- Bảng chuyển tiếp giữa các cảnh: cảnh trước và cảnh sau, phương thức chuyển tiếp, nội dung kết nối cụ thể, có thuộc diện dự kiến bổ sung hay không; khi không cần chuyển tiếp thì ghi "Không".
+- Ghi chép nguồn: node và phiên bản kịch bản chính thức, tham chiếu thực tế của các tài nguyên liên quan, phạm vi chỉnh sửa lần này.
 
-## 回读与确认
+## Đọc lại và xác nhận
 
-1. 写入后回读本集画布，检查场次不漏不重、编号连续、每场情绪与注意事项完整。
-2. 核对台词统计来源、表演依据及拟增补过渡，没有把情绪词库示例或创作建议混成已确认剧情。
-3. 向用户展示画布位置、分场摘要和需要决定的过渡，明确当前为「待确认」。
-4. 等待用户确认或提出修订；用户只确认部分时，仅标记该部分通过。
-5. 确认记录落在本集画布后停止，由主流程决定下一阶段，不自动分析或生成衍生资产。
+1. Sau khi ghi thì đọc lại Canvas của tập này, kiểm tra các cảnh không sót không trùng, đánh số liên tục, cảm xúc và lưu ý của từng cảnh đầy đủ.
+2. Đối chiếu nguồn thống kê lời thoại, căn cứ diễn xuất và phần chuyển tiếp dự kiến bổ sung, không trộn lẫn ví dụ từ kho từ vựng cảm xúc hoặc đề xuất sáng tác thành tình tiết đã xác nhận.
+3. Hiển thị cho người dùng vị trí Canvas, tóm tắt phân cảnh và các điểm chuyển tiếp cần quyết định, nêu rõ trạng thái hiện tại là "Chờ xác nhận".
+4. Chờ người dùng xác nhận hoặc đề xuất chỉnh sửa; khi người dùng chỉ xác nhận một phần, chỉ đánh dấu phần đó là đạt.
+5. Sau khi biên bản xác nhận được ghi vào Canvas của tập này thì dừng lại, để luồng chính quyết định giai đoạn tiếp theo, không tự động phân tích hay tạo sinh tài nguyên phái sinh.
 
-来源与旧协议差异见 [sourceMap.md](sourceMap.md) 中的导演规划映射。
+Nguồn gốc và khác biệt với giao thức cũ xem mục ánh xạ kế hoạch đạo diễn trong [sourceMap.md](sourceMap.md).

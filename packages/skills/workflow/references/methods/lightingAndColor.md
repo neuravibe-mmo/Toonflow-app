@@ -1,127 +1,127 @@
-# 光与色
+# Ánh sáng & Màu sắc
 
-资产与镜头共用的光色方法：颜色分几层、光从哪来、怎么写进提示词、跨镜怎么不跳。
+Phương pháp ánh sáng và màu sắc dùng chung cho Asset và Shot: màu sắc chia thành mấy lớp, ánh sáng đến từ đâu, viết vào Prompt như thế nào, và làm sao để không bị nhảy tông giữa các Shot.
 
-项目 `AGENTS.md` 里冻结的画风文字管"这部片长什么样"；本文管"这一镜的光和色在画风之内怎么落"，不改画风。
+Văn bản phong cách mỹ thuật được khóa cứng trong `AGENTS.md` của dự án quy định "bộ phim này trông như thế nào"; tài liệu này quy định "ánh sáng và màu sắc của Shot này được triển khai ra sao trong khuôn khổ phong cách đó", không thay đổi phong cách mỹ thuật.
 
-## 一、三层分开：本色、受光、调色
+## Một. Tách biệt ba lớp: Màu gốc, Chiếu sáng, Chỉnh màu
 
-| 层 | 决定什么 | 写在哪 |
+| Lớp | Quyết định điều gì | Viết ở đâu |
 |---|---|---|
-| 资产本色与表面 | 衣服、毛发、墙体、道具的固有颜色、纹理、粗糙或透光 | 资产锚点与保持项 |
-| 环境光与材质响应 | 光从哪来、照到哪、明暗关系；同一表面怎么反射或透光 | 场景状态、镜头的空间与光照 |
-| 最终色彩处理 | 白平衡、综合色偏、明暗与饱和关系、对比、质感 | 资产图里的画风文字（经参考图带进视频）+ 镜头的风格块 |
+| Màu gốc & bề mặt của Asset | Màu sắc cố hữu, kết cấu, độ nhám hoặc độ xuyên sáng của quần áo, lông tóc, tường, đạo cụ | Điểm neo Asset & hạng mục cần giữ nguyên |
+| Ánh sáng môi trường & phản ứng vật liệu | Ánh sáng đến từ đâu, chiếu tới đâu, quan hệ sáng tối; cùng một bề mặt phản xạ hay xuyên sáng như thế nào | Trạng thái bối cảnh, không gian & chiếu sáng của Shot |
+| Xử lý màu sắc cuối cùng | Cân bằng trắng, thiên hướng màu tổng thể, quan hệ sáng tối & độ bão hòa, độ tương phản, chất liệu hình ảnh | Văn bản phong cách trong ảnh Asset (được đưa vào video qua ảnh tham chiếu) + khối phong cách của Shot |
 
-**先定本色，再读当下的时段与真实光源，最后才决定综合色彩。** 白衬衣在暖灯下可以显暖，但资产仍是白；不能把夜景参考里的蓝写成衣物本色。后期冷暖处理不能凭空造出窗户或改变开灯事件；真实灯光变化也不必把所有衣物、肤色都染成同一种颜色。
+**Xác định màu gốc trước, tiếp theo đọc khung giờ hiện tại và nguồn sáng thực tế, cuối cùng mới quyết định màu sắc tổng thể.** Áo sơ mi trắng dưới ánh đèn ấm có thể trông ngả ấm, nhưng bản chất Asset vẫn là màu trắng; không được lấy sắc xanh lam trong ảnh tham chiếu cảnh đêm viết thành màu gốc của quần áo. Việc xử lý nóng lạnh ở hậu kỳ không thể tự dưng tạo ra cửa sổ hay thay đổi sự kiện bật đèn; biến đổi ánh sáng thực tế cũng không nhất thiết phải nhuộm toàn bộ quần áo và màu da thành cùng một màu.
 
-一条镜头里三层合成一套相容的描述，不交两份互相竞争的灯光与调色指令。
+Trong một Shot, ba lớp hợp nhất thành một bộ mô tả tương thích với nhau, không đưa ra hai chỉ thị chiếu sáng và chỉnh màu cạnh tranh lẫn nhau.
 
-## 二、先写观看任务，再挑手段
+## Hai. Viết nhiệm vụ thị giác trước, chọn phương tiện xử lý sau
 
-"电影感""压抑""温暖"只是方向，要改写成观看任务："先看见她攥紧信封，再意识到门后还有人"。剧情事实（时间、天气、开灯事件、人物识别色、空间结构）不能被风格词改写。
+"Chất điện ảnh", "ngột ngạt", "ấm áp" chỉ là định hướng, cần viết lại thành nhiệm vụ thị giác: "nhìn thấy cô ấy nắm chặt phong bì trước, rồi mới nhận ra sau cánh cửa còn có người". Sự thật kịch bản (thời gian, thời tiết, sự kiện bật đèn, màu nhận diện nhân vật, cấu trúc không gian) không được phép bị từ ngữ phong cách sửa đổi.
 
-先决定光色和剧情情绪是什么关系：顺着情绪托底、用日常明亮画面反衬暗涌（比如全家在暖亮厨房吃饭，桌下有人把退学通知塞进包里）、保持克制中立，还是切入角色主观感受。**不按情绪贴滤镜**——不因为争吵就打红光，不因为难过就染蓝，更不在同一场戏里随每句台词换一次色调。然后按画面问题挑手段：
+Trước tiên phải quyết định mối quan hệ giữa ánh sáng màu sắc và cảm xúc kịch bản: nương theo cảm xúc để làm nền, dùng khung hình sinh hoạt thường nhật sáng sủa để phản chiếu ngầm sự bất ổn (ví dụ cả nhà đang ăn cơm trong căn bếp ấm áp sáng sủa, dưới gầm bàn có người nhét giấy thông báo thôi học vào túi), giữ sự tiết chế trung lập, hay bước vào cảm nhận chủ quan của nhân vật. **Không gắn bộ lọc màu theo cảm xúc** — không vì cãi vã mà đánh đèn đỏ, không vì buồn bã mà nhuộm xanh, càng không được trong cùng một cảnh phim mà đổi tông màu theo từng câu thoại. Sau đó mới chọn phương tiện xử lý theo vấn đề của khung hình:
 
-- **必要信息看不清** → 先处理明暗：手、脸、物件是否和背景混在同一明度；调局部对比、暗部密度或高光过渡，不是一律提高全画面对比。阴影带色偏时把"暗度"和"色偏"拆开写（如"保留柜底暗度，减弱压在黄铜上的冷绿偏色"）；黑位抬太高会冲淡轮廓，亮部压太死会吞掉灯具本身的发光感。
-- **看得清却看错重点** → 处理颜色竞争：找到抢注意力的色块，收背景饱和，或让少量已有颜色与主色拉开，也可以靠构图解决。主辅色管的是画面占比与对照，不是临时给角色换衣服颜色；只调一个区域要写出范围，别把肤色和识别色一起抽走。
-- **单镜正常、跨镜变色** → 找共同参照：用同一材质在相近光下的表现，区分真实光源变化与白平衡漂移。冷暖先定中性灰/白物体在画里显什么色，再谈综合色偏，不把灯具色温直接当成整片白平衡。
+- **Thông tin cần thiết không nhìn rõ** → Xử lý sáng tối trước: bàn tay, khuôn mặt, đồ vật có bị hòa lẫn vào cùng một mức độ sáng với hậu cảnh không; điều chỉnh tương phản cục bộ, mật độ vùng tối hoặc chuyển tiếp vùng sáng chói, chứ không tăng đồng loạt độ tương phản toàn khung hình. Khi vùng bóng đổ có thiên hướng màu, cần tách riêng "độ tối" và "độ lệch màu" khi viết (ví dụ: "giữ nguyên độ tối dưới gầm tủ, giảm bớt sắc xanh lạnh ám lên bề mặt đồng thau"); nâng mức đen quá cao sẽ làm nhạt đường nét, còn ép vùng sáng quá gắt sẽ nuốt mất cảm giác tự phát sáng của bản thân đèn.
+- **Nhìn rõ nhưng nhìn nhầm trọng tâm** → Xử lý sự cạnh tranh màu sắc: tìm mảng màu đang cướp sự chú ý, hạ độ bão hòa hậu cảnh, hoặc tách một lượng nhỏ màu có sẵn ra khỏi màu chủ đạo, cũng có thể giải quyết bằng bố cục. Màu chủ đạo và màu phụ quản lý tỷ lệ chiếm dụng và đối chiếu trên khung hình, không phải việc tùy tiện đổi màu quần áo nhân vật giữa chừng; nếu chỉ chỉnh một vùng thì phải viết rõ phạm vi, tránh rút luôn cả màu da và màu nhận diện.
+- **Một Shot bình thường, chuyển Shot bị đổi màu** → Tìm điểm tham chiếu chung: dùng biểu hiện của cùng một chất liệu dưới ánh sáng tương đồng để phân biệt sự thay đổi nguồn sáng thực tế với hiện tượng trôi cân bằng trắng. Nóng lạnh trước tiên phải định rõ vật thể xám trung tính/trắng trong hình hiển thị màu gì, rồi mới bàn đến độ lệch màu tổng thể, không lấy thẳng nhiệt độ màu của đèn làm cân bằng trắng của cả phim.
 
-每个选择用一句能核验的话收束："暗处工具边界可辨，柜面暖亮区保留，背景红色包装降低存在感"。需要加中间调厚度、颗粒或柔化时，先确认不会盖住动作、画面文字与材质差异。
+Mỗi lựa chọn đều chốt lại bằng một câu có thể kiểm chứng: "biên giới dụng cụ trong vùng tối vẫn phân biệt được, vùng sáng ấm trên mặt tủ được giữ lại, bao bì màu đỏ ở hậu cảnh giảm bớt sự hiện diện". Khi cần thêm độ dày midtone, hạt phim (grain) hoặc làm mềm, phải xác nhận trước là không che lấp động tác, chữ viết trong khung hình và sự khác biệt chất liệu.
 
-## 三、用光六步
+## Ba. Sáu bước bố trí ánh sáng
 
-1. **找依据**：已有的窗、门、灯、火、发光物与开关状态；画外光源可合理推断时标为提案
-2. **定观看重点**：这一刻要辨识的是脸、手、动作轮廓、出口还是物件——不是永远脸最亮
-3. **组织明暗**：主要亮区、必要暗部、背景层次；无关细节可以退后
-4. **选软硬**：要明确投影或强形体分割用硬边，要柔和过渡用软边
-5. **查空间一致**：方向用窗侧、门外、桌灯附近这类实际锚点；换机位不把光源挪到另一面
-6. **查行动范围**：人物从明处走进暗处，受光随位置变；开门、遮挡、关灯有先后与终态。关灯后还要看清某个动作（如把钥匙塞进抽屉），先查空间里有没有门缝光、窗外路灯等已有依据，或把动作调到关灯前；不在生成提示词里凭空加一扇窗或一轮月亮救场
+1. **Tìm căn cứ**: cửa sổ, cửa ra vào, đèn, lửa, vật phát sáng và trạng thái công tắc đã có sẵn; nguồn sáng ngoài khung hình khi có thể suy luận hợp lý thì đánh dấu là đề xuất
+2. **Định trọng tâm quan sát**: khoảnh khắc này cần nhận diện khuôn mặt, bàn tay, đường nét động tác, lối thoát hay đồ vật — không phải lúc nào khuôn mặt cũng sáng nhất
+3. **Tổ chức sáng tối**: vùng sáng chính, vùng tối cần thiết, phân lớp hậu cảnh; chi tiết không liên quan có thể lùi về sau
+4. **Chọn mềm cứng**: cần bóng đổ rõ nét hoặc phân tách khối mạnh thì dùng cạnh cứng, cần chuyển tiếp dịu thì dùng cạnh mềm
+5. **Kiểm tra nhất quán không gian**: hướng sáng dùng các điểm neo thực tế như phía cửa sổ, ngoài cửa, gần đèn bàn; đổi góc máy không được dời nguồn sáng sang phía đối diện
+6. **Kiểm tra phạm vi hành động**: nhân vật đi từ chỗ sáng vào chỗ tối, ánh sáng nhận được thay đổi theo vị trí; mở cửa, che chắn, tắt đèn có trình tự trước sau và trạng thái cuối. Nếu sau khi tắt đèn vẫn cần nhìn rõ một động tác nào đó (như nhét chìa khóa vào ngăn kéo), phải kiểm tra trước xem trong không gian có sẵn căn cứ như khe sáng qua cửa, đèn đường ngoài cửa sổ hay không, hoặc dời động tác lên trước lúc tắt đèn; không được tự ý thêm một ô cửa sổ hay một vầng trăng trong Prompt tạo sinh để cứu nguy
 
-主光负责塑形，环境或反弹光保留暗部信息；是否加分离光由可读性决定，不默认三点布光。深色人物不一定需要轮廓光，可用背景明度、姿态、留白区分。低照度不等于一律压黑，低反差也不等于全画面一样亮；光线软硬看投影边缘的过渡，不拿冷暖或明暗代替，也不把"柔光"当成欢快场面的必然配方。
+Ánh sáng chính phụ trách tạo khối, ánh sáng môi trường hoặc ánh sáng phản xạ giữ lại thông tin vùng tối; có thêm ánh sáng tách nền hay không do tính dễ đọc quyết định, không mặc định dùng chiếu sáng 3 điểm. Nhân vật tối màu không nhất thiết phải có ánh sáng viền, có thể phân tách bằng độ sáng hậu cảnh, tư thế, khoảng trống. Độ rọi thấp không đồng nghĩa với việc ép đen toàn bộ, độ tương phản thấp cũng không đồng nghĩa với cả khung hình sáng đều như nhau; độ mềm cứng của ánh sáng nhìn vào sự chuyển tiếp ở rìa bóng đổ, không lấy nóng lạnh hay sáng tối thay thế, cũng không coi "ánh sáng mềm" là công thức tất yếu cho cảnh vui tươi.
 
-## 四、照明合同：落进提示词的八项
+## Bốn. Hợp đồng chiếu sáng: Tám hạng mục đưa vào Prompt
 
-用光六步是想法；写进视频提示词的光照块时，写满这八项：
+Sáu bước bố trí ánh sáng là tư duy; khi viết vào khối chiếu sáng của Prompt video, hãy viết đủ tám hạng mục này:
 
-| 项 | 写法示例 |
+| Hạng mục | Ví dụ cách viết |
 |---|---|
-| 主光源 | 窗外阴天天光 / 桌上一盏钨丝台灯 |
-| 方向 | 从画面右后方来，仰角约 8°，影子朝左前方 |
-| 相机在光哪一侧 | 相机在暗侧（侧逆光）/ 相机在亮侧（顺光） |
-| 主体明暗面 | 脸的左半在光里，右半沉进阴影 |
-| 背景亮度 | 背景比主体亮一档 / 背景压暗到只剩轮廓 |
-| 曝光优先 | 按窗外曝光，允许脸进深阴影 / 按脸曝光 |
-| 允许的高光 | 逐条列：湿路缘、钢管边缘、一次眼神光 |
-| 明暗比 | 亮面与暗面约 2:1（柔和）或 4:1（强烈） |
+| Nguồn sáng chính | Ánh sáng bầu trời âm u ngoài cửa sổ / Một chiếc đèn bàn dây tóc vonfram trên bàn |
+| Hướng sáng | Chiếu từ phía sau bên phải khung hình, góc ngẩng khoảng 8°, bóng đổ về phía trước bên trái |
+| Máy quay ở phía nào của ánh sáng | Máy quay ở phía tối (ngược sáng chếch) / Máy quay ở phía sáng (thuận sáng) |
+| Mặt sáng tối của chủ thể | Nửa trái khuôn mặt nằm trong ánh sáng, nửa phải chìm vào bóng tối |
+| Độ sáng hậu cảnh | Hậu cảnh sáng hơn chủ thể một nấc / Hậu cảnh ép tối chỉ còn lại đường viền |
+| Ưu tiên phơi sáng | Phơi sáng theo ngoài cửa sổ, cho phép khuôn mặt chìm vào bóng tối sâu / Phơi sáng theo khuôn mặt |
+| Vùng sáng chói cho phép | Liệt kê từng mục: mép đường ướt, cạnh ống thép, một điểm bắt sáng trong mắt |
+| Tỷ lệ sáng tối | Mặt sáng và mặt tối khoảng 2:1 (dịu) hoặc 4:1 (mạnh) |
 
-- **色温写数字**：主光 3400K、阴影侧天光 6800K、钠灯约 2000K（按实际光源改）。双色温同场（如室内暖灯加窗外冷天光）写清各自照哪一侧、在哪里交界过渡。
-- **明暗写比值**：只写"高对比"等于没写。
-- **把八项写够厚度**：视频提示词里的光照块通常要写满一整段（只写一句"黄昏、逆光、很暖"，出来只是平光加一层橙色滤镜）。
-- **要防的光照失效**（平光、美颜补光、棚灯主光、塑料感高光）不算八项，不进描述性光照正文：先在光照块里用正面状态锁死（"脸留在深阴影里，只靠轮廓光与地面反弹显出细节；所有光都来自画内可见光源；高光只落在真实湿面与金属边"），确需负面限制时放进约束位置，且绝不自相矛盾（一边要剪影，一边在锁定里写"全员脸部清晰可见"）。
-- **一场一条光向**，反打也一样：判定就是反打镜里光源是否还在同一空间侧。反打换了观察方向，光相对于房间地标不变，但相对于相机和画面左右要跟着换算（正打时窗光从画面左来照亮他左脸，反打看对面人时，同一扇窗在画面右、照亮对面人的右脸），不能机械把"左脸受光"复制到反打镜。
-- **静态资产图与动态视频分车道**：图片资产可按需用机身、镜头或胶片名锚定质感；视频模型对器材词几乎不响应，光照与质感一律写成画面上看得见的明暗、色温、衰减与高光结果。颗粒、质感只写一行，叠三行会和模型自带的质感打架。
+- **Nhiệt độ màu viết bằng con số**: ánh sáng chính 3400K, ánh sáng trời phía bóng tối 6800K, đèn natri khoảng 2000K (đổi theo nguồn sáng thực tế). Khi hai nhiệt độ màu xuất hiện cùng lúc (ví dụ đèn ấm trong nhà kết hợp ánh sáng trời lạnh ngoài cửa sổ), viết rõ mỗi nguồn chiếu vào phía nào và giao nhau chuyển tiếp ở đâu.
+- **Sáng tối viết bằng tỷ lệ**: chỉ viết "tương phản cao" thì coi như chưa viết.
+- **Viết đủ độ dày cho tám hạng mục**: khối chiếu sáng trong Prompt video thường phải viết đủ một đoạn văn hoàn chỉnh (nếu chỉ viết một câu "hoàng hôn, ngược sáng, rất ấm", kết quả ra chỉ là ánh sáng phẳng cộng thêm một lớp filter màu cam).
+- **Các lỗi chiếu sáng cần phòng tránh** (ánh sáng phẳng, đèn bù sáng làm đẹp, ánh sáng chính kiểu đèn studio, vùng bóng loáng giả nhựa) không tính vào tám hạng mục, không đưa vào phần mô tả chiếu sáng chính văn: trước hết hãy khóa chặt bằng trạng thái khẳng định ngay trong khối chiếu sáng ("khuôn mặt giữ trong bóng tối sâu, chỉ lộ chi tiết nhờ ánh sáng viền và ánh sáng hắt từ mặt đất; toàn bộ ánh sáng đều xuất phát từ nguồn sáng nhìn thấy trong khung hình; điểm sáng chói chỉ rơi trên bề mặt ướt thực tế và cạnh kim loại"), khi thực sự cần giới hạn phủ định mới đưa vào vị trí ràng buộc, và tuyệt đối không tự mâu thuẫn (một bên đòi bóng đen silhouette, một bên trong phần khóa lại viết "mặt mọi người đều nhìn rõ").
+- **Một cảnh một hướng sáng**, cảnh quay ngược (shot đáp) cũng vậy: tiêu chí phán đoán là trong cảnh quay ngược, nguồn sáng có còn nằm cùng phía không gian hay không. Cảnh quay ngược đã đổi hướng quan sát, ánh sáng so với các mốc cố định trong phòng không đổi, nhưng so với máy quay và trái/phải khung hình thì phải quy đổi theo (khi quay thuận, ánh sáng cửa sổ chiếu từ bên trái khung hình làm sáng nửa mặt trái của anh ta; khi quay ngược nhìn người đối diện, chính ô cửa sổ đó nằm ở bên phải khung hình, chiếu sáng nửa mặt phải của người đối diện), không được máy móc sao chép "nửa mặt trái nhận sáng" sang cảnh quay ngược.
+- **Tách làn giữa ảnh Asset tĩnh và video động**: ảnh tĩnh có thể dùng tên thân máy, ống kính hoặc tên phim nhựa để neo chất liệu hình ảnh khi cần; model video hầu như không phản hồi với từ ngữ thiết bị, chiếu sáng và chất liệu hình ảnh nhất loạt viết thành kết quả sáng tối, nhiệt độ màu, độ suy giảm và điểm sáng chói nhìn thấy được trên khung hình. Hạt phim (grain) và chất liệu chỉ viết một dòng, chồng ba dòng sẽ đánh nhau với chất liệu có sẵn của model.
 
-**模型有很强的补光先验**：不写曝光优先，脸一定会被补亮。要逆光就写死：
+**Model có thiên kiến bù sáng rất mạnh**: không viết ưu tiên phơi sáng, khuôn mặt chắc chắn sẽ bị đánh sáng bù. Muốn ngược sáng thì phải viết khóa cứng:
 
-> 主体始终在相机与更亮的背景之间，相机在主体的阴影侧。按背景曝光，脸保持在深阴影里，只靠轮廓光、湿润高光和眼中一点高光交代细节。撑住画面的是剪影与轮廓。
+> Chủ thể luôn nằm giữa máy quay và hậu cảnh sáng hơn, máy quay ở phía bóng tối của chủ thể. Phơi sáng theo hậu cảnh, khuôn mặt giữ trong bóng tối sâu, chỉ dựa vào ánh sáng viền, độ bóng ẩm và một chấm sáng nhỏ trong mắt để thể hiện chi tiết. Thứ nâng đỡ khung hình là bóng đen (silhouette) và đường viền.
 
-上一版跑出来还是平光、脸被补亮，下一版在曝光优先里直接加一句硬锁：**"全镜按逆光与背景亮区曝光，不为脸补光；允许脸沉入压实的深阴影，靠剪影与轮廓线撑住画面。"**
+Nếu bản chạy trước vẫn ra ánh sáng phẳng, khuôn mặt bị bù sáng, thì ở bản tiếp theo hãy thêm thẳng một câu khóa cứng vào mục ưu tiên phơi sáng: **"Toàn bộ Shot phơi sáng theo ngược sáng và vùng sáng hậu cảnh, không bù sáng cho khuôn mặt; cho phép khuôn mặt chìm vào bóng tối sâu được nén chặt, dựa vào bóng đen (silhouette) và đường viền để nâng đỡ khung hình."**
 
-要自然低照度：
+Muốn ánh sáng thấp tự nhiên:
 
-> 只有自然光：［时段 / 光源］，暗而冷，深阴影，真实衰减，明暗对比强，整体低调略欠曝。每个光源都小而收在自己的范围里，光只落在场景上。
+> Chỉ có ánh sáng tự nhiên: [Khung giờ / Nguồn sáng], tối và lạnh, bóng tối sâu, độ suy giảm thực tế, tương phản sáng tối mạnh, tổng thể low-key hơi thiếu sáng nhẹ. Mỗi nguồn sáng đều nhỏ và thu gọn trong phạm vi riêng của nó, ánh sáng chỉ rơi lên bối cảnh.
 
-## 五、色比与色板
+## Năm. Tỷ lệ màu & Bảng màu
 
-- 色板写成**占比 + 真实色名**："六成暖赭、三成深炭、一成锈红"；不写"氛围感配色"。占比从已确认的画风、场景母版或参考图里提取，不每镜临时编一套新比例去和资产本色打架。
-- 常用 60:30:10：主色 / 次色 / 强调色。强调色只给观众该看的那一处。
-- 跨板、跨镜统一调色时，写一句关系而不是一串形容词："低饱和、冷灰主导，［暖色元素］是唯一的暖对比，暗部压实，克制的自然调色，柔和的低反差"。这句属于画风范围的，应已写进画风文字；镜头里只补本镜的占比。
-- 用户还没定下光色倾向时，可在四类基础关系里挑两三个方向让他比对：**克制自然层次**（收敛色偏，靠构图与动作抓重点）、**柔和亮部与中间调**（压住刺眼高光与硬反差，但保住轮廓不泛白）、**有限冷暖分离**（靠已有光源色差把主体从背景摘出来，不把所有夜景都刷成青橙套路）、**少量亮区配浓密暗部**（靠强轮廓与遮蔽顺序讲故事，但不能吞掉必看动作）。选定一种主关系后再加少量质感，不同时叠满褪色、重颗粒、强辉光与高锐化。
-- 要防"一个词把调性推成漫画"：两端同时夹住，写明两端各是什么（"写实到能看见毛孔，但不到冷峻纪录片的灰"）。
+- Bảng màu viết thành **tỷ lệ phần trăm + tên màu thực tế**: "60% nâu đất ấm, 30% than đậm, 10% đỏ gỉ sét"; không viết "phối màu giàu không khí". Tỷ lệ trích xuất từ phong cách mỹ thuật đã xác nhận, bản gốc bối cảnh hoặc ảnh tham chiếu, không tự bịa ra một bộ tỷ lệ mới ở mỗi Shot để đánh nhau với màu gốc của Asset.
+- Thường dùng 60:30:10: màu chính / màu phụ / màu nhấn. Màu nhấn chỉ dành cho duy nhất một chỗ mà khán giả cần nhìn.
+- Khi thống nhất chỉnh màu xuyên suốt các bảng và các Shot, viết một câu quan hệ thay vì một chuỗi tính từ: "độ bão hòa thấp, xám lạnh chủ đạo, [yếu tố màu ấm] là điểm đối lập ấm duy nhất, vùng tối nén chặt, chỉnh màu tự nhiên tiết chế, độ tương phản thấp dịu nhẹ". Câu thuộc phạm vi phong cách mỹ thuật này lẽ ra đã phải viết vào văn bản phong cách; trong Shot chỉ bổ sung tỷ lệ của riêng Shot này.
+- Khi người dùng chưa chốt khuynh hướng ánh sáng và màu sắc, có thể chọn hai ba hướng trong bốn nhóm quan hệ cơ bản để họ đối chiếu: **phân tầng tự nhiên tiết chế** (thu gọn độ lệch màu, dựa vào bố cục và động tác để nắm trọng tâm), **vùng sáng và midtone dịu nhẹ** (kìm hãm vùng sáng chói gắt và tương phản cứng, nhưng giữ đường nét không bị bạc trắng), **tách nóng lạnh có giới hạn** (dựa vào chênh lệch màu của nguồn sáng sẵn có để tách chủ thể khỏi hậu cảnh, không quét mọi cảnh đêm thành lối mòn xanh-cam), **vùng sáng ít đi kèm vùng tối dày đặc** (dựa vào đường viền mạnh và trình tự che khuất để kể chuyện, nhưng không được nuốt mất động tác bắt buộc phải thấy). Sau khi chọn xong một quan hệ chính mới thêm một lượng nhỏ chất liệu, không chồng cùng lúc vừa bạc màu, hạt nặng, quầng sáng mạnh và độ sắc nét cao.
+- Cần đề phòng "một từ đẩy tông phim thành truyện tranh": kẹp chặt cả hai đầu, viết rõ hai đầu là gì ("chân thực tới mức nhìn thấy lỗ chân lông, nhưng chưa tới mức xám xịt của phim tài liệu lạnh lẽo").
 
-## 六、按媒介换控制对象
+## Sáu. Đổi đối tượng kiểm soát theo phương tiện thể hiện
 
-| 媒介 | 优先控制 | 常见误用 |
+| Phương tiện | Ưu tiên kiểm soát | Lỗi dùng nhầm phổ biến |
 |---|---|---|
-| 二维平涂 / 赛璐璐 | 角色主色、线稿、阴影色块形状与边界、主体与背景的明度层级 | 加真实皮肤散射、复杂反射、随机渐变，做成立体塑料 |
-| 二维水彩 / 绘画 | 色块融合、边缘软硬、纸面或笔触一致、关键轮廓清晰 | 把硬黑线和硬边阴影当成所有二维的必要项 |
-| 三维（风格化或写实） | 体积、光源关系、反弹色、粗糙度与高光、必要透光 | 所有材质同一光泽；无依据加雾、景深、轮廓光 |
-| 写实影像 | 曝光关系、可信光源、肤色差异、服装识别、亮部过渡 | 磨平皮肤、统一肤色、用重滤镜掩盖照明矛盾 |
+| 2D tô phẳng / Cel-shading | Màu chủ đạo nhân vật, nét vẽ (lineart), hình dạng và ranh giới mảng bóng đổ, phân tầng độ sáng giữa chủ thể và hậu cảnh | Thêm tán xạ da thực tế, phản xạ phức tạp, chuyển sắc ngẫu nhiên, làm thành khối nhựa 3D |
+| 2D màu nước / Hội họa | Hòa trộn mảng màu, rìa mềm cứng, tính nhất quán của mặt giấy hoặc nét cọ, đường nét then chốt rõ ràng | Coi nét đen cứng và bóng đổ cạnh cứng là thứ bắt buộc cho mọi phong cách 2D |
+| 3D (Cách điệu hoặc Chân thực) | Khối lượng, quan hệ nguồn sáng, màu phản xạ, độ nhám & độ bóng, độ xuyên sáng cần thiết | Mọi chất liệu cùng một độ bóng; thêm sương mù, độ sâu trường ảnh, ánh sáng viền không có căn cứ |
+| Hình ảnh chân thực | Quan hệ phơi sáng, nguồn sáng đáng tin cậy, sự khác biệt màu da, nhận diện trang phục, chuyển tiếp vùng sáng | Làm mịn da quá đà, đồng nhất màu da, dùng bộ lọc màu nặng để che giấu mâu thuẫn chiếu sáng |
 
-二维先看缩小后色块还分不分得开；线稿可黑、可彩或弱化，阴影色块面积与边缘要跨镜稳定，气氛光染色时仍要保住角色主色可认。非写实漫剧遇高燃能力爆发、暗黑气场或强情绪冲击时，优先拉大明暗色块面积对比、加深硬边投影或切高反差单色背景，加一道锐利的亮色轮廓边或局部发光锚点，不套写实三维的柔光散射，也不让发光糊掉五官与线稿。三维先看材质差异：哑光布与金属不该同一高光，透明物不是把不透明物调浅，透光只给皮肤、蜡、薄叶这类材质。雾、景深、辉光只在有依据且不遮信息时用。写实方向要保住不同人物各自的肤色差异，不把同场所有人的脸刷成同一种粉橙色。
+Với 2D, trước tiên hãy thu nhỏ khung hình lại xem các mảng màu còn tách biệt được không; nét vẽ có thể đen, có màu hoặc làm mờ đi, diện tích và rìa mảng bóng đổ phải ổn định xuyên suốt các Shot, khi bị ánh sáng không khí nhuộm màu vẫn phải giữ được màu chủ đạo nhân vật để nhận diện. Với phim hoạt hình/truyện tranh phi chân thực khi gặp cảnh bùng nổ năng lượng cao trào, khí thế hắc ám hoặc xung kích cảm xúc mạnh, ưu tiên kéo giãn độ tương phản diện tích mảng sáng tối, làm đậm bóng đổ cạnh cứng hoặc cắt sang nền đơn sắc tương phản cao, thêm một đường viền sáng sắc bén hoặc điểm neo phát sáng cục bộ, không áp dụng tán xạ ánh sáng mềm của 3D chân thực, cũng không để quầng phát sáng làm nhòe ngũ quan và nét vẽ. Với 3D, trước tiên phải nhìn vào sự khác biệt chất liệu: vải lì và kim loại không thể có cùng điểm sáng chói, vật trong suốt không phải là làm nhạt vật đục đi, độ xuyên sáng chỉ dành cho các chất liệu như da, sáp, lá mỏng. Sương mù, độ sâu trường ảnh, quầng sáng chỉ dùng khi có căn cứ và không che khuất thông tin. Với hướng chân thực, phải giữ được sự khác biệt màu da riêng của từng nhân vật, không quét khuôn mặt mọi người trong cùng một cảnh thành cùng một màu hồng cam.
 
-## 七、场内稳定、场间有依据地变化
+## Bảy. Ổn định trong cảnh, thay đổi có căn cứ giữa các cảnh
 
-先固定共同基底：媒介质感、综合色彩关系、明暗范围、资产保护；再按日夜内外做必要适配。同地点、同时间状态继承同一基底，子区域和反打不另起风格。
+Trước tiên cố định lớp nền chung: chất liệu phương tiện, quan hệ màu sắc tổng thể, dải sáng tối, bảo vệ Asset; sau đó mới thích ứng cần thiết theo ngày/đêm, trong nhà/ngoài trời. Cùng địa điểm, cùng trạng thái thời gian thì kế thừa cùng một lớp nền, các khu vực con và cảnh quay ngược không được tự lập phong cách riêng.
 
-跨场统一的是关系与处理方式，不是所有场同一亮度。确需变化时写"触发 → 起态 → 可见过程 → 终态 → 影响范围"，区分真实光源事件与主观化表达。同一空间被拆成多条连续片段时，下一条的起态必须继承上一条结尾已生效的受光状态（如第一条角色走进红色应急灯下，第二条开场就要保留红光投射与阴影位置，不能重置回走廊入口的中性光，也不能把门板本色改写成红门；若中途灯灭，写清熄灭时点与剩余微光来源）。
+Thống nhất giữa các cảnh là thống nhất về mối quan hệ và cách xử lý, không phải mọi cảnh đều có cùng một độ sáng. Khi thực sự cần thay đổi, viết rõ "Kích hoạt → Trạng thái đầu → Quá trình nhìn thấy được → Trạng thái cuối → Phạm vi ảnh hưởng", phân biệt sự kiện nguồn sáng thực tế với biểu đạt chủ quan. Khi cùng một không gian bị chia thành nhiều đoạn clip liên tiếp, trạng thái đầu của đoạn tiếp theo bắt buộc phải kế thừa trạng thái chiếu sáng đã có hiệu lực ở cuối đoạn trước (ví dụ đoạn đầu nhân vật bước vào dưới ánh đèn khẩn cấp màu đỏ, thì mở đầu đoạn thứ hai phải giữ nguyên ánh đỏ chiếu xuống và vị trí bóng đổ, không được đặt lại về ánh sáng trung tính ở cửa hành lang, cũng không được sửa màu gốc của cánh cửa thành cửa màu đỏ; nếu giữa chừng đèn tắt, phải viết rõ thời điểm tắt và nguồn ánh sáng yếu còn sót lại).
 
-相邻片段用**已采用的真实结果**核对亮度、冷暖、阴影与光源状态，不只比计划写的参数。实拍或既有画面配生成补镜时，补镜直接抄既有画面的主光方向、色温、暗部密度与颗粒，不另起炉灶。
+Các đoạn liền kề phải đối chiếu độ sáng, nóng lạnh, bóng đổ và trạng thái nguồn sáng bằng **kết quả thực tế đã được phê duyệt**, chứ không chỉ so sánh các thông số viết trên kế hoạch. Khi quay thực tế hoặc dùng khung hình có sẵn phối hợp với Shot tạo sinh bổ sung, Shot bổ sung sao chép trực tiếp hướng sáng chính, nhiệt độ màu, mật độ vùng tối và hạt phim của khung hình có sẵn, không tự dựng lại từ đầu.
 
-## 八、出问题先定位层次
+## Tám. Xảy ra vấn đề thì định vị tầng lớp trước
 
-- 本色被改错 → 回资产设计
-- 方向不对 → 查空间与受光
-- 综合色偏不对 → 调风格块
+- Màu gốc bị sửa sai → Quay lại thiết kế Asset
+- Hướng sáng không đúng → Kiểm tra không gian và chiếu sáng
+- Thiên hướng màu tổng thể sai → Chỉnh khối phong cách
 
-不要一发现问题就三层全部重做。
+Đừng vừa thấy lỗi là làm lại cả ba lớp.
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 平光、脸被补亮 | 补光先验，曝光优先没写 | 写死曝光优先，允许脸进深阴影；仍平就改侧逆光构图 |
-| 没有真正的黑 | 曝光优先与背景亮度缺席 | 写满照明合同八项 |
-| 全身油亮、高光铺满 | 高光没有被列举 | 只允许列出的那几处高光 |
-| 光向跨镜变化，正反打像两个片场 | 光没被当成连续物理事实，或反打没换算画面左右 | 一场一条空间光向；反打时按地标换算光在画面哪一侧与照亮哪半边脸 |
-| 明暗差别随机 | "高对比"只是形容词 | 写比值（如 2:1、4:1） |
-| 阴影方向打架，或雨夜用了正午色温、火光发冷白 | 光源方向与色温没绑定具体物理源 | 写清单一主光源的侧向、仰角、影子落向与具体色温 K 值 |
-| 人和背景粘在一起，没有纵深 | 主体与背景明度相当、色相接近 | 拉开背景与主体的亮度层级（亮景压暗人作剪影，或暗景提亮受光面） |
-| 调色与参考图两张皮，每镜主色乱跳 | 60:30:10 比例是脱离参考硬编的 | 从已采用参考板与画风里提取主辅色占比，跨镜沿用 |
-| 颗粒重到像噪点 | 质感叠写 | 只留一行 |
-| 两个豪华内景像同一个景 | 只靠"豪华"区分 | 用工艺与年代区分：做旧对抛光 |
-| 每个镜头都被拖回现代 | 年代只是设定，不是规则 | 年代写成规则，进画风与每块板 |
+| Ánh sáng phẳng, mặt bị bù sáng | Thiên kiến bù sáng, chưa viết ưu tiên phơi sáng | Viết khóa cứng ưu tiên phơi sáng, cho phép mặt chìm vào bóng tối sâu; vẫn phẳng thì đổi sang bố cục ngược sáng chếch |
+| Không có màu đen thực sự | Thiếu ưu tiên phơi sáng và độ sáng hậu cảnh | Viết đủ tám hạng mục của hợp đồng chiếu sáng |
+| Toàn thân bóng nhẫy, điểm sáng chói tràn lan | Điểm sáng chói chưa được liệt kê | Chỉ cho phép đúng mấy chỗ sáng chói đã liệt kê |
+| Hướng sáng thay đổi giữa các Shot, quay thuận/ngược trông như hai phim trường | Ánh sáng chưa được coi là sự thật vật lý liên tục, hoặc khi quay ngược chưa quy đổi trái phải khung hình | Một cảnh một hướng sáng không gian; khi quay ngược phải quy đổi theo mốc địa hình xem ánh sáng nằm bên nào khung hình và chiếu sáng nửa mặt nào |
+| Sáng tối chênh lệch ngẫu nhiên | "Tương phản cao" chỉ là tính từ | Viết tỷ lệ (như 2:1, 4:1) |
+| Hướng bóng đổ đánh nhau, hoặc đêm mưa lại dùng nhiệt độ màu giữa trưa, ánh lửa phát ra màu trắng lạnh | Hướng nguồn sáng và nhiệt độ màu chưa gắn với nguồn vật lý cụ thể | Viết rõ hướng chếch, góc ngẩng, hướng bóng đổ và giá trị K nhiệt độ màu cụ thể của một nguồn sáng chính duy nhất |
+| Người và hậu cảnh dính vào nhau, không có chiều sâu | Chủ thể và hậu cảnh có độ sáng tương đương, sắc độ gần nhau | Kéo giãn phân tầng độ sáng giữa hậu cảnh và chủ thể (cảnh sáng ép tối người làm bóng đen silhouette, hoặc cảnh tối nâng sáng mặt đón sáng) |
+| Chỉnh màu và ảnh tham chiếu lệch tông như hai lớp tách rời, màu chủ đạo mỗi Shot nhảy loạn | Tỷ lệ 60:30:10 bịa cứng tách rời khỏi tham chiếu | Trích xuất tỷ lệ màu chính/phụ từ bảng tham chiếu và phong cách đã duyệt, dùng xuyên suốt các Shot |
+| Hạt phim nặng như nhiễu | Viết chồng chất chất liệu | Chỉ giữ lại một dòng |
+| Hai nội cảnh sang trọng trông như cùng một bối cảnh | Chỉ phân biệt bằng chữ "sang trọng" | Phân biệt bằng kỹ thuật chế tác và niên đại: làm cũ đối lập với đánh bóng |
+| Mọi Shot đều bị kéo ngược về thời hiện đại | Niên đại chỉ là thiết lập, chưa phải quy tắc | Viết niên đại thành quy tắc, đưa vào phong cách mỹ thuật và từng bảng |
 
-## 九、数值什么时候能写
+## Chín. Khi nào mới được viết con số
 
-数值要带作用对象、单位、参照基准；"对比度 70"没有定义，跨软件不能复用。色值要说明它是阴影色偏、资产本色还是光色。光源色温、相机白平衡、画面最终冷暖是三个概念，不能互推。二维平涂没有真实灯光模型时，直接写"偏冷 / 偏暖"，不为每个色块编色温。
+Con số phải đi kèm đối tượng tác động, đơn vị, mốc tham chiếu; "độ tương phản 70" không có định nghĩa, không thể tái sử dụng giữa các phần mềm. Giá trị màu phải ghi rõ đó là thiên hướng màu vùng tối, màu gốc Asset hay màu ánh sáng. Nhiệt độ màu nguồn sáng, cân bằng trắng máy quay, và nóng lạnh cuối cùng của khung hình là ba khái niệm khác nhau, không thể suy ra lẫn nhau. Với 2D tô phẳng không có mô hình đèn thực tế, viết thẳng "ngả lạnh / ngả ấm", không bịa nhiệt độ màu cho từng mảng màu.
 
-提示词里的参数是目标描述，不能据此宣称输出已经达标；验收看实际画面。
+Thông số trong Prompt là mô tả mục tiêu, không thể dựa vào đó để tuyên bố kết quả đầu ra đã đạt chuẩn; nghiệm thu phải nhìn vào khung hình thực tế.

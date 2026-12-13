@@ -1,127 +1,127 @@
-# 游戏PV
+# PV Game
 
-只干一件事：**让人想玩**。素材是实机还是 CG 决定可信度，卖点只留一个决定记忆点。
+Chỉ làm một việc duy nhất: **khiến người xem muốn chơi**. Tư liệu là gameplay thực tế hay CG quyết định độ tin cậy; chỉ giữ lại một điểm bán hàng duy nhất để quyết định độ ghi nhớ.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：概念预告、玩法预告、上市预告、版本更新预告、实机演示片；目的是让人预约、加愿望单、下载、回坑；15–180 秒。
-- 不适用：玩的过程与高光 → `gameplayEdit.md`；只讲一个角色 → `characterShort.md`；拿现成作品重剪 → `fanEdit.md`；卖货、留资、投信息流 → `ecommerceAds/`。
-- **一句话判据：看完知道"这游戏怎么玩"和"下一步做什么"吗？** 只有氛围、没有动作，先补核心玩法与行动号召。游戏连一段能录的画面都没有，先出概念案并标"非实机"。
+- Áp dụng: trailer ý tưởng (concept trailer), trailer gameplay, trailer ra mắt, trailer cập nhật phiên bản, video demo gameplay thực tế; mục đích là để người xem đặt trước, thêm vào wishlist, tải xuống, quay lại chơi; 15–180 giây.
+- Không áp dụng: quá trình chơi và các pha highlight → `gameplayEdit.md`; chỉ kể về một nhân vật → `characterShort.md`; dựng lại từ tác phẩm có sẵn → `fanEdit.md`; bán hàng, thu thập lead, chạy quảng cáo newsfeed → `ecommerceAds/`.
+- **Tiêu chí một câu: Xem xong có biết "game này chơi như thế nào" và "bước tiếp theo làm gì" không?** Nếu chỉ có không khí mà không có hành động, hãy bổ sung gameplay cốt lõi và lời kêu gọi hành động trước. Nếu game thậm chí chưa có một đoạn hình ảnh nào quay được, hãy làm bản concept trước và ghi rõ "Không phải cảnh gameplay thực tế".
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-一次一个，已知的跳过。
+Hỏi từng câu một, bỏ qua câu đã biết.
 
-1. 做哪种预告：概念预告、玩法演示、上市预告、版本更新，还是 30 秒短版？——决定比例、时长、节奏。
-2. 看完做什么：预约、加愿望单、下载、更新，还是只是记住？——决定最后 5 秒。
-3. 素材是实机、CG，还是两者都有？——决定画面分工。
-4. 最想突出的那一个核心玩法或卖点是什么？——一条片子只卖一个。
+1. Làm loại trailer nào: trailer ý tưởng, demo gameplay, trailer ra mắt, cập nhật phiên bản, hay bản ngắn 30 giây? —— Quyết định tỷ lệ khung hình, thời lượng, nhịp điệu.
+2. Xem xong làm gì: đặt trước, thêm vào wishlist, tải xuống, cập nhật, hay chỉ để ghi nhớ? —— Quyết định 5 giây cuối.
+3. Tư liệu là gameplay thực tế, CG, hay có cả hai? —— Quyết định phân công hình ảnh.
+4. Một gameplay cốt lõi hoặc điểm bán hàng muốn nhấn mạnh nhất là gì? —— Một video chỉ bán một điểm duy nhất.
 
-两次都"都行"，落保守值：横版 60 秒上市预告，说明可推翻；卖点问不出来，给两个方向让他挑。
+Nếu cả hai lần đều trả lời "sao cũng được", chốt phương án an toàn: trailer ra mắt bản ngang 60 giây, nêu rõ có thể thay đổi; nếu không hỏi ra được điểm bán hàng, đưa ra hai hướng để khách hàng chọn.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 概念 60–120 秒；玩法 60–180 秒；上市 60 秒；版本更新 45 秒；短版 30 秒；短片式 20–45 秒 | 按预告用途选档 |
-| 版本 | 横版与竖版各出一条母版 | 竖版重新构图，关键信息进中间六成 |
-| 单镜 | 主镜 1–3 秒，高光镜 0.5–1 秒 | 第 1 帧就在动，2 秒内给出一句看得懂的话 |
+| Thời lượng | Concept 60–120 giây; Gameplay 60–180 giây; Ra mắt 60 giây; Cập nhật phiên bản 45 giây; Bản ngắn 30 giây; Dạng short film 20–45 giây | Chọn mức theo mục đích trailer |
+| Phiên bản | Xuất một bản master ngang và một bản master dọc | Bản dọc bố cục lại khung hình, thông tin then chốt nằm trong 60% vùng giữa |
+| Từng cảnh | Cảnh chính 1–3 giây, cảnh highlight 0.5–1 giây | Khung hình thứ 1 đã chuyển động, trong vòng 2 giây đưa ra một câu dễ hiểu |
 
-## 四、结构
+## IV. Cấu trúc
 
-60 秒上市预告：
+Trailer ra mắt 60 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 钩子 | 0–3 秒 | 0–5% | 全片最猛的一帧，配一句 3–7 字的话；不解释，不放 logo |
-| 世界与身份 | 3–9 秒 | 5–15% | 这是哪、你是谁、要干什么，一句话说清 |
-| 核心循环 | 9–27 秒 | 15–45% | 玩家实际会做什么：打、跑、解、建、抽；一段一个动作 |
-| 升级 | 27–45 秒 | 45–75% | 敌人更大、地图更深、代价更高；让"还有更多"看得见 |
-| 峰值 | 45–54 秒 | 75–90% | 全片最贵的一镜；音乐落最重的一拍 |
-| 收口 | 54–60 秒 | 90–100% | 标题卡 + 日期 + 一个动作指令 |
+| Hook | 0–3 giây | 0–5% | Khung hình bùng nổ nhất toàn phim, kèm một câu 3–7 từ; không giải thích, không đặt logo |
+| Thế giới & Thân phận | 3–9 giây | 5–15% | Đây là đâu, bạn là ai, phải làm gì, nói rõ trong một câu |
+| Vòng lặp cốt lõi | 9–27 giây | 15–45% | Người chơi thực tế sẽ làm gì: đánh, chạy, giải đố, xây dựng, quay gacha; mỗi đoạn một hành động |
+| Leo thang | 27–45 giây | 45–75% | Kẻ địch lớn hơn, bản đồ sâu hơn, cái giá cao hơn; khiến cảm giác "vẫn còn nữa" hiện rõ |
+| Đỉnh điểm | 45–54 giây | 75–90% | Cảnh đắt giá nhất toàn phim; âm nhạc rơi vào nhịp nặng nhất |
+| Chốt hạ | 54–60 giây | 90–100% | Title card + Ngày tháng + Một lệnh hành động |
 
-30 秒投放版：钩子 0–3、核心循环 3–9、峰值 9–24（最贵的一镜连给两下）、收口 24–30 秒。
+Bản chạy quảng cáo 30 giây: Hook 0–3, Vòng lặp cốt lõi 3–9, Đỉnh điểm 9–24 (cảnh đắt giá nhất đánh liên tiếp hai nhịp), Chốt hạ 24–30 giây.
 
-变体：概念、玩法预告把核心循环拉长、升级压短，没实机就明说"非实机画面"；版本更新从老玩家视角写"新增什么、什么时候、为什么回来"；短片式只保钩子、核心循环、收口。
+Biến thể: Trailer concept, trailer gameplay kéo dài phần Vòng lặp cốt lõi và nén ngắn phần Leo thang, nếu không có gameplay thực tế thì nói rõ "Không phải cảnh gameplay thực tế"; bản cập nhật phiên bản viết từ góc nhìn người chơi cũ về "thêm gì mới, khi nào, tại sao nên quay lại"; dạng short film chỉ giữ Hook, Vòng lặp cốt lõi, Chốt hạ.
 
-三条硬约束：一条片子只卖一个卖点；实机与 CG 让观众分得清；最后 5 秒给"下一步做什么"。
+Ba ràng buộc cứng: Một video chỉ bán một điểm bán hàng; để khán giả phân biệt rõ giữa gameplay thực tế và CG; 5 giây cuối phải đưa ra "bước tiếp theo làm gì".
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm board | Ghi chú |
 |---|---|---|---|
-| 主角 / 关键角色 | 1–3 | 补 CG 时做 | 与实机模型同一设计，不另造第二版 |
-| 主场景 | 2–4 | 补 CG 时做（母版） | 一段一个地点 |
-| 标志武器 / 道具 | 1–2 | 视镜头 | 特写要看清结构时才做 |
-| logo 与标题卡 | 1 套 | 否 | 矢量源文件；后期合成，不交给模型画 |
-| 音乐、音效、字体 | 1 首 + 6–10 个 + 1–2 款 | 否 | 节拍与打击点清晰 |
+| Nhân vật chính / Nhân vật then chốt | 1–3 | Làm khi bổ sung CG | Cùng thiết kế với mô hình thực tế trong game, không tạo phiên bản thứ hai |
+| Bối cảnh chính | 2–4 | Làm khi bổ sung CG (bản master) | Mỗi đoạn một địa điểm |
+| Vũ khí / Đạo cụ biểu tượng | 1–2 | Tùy góc máy | Chỉ làm khi cảnh cận cần nhìn rõ cấu trúc |
+| Logo & Title card | 1 bộ | Không | File gốc vector; ghép ở hậu kỳ, không giao cho model vẽ |
+| Nhạc, SFX, Font chữ | 1 bài + 6–10 hiệu ứng + 1–2 font | Không | Nhịp beat và điểm va chạm rõ ràng |
 
-实机为主时不做新板；生成只补实机拍不到的 CG 段与氛围镜。
+Khi lấy gameplay thực tế làm chủ đạo thì không làm board mới; phần generate chỉ bổ sung các đoạn CG và cảnh không khí mà gameplay thực tế không quay được.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、三 | 不写故事，写卖点清单：只留一个主卖点，其余降为支撑；60 秒节拍表 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 三至七 | 补 CG 时角色板与实机模型对齐；板的身份优先于风格 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二、三、六、七；[镜头设计](../../methods/shotDesign.md) 二、七；[表演与动作](../../methods/actingAndMovement.md) 十、十一 | 按所选模型单次上限算条数，高光镜单独一条方便重跑；打斗写接触五段与打击感 |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) 一 | 先拼一版无声粗剪确认节奏，再生成；CG 与实机分开跑 |
-| S6 | [声音](../../methods/sound.md) 六、九 | 音乐先定，剪辑点贴拍；音效只补画面里没有的 |
+| S1 | [Kịch bản và lời bình](../../methods/scriptsAndNarration.md) I, II, III | Không viết truyện, viết danh sách điểm bán hàng: chỉ giữ lại một điểm bán hàng chính, các điểm còn lại hạ xuống làm phần bổ trợ; bảng nhịp 60 giây |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) III đến VII | Khi bổ sung CG, board nhân vật khớp với mô hình thực tế trong game; tính nhận diện của board ưu tiên hơn phong cách |
+| S4 | [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) II, III, VI, VII; [Thiết kế góc máy](../../methods/shotDesign.md) II, VII; [Diễn xuất và hành động](../../methods/actingAndMovement.md) X, XI | Tính số lượng clip theo giới hạn mỗi lần của model đã chọn, cảnh highlight tách thành một clip riêng để tiện chạy lại; cảnh chiến đấu viết rõ 5 giai đoạn tiếp xúc và lực đánh |
+| S5 | [Generate và chỉnh sửa](../../methods/generationAndRevision.md) I | Dựng trước một bản cắt thô không tiếng để xác nhận nhịp điệu rồi mới generate; chạy tách riêng CG và gameplay thực tế |
+| S6 | [Âm thanh](../../methods/sound.md) VI, IX | Chốt nhạc trước, điểm cắt bám theo nhịp beat; SFX chỉ bổ sung những gì trong hình ảnh chưa có |
 
-本类目用不上：故事与剧作（除非是剧情向概念片）。
+Danh mục này không dùng đến: Kể chuyện và biên kịch (trừ phi là phim concept thiên về cốt truyện).
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定时长与条数；问清实机还是 CG | 规格表 |
-| S1 | 卖点清单 + 节拍表 | 卖点表 + 节拍表 |
-| S2 | 只盘会入画的：录屏、角色、场景、logo、字体 | 资产表 |
-| S3 | 补 CG 时做角色与场景板 | 已采用资产 |
-| S4 | 补 CG 段提示词 | 逐条提示词 |
-| S5 | 无声粗剪 → 生成 → 拼接 | 已采用片段 |
-| S6 | 音乐、音效、标题卡 | 混音版 |
-| S7 | 横竖版与各时长分别验收 | 各版本成片 |
+| S0 | Chốt thời lượng và số lượng clip; hỏi rõ gameplay thực tế hay CG | Bảng quy cách |
+| S1 | Danh sách điểm bán hàng + Bảng nhịp | Bảng điểm bán hàng + Bảng nhịp |
+| S2 | Chỉ kiểm kê những gì sẽ lên hình: video quay màn hình, nhân vật, bối cảnh, logo, font chữ | Bảng tài sản |
+| S3 | Làm board nhân vật và bối cảnh khi bổ sung CG | Tài sản đã chốt |
+| S4 | Prompt cho đoạn CG bổ sung | Prompt từng clip |
+| S5 | Cắt thô không tiếng → Generate → Ghép nối | Các đoạn đã chốt |
+| S6 | Nhạc, SFX, Title card | Bản mix âm thanh |
+| S7 | Nghiệm thu riêng bản ngang, bản dọc và từng thời lượng | Thành phẩm các phiên bản |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 时长与第三节一致
-- [ ] 前 2 秒就在动，且有一句看得懂的话；没有 logo 开场、没有黑场
-- [ ] 全片只卖一个卖点，观众能一句话复述
-- [ ] 实机段与非实机段分得清
-- [ ] 最后 5 秒给了明确动作
-- [ ] 竖版没切掉准星、血条、字幕
+- [ ] Thời lượng khớp với Mục III
+- [ ] 2 giây đầu đã chuyển động và có một câu dễ hiểu; không mở đầu bằng logo, không có khung hình đen
+- [ ] Toàn phim chỉ bán một điểm bán hàng, khán giả có thể nhắc lại trong một câu
+- [ ] Đoạn gameplay thực tế và đoạn không phải gameplay thực tế phân biệt rõ ràng
+- [ ] 5 giây cuối đã đưa ra hành động rõ ràng
+- [ ] Bản dọc không cắt mất tâm ngắm, thanh máu, phụ đề
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 看完不知道怎么玩 | 只堆氛围 | 补一段 12–18 秒的"你实际会做什么" |
-| CG 被当成实机 | 没做区分 | 加"非实机画面"角标，或把实机段提前 |
-| 竖版把血条切了 | 居中裁切 | 按竖版重新构图 |
-| 音乐很响但没劲 | 剪辑点没贴拍 | 先定曲打拍点，再摆镜头 |
-| 结尾停在氛围上 | 没有行动号召 | 收口固定三件：标题卡、日期、动作指令 |
-| 实机录屏里 UI 挡住主体 | 录屏没关调试与多余界面 | 录专用的干净画面版本，或后期遮挡 |
-| 上市日期写错 | 用了旧版物料 | 发行方书面确认最终日期 |
+| Xem xong không biết chơi thế nào | Chỉ nhồi nhét không khí | Bổ sung một đoạn 12–18 giây về "bạn thực tế sẽ làm gì" |
+| CG bị hiểu nhầm là gameplay thực tế | Không làm phần phân biệt | Thêm nhãn góc "Không phải cảnh gameplay thực tế", hoặc đẩy đoạn gameplay thực tế lên sớm hơn |
+| Bản dọc cắt mất thanh máu | Cắt cúp từ chính giữa | Bố cục lại khung hình theo chiều dọc |
+| Nhạc rất to nhưng không có lực | Điểm cắt không khớp nhịp beat | Chốt nhạc đánh dấu nhịp beat trước, rồi mới xếp cảnh |
+| Kết thúc dừng lại ở không khí | Không có lời kêu gọi hành động | Phần chốt hạ cố định ba thứ: Title card, ngày tháng, lệnh hành động |
+| UI trong video quay gameplay thực tế che mất chủ thể | Khi quay màn hình chưa tắt giao diện debug và giao diện thừa | Quay riêng một bản hình ảnh sạch chuyên dụng, hoặc che đi ở hậu kỳ |
+| Viết sai ngày ra mắt | Dùng tư liệu phiên bản cũ | Bên phát hành xác nhận bằng văn bản ngày cuối cùng |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写；游戏是示意。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế; tựa game chỉ mang tính minh họa.
 
-- 需求："我们的独立游戏《守灯人》要上市了，做个 60 秒预告。"
-- 落值：实机为主，开头一段 CG 风暴；看完要"加愿望单"；卖点只留一个："夜里修灯，白天捡漂流物，灯灭了船就回不来"。
+- Yêu cầu: "Game indie *Người Gác Hải Đăng* của chúng tôi sắp ra mắt, làm một trailer 60 giây."
+- Chốt giá trị: Gameplay thực tế làm chủ đạo, mở đầu bằng một đoạn bão CG; xem xong cần "Thêm vào wishlist"; điểm bán hàng chỉ giữ một: "Đêm sửa đèn, ngày nhặt đồ trôi dạt, đèn tắt thì tàu không thể quay về".
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Đặt nội dung gì |
 |---|---|---|
-| 0–3 秒 | 钩子 | 一道巨浪砸向灯塔，灯闪了一下没灭；字幕"灯不能灭" |
-| 3–9 秒 | 世界与身份 | 你是孤岛上最后一个守灯人 |
-| 9–27 秒 | 核心循环 | 实机：夜里爬塔修灯，白天在沙滩捡零件 |
-| 27–45 秒 | 升级 | 风暴更大、零件更少、远处出现第一艘船 |
-| 45–54 秒 | 峰值 | 实机：灯重新亮起，光扫过海面，船调头靠岸 |
-| 54–60 秒 | 收口 | 标题卡 + 上市日期 + "加入愿望单" |
+| 0–3 giây | Hook | Một con sóng lớn đập vào ngọn hải đăng, đèn chớp một cái nhưng không tắt; phụ đề "Đèn không thể tắt" |
+| 3–9 giây | Thế giới & Thân phận | Bạn là người gác hải đăng cuối cùng trên hòn đảo cô độc |
+| 9–27 giây | Vòng lặp cốt lõi | Gameplay thực tế: đêm leo tháp sửa đèn, ngày nhặt linh kiện trên bãi biển |
+| 27–45 giây | Leo thang | Bão lớn hơn, linh kiện ít đi, phía xa xuất hiện con tàu đầu tiên |
+| 45–54 giây | Đỉnh điểm | Gameplay thực tế: đèn sáng trở lại, luồng sáng quét qua mặt biển, con tàu quay đầu cập bến |
+| 54–60 giây | Chốt hạ | Title card + Ngày ra mắt + "Thêm vào Wishlist" |
 
-开头 0–3 秒的巨浪是 CG 生成，角落标"非实机画面"；9 秒以后全部实机，并标"实机画面"。
+Con sóng lớn ở 0–3 giây đầu được generate bằng CG, góc màn hình ghi nhãn "Không phải cảnh gameplay thực tế"; từ giây thứ 9 trở đi toàn bộ là gameplay thực tế và ghi nhãn "Cảnh gameplay thực tế".
 
-最容易错的一处：开头的 CG 太好看，被当成实机。标清楚，并把实机段尽早放出来。
+Chỗ dễ sai nhất: CG mở đầu quá đẹp khiến người xem tưởng là gameplay thực tế. Phải ghi nhãn rõ ràng và đưa đoạn gameplay thực tế ra sớm nhất có thể.

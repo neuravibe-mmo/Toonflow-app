@@ -1,139 +1,139 @@
-# 科普讲解
+# Giải thích khoa học phổ thông
 
-交付**一条能被人转述的解释链**：现象 → 为什么 → 怎么个为什么 → 什么情况下不成立。判据：观众能不能用一句自己的话，把这条视频的因果讲给第三个人听？讲不出，只是把百科念了一遍。科普回答"为什么会这样"，教程回答"我该怎么操作"。
+Đầu ra là **một chuỗi giải thích có thể được người khác thuật lại**: Hiện tượng → Tại sao → Tại sao lại như vậy → Trong trường hợp nào thì không đúng. Tiêu chí đánh giá: Khán giả có thể dùng một câu nói theo cách hiểu của mình để kể lại quan hệ nhân quả của video này cho người thứ ba nghe không? Nếu không kể lại được, thì chỉ là đang đọc lại bách khoa toàn thư. Khoa học phổ thông trả lời "tại sao lại như vậy", còn hướng dẫn thực hành trả lời "tôi nên thao tác thế nào".
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：解释一个现象、原理、机制、误区；辟谣；概念科普；"为什么 X 会 Y"类选题。
-- 不适用：教人完成一件具体的事 → `skillTutorial.md`；有课时、章节、考核的系统课 → `courseVideo.md`；讲一部影视作品 → `filmCommentary.md`；商品卖点展示 → `ecommerceAds/productVideo.md`。
-- **一句话判据：删掉画面只剩口播，观众还能复述因果吗？** 能，是科普；必须看着操作才能跟上，是教程。
-- 前提：要拆掉的那个错误认知必须先说清——观众不知道自己错在哪，解释就没有落点。
+- Áp dụng: Giải thích một hiện tượng, nguyên lý, cơ chế, ngộ nhận; đính chính tin đồn; phổ cập khái niệm; các chủ đề dạng "tại sao X lại Y".
+- Không áp dụng: Dạy người ta hoàn thành một việc cụ thể → `skillTutorial.md`; khóa học hệ thống có tiết học, chương mục, kiểm tra → `courseVideo.md`; bình luận một tác phẩm phim ảnh → `filmCommentary.md`; trình diễn điểm bán hàng của sản phẩm → `ecommerceAds/productVideo.md`.
+- **Tiêu chí một câu: Xóa phần hình ảnh chỉ giữ lại lời thuyết minh, khán giả vẫn có thể thuật lại quan hệ nhân quả không?** Nếu được, là giải thích khoa học phổ thông; nếu bắt buộc phải nhìn thao tác mới theo kịp, là hướng dẫn thực hành.
+- Tiền đề: Nhận thức sai lầm cần phá bỏ phải được nói rõ ngay từ đầu — nếu khán giả không biết mình sai ở đâu, lời giải thích sẽ không có điểm rơi.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，每个给两个具体选项。
+Mỗi lần hỏi một câu, mỗi câu đưa ra hai lựa chọn cụ thể.
 
-1. **要纠正的是哪个具体误解？** "'骨头汤能补钙'，还是'隔夜水会致癌'？"——一个误解一条视频。
-2. **讲给谁？** "完全没基础的人，还是有点常识但记错了的人？"——决定第一句从常识切入还是从反例切入。
-3. **有没有能亲眼看见的证据？** "实验、显微、剖面、慢放、对比——哪个能做出来？"——一个都没有，改做访谈。
-4. **结论要落到哪一句？**——写不出这句，不进 S1。
-5. **做多长？** "60–180 秒短版，还是 5–10 分钟中长版？"——决定拆几环，不决定讲多深。
+1. **Ngộ nhận cụ thể nào cần đính chính?** "'Nước hầm xương có thể bổ sung canxi', hay 'nước để qua đêm gây ung thư'?" — Một ngộ nhận làm một video.
+2. **Nói cho ai nghe?** "Người hoàn toàn chưa có nền tảng, hay người có chút kiến thức phổ thông nhưng nhớ sai?" — Quyết định câu đầu tiên đi từ kiến thức thường thức hay đi từ phản ví dụ.
+3. **Có bằng chứng nào nhìn thấy tận mắt được không?** "Thí nghiệm, kính hiển vi, mặt cắt, phát chậm (slow-motion), đối chiếu — cái nào làm được?" — Nếu không có cái nào, chuyển sang làm phỏng vấn.
+4. **Kết luận cuối cùng chốt lại ở câu nào?** — Không viết ra được câu này thì chưa vào S1.
+5. **Làm dài bao nhiêu?** "Bản ngắn 60–180 giây, hay bản vừa và dài 5–10 phút?" — Quyết định tách thành mấy mắt xích, không quyết định độ sâu kiến thức.
 
-"你看着办"就落：拆一个误解、讲给零基础、一组对比实验、90 秒，说明可推翻。
+Nếu người dùng trả lời "tùy bạn" thì chốt: Phá một ngộ nhận, nói cho người chưa có nền tảng, một tổ hợp thí nghiệm đối chiếu, 90 giây, đồng thời nêu rõ có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 短视频时长 | 60–180 秒 | 超 180 秒走中长版或拆条 |
-| 中长版时长 | 5–10 分钟 | 超 8 分钟每 3–4 分钟一个小标题 |
-| 换画面 | 每 7–10 秒一次 | 换镜、换图表、换实验画面都算 |
-| 知识点配比 | 1 个核心 + 2–3 个支撑点 | 每点 ≤ 30 秒 |
-| 口播 | 每秒 4–5 字 | 术语首次出现加白话注解 |
-| 严谨边界 | 不把相关说成因果；不引用无法溯源的"研究表明"；结论带成立条件 | 素材与数据标来源 |
+| Thời lượng video ngắn | 60–180 giây | Vượt 180 giây chuyển sang bản vừa và dài hoặc tách tập |
+| Thời lượng bản vừa và dài | 5–10 phút | Vượt 8 phút thì cứ mỗi 3–4 phút có một tiêu đề phụ |
+| Đổi khung hình | Mỗi 7–10 giây một lần | Đổi cảnh, đổi biểu đồ, đổi hình ảnh thí nghiệm đều tính |
+| Tỷ lệ điểm kiến thức | 1 ý cốt lõi + 2–3 điểm hỗ trợ | Mỗi điểm ≤ 30 giây |
+| Lời thuyết minh | Mỗi giây 4–5 chữ | Thuật ngữ lần đầu xuất hiện phải kèm giải thích bình dân |
+| Ranh giới chặt chẽ | Không đánh đồng tương quan thành nhân quả; không trích dẫn "nghiên cứu chỉ ra" không rõ nguồn gốc; kết luận kèm điều kiện đúng | Tài liệu và số liệu phải ghi rõ nguồn |
 
-## 四、结构
+## IV. Cấu trúc
 
-90 秒基准；中长版按"一个机制环 45–90 秒"扩环，不增支撑点：
+Lấy mốc chuẩn 90 giây; bản vừa và dài mở rộng mắt xích theo tỷ lệ "một mắt xích cơ chế 45–90 giây", không tăng thêm điểm hỗ trợ:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 反常识结论 | 0–9 秒 | 0–10% | 一句与常识相反的结论或一个反常画面；不说"大家好、今天聊聊" |
-| 现象锚定 | 9–18 秒 | 10–20% | 一个具体场景，让观众确认"这说的是我" |
-| 机制第一环 | 18–45 秒 | 20–50% | 直接原因；一句因果一句话 |
-| 机制第二环 | 45–63 秒 | 50–70% | 再追问一层"那又为什么"——这是讲透和念百科的分界 |
-| 类比锚点 | 63–72 秒 | 70–80% | 一个日常物对照，并说明它不同构的地方 |
-| 边界与反例 | 72–81 秒 | 80–90% | 什么情况下不成立；没有这段，结论就是新的迷信 |
-| 可复述结论 | 81–90 秒 | 90–100% | 一句能被转述的话，不重复全片 |
+| Kết luận phản trực giác | 0–9 giây | 0–10% | Một câu kết luận trái với thường thức hoặc một hình ảnh bất thường; không nói "chào mọi người, hôm nay chúng ta nói về..." |
+| Neo hiện tượng | 9–18 giây | 10–20% | Một bối cảnh cụ thể, khiến khán giả xác nhận "đây chính là đang nói về mình" |
+| Mắt xích cơ chế 1 | 18–45 giây | 20–50% | Nguyên nhân trực tiếp; một câu một quan hệ nhân quả |
+| Mắt xích cơ chế 2 | 45–63 giây | 50–70% | Hỏi truy thêm một tầng "vậy tại sao lại thế" — đây là ranh giới giữa giảng thấu đáo và đọc bách khoa toàn thư |
+| Điểm neo ẩn dụ | 63–72 giây | 70–80% | Đối chiếu với một vật dụng đời thường, đồng thời chỉ rõ điểm không đồng cấu của nó |
+| Ranh giới và phản ví dụ | 72–81 giây | 80–90% | Trong trường hợp nào thì không đúng; thiếu đoạn này, kết luận sẽ trở thành mê tín mới |
+| Kết luận có thể thuật lại | 81–90 giây | 90–100% | Một câu có thể được người khác thuật lại, không lặp lại toàn bộ video |
 
-中长版：七段保留，两个机制环各扩成 2–3 环，其余段不扩。
+Bản vừa và dài: Giữ nguyên bảy phân đoạn, mỗi mắt xích cơ chế mở rộng thành 2–3 vòng, các đoạn còn lại không mở rộng.
 
-三条硬约束：机制段之间的连接词必须是因果（因为、所以、于是），不能是"另外、还有"；全片至少三次因果落在画面上；有边界段。
+Ba ràng buộc cứng: Từ nối giữa các đoạn cơ chế bắt buộc phải mang tính nhân quả (vì, nên, do đó), không được dùng "ngoài ra, còn có"; toàn bộ video có ít nhất ba lần quan hệ nhân quả được thể hiện trên hình ảnh; bắt buộc có đoạn ranh giới.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài sản | Cần hay không | Bắt buộc làm bảng thiết kế | Giải thích |
 |---|---|---|---|
-| 示意图 / 原理图 | 必须（≥ 2 张） | 图形规范 | 同一张图跨镜复用，配色不随场景光变 |
-| 讲解者 | 出镜才要 | 建议（角色板） | 同一账号保持同一形象 |
-| 实验 / 演示道具 | 有证据段就要 | 关键道具做板 | 必须真能做出可见变化 |
-| 数据图表 | 有数据就要 | 图形规范 | 单位、标度、来源写在图上 |
-| 字幕卡 | 必须 | 图形规范 | 术语卡、数字卡、结论卡各一套模板 |
+| Sơ đồ minh họa / Sơ đồ nguyên lý | Bắt buộc (≥ 2 tấm) | Quy chuẩn đồ họa | Cùng một sơ đồ dùng xuyên suốt nhiều cảnh, bảng màu không thay đổi theo ánh sáng bối cảnh |
+| Người thuyết minh | Chỉ cần khi lên hình | Khuyến nghị (bảng nhân vật) | Cùng một kênh giữ nguyên một hình tượng |
+| Đạo cụ thí nghiệm / minh họa | Cần khi có đoạn bằng chứng | Đạo cụ then chốt phải làm bảng thiết kế | Phải thực sự tạo ra được sự thay đổi nhìn thấy được |
+| Biểu đồ số liệu | Cần khi có số liệu | Quy chuẩn đồ họa | Đơn vị, thang đo, nguồn ghi trực tiếp trên biểu đồ |
+| Thẻ phụ đề | Bắt buộc | Quy chuẩn đồ họa | Mỗi loại thẻ thuật ngữ, thẻ con số, thẻ kết luận dùng một bộ mẫu riêng |
 
-图形资产不进生成通道，后期做。生成用于原理动画、微观示意、类比场景；真实实验的结果镜优先实拍，生成的示意镜要能被看出是示意。
+Tài sản đồ họa không đi qua luồng AI tạo sinh, làm ở khâu hậu kỳ. AI tạo sinh dùng cho hoạt họa nguyên lý, minh họa vi mô, bối cảnh ẩn dụ; cảnh kết quả thí nghiệm thực tế ưu tiên quay thật, cảnh minh họa được tạo sinh phải thể hiện rõ để khán giả nhận ra đó là hình minh họa.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、三、四、八 | 产出解释链表：结论 / 现象 / 第一环 / 第二环 / 类比 / 边界 / 结论句，七格填不满就是还没想通 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、三（道具）；[光与色](../../methods/lightingAndColor.md) 六 | 示意图的配色属于提案，一次定死；图表样式、箭头语言、字体冻结 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、七、八；[表演与动作](../../methods/actingAndMovement.md) 十一；[提示词写法](../../methods/promptWriting.md) 一 | 演示镜写"变化前 → 变化中 → 变化后"三拍；微观、剖面镜给死视角与距离（"距表面 5 厘米，垂直俯视"）；气泡、溶解、膨胀写材质的真实响应 |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) 一 | 演示镜先出，确认看得见变化再补讲解镜 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 四、六 | 口播每秒 4–5 字；结论句单独一屏，停 ≥ 2 秒；全程字幕 |
+| S1 | [Kịch bản và thuyết minh](../../methods/scriptsAndNarration.md) I, II, III, IV, VIII | Xuất bảng chuỗi giải thích: Kết luận / Hiện tượng / Mắt xích 1 / Mắt xích 2 / Ẩn dụ / Ranh giới / Câu kết luận; không điền đủ bảy ô nghĩa là chưa nghĩ thông |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) I, III (đạo cụ); [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) VI | Phối màu của sơ đồ thuộc phần đề xuất, chốt cứng một lần; cố định kiểu biểu đồ, ngôn ngữ mũi tên, phông chữ |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) I, VII, VIII; [Diễn xuất và chuyển động](../../methods/actingAndMovement.md) XI; [Cách viết Prompt](../../methods/promptWriting.md) I | Cảnh minh họa viết đủ ba nhịp "trước biến đổi → đang biến đổi → sau biến đổi"; cảnh vi mô, mặt cắt ghi chết góc nhìn và khoảng cách ("cách bề mặt 5 cm, góc nhìn thẳng đứng từ trên xuống"); bọt khí, hòa tan, giãn nở phải tả phản ứng chân thực của vật liệu |
+| S5 | [Tạo sinh và chỉnh sửa](../../methods/generationAndRevision.md) I | Xuất cảnh minh họa trước, xác nhận nhìn rõ sự thay đổi rồi mới bổ sung cảnh người giảng |
+| S6 | [Âm thanh](../../methods/sound.md) IX; [Kịch bản và thuyết minh](../../methods/scriptsAndNarration.md) IV, VI | Lời thuyết minh 4–5 chữ/giây; câu kết luận đứng riêng một màn hình, dừng ≥ 2 giây; phụ đề xuyên suốt |
 
-本类目用不上：故事与剧作、表演与动作的主档与群戏。
+Danh mục này không dùng tới: Bảng chính và cảnh quần chúng của phần Cốt truyện & biên kịch, Diễn xuất & chuyển động.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 拿到"要拆的误解"和"要落的结论"两句话，定时长版本 | 规格 |
-| S1 | 解释链表 → 口播稿 | 解释链表 + 口播稿 |
-| S2 | 图形资产、演示道具、讲解者盘点 | 资产表 |
-| S3 | 图形资产先做（示意图 ≥ 2、图表、字幕卡模板） | 已采用资产 |
-| S4 | 一镜一信息；示意镜与实拍镜交替，同一画面不超过 10 秒 | 分镜提示词 |
-| S5 | 演示镜 → 讲解镜 → 拼接 | 粗剪 |
-| S6 | 口播、字幕、结论卡 | 混音版 |
-| S7 | 第八节清单 + 转述测试（找一个人看完，让他用自己的话讲一遍，记下漏掉的环） | 成片 |
+| S0 | Lấy được hai câu "ngộ nhận cần phá" và "kết luận cần chốt", chốt phiên bản thời lượng | Quy cách |
+| S1 | Bảng chuỗi giải thích → Kịch bản thuyết minh | Bảng chuỗi giải thích + Kịch bản thuyết minh |
+| S2 | Kiểm kê tài sản đồ họa, đạo cụ minh họa, người thuyết minh | Bảng tài sản |
+| S3 | Làm tài sản đồ họa trước (sơ đồ ≥ 2, biểu đồ, mẫu thẻ phụ đề) | Tài sản đã chốt dùng |
+| S4 | Một cảnh một thông tin; cảnh minh họa và cảnh quay thật xen kẽ, một khung hình không quá 10 giây | Prompt phân cảnh (Storyboard) |
+| S5 | Cảnh minh họa → Cảnh người thuyết minh → Ghép nối | Bản dựng thô |
+| S6 | Thuyết minh, phụ đề, thẻ kết luận | Bản mix âm thanh |
+| S7 | Danh sách Mục VIII + bài test thuật lại (tìm một người xem xong, nhờ họ tự dùng lời của mình kể lại một lượt, ghi nhận mắt xích bị sót) | Thành phẩm |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 前 3 秒给出反常识结论或反常画面，没有自我介绍
-- [ ] 只讲一个误解；支撑点 ≤ 3 个，每点 ≤ 30 秒
-- [ ] 机制至少追了两层"为什么"
-- [ ] 有一个日常物类比，并说明它不同构的地方
-- [ ] 有边界或反例段
-- [ ] 转述测试通过
-- [ ] 每 7–10 秒换一次画面；机制段的连接词全是因果
-- [ ] 数据与研究有可见来源；术语首次出现有白话注解
-- [ ] 没有把相关当因果，结论带有成立条件
+- [ ] 3 giây đầu đưa ra kết luận phản trực giác hoặc hình ảnh bất thường, không tự giới thiệu bản thân
+- [ ] Chỉ giải thích một ngộ nhận; điểm hỗ trợ ≤ 3 ý, mỗi ý ≤ 30 giây
+- [ ] Cơ chế truy vấn ít nhất hai tầng "tại sao"
+- [ ] Có một phép ẩn dụ bằng vật dụng đời thường và nêu rõ điểm không đồng cấu của nó
+- [ ] Có phân đoạn ranh giới hoặc phản ví dụ
+- [ ] Vượt qua bài test thuật lại
+- [ ] Đổi khung hình mỗi 7–10 giây; toàn bộ từ nối giữa các đoạn cơ chế đều mang tính nhân quả
+- [ ] Số liệu và nghiên cứu có nguồn hiển thị rõ; thuật ngữ lần đầu xuất hiện có giải thích bình dân
+- [ ] Không đánh đồng tương quan thành nhân quả, kết luận đi kèm điều kiện đúng
 
-## 九、常见失败与修法
+## IX. Các lỗi thường gặp và cách khắc phục
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách khắc phục |
 |---|---|---|
-| 看完说不出讲了啥 | 只有知识点没有因果链 | 重写解释链，每段用"因为…所以…"接 |
-| 前 3 秒掉人 | 开头在铺垫背景 | 把结论提到第 0 秒 |
-| 中段弃看 | 画面 10 秒没变 | 插图表、剖面、慢放、类比动画 |
-| 观众学会一个更错的版本 | 没有边界段 | 补边界：在什么条件下不成立 |
-| 类比反而误导 | 类比物与机制不同构 | 换同构的日常物，补一句"它不一样的地方是…" |
-| 论证站不住脚 | 空引研究、把相关当因果 | 补来源；"导致"改成"相关"；删掉无出处数字 |
-| 示意动画被当成真实显微画面 | 没标示意 | 生成的微观、剖面画面角落标"示意" |
-| 第二环只是第一环换个说法 | 没真正追问 | 第二环必须回答"那又为什么"，换一个更深的原因 |
+| Xem xong không nói lại được đã giảng gì | Chỉ có các điểm kiến thức rời rạc, không có chuỗi nhân quả | Viết lại chuỗi giải thích, mỗi đoạn nối bằng "vì… nên…" |
+| Rớt người xem trong 3 giây đầu | Mở đầu rào đón bối cảnh | Đẩy kết luận lên ngay giây thứ 0 |
+| Bỏ xem ở đoạn giữa | Khung hình đứng yên quá 10 giây không đổi | Chèn biểu đồ, mặt cắt, phát chậm, hoạt họa ẩn dụ |
+| Khán giả học nhầm một phiên bản sai hơn | Thiếu đoạn ranh giới | Bổ sung ranh giới: trong điều kiện nào thì không đúng |
+| Ẩn dụ phản tác dụng gây hiểu nhầm | Vật ẩn dụ và cơ chế không đồng cấu | Đổi sang vật dụng đời thường đồng cấu, thêm một câu "điểm khác biệt của nó là…" |
+| Lập luận thiếu cơ sở | Trích dẫn nghiên cứu suông, đánh đồng tương quan thành nhân quả | Bổ sung nguồn; đổi "dẫn đến" thành "có liên quan"; xóa con số không rõ xuất xứ |
+| Hoạt họa minh họa bị hiểu nhầm thành hình ảnh hiển vi thật | Không gắn nhãn minh họa | Gắn nhãn "Minh họa" ở góc khung hình vi mô, mặt cắt được AI tạo sinh |
+| Mắt xích 2 chỉ là cách nói khác của mắt xích 1 | Chưa thực sự truy vấn sâu | Mắt xích 2 bắt buộc phải trả lời câu hỏi "vậy tại sao lại thế", đưa ra một nguyên nhân sâu hơn |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写；数字按用户提供或实测的数据填，并标出处。
+Ví dụ chỉ minh họa cách sử dụng, không phải mẫu cứng, nội dung dự án viết theo thực tế; con số điền theo dữ liệu người dùng cung cấp hoặc đo đạc thực tế, và phải ghi rõ xuất xứ.
 
-- 需求："想做个视频辟谣'喝骨头汤补钙'。"
-- 落值：拆一个误解、讲给零基础、一组对比实验（同一锅汤与一杯牛奶的钙含量对照，用公开测定数据）、90 秒。
-- 一句话：观众能转述"汤熬白了不等于钙多，钙锁在骨头里出不来"。
+- Yêu cầu: "Muốn làm một video đính chính tin đồn 'uống nước hầm xương bổ sung canxi'."
+- Giá trị chốt: Phá một ngộ nhận, nói cho người chưa có nền tảng, một tổ hợp thí nghiệm đối chiếu (đối chiếu hàm lượng canxi của cùng một nồi nước hầm với một ly sữa, dùng số liệu đo kiểm công khai), 90 giây.
+- Một câu tóm tắt: Khán giả có thể thuật lại "nước hầm ninh trắng đục không đồng nghĩa với nhiều canxi, canxi bị khóa chặt trong xương không ra được".
 
-解释链表（S1 的产物）：
+Bảng chuỗi giải thích (đầu ra của S1):
 
-| 格 | 内容 |
+| Ô | Nội dung |
 |---|---|
-| 结论 | 一碗熬了三小时的骨头汤，钙远不如一杯牛奶 |
-| 现象 | 家里老人炖汤给孩子"补钙"，汤越白越觉得有营养 |
-| 第一环 | 因为骨头里的钙是一种不溶于水的晶体，所以熬再久也溶出很少 |
-| 第二环 | 那为什么不溶？因为它要在酸性条件下才会分解，汤是中性的 |
-| 类比 | 像用热水泡一块石灰石想泡出石灰——但不一样的地方是，骨头里的胶原和脂肪会溶出来 |
-| 边界 | 加醋久炖会多溶一点，但仍远低于一杯牛奶；汤里的蛋白和脂肪也不是零 |
-| 结论句 | 汤白是脂肪，不是钙 |
+| Kết luận | Một bát nước hầm xương ninh suốt ba tiếng có lượng canxi kém xa một ly sữa |
+| Hiện tượng | Người lớn tuổi trong nhà hay hầm xương cho trẻ nhỏ "bổ sung canxi", nước càng trắng đục càng nghĩ là bổ dưỡng |
+| Mắt xích 1 | Vì canxi trong xương tồn tại ở dạng tinh thể không tan trong nước, nên có hầm lâu đến đâu cũng chỉ hòa tan ra rất ít |
+| Mắt xích 2 | Vậy tại sao không tan? Vì nó chỉ phân giải trong môi trường axit, còn nước hầm lại có tính trung tính |
+| Ẩn dụ | Giống như dùng nước nóng ngâm một cục đá vôi để mong ra được vôi — nhưng điểm khác biệt là collagen và chất béo trong xương sẽ hòa tan ra |
+| Ranh giới | Thêm giấm ninh lâu sẽ hòa tan được thêm một chút, nhưng vẫn thấp hơn rất nhiều so với một ly sữa; protein và chất béo trong nước hầm cũng không phải bằng không |
+| Câu kết luận | Nước hầm trắng là do chất béo, không phải canxi |
 
-0–9 秒画面：一锅奶白的骨头汤旁边放一杯牛奶，字幕"哪个钙多？"；45–63 秒的晶体示意由生成完成，角落标"示意"。
+Hình ảnh 0–9 giây: Bên cạnh nồi nước hầm xương trắng như sữa đặt một ly sữa, phụ đề "Cái nào nhiều canxi hơn?"; hình minh họa tinh thể ở giây 45–63 do AI tạo sinh thực hiện, góc khung hình gắn nhãn "Minh họa".
 
-最容易错的一处：写"研究表明骨头汤几乎没钙"却不给来源。每个数字要能指到一份可查的测定数据。
+Chỗ dễ sai nhất: Viết "nghiên cứu chỉ ra nước hầm xương hầu như không có canxi" nhưng không đưa ra nguồn. Mỗi con số phải trỏ được tới một tài liệu đo kiểm có thể tra cứu.

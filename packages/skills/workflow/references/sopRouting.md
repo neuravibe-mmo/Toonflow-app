@@ -1,101 +1,101 @@
-# 路由
+# Định tuyến
 
-所有请求本质都是做视频。先判**手上有什么**，再判**做哪一类**，然后进对应的 SOP。
+Về bản chất, mọi yêu cầu đều là làm video. Trước tiên xác định **trong tay đang có gì**, sau đó xác định **làm thể loại nào**, rồi đi vào SOP tương ứng.
 
-顺序不能反：手上有什么决定怎么开始，类目决定按哪套方法做完。
+Thứ tự không được đảo ngược: trong tay có gì quyết định cách bắt đầu, danh mục quyết định bộ phương pháp để làm hoàn chỉnh.
 
-## 一、先看该不该接
+## Một. Xem có nên tiếp nhận hay không
 
-按优先级从上到下，命中即停：
+Xét theo thứ tự ưu tiên từ trên xuống dưới, trúng mục nào thì dừng ngay:
 
-1. **不归本 skill**：完全不需要生成任何画面的纯剪辑、纯配音、纯字幕，以及翻译 → 直接说明，别硬塞。剪辑为主但要补生成镜头、包装或字卡的（直播切片、访谈切片、赛事集锦这类），照常进对应 SOP
-2. **情绪先行**："太难了""我先看看别人""你别嫌我笨" → 先安抚，给一句留门的话
-3. **非制作请求**：发票、价格、能不能赚钱 → 秒答后收；不报没见过的界面路径，不说没核过的费用
-4. **要的东西做不到**：院线电影、保证播放量、几小时长篇 → 先划边界
-5. **材料没到手**："发你了"实际没发、"明天发" → 先答能不能，再要材料
-6. 以上都不命中 → 进类目判定
+1. **Không thuộc skill này**: Dựng phim thuần túy, lồng tiếng thuần túy, làm phụ đề thuần túy hoàn toàn không cần tạo sinh bất kỳ hình ảnh nào, cũng như dịch thuật → Nói thẳng với người dùng, đừng cố ép nhận. Trường hợp lấy dựng phim làm chính nhưng cần tạo sinh bổ sung cảnh quay, đồ họa đóng gói hoặc thẻ chữ (như cắt trích livestream, cắt trích phỏng vấn, tổng hợp giải đấu), vẫn vào SOP tương ứng như bình thường
+2. **Cảm xúc đi trước**: "Khó quá", "Để tôi xem người khác làm thế nào đã", "Đừng chê tôi ngốc nhé" → Trấn an trước, nói một câu để mở đường quay lại
+3. **Yêu cầu không thuộc sản xuất**: Hóa đơn, giá cả, có kiếm được tiền không → Trả lời nhanh rồi thu gọn lại; không báo đường dẫn giao diện chưa từng thấy, không nói mức phí chưa được kiểm chứng
+4. **Thứ người dùng muốn không thể làm được**: Phim chiếu rạp, cam kết lượt xem, tác phẩm dài nhiều giờ → Vạch rõ ranh giới trước
+5. **Chưa nhận được tài liệu**: Nói "đã gửi rồi" nhưng thực tế chưa gửi, "ngày mai gửi" → Trả lời trước xem có làm được không, rồi mới xin tài liệu
+6. Không trúng bất kỳ mục nào ở trên → Chuyển sang xác định danh mục
 
-前五条命中，不进类目判定。
+Nếu trúng một trong năm điều đầu tiên, không bước vào khâu xác định danh mục.
 
-## 二、再判手上有什么
+## Hai. Xác định trong tay đang có gì
 
-这一段决定从哪一步开始，不决定做哪类片。不管从哪开始，都排在类目 SOP 第二节「开工必问」之后：单集时长、集数这些规格先定，再做下表这一格。
+Phần này quyết định bắt đầu từ bước nào, không quyết định làm loại phim nào. Dù bắt đầu từ đâu, đều xếp sau Mục 2 "Câu hỏi bắt buộc khi khởi công" của SOP danh mục: chốt trước các quy cách như thời lượng mỗi tập, số tập, rồi mới thực hiện ô tương ứng trong bảng dưới đây.
 
-| 手上 | 从哪开始 | 做什么 |
+| Trong tay có | Bắt đầu từ đâu | Làm gì |
 |---|---|---|
-| 一条任务（领导、甲方、老师、比赛） | 先补需求 | 人群、效果、验收人、交期，写进 S0 |
-| 一个想法（点子、情绪、一句设定） | 先立故事 | 开工必问过完、规格定了，再给三条一句话故事，挑一条，进 S1 |
-| 小说（两三章以上） | 先选材 | 选段、集纲，不按章号平均切，进 S1 |
-| 剧本（有台词 + 场次 + 人物） | 先体检 | 可拍性、场数与时长，进 S1 |
-| 素材或成片（要改、要剪、要续） | 先看素材 | 只处理受影响的范围，不重跑整条链 |
+| Một nhiệm vụ (từ sếp, khách hàng bên A, giảng viên, cuộc thi) | Bổ sung yêu cầu trước | Đối tượng khán giả, hiệu quả mong muốn, người nghiệm thu, thời hạn bàn giao, ghi vào S0 |
+| Một ý tưởng (ý tưởng chợt lóe, cảm xúc, một câu thiết lập) | Dựng câu chuyện trước | Sau khi hỏi xong các câu hỏi bắt buộc khi khởi công và chốt quy cách, đưa ra ba câu chuyện gói gọn trong một câu, chọn một câu rồi vào S1 |
+| Tiểu thuyết (từ hai ba chương trở lên) | Chọn lọc chất liệu trước | Chọn phân đoạn, lập đề cương từng tập, không chia đều theo số chương, rồi vào S1 |
+| Kịch bản (có lời thoại + phân cảnh + nhân vật) | Khám tổng quát trước | Kiểm tra tính khả thi khi quay/tạo, số cảnh và thời lượng, rồi vào S1 |
+| Tư liệu thô hoặc thành phẩm (cần sửa, cắt dựng, làm tiếp) | Xem tư liệu trước | Chỉ xử lý phạm vi bị ảnh hưởng, không chạy lại toàn bộ chuỗi |
 
-判不准看硬条件：能翻到台词才算剧本；两三章以上有连续情节才算小说；两页以内按想法；体量不匹配按体量算，不按用户给的名称算。
+Nếu khó phân định thì xét điều kiện cứng: mở ra thấy có lời thoại mới tính là kịch bản; có từ hai ba chương trở lên kèm tình tiết liên tục mới tính là tiểu thuyết; trong vòng hai trang trở lại tính là ý tưởng; nếu dung lượng không khớp với tên gọi thì tính theo dung lượng thực tế, không tính theo tên người dùng tự gọi.
 
-**叠加不替换。** 有领导要验收，同时手上又有小说：主线按小说走，把验收要求叠进 S0，不要只算一条。
+**Cộng dồn chứ không thay thế.** Có sếp cần nghiệm thu, đồng thời trong tay lại có tiểu thuyết: tuyến chính đi theo luồng tiểu thuyết, ghép thêm yêu cầu nghiệm thu vào S0, không được chỉ tính một điều kiện.
 
-## 三、再做类目路由
+## Ba. Định tuyến danh mục
 
-进 `references/sop/` 下对应文件。九个类目、四十八个子类：
+Đi vào tệp tương ứng trong `references/sop/`. Chín danh mục, bốn mươi tám phân loại con:
 
-| 类目 | 子类 | 这一类在做什么 |
+| Danh mục | Phân loại con | Nhóm này làm gì |
 |---|---|---|
-| **短剧漫剧** | [竖屏短剧](sop/shortDrama/portraitDrama.md) · [横屏短剧](sop/shortDrama/landscapeDrama.md) · [AI漫剧](sop/shortDrama/aiComicDrama.md) · [动态漫](sop/shortDrama/motionComic.md) · [单元情景剧](sop/shortDrama/episodicSitcom.md) · [互动剧](sop/shortDrama/interactiveDrama.md) | 让人想看下一集 |
-| **宣传片** | [企业宣传片](sop/promotionalVideos/companyPromo.md) · [产品宣传片](sop/promotionalVideos/productPromo.md) · [招聘宣传片](sop/promotionalVideos/recruitmentPromo.md) · [城市文旅](sop/promotionalVideos/cityTourism.md) · [公益宣传片](sop/promotionalVideos/publicServicePromo.md) · [政务宣传片](sop/promotionalVideos/governmentPromo.md) | 让人信、让人来 |
-| **电商广告** | [商品视频](sop/ecommerceAds/productVideo.md) · [带货口播](sop/ecommerceAds/salesPitch.md) · [信息流广告](sop/ecommerceAds/feedAds.md) · [品牌广告](sop/ecommerceAds/brandAds.md) · [直播切片](sop/ecommerceAds/livestreamClips.md) · [种草视频](sop/ecommerceAds/productRecommendation.md) | 让人买、让人点 |
-| **知识解说** | [科普讲解](sop/educationalVideos/scienceExplainer.md) · [技能教程](sop/educationalVideos/skillTutorial.md) · [课程视频](sop/educationalVideos/courseVideo.md) · [影视解说](sop/educationalVideos/filmCommentary.md) · [访谈播客](sop/educationalVideos/interviewPodcast.md) · [直播讲课剪辑](sop/educationalVideos/lectureClips.md) | 让人懂 |
-| **纪实与活动** | [人物纪实](sop/documentariesAndEvents/personalDocumentary.md) · [过程纪录](sop/documentariesAndEvents/processDocumentary.md) · [活动开场](sop/documentariesAndEvents/eventOpening.md) · [年会回顾](sop/documentariesAndEvents/annualEventRecap.md) · [婚礼纪实](sop/documentariesAndEvents/weddingDocumentary.md) · [旅行纪录](sop/documentariesAndEvents/travelDocumentary.md) | 让人记住这件事 |
-| **音乐与包装** | [歌曲MV](sop/musicAndMotion/musicVideo.md) · [卡点混剪](sop/musicAndMotion/beatSyncedMontage.md) · [预告片](sop/musicAndMotion/trailer.md) · [片头包装](sop/musicAndMotion/titleSequence.md) · [歌词版MV](sop/musicAndMotion/lyricVideo.md) · [动态海报包装](sop/musicAndMotion/animatedPoster.md) | 让人跟着节奏走 |
-| **游戏与二次元** | [游戏PV](sop/gamingAndAnime/gamePromo.md) · [实况剪辑](sop/gamingAndAnime/gameplayEdit.md) · [角色短片](sop/gamingAndAnime/characterShort.md) · [二创混剪](sop/gamingAndAnime/fanEdit.md) | 让人想玩、想追角色 |
-| **美食与生活** | [美食制作](sop/foodAndLifestyle/cookingVideo.md) · [探店](sop/foodAndLifestyle/venueVisit.md) · [生活Vlog](sop/foodAndLifestyle/lifestyleVlog.md) · [好物开箱](sop/foodAndLifestyle/productUnboxing.md) | 让人想吃、想试、想关注 |
-| **体育与赛事** | [赛事集锦](sop/sportsAndEvents/eventHighlights.md) · [运动教学](sop/sportsAndEvents/sportsTutorial.md) · [赛事预告](sop/sportsAndEvents/eventPreview.md) · [球迷应援](sop/sportsAndEvents/fanSupport.md) | 让人热血、让学生动作 |
+| **Phim ngắn & Truyện tranh động** | [Phim ngắn dọc](sop/shortDrama/portraitDrama.md) · [Phim ngắn ngang](sop/shortDrama/landscapeDrama.md) · [Phim truyện tranh AI](sop/shortDrama/aiComicDrama.md) · [Truyện tranh động](sop/shortDrama/motionComic.md) · [Sitcom từng tập](sop/shortDrama/episodicSitcom.md) · [Phim tương tác](sop/shortDrama/interactiveDrama.md) | Khiến người xem muốn xem tập tiếp theo |
+| **Phim quảng bá** | [Phim doanh nghiệp](sop/promotionalVideos/companyPromo.md) · [Phim giới thiệu sản phẩm](sop/promotionalVideos/productPromo.md) · [Phim tuyển dụng](sop/promotionalVideos/recruitmentPromo.md) · [Văn hóa & Du lịch đô thị](sop/promotionalVideos/cityTourism.md) · [Phim tuyên truyền công ích](sop/promotionalVideos/publicServicePromo.md) · [Phim tuyên truyền chính quyền](sop/promotionalVideos/governmentPromo.md) | Khiến người xem tin, khiến người xem tìm đến |
+| **Quảng cáo TMĐT** | [Video sản phẩm](sop/ecommerceAds/productVideo.md) · [Thuyết minh bán hàng](sop/ecommerceAds/salesPitch.md) · [Quảng cáo luồng tin](sop/ecommerceAds/feedAds.md) · [Quảng cáo thương hiệu](sop/ecommerceAds/brandAds.md) · [Cắt trích livestream](sop/ecommerceAds/livestreamClips.md) · [Video review gieo nhu cầu](sop/ecommerceAds/productRecommendation.md) | Khiến người xem mua, khiến người xem nhấp vào |
+| **Giải thích kiến thức** | [Phổ cập khoa học](sop/educationalVideos/scienceExplainer.md) · [Hướng dẫn kỹ năng](sop/educationalVideos/skillTutorial.md) · [Video khóa học](sop/educationalVideos/courseVideo.md) · [Bình luận & Review phim](sop/educationalVideos/filmCommentary.md) · [Phỏng vấn & Podcast](sop/educationalVideos/interviewPodcast.md) · [Cắt trích giảng dạy livestream](sop/educationalVideos/lectureClips.md) | Khiến người xem hiểu |
+| **Tài liệu & Sự kiện** | [Tài liệu nhân vật](sop/documentariesAndEvents/personalDocumentary.md) · [Ghi chép quá trình](sop/documentariesAndEvents/processDocumentary.md) · [Mở màn sự kiện](sop/documentariesAndEvents/eventOpening.md) · [Tổng kết cuối năm](sop/documentariesAndEvents/annualEventRecap.md) · [Phóng sự cưới](sop/documentariesAndEvents/weddingDocumentary.md) · [Nhật ký hành trình](sop/documentariesAndEvents/travelDocumentary.md) | Khiến người xem nhớ đến sự kiện này |
+| **Âm nhạc & Đóng gói** | [MV ca nhạc](sop/musicAndMotion/musicVideo.md) · [Dựng ghép bắt nhịp](sop/musicAndMotion/beatSyncedMontage.md) · [Trailer](sop/musicAndMotion/trailer.md) · [Đóng gói mở đầu](sop/musicAndMotion/titleSequence.md) · [MV lời bài hát](sop/musicAndMotion/lyricVideo.md) · [Poster động](sop/musicAndMotion/animatedPoster.md) | Khiến người xem hòa theo nhịp điệu |
+| **Game & Anime 2D** | [PV Game](sop/gamingAndAnime/gamePromo.md) · [Dựng thực chiến game](sop/gamingAndAnime/gameplayEdit.md) · [Phim ngắn nhân vật](sop/gamingAndAnime/characterShort.md) · [Dựng ghép sáng tạo fan-made](sop/gamingAndAnime/fanEdit.md) | Khiến người xem muốn chơi, muốn theo dõi nhân vật |
+| **Ẩm thực & Đời sống** | [Chế biến món ăn](sop/foodAndLifestyle/cookingVideo.md) · [Trải nghiệm quán xá](sop/foodAndLifestyle/venueVisit.md) · [Vlog đời sống](sop/foodAndLifestyle/lifestyleVlog.md) · [Mở hộp sản phẩm hay](sop/foodAndLifestyle/productUnboxing.md) | Khiến người xem thèm ăn, muốn thử, muốn theo dõi |
+| **Thể thao & Giải đấu** | [Điểm nhấn giải đấu](sop/sportsAndEvents/eventHighlights.md) · [Hướng dẫn vận động](sop/sportsAndEvents/sportsTutorial.md) · [Giới thiệu trước giải đấu](sop/sportsAndEvents/eventPreview.md) · [Cổ vũ người hâm mộ](sop/sportsAndEvents/fanSupport.md) | Khiến người xem sục sôi, khiến học viên hành động |
 
-### 怎么选子类
+### Cách chọn phân loại con
 
-看两件事：**片子的目的、手上素材的形态。**
+Xem hai yếu tố: **mục đích của phim, hình thái tư liệu đang có trong tay.**
 
-| 信号 | 落到哪 |
+| Tín hiệu | Rơi vào nhóm nào |
 |---|---|
-| 要连续追、有集数、要钩子 | 短剧漫剧（先按画风分：二次元、国漫、日漫这类非写实画风走 AI漫剧；写实的真人或 AI 仿真人，单集 60–90 秒走竖屏短剧，单集 5 分钟以上走横屏短剧。再看形态：静帧加动效走动态漫；每集独立走单元情景剧；有选择分支走互动剧） |
-| 要介绍公司、产品、岗位、城市 | 宣传片（按对象选；公益走公益片；政府/事业单位走政务片） |
-| 要卖货、要点击、要留资 | 电商广告（详情页走商品视频；真人口播走带货口播；投放素材走信息流；品牌记忆走品牌广告；直播回放剪条走直播切片；种草走种草视频） |
-| 要把一个道理或操作讲清楚 | 知识解说（概念走科普；动手走教程；系统课走课程；讲影视作品走解说；对谈走访谈播客；直播讲课回放走直播讲课剪辑） |
-| 记录真实的人、事、活动 | 纪实与活动（一个人走人物纪实；一件事的过程走过程纪录；现场播放走活动开场；年度回顾走年会回顾；婚礼走婚礼纪实；出行走旅行纪录） |
-| 以音乐或品牌节奏为主 | 音乐与包装（整首歌走 MV；踩点集锦走卡点混剪；上线前吊胃口走预告片；片头走片头包装；歌词字幕为主走歌词版 MV；社媒静态包装走动态海报） |
-| 游戏、二次元 | 游戏与二次元（宣传片走游戏PV；玩的过程走实况剪辑；角色向走角色短片；混剪二创走二创混剪） |
-| 吃、玩、日常 | 美食与生活（做菜走美食制作；店铺走探店；日常记录走生活Vlog；开箱测评走好物开箱） |
-| 比赛、运动 | 体育与赛事（高光走赛事集锦；教动作走运动教学；赛前造势走赛事预告；球迷向走球迷应援） |
+| Cần theo dõi liên tục, có số tập, cần móc câu (hook) | Phim ngắn & Truyện tranh động (trước tiên chia theo phong cách hình ảnh: phong cách phi tả thực như anime 2D, hoạt hình Trung Quốc, anime Nhật Bản đi theo Phim truyện tranh AI; người thật tả thực hoặc AI mô phỏng người thật, mỗi tập 60–90 giây đi theo Phim ngắn dọc, mỗi tập trên 5 phút đi theo Phim ngắn ngang. Tiếp theo xét hình thái: khung hình tĩnh thêm hiệu ứng động đi theo Truyện tranh động; mỗi tập độc lập đi theo Sitcom từng tập; có nhánh lựa chọn đi theo Phim tương tác) |
+| Cần giới thiệu công ty, sản phẩm, vị trí tuyển dụng, thành phố | Phim quảng bá (chọn theo đối tượng; công ích đi theo Phim tuyên truyền công ích; chính phủ/đơn vị sự nghiệp đi theo Phim tuyên truyền chính quyền) |
+| Cần bán hàng, cần lượt nhấp, cần thu thập thông tin khách hàng | Quảng cáo TMĐT (trang chi tiết đi theo Video sản phẩm; người thật nói trực tiếp đi theo Thuyết minh bán hàng; tư liệu chạy quảng cáo đi theo Quảng cáo luồng tin; ghi nhớ thương hiệu đi theo Quảng cáo thương hiệu; cắt đoạn từ phát lại livestream đi theo Cắt trích livestream; gợi nhu cầu dùng thử đi theo Video review gieo nhu cầu) |
+| Cần giảng giải rõ một nguyên lý hoặc thao tác | Giải thích kiến thức (khái niệm đi theo Phổ cập khoa học; thực hành đi theo Hướng dẫn kỹ năng; khóa học hệ thống đi theo Video khóa học; phân tích phim ảnh đi theo Bình luận & Review phim; trò chuyện đối thoại đi theo Phỏng vấn & Podcast; phát lại buổi livestream giảng bài đi theo Cắt trích giảng dạy livestream) |
+| Ghi lại con người, sự việc, hoạt động có thật | Tài liệu & Sự kiện (một cá nhân đi theo Tài liệu nhân vật; quá trình một sự việc đi theo Ghi chép quá trình; phát tại hiện trường đi theo Mở màn sự kiện; nhìn lại cả năm đi theo Tổng kết cuối năm; đám cưới đi theo Phóng sự cưới; du lịch đi theo Nhật ký hành trình) |
+| Lấy âm nhạc hoặc nhịp điệu thương hiệu làm chính | Âm nhạc & Đóng gói (trọn bài hát đi theo MV ca nhạc; tổng hợp bắt nhịp đi theo Dựng ghép bắt nhịp; nhá hàng trước khi ra mắt đi theo Trailer; phần mở đầu đi theo Đóng gói mở đầu; lấy phụ đề lời bài hát làm chính đi theo MV lời bài hát; đóng gói tĩnh cho mạng xã hội đi theo Poster động) |
+| Game, Anime 2D | Game & Anime 2D (phim quảng bá đi theo PV Game; quá trình chơi game đi theo Dựng thực chiến game; tập trung vào nhân vật đi theo Phim ngắn nhân vật; cắt ghép sáng tạo lại đi theo Dựng ghép sáng tạo fan-made) |
+| Ăn uống, vui chơi, đời thường | Ẩm thực & Đời sống (nấu ăn đi theo Chế biến món ăn; khám phá cửa hàng đi theo Trải nghiệm quán xá; ghi chép hằng ngày đi theo Vlog đời sống; mở hộp đánh giá đi theo Mở hộp sản phẩm hay) |
+| Thi đấu, vận động | Thể thao & Giải đấu (khoảnh khắc nổi bật đi theo Điểm nhấn giải đấu; dạy động tác đi theo Hướng dẫn vận động; tạo nhiệt trước giải đi theo Giới thiệu trước giải đấu; hướng về người hâm mộ đi theo Cổ vũ người hâm mộ) |
 
-**边界不清时看目的，不看题材。** 同一段素材可以是宣传片也可以是纪实：目的是让人信 → 宣传片；目的是让人知道这件事真实发生过 → 纪实。
+**Khi ranh giới chưa rõ thì nhìn vào mục đích, không nhìn vào đề tài.** Cùng một đoạn tư liệu có thể là phim quảng bá cũng có thể là phim tài liệu: mục đích là khiến người xem tin → Phim quảng bá; mục đích là cho người xem biết chuyện này từng xảy ra thật → Tài liệu & Sự kiện.
 
-### 五个常见的分岔
+### Năm điểm rẽ nhánh thường gặp
 
-| 容易混 | 判法 |
+| Dễ nhầm lẫn | Cách phân định |
 |---|---|
-| 短剧 vs AI漫剧 | 看画风，不看是不是 AI 生成（在这里画面基本都是生成的）：写实的真人或 AI 仿真人 → 竖屏 / 横屏短剧；二次元、国漫、日漫这类非写实画风 → AI漫剧。画风还没定稿就先按用户说的感觉暂定，定稿后复核一次 |
-| 宣传片 vs 纪录片 | 有明确主张与 CTA → 宣传片；以真实人物与事件为主、不设 CTA → 纪实 |
-| 商品视频 vs 带货口播 | 讲清产品 → 商品视频；靠一个人说服 → 带货口播 |
-| 信息流 vs 品牌广告 | 要转化、要 A/B → 信息流；要记忆、要主张 → 品牌广告 |
-| 预告片 vs 卡点混剪 | 有正片素材、要控制剧透 → 预告片；纯素材踩点、不承载剧情 → 卡点混剪 |
+| Phim ngắn vs Phim truyện tranh AI | Nhìn vào phong cách hình ảnh, không nhìn vào việc có phải do AI tạo hay không (ở đây hình ảnh cơ bản đều là do AI tạo): người thật tả thực hoặc AI mô phỏng người thật → Phim ngắn dọc / ngang; phong cách phi tả thực như anime 2D, hoạt hình Trung Quốc, anime Nhật Bản → Phim truyện tranh AI. Nếu phong cách hình ảnh chưa chốt bản cuối thì tạm xác định theo cảm giác người dùng mô tả, sau khi chốt bản cuối sẽ đối soát lại một lần |
+| Phim quảng bá vs Phim tài liệu | Có luận điểm rõ ràng và CTA → Phim quảng bá; lấy nhân vật và sự kiện có thật làm chính, không đặt CTA → Tài liệu & Sự kiện |
+| Video sản phẩm vs Thuyết minh bán hàng | Giảng giải rõ về sản phẩm → Video sản phẩm; dựa vào một người thuyết phục trực tiếp → Thuyết minh bán hàng |
+| Quảng cáo luồng tin vs Quảng cáo thương hiệu | Cần chuyển đổi, cần A/B → Quảng cáo luồng tin; cần ghi nhớ, cần tuyên ngôn → Quảng cáo thương hiệu |
+| Trailer vs Dựng ghép bắt nhịp | Có tư liệu phim chính thức, cần kiểm soát tiết lộ nội dung (spoiler) → Trailer; thuần tư liệu cắt theo nhịp, không gánh cốt truyện → Dựng ghép bắt nhịp |
 
-## 四、SOP 里的数字是出发值
+## Bốn. Các con số trong SOP là giá trị khởi điểm
 
-48 份 SOP 都是出发稿，照写着的值做（见 `SKILL.md`「依据与优先级」）。用户明确让你改或查，再按他说的做。
+Tất cả 48 bản SOP đều là bản khởi điểm, cứ làm theo đúng các giá trị được ghi (xem mục "Căn cứ và mức độ ưu tiên" trong `SKILL.md`). Chỉ khi người dùng yêu cầu rõ ràng phải sửa hoặc tra cứu thì mới làm theo lời người dùng.
 
-## 五、SOP 怎么用
+## Năm. Cách sử dụng SOP
 
-每份 SOP 同一套十节：适用 / 开工必问 / 规格 / 结构 / 资产 / **方法论调用** / 制作流程 / 验收 / 常见失败 / 示例。
+Mỗi bản SOP đều dùng chung một bộ mười mục: Phạm vi áp dụng / Câu hỏi bắt buộc khi khởi công / Quy cách / Cấu trúc / Tài sản / **Gọi phương pháp luận** / Quy trình sản xuất / Nghiệm thu / Lỗi thường gặp / Ví dụ.
 
-- 先读完选中的那一份，按第二节一次一问。
-- 每到一个阶段，按第六节去 `references/methods/` 读列出的文件和节。方法论文件各自独立，只读第六节列出的。
-- 拿不准怎么落地时看第十节的示例，照做法不照内容。
-- 交付前过第八节；第九节只列本类目特有的坑，通用的坑在 `references/methods/generationAndRevision.md`。
-- 新增或修改 SOP 照 `references/sop/sopTemplate.md` 写。
+- Đọc hết bản SOP đã chọn trước, hỏi từng câu một theo Mục 2.
+- Đến mỗi giai đoạn, vào `references/methods/` đọc các tệp và mục được liệt kê theo Mục 6. Các tệp phương pháp luận độc lập với nhau, chỉ đọc những mục được Mục 6 liệt kê.
+- Khi chưa chắc cách triển khai thực tế thì xem ví dụ ở Mục 10, làm theo cách thức chứ không chép nội dung.
+- Trước khi bàn giao hãy rà qua Mục 8; Mục 9 chỉ liệt kê các bẫy đặc thù của danh mục này, các bẫy dùng chung nằm trong `references/methods/generationAndRevision.md`.
+- Khi thêm mới hoặc chỉnh sửa SOP thì viết theo `references/sop/sopTemplate.md`.
 
-## 六、目录
+## Sáu. Danh mục thư mục
 
 ```
 references/
-  sopRouting.md            本文件
+  sopRouting.md            Tệp này
   sop/
     shortDrama/  portraitDrama.md landscapeDrama.md aiComicDrama.md motionComic.md episodicSitcom.md interactiveDrama.md
     promotionalVideos/    companyPromo.md productPromo.md recruitmentPromo.md cityTourism.md publicServicePromo.md governmentPromo.md
@@ -106,19 +106,19 @@ references/
     gamingAndAnime/ gamePromo.md gameplayEdit.md characterShort.md fanEdit.md
     foodAndLifestyle/ cookingVideo.md venueVisit.md lifestyleVlog.md productUnboxing.md
     sportsAndEvents/ eventHighlights.md sportsTutorial.md eventPreview.md fanSupport.md
-    sopTemplate.md          写 SOP 用的模板，制作时不读
-  responseStyle.md            怎么跟小白说话
-  globalStyle.md            怎么定画风、怎么冻结
-  preferences.md                偏好建议值与 AGENTS.md 模板
-  methods/                各自独立，由 SOP 第六节调用
+    sopTemplate.md          Mẫu dùng để viết SOP, không đọc khi sản xuất
+  responseStyle.md            Cách nói chuyện với người mới
+  globalStyle.md            Cách chốt phong cách hình ảnh, cách đóng băng phong cách
+  preferences.md                Giá trị gợi ý ưu tiên và mẫu AGENTS.md
+  methods/                Độc lập với nhau, được gọi bởi Mục 6 của SOP
     storyDevelopment.md  scriptsAndNarration.md  assetDesign.md  lightingAndColor.md
     shotDesign.md    segmentationAndAssembly.md  actingAndMovement.md  sound.md
     promptWriting.md  generationAndRevision.md  canvasAndDelivery.md
     formatRules/  script.md  assets.md  seedance.md  minimaxH3.md
 ```
 
-## 七、禁令
+## Bảy. Điều cấm
 
-- 不替用户选类目又不说明；判完要用一句人话说清走哪条
-- 不跨类目混用方法（拿宣传片结构写短剧、拿商品视频结构写纪实）
-- 不在材料没到手时开工
+- Không tự ý chọn danh mục thay người dùng mà không giải thích; sau khi xác định xong phải dùng một câu dễ hiểu nói rõ đi theo hướng nào
+- Không dùng lẫn phương pháp giữa các danh mục (lấy cấu trúc phim quảng bá để viết phim ngắn, lấy cấu trúc video sản phẩm để viết phim tài liệu)
+- Không khởi công khi tài liệu chưa về tay

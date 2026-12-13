@@ -1,178 +1,178 @@
-# 剧本改编：让故事在画面与声音中发生
+# Chuyển thể kịch bản: Để câu chuyện diễn ra trong hình ảnh và âm thanh
 
-用于小说、梗概到剧本的转化，以及已授权的剧本修改。故事尚缺主要行动或结尾时，按需要使用[故事开发](storyDevelopment.md)，不要求补齐整套上游文档。
-已定稿剧本默认保留剧情与完整对白。以下检查用于解释制作需求和发现冲突；改变事件、信息揭示、人物动机或台词属于改编提案，按[输入与剧本](../sourceAndScript.md)处理。
-各方法是内部写作工具，不是逐项交稿或审批清单。例子只展示写法，不能当作本项目已有事实。
+Dùng để chuyển thể từ tiểu thuyết, đề cương sang kịch bản, cũng như chỉnh sửa kịch bản đã được phê duyệt. Khi câu chuyện vẫn còn thiếu hành động chính hoặc cái kết, sử dụng [Phát triển câu chuyện](storyDevelopment.md) theo nhu cầu, không yêu cầu phải bổ sung đầy đủ toàn bộ bộ tài liệu đầu nguồn.
+Kịch bản đã chốt mặc định giữ nguyên cốt truyện và toàn bộ lời thoại. Các bước kiểm tra dưới đây dùng để giải thích nhu cầu sản xuất và phát hiện xung đột; việc thay đổi sự kiện, tiết lộ thông tin, động cơ nhân vật hoặc lời thoại thuộc về đề xuất chuyển thể, xử lý theo [Đầu vào và kịch bản](../sourceAndScript.md).
+Mỗi phương pháp là công cụ viết nội bộ, không phải danh sách bàn giao từng mục hay bảng kiểm phê duyệt. Các ví dụ chỉ minh họa cách viết, không được coi là dữ kiện sẵn có của dự án này.
 
-## 1. 把原文依据映射到视听表达
+## 1. Ánh xạ căn cứ từ nguyên tác sang biểu đạt nghe nhìn
 
-什么时候用：小说有大量叙述、背景或心理，或压缩改编容易漏掉必要信息时。
+Khi nào dùng: Khi tiểu thuyết có nhiều đoạn tự sự, bối cảnh hoặc tâm lý, hoặc khi việc nén gọn chuyển thể dễ làm sót thông tin cần thiết.
 
-先提取本次人物目标、阻碍、失败代价与关键变化，再逐项判断它在原文中怎样成立、观众在剧本中怎样得知。
-记录事件事实与讲述顺序两层：改成倒叙可能不改事件，但会改观众的判断和期待，需要检验揭示时机。
-每一项可选择直接演出、用现有行动中的证据表达、保留必要旁白，或提议合并压缩；不默认所有文学表达都该删掉。
+Trước tiên trích xuất mục tiêu nhân vật, trở ngại, cái giá của thất bại và thay đổi then chốt trong phân đoạn này, sau đó đánh giá từng mục xem nó được xác lập như thế nào trong nguyên tác và khán giả sẽ biết được nó ra sao trong kịch bản.
+Ghi lại cả hai lớp gồm dữ kiện sự kiện và trình tự kể chuyện: đổi sang kể hồi tưởng có thể không làm thay đổi sự kiện, nhưng sẽ làm thay đổi phán đoán và kỳ vọng của khán giả, nên cần kiểm tra thời điểm tiết lộ.
+Mỗi mục có thể chọn diễn xuất trực tiếp, biểu đạt bằng chứng cứ trong hành động hiện có, giữ lại lời thuyết minh cần thiết, hoặc đề xuất gộp và nén; không mặc định xóa bỏ toàn bộ lối diễn đạt văn học.
 
-| 原文内容 | 选择表达方式时检查 | 交给剧本的结果 |
+| Nội dung nguyên tác | Kiểm tra khi chọn cách biểu đạt | Kết quả giao cho kịch bản |
 |---|---|---|
-| 正在发生的事件 | 谁在何处做了什么，改变了什么 | 有起止状态的动作 |
-| 人物心理或关系判断 | 当前什么触发它，怎样影响选择，能看到什么后果 | 可见的反应与策略变化 |
-| 过去经历或世界规则 | 本次哪次选择必须依赖这条信息，原文有什么证据 | 按需出现的对白、物件、声音或简短旁白 |
-| 未解信息 | 本次是否允许揭晓，角色与观众分别知道多少 | 保留未知或有明确依据的揭示 |
+| Sự kiện đang diễn ra | Ai đã làm gì ở đâu, đã làm thay đổi điều gì | Hành động có trạng thái bắt đầu và kết thúc |
+| Tâm lý nhân vật hoặc phán đoán quan hệ | Điều gì hiện tại kích hoạt nó, ảnh hưởng đến lựa chọn ra sao, nhìn thấy hậu quả gì | Phản ứng hữu hình và sự thay đổi chiến lược |
+| Trải nghiệm quá khứ hoặc quy tắc thế giới | Lựa chọn nào trong lần này bắt buộc phụ thuộc vào thông tin này, nguyên tác có chứng cứ gì | Lời thoại, vật dụng, âm thanh hoặc lời thuyết minh ngắn xuất hiện đúng lúc cần |
+| Thông tin chưa được giải đáp | Lần này có cho phép hé lộ không, nhân vật và khán giả mỗi bên biết bao nhiêu | Giữ nguyên trạng thái chưa biết hoặc tiết lộ có căn cứ rõ ràng |
 
-### 从开场实际发生的事建立期待
+### Xây dựng kỳ vọng từ sự việc thực tế xảy ra ở phần mở đầu
 
-先写观众进入作品时能看见或听见的一次具体事件，并核对理解它需要什么最低限度的信息。声音、文字或物件可以先出现，但它们应让观众辨认正在发生的事情，不能只留下不知所云的刺激。
-接着说明观众会等待什么变化：一个动作能否完成、两人是否会继续交谈、异常会带来什么后果，都可以形成期待，不一定要隐瞒答案。最后接到人物的下一次行动，检查这个开头是否确实启动或改变本片任务；删掉开头仍毫无影响时，要检查它是否只是额外噱头。
-教学例：洗衣店快关门时，店员发现待取外套和取衣单数量对不上，门铃随即响起。观众已知有人来取衣，会关心店员怎样处理缺件；后续若转去讲无关的约会，开场建立的等待便没有承接。
-把开场需要的辨认、反应与行动时间纳入估时，不套固定秒数。对定稿的检查用于说明表达需求；重排开头或提前透露信息仍属于改编提案。
+Trước hết hãy viết một sự kiện cụ thể mà khán giả có thể nhìn thấy hoặc nghe thấy ngay khi bước vào tác phẩm, đồng thời đối chiếu xem cần lượng thông tin tối thiểu nào để hiểu được nó. Âm thanh, chữ viết hoặc vật dụng có thể xuất hiện trước, nhưng chúng phải giúp khán giả nhận diện được chuyện gì đang xảy ra, chứ không chỉ để lại kích thích mơ hồ khó hiểu.
+Tiếp theo nói rõ khán giả sẽ chờ đợi sự thay đổi nào: một hành động có hoàn thành được không, hai người có tiếp tục trò chuyện hay không, điều bất thường sẽ mang lại hậu quả gì — tất cả đều có thể tạo nên kỳ vọng, không nhất thiết phải giấu đáp án. Cuối cùng nối sang hành động tiếp theo của nhân vật, kiểm tra xem phần mở đầu này có thực sự khởi động hoặc làm thay đổi nhiệm vụ của bộ phim này hay không; nếu xóa phần mở đầu đi mà vẫn không hề ảnh hưởng gì, cần kiểm tra xem nó có phải chỉ là mánh lới thừa thãi hay không.
+Ví dụ hướng dẫn: Khi tiệm giặt là sắp đóng cửa, nhân viên phát hiện số áo khoác chờ lấy và phiếu nhận đồ không khớp nhau, ngay lúc đó chuông cửa reo lên. Khán giả đã biết có người đến lấy đồ và sẽ quan tâm xem nhân viên xử lý việc thiếu đồ thế nào; nếu phần sau lại chuyển sang kể một cuộc hẹn hò không liên quan, sự chờ đợi được thiết lập ở phần mở đầu sẽ không được tiếp nối.
+Đưa thời gian nhận diện, phản ứng và hành động cần thiết ở phần mở đầu vào phần ước lượng thời lượng, không áp đặt số giây cố định. Việc kiểm tra đối với bản đã chốt dùng để làm rõ nhu cầu biểu đạt; sắp xếp lại phần mở đầu hoặc tiết lộ thông tin trước vẫn thuộc về đề xuất chuyển thể.
 
-交给下一步：必要事实在各场的承载位置，以及新增、删并、重排内容的简明清单。
-常见误用：背景只写进角色卡，成片却没有表达渠道；或为了替代一句旁白，新造一段改变剧情的回忆。
+Chuyển cho bước tiếp theo: Vị trí gánh tải các dữ kiện cần thiết ở từng cảnh, cùng danh sách ngắn gọn các nội dung thêm mới, xóa gộp và sắp xếp lại.
+Lỗi dùng sai thường gặp: Chỉ viết bối cảnh vào thẻ nhân vật, nhưng thành phẩm lại không có kênh biểu đạt; hoặc để thay thế một câu thuyết minh mà bịa thêm một đoạn hồi tưởng làm thay đổi cốt truyện.
 
-## 2. 区分场景任务与人物目标
+## 2. Phân biệt nhiệm vụ cảnh và mục tiêu nhân vật
 
-什么时候用：场景只是见面、解释和离开，或台词很多却没有变化时。
+Khi nào dùng: Khi cảnh chỉ là gặp mặt, giải thích rồi rời đi, hoặc lời thoại rất nhiều nhưng không có sự thay đổi nào.
 
-先确定本场结束后哪件事会不同，再写角色眼下实际要完成的动作。场景可以让两人开始配合，人物自己只是在设法把书架搬进房间；剧情作用应通过这项任务的过程发生。
-先用动词写目标：让对方留下、取回记录、阻止签字、确认身份；尽量能判断当场成败，避免只写“获得理解”。
-再写阻力及其反应：对手也有当下目的，环境或规则也会对行动形成具体限制。
-按“目标 → 阻碍 → 行动 → 反应 → 策略调整 → 结果”整理本场，先成立行动再写对白。
-结尾标明局势、关系、资源、信息或选择中哪一项改变，结果如何造成下一场；变化可以渐进，不要求每场翻转。
+Trước tiên xác định sau khi cảnh này kết thúc thì việc gì sẽ khác đi, rồi mới viết hành động thực tế mà nhân vật trước mắt phải hoàn thành. Cảnh có thể khiến hai người bắt đầu phối hợp, còn bản thân nhân vật chỉ đang tìm cách khiêng giá sách vào phòng; tác dụng cốt truyện phải diễn ra thông qua quá trình thực hiện nhiệm vụ này.
+Trước hết dùng động từ để viết mục tiêu: khiến đối phương ở lại, lấy lại hồ sơ, ngăn việc ký tên, xác nhận thân phận; cố gắng viết sao cho có thể đánh giá thành bại ngay tại cảnh, tránh chỉ viết "đạt được sự thấu hiểu".
+Sau đó viết lực cản và phản ứng của nó: đối thủ cũng có mục đích tức thời, môi trường hoặc quy tắc cũng sẽ tạo ra giới hạn cụ thể đối với hành động.
+Sắp xếp cảnh này theo trình tự "Mục tiêu → Trở ngại → Hành động → Phản ứng → Điều chỉnh chiến lược → Kết quả", xác lập hành động trước rồi mới viết lời thoại.
+Cuối cảnh ghi rõ yếu tố nào trong cục diện, quan hệ, tài nguyên, thông tin hoặc lựa chọn đã thay đổi, và kết quả dẫn đến cảnh tiếp theo ra sao; sự thay đổi có thể diễn ra tiệm tiến, không yêu cầu cảnh nào cũng phải đảo ngược.
 
-教学例：两名室友搬书架，一人坚持整架抬过门槛，却因重量无法转向；另一人提出卸下书，再把脚轮垫到同一高度。前者放下自己一直抓着的上沿，按对方指引推底座，两人才把书架移进去。
-任务的障碍让人物有机会放弃独自指挥，配合由实际行动建立；若后续需要这种信任，便已有可回溯的依据。
-交给下一步：每场的一条行动链、主要变化和结束状态，作为对白、资产状态与后续分镜的依据。
-常见误用：让每场承担解释设定、发展关系、埋多条伏笔和大反转，所有任务都没有足够展开；必要的停顿或观察场也不必硬加争吵。
+Ví dụ hướng dẫn: Hai người bạn cùng phòng khiêng giá sách, một người khăng khăng nhấc nguyên cả giá qua ngưỡng cửa nhưng vì quá nặng nên không xoay hướng được; người kia đề xuất dỡ sách xuống rồi kê các bánh xe lên cùng một độ cao. Người trước buông phần mép trên mà mình vẫn giữ chặt nãy giờ, đẩy phần đế theo chỉ dẫn của đối phương, nhờ vậy hai người mới đưa được giá sách vào trong.
+Trở ngại của nhiệm vụ giúp nhân vật có cơ hội từ bỏ việc tự mình chỉ huy, sự phối hợp được thiết lập bằng hành động thực tế; nếu phần sau cần đến sự tin tưởng này thì đã có căn cứ để truy ngược lại.
+Chuyển cho bước tiếp theo: Một chuỗi hành động của mỗi cảnh, thay đổi chính và trạng thái kết thúc, làm căn cứ cho lời thoại, trạng thái tài nguyên và phân cảnh tiếp theo.
+Lỗi dùng sai thường gặp: Bắt mỗi cảnh phải gánh cả giải thích thiết lập, phát triển quan hệ, cài cắm nhiều chi tiết và cú lật lớn, khiến mọi nhiệm vụ đều không đủ không gian triển khai; những cảnh tạm lắng hoặc quan sát cần thiết cũng không cần gượng ép thêm vào cãi vã.
 
-## 3. 从后续行为反查心理变化的证据
+## 3. Truy ngược chứng cứ của biến chuyển tâm lý từ hành vi phía sau
 
-什么时候用：出现“他终于明白”“她失去信任”“他被欲望驱使”等承担关键推进的结论句时。
+Khi nào dùng: Khi xuất hiện những câu kết luận gánh vai trò đẩy tiến trình then chốt như "anh ấy cuối cùng cũng hiểu ra", "cô ấy mất lòng tin", "anh ta bị ham muốn thúc đẩy".
 
-先看后文哪次行动依赖这项心理判断。例如要让人物共同执行计划，就需要让观众相信他已经接受对方参与。只在脸上添一个笑容，未必能解释这个变化。
+Trước tiên xem hành động nào ở phần sau phụ thuộc vào phán đoán tâm lý này. Ví dụ muốn các nhân vật cùng nhau thực hiện kế hoạch thì cần để khán giả tin rằng anh ta đã chấp nhận sự tham gia của đối phương. Chỉ thêm một nụ cười trên gương mặt chưa chắc đã giải thích được sự thay đổi này.
 
-1. 找出变化前仍在起作用的限制：人物不愿交出某项决定权、不相信某条消息，或坚持某种做法。依据来自已写出的行为；原文没有的习惯不能反过来当作改编事实。
-2. 写清变化后多了哪一种可能：对方能够参与、某物开始被使用、原来回避的事情终于被处理。先确定实际差异，再从场景已有的人物和物件中选择足以表现它的动作，不按情绪名称套手势。
-3. 回到发生转变的时刻，检查人物得到了什么新证据、遭遇了什么后果。若这些经历不足以使他改变，应修补理由或放缓转变；不能让一个动作凭空证明他已经想通。
-4. 把过程写回连续表演。对方能否察觉并回应，原有互动是否随之改变，后场是否沿用了结果，都应读得出来。停顿可以表达犹豫，空间和物品的使用可以落实选择，但只有服务当前因果时才需要加入。
+1. Tìm ra giới hạn vẫn đang phát huy tác dụng trước khi thay đổi: nhân vật không muốn giao một quyền quyết định nào đó, không tin một thông tin nào đó, hoặc khăng khăng làm theo một cách nào đó. Căn cứ phải đến từ hành vi đã viết ra; thói quen không có trong nguyên tác không thể quay ngược lại coi là dữ kiện chuyển thể.
+2. Viết rõ sau khi thay đổi đã xuất hiện thêm khả năng nào: đối phương có thể tham gia, một vật nào đó bắt đầu được sử dụng, việc vốn né tránh cuối cùng cũng được xử lý. Xác định sự khác biệt thực tế trước, rồi mới chọn từ các nhân vật và vật dụng sẵn có trong cảnh những hành động đủ để thể hiện nó, không áp đặt cử chỉ theo tên gọi cảm xúc.
+3. Quay lại thời khắc diễn ra chuyển biến, kiểm tra xem nhân vật đã nhận được chứng cứ mới nào, gặp phải hậu quả gì. Nếu những trải nghiệm này chưa đủ để khiến anh ta thay đổi, cần vá lại lý do hoặc làm chậm nhịp chuyển biến; không thể để một hành động chứng minh một cách vô căn cứ rằng anh ta đã thông suốt.
+4. Viết lại quá trình đó thành diễn xuất liên tục. Đối phương có nhận ra và phản hồi được không, tương tác vốn có có thay đổi theo không, các cảnh sau có tiếp tục kế thừa kết quả đó không — tất cả đều phải đọc ra được. Khoảng lặng có thể biểu đạt sự do dự, việc sử dụng không gian và vật dụng có thể cụ thể hóa lựa chọn, nhưng chỉ cần thêm vào khi phục vụ nhân quả hiện tại.
 
-教学例：原句是“她开始信任新同事”。前场她一直独自核对发货；新同事发现尺寸错误后主动退回重测。再次装箱时，她把待核对的半叠订单交给对方，自己继续处理另一半；两人随后的分工使信任成为实际决定。
-这段成立的依据是此前的检查行为及当前分工，新增动作用于真实改编时应标作提案。阅读时若只能从“信任”这个词知道变化，就继续检查缺的是经历、可见决定还是后续承接，不靠增加表情形容词解决。
+Ví dụ hướng dẫn: Câu gốc là "Cô ấy bắt đầu tin tưởng đồng nghiệp mới". Ở cảnh trước cô ấy luôn tự mình đối chiếu hàng xuất đi; sau khi đồng nghiệp mới phát hiện sai kích thước đã chủ động trả lại đo lại. Khi đóng thùng lần nữa, cô ấy đưa nửa xấp đơn hàng cần đối chiếu cho đối phương, còn mình tiếp tục xử lý nửa còn lại; sự phân công sau đó của hai người khiến lòng tin trở thành quyết định thực tế.
+Căn cứ để đoạn này đứng vững là hành vi kiểm tra trước đó và sự phân công hiện tại, hành động thêm mới khi dùng cho chuyển thể thực tế cần được đánh dấu là đề xuất. Khi đọc lại nếu chỉ nhờ từ "tin tưởng" mới biết có thay đổi, hãy tiếp tục kiểm tra xem thứ đang thiếu là trải nghiệm, quyết định hữu hình hay sự tiếp nối phía sau, không giải quyết bằng cách thêm tính từ miêu tả biểu cảm.
 
-交给下一步：可以表演的关键行为、必要反应时间、道具和空间的前后状态。
-常见误用：把每句情绪都兑换成一个无后果的小动作；或删掉原作有叙述功能的旁白，只剩难以读懂的沉默。
+Chuyển cho bước tiếp theo: Hành vi then chốt có thể diễn xuất được, thời gian phản ứng cần thiết, trạng thái trước và sau của đạo cụ và không gian.
+Lỗi dùng sai thường gặp: Quy đổi từng câu cảm xúc thành một cử động nhỏ không có hậu quả; hoặc xóa bỏ lời thuyết minh có chức năng tự sự của nguyên tác, chỉ để lại sự im lặng khó đọc hiểu.
 
-## 4. 安排信息差与揭示时机
+## 4. Sắp xếp chênh lệch thông tin và thời điểm tiết lộ
 
-什么时候用：悬疑、误会、身份或关系揭晓依赖“谁知道什么”，或观众感到混乱时。
+Khi nào dùng: Khi yếu tố hồi hộp, hiểu lầm, tiết lộ thân phận hoặc quan hệ phụ thuộc vào "ai biết những gì", hoặc khi khán giả cảm thấy rối rắm.
 
-先写该信息的真实内容和依据，再记角色甲、角色乙、观众此刻各自知道、误信或不知道什么；未知答案不能由这张表自动补全。
-选择信息关系时看希望产生的体验，不要求观众始终比角色多一点或少一点。
+Trước tiên viết nội dung thật và căn cứ của thông tin đó, sau đó ghi lại nhân vật A, nhân vật B và khán giả tại thời điểm này mỗi bên đang biết gì, hiểu nhầm gì hoặc không biết gì; đáp án chưa biết không thể được bảng này tự động điền bù.
+Khi chọn quan hệ thông tin cần xem muốn tạo ra trải nghiệm gì, không yêu cầu khán giả lúc nào cũng phải biết nhiều hơn hoặc ít hơn nhân vật một chút.
 
-| 信息关系 | 适合效果 | 执行要点 |
+| Quan hệ thông tin | Hiệu quả phù hợp | Điểm mấu chốt khi thực hiện |
 |---|---|---|
-| 观众先知道 | 担心、期待人物发现 | 给观众清楚证据，让人物未知有合理原因，后续行动逼近后果 |
-| 角色先知道 | 好奇、重新理解人物 | 观众至少知道值得追问的问题，人物的隐瞒符合目的，不靠故意不给必要画面拖延 |
-| 同时得知 | 冲击、共情、选择压力 | 给信息辨认与反应时间，随后改变行动，不止停在解释谜底 |
+| Khán giả biết trước | Lo lắng, mong chờ nhân vật phát hiện | Đưa cho khán giả chứng cứ rõ ràng, để việc nhân vật chưa biết có lý do hợp lý, các hành động sau tiến sát dần tới hậu quả |
+| Nhân vật biết trước | Tò mò, hiểu lại nhân vật | Khán giả ít nhất biết được câu hỏi đáng để truy vấn, việc nhân vật giấu giếm phù hợp với mục đích, không dựa vào việc cố tình không cho xem khung hình cần thiết để câu giờ |
+| Biết cùng lúc | Chấn động, đồng cảm, áp lực lựa chọn | Cho thời gian nhận diện thông tin và phản ứng, sau đó làm thay đổi hành động, không chỉ dừng lại ở giải thích bí ẩn |
 
-把重要信息安排在会影响下一次判断或选择的位置；也可提前展示结果制造悬念，但须核对是否破坏原有视角或谜底。
-反转应重新解释已有线索。误导可以来自人物误判、证据不完整或合理的双重解释，不能让已客观展示的事实无故失效。
-每次揭示后问：接下来谁因此改变策略、信任或风险判断；若无人受影响，可能只是额外说明。
-交给下一步：各段的观众问题、信息来源、揭示位置和行动后果，可直接注入场景而不单独交表。
-常见误用：隐藏所有信息使观众连主角在做什么都不知道；或为延长悬念让人物拒绝明显能完成任务的交流。
+Đặt thông tin quan trọng vào vị trí sẽ ảnh hưởng đến phán đoán hoặc lựa chọn tiếp theo; cũng có thể cho thấy kết quả trước để tạo hồi hộp, nhưng phải đối chiếu xem có phá hỏng góc nhìn hoặc bí ẩn vốn có hay không.
+Cú lật phải giải thích lại được các manh mối đã có. Việc đánh lạc hướng có thể đến từ phán đoán sai của nhân vật, chứng cứ chưa đầy đủ hoặc cách lý giải kép hợp lý, không thể khiến các dữ kiện đã trình bày khách quan bị vô hiệu một cách vô cớ.
+Sau mỗi lần tiết lộ hãy hỏi: tiếp theo ai vì thế mà thay đổi chiến lược, lòng tin hoặc đánh giá rủi ro; nếu không ai bị ảnh hưởng, có thể đó chỉ là phần giải thích thừa.
+Chuyển cho bước tiếp theo: Câu hỏi của khán giả ở từng đoạn, nguồn thông tin, vị trí tiết lộ và hậu quả hành động; có thể đưa trực tiếp vào cảnh mà không cần nộp bảng riêng.
+Lỗi dùng sai thường gặp: Giấu toàn bộ thông tin khiến khán giả ngay cả nhân vật chính đang làm gì cũng không biết; hoặc để kéo dài sự hồi hộp mà bắt nhân vật từ chối cuộc trao đổi rõ ràng có thể hoàn thành nhiệm vụ.
 
-## 5. 用潜台词写有目的的对白
+## 5. Viết lời thoại có mục đích bằng lời ngầm
 
-什么时候用：人物总在直说感受、对白复述画面，或不同角色说话可互换时。
+Khi nào dùng: Khi nhân vật luôn nói thẳng cảm xúc, lời thoại lặp lại hình ảnh, hoặc lời nói của các nhân vật khác nhau có thể tráo đổi cho nhau.
 
-从这段交流希望造成的实际后果开始：人物说完之后，对方要不要留下、交代实情或接受某个安排。可以先在内部写出直接请求，检验它是否符合当前关系；若直说没有代价，就没有必要绕开。
-确实不能直说时，再找受阻的原因怎样进入语言。例如怕遭拒绝的人可能借一项尚未完成的事情延长相处，想夺回主动的人可能只回答对方问题中的一部分。采用的说法必须依靠场内事实，让观众能从措辞与行动的不一致中推断意图；不要靠新编身世解释一句含糊台词。
-继续写对方如何理解并回应，再让说话者根据这次回应坚持、改口或停止。回避、错位、打断和沉默由这次交锋产生，不能机械插入；需要明确传达的任务信息照常说清。措辞、语速和停顿沿用已知性格与声音要求。
+Bắt đầu từ hậu quả thực tế mà cuộc trao đổi này hy vọng tạo ra: sau khi nhân vật nói xong, đối phương có ở lại, khai ra sự thật hay chấp nhận một sắp xếp nào đó không. Có thể viết nháp lời đề nghị trực tiếp ở nội bộ trước để kiểm tra xem nó có phù hợp với mối quan hệ hiện tại không; nếu nói thẳng mà không phải trả giá gì thì không cần phải nói vòng vo.
+Khi thực sự không thể nói thẳng, mới tìm xem nguyên nhân bị cản trở đi vào ngôn ngữ bằng cách nào. Ví dụ người sợ bị từ chối có thể mượn một việc chưa làm xong để kéo dài thời gian ở bên nhau, người muốn giành lại thế chủ động có thể chỉ trả lời một phần câu hỏi của đối phương. Cách nói được dùng phải dựa vào dữ kiện ngay trong cảnh, để khán giả có thể suy ra ý đồ từ sự bất nhất giữa ngôn từ và hành động; đừng dựa vào việc bịa thêm thân thế mới để giải thích một câu thoại mơ hồ.
+Viết tiếp xem đối phương hiểu và đáp lại thế nào, rồi để người nói dựa vào phản hồi lần này mà giữ nguyên, đổi giọng hoặc dừng lại. Sự né tránh, lệch nhịp, ngắt lời và im lặng nảy sinh từ cuộc đấu trí này, không được chèn vào một cách máy móc; thông tin nhiệm vụ cần truyền đạt rõ ràng vẫn nói rành mạch như bình thường. Cách dùng từ, tốc độ nói và khoảng ngừng kế thừa yêu cầu tính cách và giọng nói đã biết.
 
-教学例：父亲正在记第二天早餐需要的分量，女儿的行李停在门边。
+Ví dụ hướng dẫn: Người cha đang ghi lại khẩu phần cần cho bữa sáng ngày hôm sau, hành lý của cô con gái để ngay cạnh cửa.
 
 ```text
-父亲指着便签：明早还做两份？
-女儿把做法贴上冰箱：这些够你吃三天。
-父亲等了一会儿，把便签上的“二”改成“一”。
+Cha chỉ vào tờ giấy nhớ: Sáng mai vẫn làm hai phần chứ?
+Con gái dán công thức nấu ăn lên tủ lạnh: Chỗ này đủ cho bố ăn ba ngày đấy.
+Cha đợi một lát, sửa chữ "hai" trên tờ giấy nhớ thành "một".
 ```
 
-父亲借准备早餐探问她是否留下，女儿把回应落在他独自生活的安排上；父亲修改分量，说明他已经接收到这个回答。行李及正在做的事给交流提供了解读依据。
-对白检查依次问：是否改变行动或判断、是否重复画面、对方是否本来就知道、能否由更准确的行动承担。
-交给下一步：完整对白、说话人、必要动作和停顿；OS、VO、画内声音保持区别，不能把文字声线描述当成真实音频资产。
-常见误用：机械删短每句话破坏人物节奏，或擅自改写定稿对白来追求“更有潜台词”。
+Người cha mượn chuyện chuẩn bị bữa sáng để dò hỏi xem con gái có ở lại không, cô con gái đặt câu trả lời vào việc sắp xếp cuộc sống một mình của ông; người cha sửa khẩu phần cho thấy ông đã tiếp nhận câu trả lời này. Hành lý và việc đang làm đã cung cấp căn cứ để lý giải cuộc trao đổi.
+Kiểm tra lời thoại lần lượt hỏi: có làm thay đổi hành động hoặc phán đoán không, có lặp lại hình ảnh không, đối phương vốn dĩ đã biết chưa, có thể thay bằng một hành động chính xác hơn để gánh vác không.
+Chuyển cho bước tiếp theo: Toàn bộ lời thoại, người nói, hành động cần thiết và khoảng ngừng; giữ rạch ròi giữa `OS`, `VO` và âm thanh trong khung hình, không được coi mô tả chất giọng bằng chữ là tài nguyên âm thanh thực tế.
+Lỗi dùng sai thường gặp: Cắt ngắn từng câu một cách máy móc làm hỏng nhịp điệu nhân vật, hoặc tự ý viết lại lời thoại đã chốt để chạy theo việc "có nhiều lời ngầm hơn".
 
-## 6. 让道具与空间成为行动资源
+## 6. Biến đạo cụ và không gian thành tài nguyên hành động
 
-什么时候用：关系全靠解释、场景像任意背景，或物件在场间忽隐忽现时。
+Khi nào dùng: Khi mối quan hệ hoàn toàn dựa vào giải thích, bối cảnh giống như phông nền tùy ý, hoặc vật dụng lúc ẩn lúc hiện giữa các cảnh.
 
-从本场动作反查哪些物件确实不可替代：拿走它，谁会无法完成下一步，观众又会失去哪条理解依据。需要被争取的东西应有取得条件；承载关系或消息的东西应有已建立的来历，不能靠编剧在说明里宣称其意义。
-随后追踪使用过程，包括谁持有、是否可用、何时暴露、怎样转交或损坏。如果后文会改变它的用途或重新解释它，前面须留有可辨认的依据。不用给所有陈设附象征意义。
-空间先写功能关系：谁能进入、出口由谁控制、声音是否互通、两人之间有什么阻挡，再决定行动如何改变这些关系。
-例如两人隔着柜台争取同一张收据，店员撤走中间的挡板让双方核对签名；空间变化让对抗转为合作，比旁白宣布和解更可见。
+Truy ngược từ hành động của cảnh này xem những vật dụng nào thực sự không thể thay thế: lấy nó đi thì ai sẽ không thể hoàn thành bước tiếp theo, và khán giả sẽ mất đi căn cứ hiểu biết nào. Thứ cần được tranh giành phải có điều kiện để giành lấy; thứ gánh tải quan hệ hoặc thông tin phải có lai lịch đã được thiết lập từ trước, không thể dựa vào việc biên kịch tự tuyên bố ý nghĩa của nó trong phần chú thích.
+Sau đó theo dõi quá trình sử dụng, bao gồm ai đang giữ, có dùng được không, lúc nào lộ ra, chuyển giao hoặc hư hỏng ra sao. Nếu phần sau sẽ đổi công dụng hoặc lý giải lại nó, phần trước phải để lại căn cứ có thể nhận diện được. Không cần gán ý nghĩa biểu tượng cho mọi đồ bài trí.
+Với không gian, viết quan hệ chức năng trước: ai có thể đi vào, lối ra do ai kiểm soát, âm thanh có lọt qua nhau không, giữa hai người có vật cản gì, rồi mới quyết định hành động làm thay đổi các quan hệ này ra sao.
+Ví dụ hai người ở hai bên quầy tranh giành cùng một tờ biên lai, nhân viên dời tấm chắn ở giữa đi để hai bên đối chiếu chữ ký; sự thay đổi không gian khiến đối đầu chuyển thành hợp tác, hữu hình hơn việc dùng lời thuyết minh để tuyên bố hòa giải.
 
-交给下一步：资产的必要用途、起止状态、持有人及重要空间关系；只提取实际出现的需求，不为一个比喻新增资产。
-常见误用：物件只用于好看却被当成关键线索；或用“她靠近了”表示信任，却没有说明是否影响正在发生的互动。
+Chuyển cho bước tiếp theo: Công dụng cần thiết của tài nguyên, trạng thái bắt đầu và kết thúc, người nắm giữ và quan hệ không gian quan trọng; chỉ trích xuất nhu cầu thực sự xuất hiện, không thêm mới tài nguyên chỉ vì một phép ẩn dụ.
+Lỗi dùng sai thường gặp: Vật dụng chỉ dùng cho đẹp nhưng lại bị coi là manh mối then chốt; hoặc dùng câu "cô ấy bước lại gần" để biểu thị sự tin tưởng mà không nói rõ nó có ảnh hưởng đến tương tác đang diễn ra hay không.
 
-## 7. 以行动与反应组织场景节奏
+## 7. Tổ chức nhịp điệu cảnh bằng hành động và phản ứng
 
-什么时候用：冲突开始太晚、结果已经明确却继续解释，或事件密集到来不及感受时。
+Khi nào dùng: Khi xung đột bắt đầu quá muộn, kết quả đã rõ ràng nhưng vẫn tiếp tục giải thích, hoặc sự kiện dày đặc đến mức không kịp cảm nhận.
 
-尝试晚进早出：从足以理解冲突的时刻进入，在关键结果与必要反应成立后离开，压缩无功能的入场、寒暄和重复收尾。
-前场的决定可以直接接后场的执行；省略交通和等待前，先确认不会丢失地点、时间、道具或人物知情状态的必要变化。
-重要揭示可落在反应上；若后果尚未让观众理解，就保留反应与结果，不为追求快节奏立刻切走。
-检查每个段落承担的主推进，以及其在行动、关系、信息、必要体验中的作用；可以合并重复作用，不以“必须满足两项”机械删戏。
-慢节奏段落也应有观察方向，例如同一动作的重复逐渐暴露变化。恐惧等待、悲伤停留和喜剧停顿都有自己的时间需求。
+Thử áp dụng vào muộn ra sớm: bước vào từ thời điểm đủ để hiểu xung đột, rời đi sau khi kết quả then chốt và phản ứng cần thiết đã xác lập, nén gọn những đoạn ra vào, chào hỏi xã giao và kết thúc lặp lại không có chức năng.
+Quyết định ở cảnh trước có thể nối thẳng sang phần thực thi ở cảnh sau; trước khi lược bỏ việc di chuyển và chờ đợi, hãy xác nhận không làm mất đi thay đổi cần thiết về địa điểm, thời gian, đạo cụ hoặc trạng thái nắm bắt thông tin của nhân vật.
+Tiết lộ quan trọng có thể đặt vào phản ứng; nếu hậu quả vẫn chưa để khán giả hiểu rõ, hãy giữ lại phản ứng và kết quả, không cắt chuyển ngay lập tức chỉ để chạy theo nhịp nhanh.
+Kiểm tra lực đẩy chính mà mỗi đoạn gánh vác, cũng như tác dụng của nó trong hành động, quan hệ, thông tin và trải nghiệm cần thiết; có thể gộp các tác dụng trùng lặp, không cắt cảnh máy móc theo kiểu "bắt buộc phải thỏa mãn hai mục".
+Những đoạn nhịp chậm cũng phải có hướng quan sát, ví dụ sự lặp lại của cùng một hành động dần dần làm lộ ra thay đổi. Sự chờ đợi trong sợ hãi, sự lắng đọng trong đau buồn và khoảng ngừng hài hước đều có nhu cầu thời gian riêng của chúng.
 
-交给下一步：明确的场景进入点、结束结果、必要停顿和转场依据。若后续目标是 Seedance，剧本确认后直接交给主 `SKILL.md` PART A，镜头与分段不在本方法中继续设计。
-常见误用：把每场剪到只剩结果，观众看不见人物怎样选择；或靠频繁切镜头掩盖行动原地重复。
+Chuyển cho bước tiếp theo: Điểm vào cảnh rõ ràng, kết quả kết thúc, khoảng ngừng cần thiết và căn cứ chuyển cảnh. Nếu mục tiêu tiếp theo là Seedance, sau khi xác nhận kịch bản sẽ giao thẳng cho `SKILL.md` chính PART A, không thiết kế tiếp góc máy và phân đoạn trong phương pháp này.
+Lỗi dùng sai thường gặp: Cắt mọi cảnh chỉ còn trơ kết quả khiến khán giả không thấy nhân vật lựa chọn thế nào; hoặc dựa vào cắt cảnh liên tục để che đậy việc hành động dậm chân tại chỗ.
 
-## 8. 按实际展开估时
+## 8. Ước lượng thời lượng theo diễn tiến thực tế
 
-什么时候用：形成梗概后的初估、完成对白动作后的校准，以及硬时长与内容疑似冲突时。
+Khi nào dùng: Ước lượng sơ bộ sau khi thành hình đề cương, hiệu chỉnh sau khi hoàn thành lời thoại và hành động, cũng như khi thời lượng cứng và nội dung có dấu hiệu xung đột.
 
-1. 列本次不能丢的因果、关系信息、关键选择、结果与必要体验，先判断需要哪些叙事段落。
-2. 分别估自然说完对白、完成动作、辨认画内信息、反应停顿和转场所需时间。早期没有细节时给区间并说明假设。
-3. 标出同时发生与先后发生的部分：能边说边做的同一段可重叠；必须看完文字再反应的部分应依次累计。
-4. 用读演或实际表演校准复杂对白与动作；语速、字数、场数只能辅助，不是固定换算公式。
-5. 合计当前范围，并与已知硬限制核对；没有用户时长要求也可主动估算，不让用户承担技术估时。
+1. Liệt kê nhân quả, thông tin quan hệ, lựa chọn then chốt, kết quả và trải nghiệm cần thiết không thể làm mất trong lần này, xác định trước cần những phân đoạn tự sự nào.
+2. Ước lượng riêng thời gian cần thiết để nói hết lời thoại một cách tự nhiên, hoàn thành hành động, nhận diện thông tin trong khung hình, khoảng ngừng phản ứng và chuyển cảnh. Giai đoạn đầu chưa có chi tiết thì đưa ra khoảng giá trị và nêu rõ giả định.
+3. Đánh dấu phần diễn ra đồng thời và phần diễn ra tuần tự: cùng một đoạn có thể vừa nói vừa làm thì có thể chồng lấp; phần bắt buộc phải đọc xong chữ rồi mới phản ứng thì phải cộng dồn lần lượt.
+4. Dùng đọc diễn hoặc diễn xuất thực tế để hiệu chỉnh lời thoại và hành động phức tạp; tốc độ nói, số chữ, số cảnh chỉ có thể hỗ trợ, không phải công thức quy đổi cố định.
+5. Cộng tổng phạm vi hiện tại và đối chiếu với giới hạn cứng đã biết; kể cả khi người dùng không yêu cầu thời lượng cũng có thể chủ động ước lượng, không đẩy việc ước lượng thời lượng kỹ thuật sang cho người dùng.
 
-例如暂估一段对白需 12 秒，人物全程边说边封箱需 8 秒，可重叠的这段计约 12 秒；随后读封条 4 秒、反应 2 秒、转场 2 秒，总计约 20 秒。
-若封箱必须等对白结束后才开始，就不能取较大值，需改成顺序累计。这个例子只说明计时方法，不代表固定表演速度。
-估时要区分剧情所需时间、模型单次支持时间、生成素材总时长和最终剪辑时长；素材可以重叠，模型上限不证明剧情塞得下。
+Ví dụ tạm ước lượng một đoạn lời thoại cần 12 giây, nhân vật vừa nói vừa dán kín thùng suốt quá trình cần 8 giây, đoạn có thể chồng lấp này tính khoảng 12 giây; sau đó đọc tờ niêm phong 4 giây, phản ứng 2 giây, chuyển cảnh 2 giây, tổng cộng khoảng 20 giây.
+Nếu việc dán thùng bắt buộc phải đợi nói xong lời thoại mới bắt đầu, thì không thể lấy giá trị lớn hơn mà phải chuyển sang cộng dồn tuần tự. Ví dụ này chỉ giải thích phương pháp tính giờ, không đại diện cho tốc độ diễn xuất cố định.
+Khi ước lượng thời lượng cần phân biệt giữa thời gian cốt truyện yêu cầu, thời gian mô hình hỗ trợ trong một lần, tổng thời lượng tư liệu tạo ra và thời lượng dựng cuối cùng; tư liệu có thể chồng lấp, giới hạn trên của mô hình không chứng minh được cốt truyện có thể nhét vừa vào đó.
 
-交给下一步：总时长区间、主要耗时段与假设。若后续目标是 Seedance，这只是剧本层估时输入；实际生成分段、单段时长与 Batch 只由主 `SKILL.md` PART A A2/A3 决定。
-常见误用：把一段概述“二人修好机器”按几个字估成几秒，或把并行对白和动作全部相加导致虚高。
+Chuyển cho bước tiếp theo: Khoảng tổng thời lượng, các đoạn tiêu tốn thời gian chính và giả định. Nếu mục tiêu tiếp theo là Seedance, đây chỉ là đầu vào ước lượng thời lượng ở tầng kịch bản; việc phân đoạn tạo thực tế, thời lượng từng đoạn và Batch chỉ do `SKILL.md` chính PART A A2/A3 quyết định.
+Lỗi dùng sai thường gặp: Tính một câu tóm tắt "hai người sửa xong máy" thành vài giây theo số chữ, hoặc cộng toàn bộ lời thoại và hành động song song lại dẫn đến thời lượng bị đội ảo.
 
-## 9. 压缩时保住选择的依据与后果
+## 9. Giữ vững căn cứ và hậu quả của lựa chọn khi nén gọn
 
-什么时候用：估时超出约束、段落重复，或用户明确要求更紧凑时；已定稿内容仅提出具体压缩方案，不擅自执行改剧情。
+Khi nào dùng: Khi ước lượng thời lượng vượt quá ràng buộc, phân đoạn bị trùng lặp, hoặc người dùng yêu cầu rõ ràng phải cô đọng hơn; đối với nội dung đã chốt chỉ đưa ra phương án nén gọn cụ thể, không tự ý thực hiện sửa đổi cốt truyện.
 
-按影响从小到大检查：无功能的进出场与等待 → 重复说明和相同冲突 → 可合并的场景任务 → 支线展开 → 重要事件与结局。
-前几项也要检查是否承载必要情绪、线索或空间连续性；“合并场景”不是无代价操作，可能改变谁听到了秘密。
-每个压缩点写清删并什么、节省来自哪里、失去什么体验、如何保留因果；不能只写“节奏加快”。
-核心动机、规则建立、关键选择、信息揭示及后果不能只靠吞字、快放或删反应压进去。若已紧凑，应明确没有安全压缩空间。
-只有存在实质取舍时比较较完整展开与压缩展开，并推荐适合当前内容的一版；不强制每次交两套时间或两套创意。
-若硬限制无法容纳，给具体的延长、分段或调整范围方案及影响，沿用现有确认流程，不悄悄改结局或拆集。
+Kiểm tra theo mức độ ảnh hưởng từ nhỏ đến lớn: ra vào cảnh và chờ đợi không có chức năng → giải thích lặp lại và xung đột giống nhau → nhiệm vụ cảnh có thể gộp → triển khai tuyến phụ → sự kiện quan trọng và kết cục.
+Mấy mục đầu cũng phải kiểm tra xem có gánh tải cảm xúc cần thiết, manh mối hoặc tính liên tục không gian hay không; "gộp cảnh" không phải thao tác miễn phí, có thể làm thay đổi việc ai đã nghe thấy bí mật.
+Mỗi điểm nén gọn viết rõ xóa gộp cái gì, tiết kiệm đến từ đâu, mất đi trải nghiệm gì, giữ lại nhân quả bằng cách nào; không thể chỉ viết "tăng tốc nhịp độ".
+Động cơ cốt lõi, xác lập quy tắc, lựa chọn then chốt, tiết lộ thông tin và hậu quả không thể nhét vào chỉ bằng cách nuốt chữ, tua nhanh hoặc cắt bỏ phản ứng. Nếu đã cô đọng sẵn, phải nêu rõ là không có không gian nén gọn an toàn.
+Chỉ khi tồn tại sự đánh đổi thực chất mới so sánh giữa bản triển khai tương đối đầy đủ và bản triển khai nén gọn, đồng thời đề xuất một bản phù hợp với nội dung hiện tại; không bắt buộc mỗi lần đều phải giao hai bộ thời lượng hoặc hai bộ ý tưởng.
+Nếu giới hạn cứng không thể chứa nổi, hãy đưa ra phương án kéo dài, chia đoạn hoặc điều chỉnh phạm vi cụ thể cùng ảnh hưởng của nó, tuân theo quy trình xác nhận hiện có, không âm thầm sửa kết cục hoặc tách tập.
 
-交给下一步：采用的执行范围、估时与保留边界；后续不得把不同版本的事件和时间混用。
-常见误用：保留所有事件名称却删掉它们之间的选择和反应，看似“内容全在”，实际只剩剧情摘要。
+Chuyển cho bước tiếp theo: Phạm vi thực thi được áp dụng, ước lượng thời lượng và ranh giới giữ lại; sau này không được trộn lẫn sự kiện và thời gian của các phiên bản khác nhau.
+Lỗi dùng sai thường gặp: Giữ lại tên của mọi sự kiện nhưng lại xóa bỏ lựa chọn và phản ứng ở giữa chúng, nhìn bề ngoài tưởng "nội dung còn nguyên", thực tế chỉ còn lại bản tóm tắt cốt truyện.
 
-## 10. 写清可制作的事件与连续性
+## 10. Viết rõ các sự kiện có thể sản xuất và tính liên tục
 
-什么时候用：剧本将进入资产、分镜和媒体阶段，或涉及多人动作、频繁换装、多地点与大规模变化时。
+Khi nào dùng: Khi kịch bản chuẩn bị bước vào giai đoạn tài nguyên, phân cảnh và truyền thông đa phương tiện, hoặc liên quan đến hành động nhiều người, thay trang phục liên tục, nhiều địa điểm và biến đổi quy mô lớn.
 
-每个关键段落先识别主要可见事件，再写其起因、关键行动、结果，避免一行塞满多个同时变化的角色、物件和空间。
-复杂场面是否保留取决于其戏剧价值与实际制作条件。能力限制要核实，不把“特写一定容易生成”或“群像不能做”当固定事实。
-未获改剧情授权时，不在本方法中擅改事件。若后续目标是 Seedance，如何承载动作、拆镜或分段由主 `SKILL.md` PART A 决定。
-状态变化发生在哪场、由谁触发、之后持续多久，都应在剧本中能找到；没有变化的角色外观与物件继续沿用。
-保留剧情必要的声音、画内文字、OS/VO和听见条件；剧本不必堆满景别、运镜或生成参数，后续据本场任务选择表达。
+Mỗi phân đoạn then chốt trước tiên nhận diện sự kiện hữu hình chính, rồi mới viết nguyên nhân, hành động then chốt và kết quả của nó, tránh nhồi nhét vào một dòng nhiều nhân vật, vật dụng và không gian thay đổi cùng lúc.
+Cảnh quay phức tạp có giữ lại hay không phụ thuộc vào giá trị kịch tính của nó và điều kiện sản xuất thực tế. Giới hạn năng lực cần phải xác minh, không coi "cận cảnh nhất định dễ tạo" hoặc "cảnh quần chúng không làm được" là sự thật cố định.
+Khi chưa được ủy quyền sửa cốt truyện, không tự ý sửa đổi sự kiện trong phương pháp này. Nếu mục tiêu tiếp theo là Seedance, cách gánh tải hành động, tách cảnh hay phân đoạn do `SKILL.md` chính PART A quyết định.
+Thay đổi trạng thái xảy ra ở cảnh nào, do ai kích hoạt, sau đó duy trì bao lâu đều phải tìm thấy được trong kịch bản; ngoại hình nhân vật và vật dụng không có thay đổi thì tiếp tục kế thừa nguyên trạng.
+Giữ lại âm thanh, chữ viết trong khung hình, `OS`/`VO` và điều kiện nghe thấy cần thiết cho cốt truyện; kịch bản không cần nhồi nhét đầy cỡ cảnh, chuyển động máy quay hay tham số tạo sinh, phần sau sẽ chọn cách biểu đạt dựa theo nhiệm vụ của cảnh này.
 
-交给下一步：有场次、地点与时段、人物、完整动作和对白、必要声音、起止状态的当前剧本；资产需求能回溯到这些内容。
-常见误用：为了生成方便擅删关键群众或改场景，或者把未采用的外观提案当作剧本已经发生的状态变化。
+Chuyển cho bước tiếp theo: Kịch bản hiện tại có số thứ tự cảnh, địa điểm và thời điểm trong ngày, nhân vật, hành động và lời thoại đầy đủ, âm thanh cần thiết, trạng thái bắt đầu và kết thúc; nhu cầu tài nguyên có thể truy ngược về những nội dung này.
+Lỗi dùng sai thường gặp: Tự ý xóa bỏ quần chúng then chốt hoặc đổi bối cảnh để tiện cho việc tạo sinh, hoặc coi đề xuất ngoại hình chưa được áp dụng là sự thay đổi trạng thái đã xảy ra trong kịch bản.
 
-## 11. 交付前做一次连续阅读
+## 11. Đọc liên tục một lượt trước khi bàn giao
 
-沿人物经历读一遍，确认他现在要什么、怎样行动、得到什么结果、为何进入下一步；再沿观众视角读一遍，检查理解依据与揭示时机。
-核对关键心理变化已有视听证据，重要道具与规则已建立，完整对白和必要停顿能容纳于估时，结尾符合当前范围。
-只把实质未决项与改编补充带入交付，不把所有内部检查另写成报告。用户仅要求制作时，保留原稿并说明具体执行问题。
-当前有效剧本若进入 Seedance 制作，直接交由主 `SKILL.md` 内嵌 PART A 落实镜头、片段、声音与最终提示词；不自动继承本篇示例或未确认改编分支。
+Đọc một lượt theo trải nghiệm của nhân vật, xác nhận hiện tại anh ta muốn gì, hành động thế nào, nhận được kết quả gì, vì sao bước sang bước tiếp theo; sau đó đọc một lượt theo góc nhìn khán giả, kiểm tra căn cứ hiểu biết và thời điểm tiết lộ.
+Đối chiếu xem biến chuyển tâm lý then chốt đã có chứng cứ nghe nhìn chưa, đạo cụ và quy tắc quan trọng đã được xác lập chưa, toàn bộ lời thoại và khoảng ngừng cần thiết có nằm gọn trong ước lượng thời lượng không, cái kết có phù hợp với phạm vi hiện tại không.
+Chỉ đưa các hạng mục thực chất chưa quyết và phần bổ sung chuyển thể vào bản bàn giao, không viết riêng toàn bộ các bước kiểm tra nội bộ thành báo cáo. Khi người dùng chỉ yêu cầu sản xuất, giữ nguyên bản gốc và nêu rõ vấn đề thực thi cụ thể.
+Nếu kịch bản hiện hành bước vào khâu sản xuất Seedance, giao thẳng cho phần PART A tích hợp trong `SKILL.md` chính để hiện thực hóa góc quay, phân đoạn, âm thanh và prompt cuối cùng; không tự động kế thừa ví dụ của bài viết này hoặc các nhánh chuyển thể chưa được xác nhận.

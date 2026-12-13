@@ -1,133 +1,133 @@
-# 歌曲MV
+# MV ca nhạc
 
-一首完整的歌配一套画面。判据：**关掉画面只听歌，它还是完整的歌；关掉声音只看画面，它还是一支片子。** 只有一边成立，是配图或配乐。
+Một bài hát trọn vẹn đi kèm một bộ hình ảnh hoàn chỉnh. Tiêu chuẩn kiểm tra: **tắt hình ảnh chỉ nghe nhạc, nó vẫn là một bài hát trọn vẹn; tắt âm thanh chỉ xem hình ảnh, nó vẫn là một bộ phim ngắn hoàn chỉnh.** Nếu chỉ một bên đứng vững, thì đó mới là ghép ảnh minh họa hoặc ghép nhạc nền.
 
-## 一、适用 / 不适用
+## Một. Áp dụng / Không áp dụng
 
-- 适用：3–5 分钟全曲 MV；表演线与叙事线并行，或只取一条；另出 30 秒副歌切片。
-- 不适用：30–90 秒踩点快剪 → `beatSyncedMontage.md`；歌词字幕与文字排版为主 → `lyricVideo.md`；舞台实录 → 走现场多机位剪辑。
-- **一句话判据：画面是不是跟着主歌、副歌、间奏的段落结构走？**
+- Áp dụng: MV trọn bài 3–5 phút; tuyến trình diễn và tuyến tự sự chạy song song, hoặc chỉ lấy một tuyến; xuất thêm bản cắt đoạn điệp khúc 30 giây.
+- Không áp dụng: Dựng nhanh bắt nhịp (beat) 30–90 giây → `beatSyncedMontage.md`; lấy phụ đề lời bài hát và dàn trang chữ làm chủ đạo → `lyricVideo.md`; ghi hình sân khấu trực tiếp → đi theo quy trình dựng đa góc máy hiện trường.
+- **Tiêu chuẩn kiểm tra trong một câu: Hình ảnh có đi theo cấu trúc phân đoạn của phiên khúc (verse), điệp khúc (chorus), gian tấu (interlude) hay không?**
 
-## 二、开工必问
+## Hai. Câu hỏi bắt buộc khi khởi công
 
-一次一个。
+Hỏi từng câu một.
 
-1. 歌手出不出镜？有没有必须保持的固定形象？——决定是否做歌手板。
-2. 讲一个故事，还是以表演和氛围为主？两条线比例多少？
-3. 有几个场景、几套造型？
-4. 全片贯穿的唯一视觉符号是什么？
+1. Ca sĩ có xuất hiện trước ống kính không? Có tạo hình cố định bắt buộc phải giữ xuyên suốt không? — Quyết định có làm bảng nhân vật ca sĩ hay không.
+2. Kể một câu chuyện, hay lấy trình diễn và bầu không khí làm chủ đạo? Tỷ lệ hai tuyến là bao nhiêu?
+3. Có bao nhiêu bối cảnh, bao nhiêu bộ trang phục?
+4. Biểu tượng thị giác duy nhất xuyên suốt toàn bộ tác phẩm là gì?
 
-答不上来落保守值：全曲长版 + 30 秒副歌切片、一个视觉符号；讲故事还是以表演为主，给两版让他挑，说明可推翻。
+Nếu không trả lời được thì chốt theo giá trị bảo thủ: bản dài trọn bài + bản cắt điệp khúc 30 giây, một biểu tượng thị giác; giữa kể chuyện hay lấy trình diễn làm chủ đạo thì đưa ra hai phương án cho người dùng chọn, đồng thời nêu rõ có thể lật lại để điều chỉnh.
 
-## 三、规格
+## Ba. Quy cách
 
-| 项 | 长版（全曲） | 短版（副歌切片） |
+| Hạng mục | Bản dài (trọn bài) | Bản ngắn (cắt đoạn điệp khúc) |
 |---|---|---|
-| 时长 | 跟随歌曲，通常 3–5 分钟 | 30 秒 |
-| 单镜时长 | 表演镜 8–15 秒，叙事镜 4–8 秒 | 4–8 秒 |
-| 口型镜 | 一句一镜，按歌词分句切 | 只取副歌最强一句 |
-| 歌词字幕 | 后期加，位置全片固定 | 同左 |
-| 条数 | 按所选模型单次上限切；切点落在乐句上 | 同左 |
+| Thời lượng | Đi theo bài hát, thường 3–5 phút | 30 giây |
+| Thời lượng mỗi cú máy | Cảnh trình diễn 8–15 giây, cảnh tự sự 4–8 giây | 4–8 giây |
+| Cảnh hát nhép (khớp khẩu hình) | Một câu hát một cú máy, cắt phân đoạn theo câu lời bài hát | Chỉ lấy một câu đắt giá nhất của điệp khúc |
+| Phụ đề lời bài hát | Thêm ở hậu kỳ, vị trí cố định xuyên suốt toàn bài | Như cột trái |
+| Số lượng đoạn (clip) | Cắt theo giới hạn mỗi lần tạo của model đã chọn; điểm cắt rơi đúng vào câu nhạc | Như cột trái |
 
-## 四、结构
+## Bốn. Cấu trúc
 
-长版跟歌走，六段对六个歌段；240 秒基准，按歌曲实际长度同比换算：
+Bản dài đi theo bài hát, sáu đoạn hình ảnh tương ứng sáu đoạn nhạc; lấy mốc chuẩn 240 giây, quy đổi theo tỷ lệ với độ dài thực tế của bài hát:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này phải hoàn thành gì |
 |---|---|---|---|
-| 前奏 | 0–12 秒 | 0–5% | 建立世界，埋一个视觉符号（只给一个） |
-| 主歌一 | 12–60 秒 | 5–25% | 人物与处境，叙事开始推进 |
-| 副歌一 | 60–108 秒 | 25–45% | 情绪爆点，全片第一个记忆画面 |
-| 主歌二 / 间奏 | 108–156 秒 | 45–65% | 转折、留白或换场景；信息加一层 |
-| 副歌二 | 156–204 秒 | 65–85% | 比第一次更强：景别、光、动作、规模至少升一个 |
-| 尾奏 | 204–240 秒 | 85–100% | 回到开头的符号，收 |
+| Dạo đầu (Intro) | 0–12 giây | 0–5% | Thiết lập thế giới, cài cắm một biểu tượng thị giác (chỉ đưa một thứ) |
+| Phiên khúc một (Verse 1) | 12–60 giây | 5–25% | Nhân vật và hoàn cảnh, tuyến tự sự bắt đầu đẩy tiến |
+| Điệp khúc một (Chorus 1) | 60–108 giây | 25–45% | Điểm bùng nổ cảm xúc, khung hình ghi dấu ấn đầu tiên của toàn bài |
+| Phiên khúc hai / Gian tấu | 108–156 giây | 45–65% | Bước ngoặt, khoảng lặng hoặc đổi bối cảnh; thông tin thêm một tầng |
+| Điệp khúc hai (Chorus 2) | 156–204 giây | 65–85% | Mạnh hơn lần đầu: cỡ cảnh, ánh sáng, động tác, quy mô phải nâng cấp ít nhất một yếu tố |
+| Vĩ thanh (Outro) | 204–240 giây | 85–100% | Quay lại biểu tượng mở đầu, khép lại |
 
-短版 30 秒四段：前奏 0–3（一个符号或一个字幕）、主歌 3–9（交代人和地方）、副歌 9–24（最强一句，重复两次，画面升级一次）、尾奏 24–30 秒（定格在符号上，不淡出）。
+Bản ngắn 30 giây gồm bốn đoạn: dạo đầu 0–3 giây (một biểu tượng hoặc một dòng phụ đề), phiên khúc 3–9 giây (giới thiệu người và địa điểm), điệp khúc 9–24 giây (câu đắt nhất, lặp lại hai lần, hình ảnh nâng cấp một lần), vĩ thanh 24–30 giây (đóng băng khung hình tại biểu tượng, không mờ dần/fade out).
 
-三条硬约束：副歌至少一次画面升级；同一个符号出现至少两次（一次是装饰，两次才是结构）；表演线与叙事线的比例先定死，写进分镜表第一行。
+Ba ràng buộc cứng: điệp khúc phải có ít nhất một lần nâng cấp hình ảnh; cùng một biểu tượng phải xuất hiện ít nhất hai lần (một lần là trang trí, hai lần mới thành cấu trúc); tỷ lệ giữa tuyến trình diễn và tuyến tự sự phải chốt cứng trước, ghi vào dòng đầu tiên của bảng phân cảnh (Storyboard).
 
-## 五、资产清单
+## Năm. Danh mục tài sản
 
-| 资产 | 要不要 | 做板 | 合格标准 |
+| Tài sản | Có cần không | Làm bảng (sheet) | Tiêu chuẩn đạt |
 |---|---|---|---|
-| 歌手 | 出镜就要 | 是 | 一套服装一块板；妆容单独写一句 |
-| 场景 | 必须 | 是 | 3–5 处，与情绪段落对应，不按"好看"堆 |
-| 符号道具 | 必须 | 是 | 唯一一件，贯穿全片，跨场同形同色 |
-| 乐队 / 舞者 | 按需 | 是 | 同框的人一眼分得开 |
-| 歌词文本 | 必须 | 否 | 原文，不翻译、不改写、不改标点 |
+| Ca sĩ | Cần nếu lên hình | Có | Một bộ trang phục một bảng; phần trang điểm viết riêng một câu |
+| Bối cảnh | Bắt buộc | Có | 3–5 địa điểm, tương ứng với các đoạn cảm xúc, không nhồi nhét chỉ vì "đẹp" |
+| Đạo cụ biểu tượng | Bắt buộc | Có | Duy nhất một món, xuyên suốt toàn bài, qua các cảnh vẫn đồng hình đồng sắc |
+| Ban nhạc / Vũ công | Tùy nhu cầu | Có | Những người chung khung hình phải phân biệt được ngay lập tức |
+| Văn bản lời bài hát | Bắt buộc | Không | Nguyên văn, không dịch, không viết lại, không sửa dấu câu |
 
-歌手脸一漂，整支片就散；符号每场长得不一样，结构就没了。歌词、歌名、字幕一律后期上，不进生成。
+Mặt ca sĩ mà trôi biến dạng thì cả MV hỏng; biểu tượng mỗi cảnh trông một kiểu thì cấu trúc sụp đổ. Lời bài hát, tên bài hát, phụ đề nhất loạt đưa vào ở hậu kỳ, không đưa vào bước tạo sinh (generation).
 
-## 六、方法论调用
+## Sáu. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 二、五（叙事线有冲突时） | 按歌曲段落切内容，不按剧情切；每段标时间码、情绪值、归表演线还是叙事线 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一至七 | 歌手板（一套服装一块）+ 符号板先做；换装按段落定服装表 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二、七、九；[声音](../../methods/sound.md) 一、六；[表演与动作](../../methods/actingAndMovement.md) 六；[结构规则/minimax_h3](../../methods/formatRules/minimaxH3.md) 六 | 一镜一句词；口型镜单独成镜；镜头里只写这一镜要唱的那句，不把整首歌塞进提示词；没有人声的镜写"嘴唇全程闭合" |
-| S5 | [生成与返修](../../methods/generationAndRevision.md)；[声音](../../methods/sound.md) 一 | 模型唱不好：先录好歌轨，口型镜关掉生成音频，嘴型按歌轨写，后期铺轨 |
-| S6 | [声音](../../methods/sound.md) 六、九 | 严格按歌对位，宁可画面短一点不拖过乐句 |
+| S1 | [Cốt truyện & Kịch bản](../../methods/storyDevelopment.md) Mục 2, 5 (khi tuyến tự sự có xung đột) | Cắt nội dung theo phân đoạn bài hát, không cắt theo diễn biến cốt truyện; mỗi đoạn ghi rõ mã thời gian (timecode), mức cảm xúc, thuộc tuyến trình diễn hay tuyến tự sự |
+| S2–S3 | [Thiết kế Tài sản](../../methods/assetDesign.md) Mục 1 đến 7 | Làm bảng ca sĩ (mỗi bộ trang phục một bảng) + bảng biểu tượng trước; việc thay trang phục lập bảng trang phục theo từng phân đoạn |
+| S4 | [Phân đoạn & Lắp ghép](../../methods/segmentationAndAssembly.md) Mục 2, 7, 9; [Âm thanh](../../methods/sound.md) Mục 1, 6; [Diễn xuất & Chuyển động](../../methods/actingAndMovement.md) Mục 6; [Quy tắc cấu trúc / minimax_h3](../../methods/formatRules/minimaxH3.md) Mục 6 | Một cú máy một câu hát; cảnh khớp khẩu hình tách thành cú máy riêng; trong cú máy chỉ viết đúng câu sẽ hát ở cú máy đó, không nhồi cả bài hát vào Prompt; cảnh không có giọng hát ghi rõ "môi khép kín suốt cả cảnh" |
+| S5 | [Tạo sinh & Chỉnh sửa](../../methods/generationAndRevision.md); [Âm thanh](../../methods/sound.md) Mục 1 | Khi model hát không đạt: thu sẵn track nhạc bài hát trước, tắt âm thanh tạo sinh ở các cảnh hát nhép, viết khẩu hình theo track nhạc, rồi lót track nhạc ở hậu kỳ |
+| S6 | [Âm thanh](../../methods/sound.md) Mục 6, 9 | Căn khớp chặt chẽ theo bài hát, thà để hình ảnh ngắn hơn một chút chứ không kéo lố qua câu nhạc |
 
-用 Seedance 还是 MiniMax H3：口型镜多、要音画同步，优先 H3；长镜头、空间与光要求高，用 Seedance。一条片只用一套格式。
+Dùng Seedance hay MiniMax H3: nhiều cảnh khớp khẩu hình, cần đồng bộ âm thanh – hình ảnh thì ưu tiên H3; cảnh quay dài (long take), yêu cầu cao về không gian và ánh sáng thì dùng Seedance. Một bộ phim chỉ dùng một bộ định dạng.
 
-本类目用不上：脚本与口播。
+Danh mục này không dùng tới: Kịch bản & Lời thoại.
 
-## 七、制作流程
+## Bảy. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定表演与叙事比例、时长与版本 | 规格表 |
-| S1 | 歌段表：时间码、情绪、表演 / 叙事归属、符号出现点 | 歌段表 |
-| S2 | 歌手造型、符号道具优先，场景其次 | 资产表 + 服装表 |
-| S3 | 歌手板 + 符号板 + 场景板 | 已采用资产 |
-| S4 | 一镜一句词的提示词；口型镜与叙事镜分开 | 分镜提示词 |
-| S5 | 表演线先做（口型要对），叙事线补齐；同一造型集中做完 | 已采用片段 |
-| S6 | 按歌对位、歌词字幕 | 成片 |
-| S7 | 长版 + 副歌切片 + 竖版验收 | 交付包 |
+| S0 | Chốt tỷ lệ trình diễn và tự sự, thời lượng và các phiên bản | Bảng quy cách |
+| S1 | Bảng phân đoạn nhạc: mã thời gian, cảm xúc, phân tuyến trình diễn / tự sự, điểm xuất hiện biểu tượng | Bảng phân đoạn nhạc |
+| S2 | Tạo hình ca sĩ và đạo cụ biểu tượng ưu tiên trước, bối cảnh làm sau | Bảng tài sản + bảng trang phục |
+| S3 | Bảng ca sĩ + bảng biểu tượng + bảng bối cảnh | Tài sản đã chốt dùng |
+| S4 | Prompt theo nguyên tắc một cú máy một câu hát; tách riêng cảnh khớp khẩu hình và cảnh tự sự | Prompt phân cảnh (Storyboard) |
+| S5 | Làm tuyến trình diễn trước (khẩu hình phải khớp), bổ sung tuyến tự sự; làm dứt điểm từng cụm cùng một tạo hình | Các đoạn clip đã chốt dùng |
+| S6 | Căn khớp theo nhạc, chèn phụ đề lời bài hát | Thành phẩm |
+| S7 | Nghiệm thu bản dài + bản cắt điệp khúc + bản dọc | Gói bàn giao |
 
-## 八、验收清单
+## Tám. Danh sách nghiệm thu
 
-- [ ] 长版六个画面段与六个歌段对得上，每段第一个切点落在该歌段第一拍上
-- [ ] 短版 30 秒四段，副歌占 15 秒
-- [ ] 第二次副歌比第一次有明显升级
-- [ ] 视觉符号至少出现两次，首尾呼应
-- [ ] 有演唱的镜头口型对得上，没有人声的镜头嘴是闭的
-- [ ] 一套衣服只出现在一个段落
-- [ ] 歌词字幕一字未改，位置全片固定
+- [ ] Sáu đoạn hình ảnh của bản dài khớp với sáu phân đoạn bài hát, điểm cắt đầu tiên của mỗi đoạn rơi đúng vào phách đầu tiên của phân đoạn nhạc đó
+- [ ] Bản ngắn 30 giây gồm bốn đoạn, điệp khúc chiếm 15 giây
+- [ ] Điệp khúc lần thứ hai có sự nâng cấp rõ rệt so với lần thứ nhất
+- [ ] Biểu tượng thị giác xuất hiện ít nhất hai lần, hô ứng đầu cuối
+- [ ] Cảnh có hát thì khẩu hình khớp đúng, cảnh không có giọng hát thì môi khép kín
+- [ ] Một bộ trang phục chỉ xuất hiện trong một phân đoạn
+- [ ] Phụ đề lời bài hát không sai một chữ nào, vị trí cố định xuyên suốt toàn bài
 
-## 九、常见失败与修法
+## Chín. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 画面和歌没关系，只是好看 | 没按歌段排 | 主歌给事，副歌给情绪，间奏给转折 |
-| 副歌没爆点 | 两次副歌一样 | 景别、光、动作规模至少升一个 |
-| 换装混乱 | 没有服装表 | 按段落定服装表 |
-| 口型对不上 | 一镜塞了多句 | 按歌词分句，一句一镜；唱歌镜先录轨 |
-| 竖版直接裁横版 | 没重新取景 | 竖版重新构图 |
-| 符号道具每场长得不一样 | 每场重新描述 | 符号做一张板，每条只引用，不重写外观 |
-| 生成的现场声和歌打架 | 成片没处理生成音频 | 成片以母带为主轨，生成的现场声只在间奏或留白处保留 |
+| Hình ảnh không liên quan đến bài hát, chỉ được cái đẹp | Không sắp xếp theo phân đoạn bài hát | Phiên khúc đưa sự việc, điệp khúc đưa cảm xúc, gian tấu đưa bước ngoặt |
+| Điệp khúc không có điểm bùng nổ | Hai lần điệp khúc giống hệt nhau | Nâng cấp ít nhất một trong các yếu tố: cỡ cảnh, ánh sáng, quy mô động tác |
+| Thay trang phục lộn xộn | Không có bảng trang phục | Lập bảng trang phục theo từng phân đoạn |
+| Khẩu hình không khớp | Một cú máy nhồi nhiều câu hát | Chia câu theo lời bài hát, một câu một cú máy; cảnh hát thu sẵn track nhạc trước |
+| Bản dọc cắt trực tiếp từ bản ngang | Không lấy khung hình lại | Bố cục khung hình lại cho bản dọc |
+| Đạo cụ biểu tượng mỗi cảnh trông một kiểu | Mỗi cảnh mô tả lại từ đầu | Làm một bảng (sheet) cho biểu tượng, mỗi đoạn chỉ tham chiếu chứ không viết lại ngoại hình |
+| Tiếng hiện trường tạo sinh đánh nhau với bài hát | Thành phẩm chưa xử lý âm thanh tạo sinh | Thành phẩm lấy bản master làm track chính, tiếng hiện trường tạo sinh chỉ giữ lại ở đoạn gian tấu hoặc khoảng lặng |
 
-## 十、示例
+## Mười. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："我自己写了首歌《末班车》，自己唱的，想做个 MV，我不出镜。"
-- 落值：歌手不出镜，主角是一个原创角色；叙事七成、氛围三成；4 分钟全曲 + 30 秒副歌切片；视觉符号是"一张折过的车票"。
-- 一句话：关掉声音，看得出是一个人终于下了车；关掉画面，歌还是完整的。
+- Yêu cầu: "Tôi tự viết một bài hát tên 'Chuyến xe cuối', tự hát, muốn làm một cái MV, tôi không lên hình."
+- Giá trị chốt: Ca sĩ không lên hình, nhân vật chính là một nhân vật nguyên bản; tự sự 7 phần, bầu không khí 3 phần; trọn bài 4 phút + bản cắt điệp khúc 30 giây; biểu tượng thị giác là "một tấm vé xe đã bị gấp lại".
+- Một câu tóm gọn: Tắt âm thanh đi, vẫn nhìn ra được một người cuối cùng đã xuống xe; tắt hình ảnh đi, bài hát vẫn trọn vẹn.
 
-歌段表（S1 的产物）：
+Bảng phân đoạn nhạc (đầu ra của S1):
 
-| 歌段 | 时间 | 情绪 | 归属 | 画面 |
+| Phân đoạn nhạc | Thời gian | Cảm xúc | Phân tuyến | Hình ảnh |
 |---|---|---|---|---|
-| 前奏 | 0–12 秒 | 冷 | 氛围 | 雨夜公交站，一张折过的车票卡在广告牌缝里（符号第一次） |
-| 主歌一 | 12–60 秒 | 压着 | 叙事 | 她每晚坐末班车，车票在手里折了又折 |
-| 副歌一 | 60–108 秒 | 爆 | 叙事 | 车停在她该下的那站，她没下 |
-| 主歌二 | 108–156 秒 | 转 | 叙事 | 终点站，司机熄火，车厢只剩她 |
-| 副歌二 | 156–204 秒 | 更爆 | 叙事 | 天亮，她走下车，同一个车站——景别从近景升到大全景，光从夜到日 |
-| 尾奏 | 204–240 秒 | 收 | 氛围 | 她把那张车票夹进书里（符号第二次） |
+| Dạo đầu | 0–12 giây | Lạnh | Bầu không khí | Trạm xe buýt đêm mưa, một tấm vé xe đã bị gấp lại kẹt trong khe biển quảng cáo (biểu tượng lần 1) |
+| Phiên khúc một | 12–60 giây | Nén lại | Tự sự | Mỗi tối cô ấy đều đi chuyến xe cuối, tấm vé xe trong tay bị gấp đi gấp lại |
+| Điệp khúc một | 60–108 giây | Bùng nổ | Tự sự | Xe dừng ở trạm cô ấy đáng lẽ phải xuống, cô ấy không xuống |
+| Phiên khúc hai | 108–156 giây | Chuyển biến | Tự sự | Trạm cuối, tài xế tắt máy, trong khoang xe chỉ còn lại mình cô ấy |
+| Điệp khúc hai | 156–204 giây | Bùng nổ hơn | Tự sự | Trời sáng, cô ấy bước xuống xe, vẫn trạm xe đó — cỡ cảnh nâng từ cận cảnh lên đại toàn cảnh, ánh sáng chuyển từ đêm sang ngày |
+| Vĩ thanh | 204–240 giây | Khép lại | Bầu không khí | Cô ấy kẹp tấm vé xe đó vào trong quyển sách (biểu tượng lần 2) |
 
-主角不唱，全片没有口型镜：每条提示词写"无台词，嘴唇全程闭合"；成片音轨用母带，歌词字幕后期上。
+Nhân vật chính không hát, toàn bộ MV không có cảnh khớp khẩu hình: mỗi Prompt ghi "không thoại, môi khép kín suốt cả cảnh"; track âm thanh thành phẩm dùng bản master, phụ đề lời bài hát thêm ở hậu kỳ.
 
-最容易错的一处：第二次副歌和第一次一样是车厢近景。副歌二至少升一样：景别、光、场景规模。
+Chỗ dễ sai nhất: điệp khúc lần hai vẫn giống lần một là cận cảnh trong khoang xe. Điệp khúc hai phải nâng cấp ít nhất một yếu tố: cỡ cảnh, ánh sáng, quy mô bối cảnh.

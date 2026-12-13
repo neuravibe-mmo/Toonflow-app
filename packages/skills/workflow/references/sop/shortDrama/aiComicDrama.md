@@ -1,136 +1,136 @@
-# AI漫剧
+# AI Comic Drama (Hoạt hình AI dài tập)
 
-用视频模型生成**连续画面**的连载漫剧：人物真的在动、有表演，跨镜是同一张脸。骨架是一条能反复逼人物做选择的规则。
+Loạt phim hoạt hình dài tập tạo **hình ảnh chuyển động liên tục** bằng model video: nhân vật thực sự chuyển động, có diễn xuất, giữ cùng một khuôn mặt xuyên suốt các cảnh quay. Khung xương của câu chuyện là một quy tắc liên tục ép nhân vật phải đưa ra lựa chọn.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：二次元、国漫、日漫这类非写实画风，用视频模型连续生成画面；单集 60–120 秒、60 集以上的连载；也做预告与切片。故事里有一条反复逼人物做选择的规则（世界规则、身份错位、职业机制、关系机制）。
-- 不适用：写实的真人或 AI 仿真人短剧 → `portraitDrama.md`（单集 5 分钟以上 → `landscapeDrama.md`）；真人实拍或真人换脸 → 不按本文件；静帧加推拉、局部动效 → `motionComic.md`；单条品牌片、宣传片 → `promotionalVideos/`。
-- **一句话判据：画风是不是非写实的二次元、国漫、日漫？** 是，按本文件；写实的真人或仿真人，回 `portraitDrama.md`。
-- 故事再自查一句：把那条规则删掉，故事还剩几成？删掉就散，骨架才立住；删得掉，先补一条能反复逼人物做选择的规则，不换类目。
+- Áp dụng: Phong cách phi hiện thực như 2D/anime, hoạt hình Trung Quốc (Guoman), anime Nhật Bản, tạo hình ảnh liên tục bằng model video; mỗi tập 60–120 giây, loạt dài từ 60 tập trở lên; cũng áp dụng cho trailer và clip cắt ngắn (highlight). Trong câu chuyện có một quy tắc liên tục ép nhân vật phải đưa ra lựa chọn (quy tắc thế giới, sai lệch thân phận, cơ chế nghề nghiệp, cơ chế quan hệ).
+- Không áp dụng: Phim ngắn người thật hoặc người ảo siêu thực AI → `portraitDrama.md` (mỗi tập từ 5 phút trở lên → `landscapeDrama.md`); quay người thật hoặc ghép mặt người thật → không theo tài liệu này; khung hình tĩnh kèm đẩy/kéo máy, hiệu ứng động cục bộ → `motionComic.md`; một video thương hiệu hoặc phim quảng bá đơn lẻ → `promotionalVideos/`.
+- **Tiêu chí phán đoán một câu: Phong cách hình ảnh có phải là 2D/anime, hoạt hình Trung Quốc, anime Nhật Bản phi hiện thực không?** Có thì theo tài liệu này; nếu là người thật hoặc người ảo siêu thực, quay về `portraitDrama.md`.
+- Tự kiểm tra cốt truyện thêm một câu: Nếu xóa bỏ quy tắc đó đi, câu chuyện còn giữ được mấy phần? Xóa đi mà sụp đổ thì khung xương mới vững; nếu xóa đi vẫn ổn thì hãy bổ sung một quy tắc có thể liên tục ép nhân vật lựa chọn trước, không đổi danh mục.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。
+Mỗi lần hỏi một câu.
 
-1. 画风走哪条：日漫、国漫，还是三渲二？——决定资产路线（画风本身在流程第二步用一段文字锁定；要写实仿真人，换 `portraitDrama.md`）。
-2. 单集多长、多少集？——决定条数与制作量。
-3. 故事里的那条核心规则是什么、用一次要付什么代价？——决定首集立不立得住。
-4. 配音怎么出：模型原生音频，还是外部 TTS 或真人？——决定口型镜的写法。
+1. Phong cách hình ảnh đi theo hướng nào: anime Nhật, hoạt hình Trung Quốc, hay 3D cel-shading? — Quyết định hướng đi cho tài nguyên (bản thân phong cách được khóa bằng một đoạn văn ở bước thứ hai của quy trình; nếu cần người ảo siêu thực thì đổi sang `portraitDrama.md`).
+2. Mỗi tập dài bao lâu, tổng cộng bao nhiêu tập? — Quyết định số đoạn (clip) và khối lượng sản xuất.
+3. Quy tắc cốt lõi trong câu chuyện là gì, mỗi lần sử dụng phải trả cái giá nào? — Quyết định tập đầu tiên có đứng vững được hay không.
+4. Lồng tiếng xuất bằng cách nào: audio gốc của model (native audio), TTS bên ngoài, hay diễn viên lồng tiếng thật? — Quyết định cách viết cảnh quay khớp khẩu hình.
 
-答不上来落保守值：90 秒、先做 12 集试水、原生音频（画风在流程第二步定，不在这里落），说明可推翻；核心规则问不出来，给两条不同机制让他挑。
+Nếu không trả lời được thì chọn mức an toàn: 90 giây, làm thử 12 tập đầu để thăm dò, dùng audio gốc của model (phong cách chốt ở bước thứ hai của quy trình, không chốt tại đây), nói rõ có thể thay đổi lại sau; nếu không hỏi ra được quy tắc cốt lõi, đưa ra hai cơ chế khác nhau để người dùng chọn.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 单集时长 | 60–120 秒 | AI 短剧单集已基本固定在 1–2 分钟 |
-| 集数 | 60–100 集 | 首季先做 12–20 集试水，再决定是否铺满 |
-| 条数 | 单集时长 ÷ 所选模型单次上限，向上取整 | 条数决定跨条漂移的次数，不只是预算 |
+| Thời lượng mỗi tập | 60–120 giây | Thời lượng mỗi tập phim ngắn AI hiện tại cơ bản cố định ở mức 1–2 phút |
+| Số tập | 60–100 tập | Mùa đầu tiên làm thử 12–20 tập để thăm dò, sau đó mới quyết định có làm trọn bộ không |
+| Số đoạn (clip) | Thời lượng mỗi tập ÷ giới hạn tối đa mỗi lần tạo của model đã chọn, làm tròn lên | Số đoạn quyết định số lần xảy ra hiện tượng trôi lệch (drift) giữa các đoạn, không chỉ là vấn đề ngân sách |
 
-## 四、结构
+## IV. Cấu trúc
 
-90 秒单集：
+Bản 90 giây mỗi tập:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Nhiệm vụ cần hoàn thành của đoạn này |
 |---|---|---|---|
-| 规则露头 | 0–3 秒 | 0–3.3% | 一个异常：规则第一次起作用，不解释名词 |
-| 处境与代价 | 3–15 秒 | 3.3–16.7% | 主角为什么不能按普通方式活；不用规则要付什么 |
-| 赢第一小局 | 15–45 秒 | 16.7–50% | 规则一手给机会、一手添麻烦；主角用它拿到一样东西 |
-| 规则反咬 | 45–70 秒 | 50–77.8% | 代价落地：赢了这一局，失去另一样 |
-| 对手还手 | 70–90 秒 | 77.8–100% | 对手合理反制，留一个必须回答的问题 |
+| Quy tắc lộ diện | 0–3 giây | 0–3.3% | Một điểm bất thường: quy tắc phát huy tác dụng lần đầu, không giải thích thuật ngữ |
+| Tình thế và cái giá | 3–15 giây | 3.3–16.7% | Tại sao nhân vật chính không thể sống theo cách bình thường; nếu không dùng quy tắc thì phải trả giá gì |
+| Thắng ván nhỏ đầu tiên | 15–45 giây | 16.7–50% | Quy tắc một mặt trao cơ hội, một mặt gây rắc rối; nhân vật chính dùng nó để giành lấy một thứ |
+| Quy tắc phản phệ | 45–70 giây | 50–77.8% | Cái giá giáng xuống: thắng ván này, đánh mất một thứ khác |
+| Đối thủ phản đòn | 70–90 giây | 77.8–100% | Đối thủ phản chế hợp lý, để lại một câu hỏi bắt buộc phải trả lời |
 
-60 秒版：0–2 / 2–10 / 10–30 / 30–47 / 47–60 秒；120 秒版：0–4 / 4–20 / 20–60 / 60–93 / 93–120 秒。
+Bản 60 giây: 0–2 / 2–10 / 10–30 / 30–47 / 47–60 giây; bản 120 giây: 0–4 / 4–20 / 20–60 / 60–93 / 93–120 giây.
 
-规则曲线：1–3 集新奇（给机会）→ 4–10 集验证（可重复）→ 11–20 集误判（以为是好处）→ 21–40 集代价（开始要债）→ 40 集后边界（被改写或付出终极代价）。同一条规则第二次回来，要让人重新理解第一次。
+Đường cong quy tắc: Tập 1–3 mới lạ (trao cơ hội) → Tập 4–10 kiểm chứng (có thể lặp lại) → Tập 11–20 ngộ nhận (tưởng là món hời) → Tập 21–40 trả giá (bắt đầu đòi nợ) → Sau tập 40 ranh giới (bị viết lại hoặc trả cái giá tối thượng). Khi cùng một quy tắc quay lại lần thứ hai, phải khiến khán giả hiểu lại ý nghĩa của lần đầu tiên.
 
-三条硬约束：每集至少一处规则的新变化（新用法、新代价、新边界），靠画面被看见，不靠字幕解释名词；每镜 4–8 秒且镜内有动作起止，不是"图片呼吸"；打斗与特效必须有物理反应。
+Ba ràng buộc cứng: Mỗi tập ít nhất có một biến đổi mới của quy tắc (cách dùng mới, cái giá mới, ranh giới mới), được nhìn thấy qua hình ảnh chứ không giải thích khái niệm bằng phụ đề; mỗi cảnh (shot) dài 4–8 giây và bên trong cảnh có điểm khởi đầu và kết thúc hành động rõ ràng, không phải kiểu "ảnh tĩnh phập phồng"; đánh đấm và hiệu ứng đặc biệt bắt buộc phải có phản ứng vật lý.
 
-## 五、资产清单
+## V. Danh sách tài nguyên
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng (sheet) | Giải thích |
 |---|---|---|---|
-| 主角 | 1 | 是 | 四视图 + 无表情 / 微笑两张特写 |
-| 对手 | 1 | 是 | 与主角并排看轮廓、配色、体量 |
-| 常驻配角 | 2–3 | 是 | 漫剧观众靠色块认人，配色不能撞 |
-| 场景母版 | 4–6 | 是 | 一个地点一张 |
-| 规则道具 | 2–4 | 是 | 徽记、器皿、界面、凭证；规则要靠它被看见 |
-| 服装 / 伤势变体 | 按集 | 否 | 从上一状态改，新状态独立命名 |
+| Nhân vật chính | 1 | Có | Bảng 4 góc nhìn (four-view) + 2 ảnh cận cảnh vô cảm / mỉm cười |
+| Đối thủ | 1 | Có | Đặt cạnh nhân vật chính để kiểm tra đường nét dáng (silhouette), phối màu, tỷ lệ hình khối |
+| Nhân vật phụ thường trực | 2–3 | Có | Khán giả hoạt hình nhận diện nhân vật qua mảng màu, phối màu không được trùng lặp |
+| Bản gốc bối cảnh (scene master) | 4–6 | Có | Một địa điểm một ảnh |
+| Đạo cụ quy tắc | 2–4 | Có | Huy hiệu, vật chứa, giao diện, tín vật; quy tắc phải được nhìn thấy thông qua nó |
+| Biến thể trang phục / vết thương | Theo từng tập | Không | Chỉnh sửa từ trạng thái trước đó, trạng thái mới đặt tên độc lập |
 
-全部画面由生成完成；一张脸只留一个身份来源。
+Toàn bộ hình ảnh do AI tạo ra; một khuôn mặt chỉ giữ duy nhất một nguồn định danh.
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Tất cả các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách áp dụng cho danh mục này |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 一、二或三（想法读二，小说读三）、四、八、十、十一、十二；[结构规则/剧本](../../methods/formatRules/script.md) | 先把规则写成一句可执行的话，再按一卡/二卡排集纲；首集按 十 的"四件事"写；每集只改规则的一处 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一至七 | 角色按配色可分性筛，场景按复用次数筛；四张板（主角、对手、主场景、规则道具）先过测试 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二至十；[镜头设计](../../methods/shotDesign.md)；[表演与动作](../../methods/actingAndMovement.md) 十、十一；[光与色](../../methods/lightingAndColor.md) 四；[声音](../../methods/sound.md) 五 | 一条装 3–5 镜；对白镜、打斗镜、空镜分开写；打斗写接触五段与打击感 |
-| S5 | [分段与装配](../../methods/segmentationAndAssembly.md) 九；[生成与返修](../../methods/generationAndRevision.md) | 先做第 1 集整集；失败先改词 |
-| S6 | [声音](../../methods/sound.md) 九 | 外部配音时配音先于口型；规则触发点给音效 |
+| S1 | [Phát triển cốt truyện & kịch bản](../../methods/storyDevelopment.md) phần I, II hoặc III (có ý tưởng đọc II, chuyển thể tiểu thuyết đọc III), IV, VIII, X, XI, XII; [Quy tắc cấu trúc / Kịch bản](../../methods/formatRules/script.md) | Viết quy tắc thành một câu có thể thực thi trước, sau đó sắp xếp đề cương tập theo 1-card / 2-card; tập đầu viết theo "bốn việc" ở phần X; mỗi tập chỉ thay đổi một điểm của quy tắc |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) phần I đến VII | Nhân vật lọc theo độ phân biệt của phối màu, bối cảnh lọc theo số lần tái sử dụng; hoàn thành kiểm thử 4 bảng (nhân vật chính, đối thủ, bối cảnh chính, đạo cụ quy tắc) trước |
+| S4 | [Phân đoạn & lắp ghép](../../methods/segmentationAndAssembly.md) phần II đến X; [Thiết kế cảnh quay](../../methods/shotDesign.md); [Diễn xuất & hành động](../../methods/actingAndMovement.md) phần X, XI; [Ánh sáng & màu sắc](../../methods/lightingAndColor.md) phần IV; [Âm thanh](../../methods/sound.md) phần V | Một đoạn (clip) chứa 3–5 cảnh (shot); viết tách riêng cảnh thoại, cảnh đánh đấm, cảnh trống; cảnh đánh đấm phải mô tả 5 giai đoạn tiếp xúc và lực tác động (impact) |
+| S5 | [Phân đoạn & lắp ghép](../../methods/segmentationAndAssembly.md) phần IX; [Tạo & chỉnh sửa lại](../../methods/generationAndRevision.md) | Làm trọn vẹn tập 1 trước rồi mới chạy hàng loạt; lỗi thì sửa Prompt trước |
+| S6 | [Âm thanh](../../methods/sound.md) phần IX | Khi lồng tiếng ngoài, có file lồng tiếng trước khi tạo khẩu hình; đặt SFX tại điểm kích hoạt quy tắc |
 
-本类目用不上：脚本与口播。
+Không áp dụng cho danh mục này: kịch bản dạng lời dẫn / nói trực tiếp trước ống kính (talk/voiceover script).
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Việc cần làm trong danh mục này | Đầu ra |
 |---|---|---|
-| S0 | 定单集时长、集数与条数 | 规格表 |
-| S1 | 规则卡 → 12 集集纲 → 首集剧本 | 规则卡 + 集纲 + 首集剧本 |
-| S2 | 角色、场景、规则道具盘点 | 资产表 |
-| S3 | 四张核心板先做并测试 | 已采用资产 |
-| S4 | 先出整集分镜（逐镜秒数，每镜 4–8 秒），核总长，再归条写逐条提示词；对白镜单独成条，不先定条数再平均切；归条后回资产表，把单集人物的“待分条后定”按实际条数改掉 | 整集分镜 + 每集提示词 |
-| S5 | 第 1 集整集跑通再批量 | 已采用片段 |
-| S6 | 配音、音效、字幕 | 混音版 |
-| S7 | 按第八节验收 | 成片 + 资产列表、剧集列表、提示词与片段 |
+| S0 | Chốt thời lượng mỗi tập, số tập và số đoạn (clip) | Bảng quy cách |
+| S1 | Thẻ quy tắc → Đề cương 12 tập → Kịch bản tập đầu | Thẻ quy tắc + Đề cương tập + Kịch bản tập đầu |
+| S2 | Kiểm kê nhân vật, bối cảnh, đạo cụ quy tắc | Bảng tài nguyên |
+| S3 | Tạo và kiểm thử trước 4 bảng tham chiếu cốt lõi | Tài nguyên đã nghiệm thu |
+| S4 | Lập Storyboard toàn tập trước (số giây từng cảnh, mỗi cảnh 4–8 giây), đối chiếu tổng thời lượng, sau đó gom vào từng đoạn để viết Prompt cho từng đoạn; cảnh thoại tách thành đoạn riêng, không ấn định số đoạn rồi chia đều; sau khi gom đoạn quay lại bảng tài nguyên, cập nhật mục "chờ chốt sau khi chia đoạn" của nhân vật từng tập theo số đoạn thực tế | Storyboard toàn tập + Prompt từng tập |
+| S5 | Chạy thông suốt trọn vẹn tập 1 rồi mới sản xuất hàng loạt | Các đoạn video đã nghiệm thu |
+| S6 | Lồng tiếng, SFX, phụ đề | Bản mix hoàn chỉnh |
+| S7 | Nghiệm thu theo Mục VIII | Phim thành phẩm + danh sách tài nguyên, danh sách tập phim, Prompt và các đoạn video |
 
-## 八、验收清单
+## VIII. Danh sách kiểm tra nghiệm thu
 
-- [ ] 单集 60–120 秒；条数与第三节一致；每条 3–5 镜、每镜 4–8 秒
-- [ ] 主角在不同动作、景别、地点下都认得出是同一人（测试记录在）
-- [ ] 每集至少一处规则新变化，靠画面被看见
-- [ ] 打斗与特效有物理反应，不是慢动作糊过去
-- [ ] 对白镜口型对得上
-- [ ] 跨集连续：服装、伤势、道具状态、规则代价至少三项对上
+- [ ] Mỗi tập dài 60–120 giây; số đoạn khớp với Mục III; mỗi đoạn 3–5 cảnh, mỗi cảnh 4–8 giây
+- [ ] Nhân vật chính vẫn nhận ra là cùng một người qua các hành động, cỡ cảnh, địa điểm khác nhau (có lưu biên bản kiểm thử)
+- [ ] Mỗi tập có ít nhất một biến đổi mới của quy tắc, được nhìn thấy qua hình ảnh
+- [ ] Đánh đấm và hiệu ứng có phản ứng vật lý, không làm nhòe bằng slow-motion
+- [ ] Khẩu hình ở các cảnh thoại khớp với lời nói
+- [ ] Liên tục xuyên suốt các tập: trang phục, vết thương, trạng thái đạo cụ, cái giá của quy tắc khớp ít nhất 3 hạng mục
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 图片微微呼吸冒充漫剧 | 用动态漫做法做漫剧 | 镜内要有动作起止与结果，或转 `motionComic.md` |
-| 设定靠字幕 | 规则没做成可见事件 | 让规则让人进不去、藏不住、站错边、失去资源 |
-| 每集重复同一爽点 | 规则没有升级 | 按规则曲线换阶段 |
-| 30 秒塞 12 个镜头 | 按剪辑思维写提示词 | 砍到 3–5 镜，切点写绝对秒数 |
-| 声音与画不同步 | 先出画后配音 | 先定配音时长，再按语音节拍写动作时间轴 |
-| 爆款预期过高 | 供给大、爆款率低 | 先做 12–20 集试水，用数据决定是否铺满 |
-| 规则的代价只说不演 | 代价没有画面 | 让代价落到一个可见行为：她叫不出熟人的名字、认错人 |
-| 同一角色两集之间发色变了 | 变体从母版重造 | 从上一集的已采用状态改 |
-| 打斗像在放慢动作 | 没写接触与反作用 | 写接触五段与打击感，全程实时，只在冲击瞬间放慢 |
+| Ảnh tĩnh phập phồng nhẹ giả làm hoạt hình | Dùng cách làm motion comic để làm hoạt hình | Bên trong cảnh phải có điểm bắt đầu, kết thúc và kết quả của hành động, hoặc chuyển sang `motionComic.md` |
+| Thiết lập thế giới phải dựa vào phụ đề | Quy tắc chưa biến thành sự kiện nhìn thấy được | Khiến quy tắc làm nhân vật không vào được, không giấu được, đứng nhầm phe, mất tài nguyên |
+| Tập nào cũng lặp lại một mô-típ gây sướng cũ | Quy tắc không nâng cấp | Chuyển giai đoạn theo đường cong quy tắc |
+| Nhét 12 cảnh quay vào 30 giây | Viết Prompt theo tư duy dựng phim hậu kỳ | Cắt giảm còn 3–5 cảnh, điểm cắt ghi theo số giây tuyệt đối |
+| Âm thanh và hình ảnh lệch pha | Tạo hình ảnh trước rồi mới lồng tiếng | Chốt thời lượng lồng tiếng trước, rồi viết timeline hành động theo nhịp giọng nói |
+| Kỳ vọng quá cao vào tỷ lệ bùng nổ | Nguồn cung lớn, tỷ lệ hit thấp | Làm thử 12–20 tập thăm dò trước, dùng dữ liệu để quyết định có sản xuất trọn bộ không |
+| Cái giá của quy tắc chỉ nói mồm không diễn | Cái giá không có hình ảnh thể hiện | Để cái giá rơi vào một hành vi nhìn thấy được: cô ấy không gọi nổi tên người quen, nhận nhầm người |
+| Cùng một nhân vật bị đổi màu tóc giữa hai tập | Tạo biến thể lại từ bản gốc (master) | Chỉnh sửa dựa trên trạng thái đã nghiệm thu của tập trước |
+| Đánh đấm trông như đang chiếu chậm | Không mô tả điểm tiếp xúc và phản lực | Mô tả 5 giai đoạn tiếp xúc và lực tác động (impact), toàn bộ diễn ra theo thời gian thực, chỉ làm chậm ngay khoảnh khắc va chạm |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu; nội dung dự án viết theo thực tế.
 
-- 需求："想做个国风漫剧，女主有个特殊能力，但用了要付代价。"
-- 落值：国漫、90 秒、先做 12 集试水、原生音频；单次上限按 15 秒算 → 一集 6 条。
-- 规则卡：摸到一件物件，能听见它上一个主人最后说的一句话；代价是每听一次，忘掉自己的一段记忆；边界留到 40 集以后再揭。
+- Yêu cầu: "Muốn làm một bộ hoạt hình AI phong cách cổ trang Trung Quốc, nữ chính có năng lực đặc biệt, nhưng dùng là phải trả giá."
+- Chốt thông số: Hoạt hình Trung Quốc, 90 giây, làm thử 12 tập thăm dò, audio gốc của model; giới hạn tối đa mỗi lần tạo tính theo 15 giây → một tập 6 đoạn.
+- Thẻ quy tắc: Chạm vào một đồ vật sẽ nghe thấy câu nói cuối cùng của chủ nhân trước đó; cái giá là mỗi lần nghe sẽ quên đi một đoạn ký ức của chính mình; ranh giới để dành sau tập 40 mới hé lộ.
 
-| 时间 | 段落 | 画面与声音 |
+| Thời gian | Phân đoạn | Hình ảnh và âm thanh |
 |---|---|---|
-| 0–3 秒 | 规则露头 | 当铺学徒小禾摸到一把铜锁，耳边响起一个女人的声音"别开门"，她的手指僵住 |
-| 3–15 秒 | 处境与代价 | 掌柜要她三天内估出一批来路不明的古董，不然当铺抵给钱庄；不用能力看不出真假，用一次就忘一段——她已经想不起母亲的脸 |
-| 15–45 秒 | 赢第一小局 | 她摸出一件假货，当众揭穿钱庄的人，拿回当铺地契 |
-| 45–70 秒 | 规则反咬 | 她忘了掌柜长什么样，把地契交给了冒充掌柜的钱庄打手 |
-| 70–90 秒 | 对手还手 | 钱庄少东家拿着地契走进来，手里也有一把一样的铜锁——他是不是也听得见？ |
+| 0–3 giây | Quy tắc lộ diện | Học trò tiệm cầm đồ Tiểu Hòa chạm vào một chiếc khóa đồng, bên tai vang lên giọng một người phụ nữ "Đừng mở cửa", ngón tay cô khựng cứng lại |
+| 3–15 giây | Tình thế và cái giá | Ông chủ bắt cô trong ba ngày phải định giá xong lô đồ cổ không rõ lai lịch, nếu không tiệm cầm đồ phải gán cho tiền trang; không dùng năng lực thì không phân biệt được thật giả, dùng một lần là quên một đoạn — cô đã không còn nhớ khuôn mặt của mẹ mình nữa |
+| 15–45 giây | Thắng ván nhỏ đầu tiên | Cô chạm ra một món đồ giả, vạch trần người của tiền trang trước mặt mọi người, giành lại khế đất tiệm cầm đồ |
+| 45–70 giây | Quy tắc phản phệ | Cô quên mất ông chủ trông như thế nào, giao khế đất cho tên tay sai của tiền trang giả mạo ông chủ |
+| 70–90 giây | Đối thủ phản đòn | Thiếu gia tiền trang cầm khế đất bước vào, trong tay cũng có một chiếc khóa đồng y hệt — liệu hắn có nghe thấy được không? |
 
-规则露头镜的动作时间轴与物理（节选）：
+Timeline hành động và vật lý của cảnh Quy tắc lộ diện (trích đoạn):
 
 ```text
-【动作时间轴】镜头 1 —（0.0–4.0 秒）机位与构图锁定，特写小禾的右手与铜锁。0.5 秒 她的指尖碰到锁面；1.0 秒 画外一个女人低声说："别开门。"；1.6 秒 她的手指停住，指节发白；2.8 秒 她把手缓缓收回半寸，铜锁仍在原位。4.0 秒硬切。
-【物理】铜锁表面有一层薄绿锈，指尖压过的地方留下一道亮痕；锁身沉，她收手时锁没有晃动。
-【台词】画外女声（1.0–1.6 秒）："别开门。"画面里没有人说话，小禾嘴唇闭合。
+[Timeline hành động] Cảnh 1 — (0.0–4.0 giây) Khóa góc máy và bố cục, cận cảnh bàn tay phải của Tiểu Hòa và chiếc khóa đồng. 0.5 giây đầu ngón tay cô chạm vào mặt khóa; 1.0 giây một giọng nữ ngoài khung hình nói khẽ: "Đừng mở cửa."; 1.6 giây ngón tay cô dừng lại, các đốt ngón tay trắng bệch; 2.8 giây cô từ từ rụt tay lại nửa tấc, chiếc khóa đồng vẫn nằm nguyên tại chỗ. 4.0 giây HARD CUT.
+[Vật lý] Bề mặt khóa đồng có một lớp gỉ xanh mỏng, nơi đầu ngón tay ấn qua để lại một vệt sáng bóng; thân khóa nặng, khi cô rụt tay lại khóa không hề lay chuyển.
+[Lời thoại] Giọng nữ ngoài khung hình (1.0–1.6 giây): "Đừng mở cửa." Trong khung hình không có ai nói, môi Tiểu Hòa khép chặt.
 ```
 
-最容易错的一处：用字幕解释"读物术"之类的名词。让观众看见她摸锁、听见声音、手停住，比任何字幕都清楚。
+Lỗi dễ mắc nhất: Dùng phụ đề để giải thích những thuật ngữ như "Đọc vật thuật". Hãy để khán giả nhìn thấy cô chạm vào khóa, nghe thấy âm thanh, tay khựng lại — điều đó rõ ràng hơn bất kỳ dòng phụ đề nào.

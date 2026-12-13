@@ -1,159 +1,159 @@
-# 偏好
+# Tùy chọn ưu tiên
 
-这份文件给**建议值与字段说明**，不是已经生效的偏好；具体项目的习惯由用户逐项确认后，才写进项目目录的 `AGENTS.md`。通用规则在 `SKILL.md` 和 `references/sop/`。
+Tài liệu này cung cấp **giá trị gợi ý và giải thích trường thông tin**, không phải tùy chọn đã có hiệu lực; thói quen của dự án cụ thể chỉ được ghi vào `AGENTS.md` trong thư mục dự án sau khi người dùng xác nhận từng mục. Quy tắc chung nằm trong `SKILL.md` và `references/sop/`.
 
-## 存在哪
+## Lưu ở đâu
 
-这份文件是**建议值与字段说明**。具体项目的偏好写在**项目目录的 `AGENTS.md`**（和画布同级），不写回本文件。
+Tài liệu này là **giá trị gợi ý và giải thích trường thông tin**. Tùy chọn của dự án cụ thể được ghi trong **`AGENTS.md` của thư mục dự án** (cùng cấp với canvas), không ghi ngược lại vào tệp này.
 
-AGENTS.md 里固定四节：画风、模型、画幅、生产偏好。
+Trong `AGENTS.md` cố định bốn mục: Phong cách hình ảnh, Model, Khung hình, Tùy chọn sản xuất.
 
 ```markdown
 # AGENTS
 
-## 画风
-（定稿后的画风文字，用中文，原样粘贴；不放确认图）
+## Phong cách hình ảnh
+(Văn bản mô tả phong cách hình ảnh sau khi chốt bản, dùng tiếng Trung, dán nguyên văn; không chèn ảnh xác nhận)
 
-## 模型
-- 图片：（待确认）
-- 视频：（待确认）
+## Model
+- Hình ảnh: (Chờ xác nhận)
+- Video: (Chờ xác nhận)
 
-## 画幅
-- 主画幅：（待确认）
-- 比例：（待确认）
-- 变体：（待确认）
+## Khung hình
+- Khung hình chính: (Chờ xác nhận)
+- Tỷ lệ: (Chờ xác nhận)
+- Biến thể: (Chờ xác nhận)
 
-## 生产偏好
-- 画布组织：（待确认）
-- 素材库：（待确认）
-- 命名：（待确认）
-- 审片：（待确认）
-- 视频音频：生成音频默认打开（模型支持时同遍生成）
+## Tùy chọn sản xuất
+- Tổ chức canvas: (Chờ xác nhận)
+- Thư viện tài sản: (Chờ xác nhận)
+- Đặt tên: (Chờ xác nhận)
+- Duyệt phim: (Chờ xác nhận)
+- Âm thanh video: Mặc định bật tạo âm thanh (tạo cùng lượt khi model hỗ trợ)
 ```
 
-保留用户原来写在 AGENTS.md 里的其他内容，只改这几节。**你自己不新增别的节**：项目说明、剧情、类目、一次性决定（比如“这次先不生成”）写进项目目录的工作稿或状态文件，不写进 AGENTS.md。
+Giữ nguyên các nội dung khác mà người dùng đã viết sẵn trong `AGENTS.md`, chỉ sửa mấy mục này. **Bạn không tự ý thêm mục khác**: mô tả dự án, cốt truyện, thể loại, quyết định dùng một lần (ví dụ "lần này tạm chưa tạo") thì ghi vào bản nháp làm việc hoặc tệp trạng thái trong thư mục dự án, không ghi vào `AGENTS.md`.
 
-## 模型与提示词规则
+## Quy tắc Model và Prompt
 
-建议模型（先问用户，确认后才写）：
+Model gợi ý (hỏi người dùng trước, xác nhận xong mới ghi):
 
-| 项 | 建议 |
+| Mục | Gợi ý |
 |---|---|
-| 图片模型 | ToonFlow 供应商最新「全能图片」，分辨率取最低档 |
-| 视频模型 | ToonFlow 供应商最新 Seedance，分辨率取最低档 |
+| Model hình ảnh | Bản「全能图片」(Ảnh toàn năng) mới nhất của nhà cung cấp ToonFlow, chọn mức độ phân giải thấp nhất |
+| Model video | Seedance mới nhất của nhà cung cấp ToonFlow, chọn mức độ phân giải thấp nhất |
 
-最低档是起点：成片需要更高画质时再升，不默认升。
+Mức thấp nhất là điểm khởi đầu: khi thành phẩm cần chất lượng hình ảnh cao hơn thì mới nâng, không nâng mặc định.
 
-## 画幅与形态
+## Khung hình và Hình thái
 
-画幅是项目工程偏好，不写在 SOP 里。开工前定：
+Khung hình là tùy chọn kỹ thuật của dự án, không ghi trong SOP. Chốt trước khi khởi công:
 
-| 项 | 记什么 |
+| Mục | Ghi gì |
 |---|---|
-| 横竖 | 竖屏、横屏，还是两个都要 |
-| 主比例 | 9:16、16:9、6:7、1:1，项目只定一个主比例 |
-| 变体 | 要不要另出切片/投放比例 |
-| 分辨率档 | 建议最低档，需要再升 |
+| Dọc/Ngang | Màn hình dọc, màn hình ngang, hay cần cả hai |
+| Tỷ lệ chính | 9:16, 16:9, 6:7, 1:1, dự án chỉ chốt một tỷ lệ chính |
+| Biến thể | Có cần xuất thêm tỷ lệ cắt clip/phân phối riêng không |
+| Mức độ phân giải | Gợi ý mức thấp nhất, cần mới nâng |
 
-常见形态（出发值，不是规定）：竖屏 9:16、6:7，横屏 16:9，方版 1:1。选哪个由项目偏好定。
+Hình thái phổ biến (giá trị xuất phát, không phải quy định cứng): màn hình dọc 9:16, 6:7, màn hình ngang 16:9, bản vuông 1:1. Chọn loại nào do tùy chọn dự án quyết định.
 
-**提示词格式跟着所选模型走。** 视频用 Seedance 就读 `references/methods/formatRules/seedance.md`，用 MiniMax H3 就读 `references/methods/formatRules/minimaxH3.md`；资产图读 `references/methods/formatRules/assets.md`。一条片只用一套视频格式，不并排执行两种。换了别的模型、没有对应文件时，参照最接近的一份写，并告诉用户这个模型没有现成的格式规则，生成前先试 1 条。
+**Định dạng Prompt đi theo model đã chọn.** Video dùng Seedance thì đọc `references/methods/formatRules/seedance.md`, dùng MiniMax H3 thì đọc `references/methods/formatRules/minimaxH3.md`; ảnh tài sản đọc `references/methods/formatRules/assets.md`. Một video chỉ dùng một bộ định dạng video, không chạy song song hai loại. Khi đổi sang model khác mà chưa có tệp tương ứng, hãy tham chiếu bản gần nhất để viết, và báo cho người dùng biết model này chưa có quy tắc định dạng sẵn, trước khi tạo hàng loạt cần thử trước 1 clip.
 
-## 怎么用
+## Cách sử dụng
 
-- 开工前读项目 AGENTS.md；没有就建一份**待确认**模板，不预填默认值。
-- **不许静默默认。** 模型、画幅、资产与画布三件逐项问，一次一个；用户已经说清的，复述一遍请他确认就算问过；确认一项写一项，没确认的写“待确认”。只有他说“你看着办”，才落建议值，并说明选了什么、可推翻；这句话只管正在问的这一项，下一项照常问。
-- 缺的、拿不准的，一次问一个，不一次抛五个。
-- 优先级：用户当场明确说的 > 这份偏好 > 方法论默认。
-- 用户换了做法：先按新的做，做完把这条改掉，记日期。
-- 不把项目内容、剧情、一次性决定写进来。这里只记会重复用的习惯。
+- Trước khi khởi công đọc `AGENTS.md` của dự án; nếu chưa có thì tạo một bản mẫu **Chờ xác nhận**, không điền sẵn giá trị mặc định.
+- **Không được tự ý mặc định ngầm.** Ba phần model, khung hình, tài sản và canvas phải hỏi từng mục một, mỗi lần một câu; những gì người dùng đã nói rõ thì nhắc lại một lượt để họ xác nhận coi như đã hỏi; xác nhận mục nào ghi mục đó, mục chưa xác nhận ghi "Chờ xác nhận". Chỉ khi họ nói "tùy bạn quyết" thì mới chốt theo giá trị gợi ý, đồng thời nêu rõ đã chọn gì và có thể lật lại; câu này chỉ áp dụng cho mục đang hỏi hiện tại, mục tiếp theo vẫn hỏi như bình thường.
+- Những phần còn thiếu hoặc chưa chắc chắn thì hỏi từng câu một, không tung ra năm câu cùng lúc.
+- Thứ tự ưu tiên: điều người dùng nói rõ ngay tại chỗ > bản tùy chọn này > mặc định của phương pháp luận.
+- Khi người dùng đổi cách làm: làm theo cách mới trước, làm xong thì sửa lại mục này và ghi ngày tháng.
+- Không ghi nội dung dự án, cốt truyện, quyết định dùng một lần vào đây. Ở đây chỉ ghi những thói quen sẽ dùng lặp lại.
 
-## 一、资产与画布
+## I. Tài sản và Canvas
 
-**默认：全部放一个画布。** 资产、画风节点、每一集（或每一条）的镜头卡和视频节点都在同一个画布里，按区域分开。问画布组织时先提这个；用户说“都行”“你看着办”，就落这个。
+**Mặc định: đặt tất cả trong một canvas.** Tài sản, node phong cách hình ảnh, thẻ shot và node video của từng tập (hoặc từng clip) đều nằm trong cùng một canvas, phân chia theo khu vực. Khi hỏi về tổ chức canvas hãy đề xuất cách này trước; nếu người dùng nói "sao cũng được", "tùy bạn quyết", thì chốt phương án này.
 
-| 做法 | 怎么放 | 什么时候用 |
+| Cách làm | Bố trí thế nào | Khi nào dùng |
 |---|---|---|
-| 全部一个画布（默认） | 资产区、画风节点、各集区域同在一个画布 | 大多数项目；单条视频、系列片也一样 |
-| 资产一个画布 + 每集一个画布 | 资产集中在一个画布，每集单独一个画布，集画布引用资产 | 只在用户选了它时用，比如集数多、他想分开管 |
+| Tất cả trong một canvas (mặc định) | Khu tài sản, node phong cách hình ảnh, khu vực từng tập nằm chung trong một canvas | Phần lớn dự án; video đơn lẻ hay phim dài tập đều giống nhau |
+| Tài sản một canvas + Mỗi tập một canvas | Tài sản gom vào một canvas, mỗi tập tách riêng một canvas, canvas của tập tham chiếu đến tài sản | Chỉ dùng khi người dùng chọn cách này, ví dụ số tập nhiều và họ muốn quản lý tách biệt |
 
-素材库：资产先入素材库，存一份；画布里保留引用，不复制多份。
+Thư viện tài liệu: tài sản đưa vào thư viện trước, lưu một bản; trong canvas chỉ giữ tham chiếu, không sao chép thành nhiều bản.
 
-## 二、画布布局
+## II. Bố cục Canvas
 
-- 画风文本节点在最上方，资产区在它下面；每集一块区域，按集号从左到右排，区域里镜头卡在左、视频节点在右。拆成多个画布时，集画布里同样镜头卡在左、视频节点在右。
-- 连线：镜头卡按顺序连到视频节点；画风节点单独放，不连线。
-- 内容多了按区域分开、缩放着看，不自己拆画布；用户说要拆，才拆。
-- 什么时候上画布：画风定稿就建画风文本节点；剧本、资产表定稿就建对应文本节点；每条提示词定稿就建一张镜头卡文本节点。画布写不进（工具报错、没有画布工具）才只写工作稿，并在回复里说一句；“还没到那一步”“先存文字”不算写不进。能用了再搬上去。
+- Node văn bản phong cách hình ảnh đặt ở trên cùng, khu tài sản nằm bên dưới nó; mỗi tập một khu vực riêng, xếp theo số tập từ trái sang phải, trong khu vực đó thẻ shot ở bên trái, node video ở bên phải. Khi tách thành nhiều canvas, trong canvas của từng tập cũng đặt thẻ shot bên trái, node video bên phải.
+- Nối dây: thẻ shot nối theo thứ tự tới node video; node phong cách hình ảnh đặt riêng, không nối dây.
+- Khi nội dung nhiều lên thì phân chia theo khu vực và thu phóng để xem, không tự ý tách canvas; chỉ khi người dùng yêu cầu tách mới tách.
+- Khi nào đưa lên canvas: chốt phong cách hình ảnh xong thì tạo node văn bản phong cách hình ảnh; chốt kịch bản, bảng tài sản xong thì tạo node văn bản tương ứng; mỗi Prompt chốt xong thì tạo một node văn bản thẻ shot. Chỉ khi không ghi được vào canvas (công cụ báo lỗi, không có công cụ canvas) thì mới chỉ ghi vào bản nháp làm việc, và nói một câu trong phần phản hồi; các lý do như "chưa đến bước đó", "tạm lưu bằng chữ trước" không tính là không ghi được. Khi dùng được lại thì chuyển lên canvas.
 
-## 三、命名
+## III. Đặt tên
 
-- 画布：默认一个，用项目名；区域叫 `资产`、`第N集`。用户选了拆分时，画布才叫 `项目名-资产`、`项目名-第N集`。
-- 节点：角色用角色名，场景用场景名，镜头卡用镜号。
-- 资产：`角色-状态-版本`；新状态给新名，不覆盖旧文件。
-- 版本：v1、v2；不写 final、最新、改好的。
+- Canvas: mặc định một canvas, dùng tên dự án; các khu vực gọi là `Tài sản`, `Tập N`. Khi người dùng chọn tách riêng, canvas mới gọi là `Tên dự án-Tài sản`, `Tên dự án-Tập N`.
+- Node: nhân vật dùng tên nhân vật, bối cảnh dùng tên bối cảnh, thẻ shot dùng số hiệu shot.
+- Tài sản: `Nhân vật-Trạng thái-Phiên bản`; trạng thái mới đặt tên mới, không ghi đè tệp cũ.
+- Phiên bản: `v1`, `v2`; không viết `final`, mới nhất, đã sửa.
 
-## 四、素材库与引用
+## IV. Thư viện tài liệu và Tham chiếu
 
-- 资产过十次测试再入库；没过的不进库。
-- 画布里用引用，不复制节点；同一资产只维护一份。
-- 提示词里用库里的编号或名称，和库保持一致。
-- 库里资产改版，按影响范围重做对应分集，不全片重跑。
+- Tài sản vượt qua 10 lần kiểm thử mới đưa vào thư viện; chưa đạt thì không đưa vào thư viện.
+- Trong canvas dùng tham chiếu, không sao chép node; cùng một tài sản chỉ bảo trì một bản duy nhất.
+- Trong Prompt dùng mã số hoặc tên trong thư viện, giữ thống nhất với thư viện.
+- Khi tài sản trong thư viện sửa đổi phiên bản, chỉ làm lại các tập tương ứng theo phạm vi ảnh hưởng, không chạy lại toàn bộ phim.
 
-## 五、提示词与生成
+## V. Prompt và Tạo sinh
 
-- 画风：以 `AGENTS.md` 的 `## 画风` 为唯一来源，原样取，不重写、不凭记忆。画布上的画风文本节点是它的原样副本；两处不一致时以 `AGENTS.md` 为准，并把节点同步过来。资产图提示词开头原样贴这段；视频提示词不贴画风，画面风格由已经固定的参考图带进来；只有一条视频完全没有参考图时，才在开头贴画风文字。
-- 资产：按引用取，不重新描述长相。
-- 生成模型：按「模型与提示词规则」；TTS 音色、音乐来源：待定，定了再写。
-- **视频生成音频：默认打开**（模型支持时同遍生成声音）。提示词里照常写底噪、带秒声事件与「音乐不写」，不要因为默认打开就省略声音块。只有唱歌镜临时关掉，且属失败处置不是默认：先录轨再锁嘴——做法见 `references/methods/sound.md` 一。
+- Phong cách hình ảnh: lấy `## Phong cách hình ảnh` trong `AGENTS.md` làm nguồn duy nhất, lấy nguyên văn, không viết lại, không dựa theo trí nhớ. Node văn bản phong cách hình ảnh trên canvas là bản sao nguyên văn của nó; khi hai nơi không khớp thì lấy `AGENTS.md` làm chuẩn và đồng bộ lại node. Đầu Prompt ảnh tài sản dán nguyên văn đoạn này; Prompt video không dán phong cách hình ảnh, phong cách hình ảnh sẽ được đưa vào thông qua ảnh tham chiếu đã cố định; chỉ khi một video hoàn toàn không có ảnh tham chiếu nào thì mới dán văn bản phong cách hình ảnh ở phần đầu.
+- Tài sản: lấy theo tham chiếu, không mô tả lại ngoại hình.
+- Model tạo sinh: theo「Quy tắc Model và Prompt」; âm sắc TTS, nguồn nhạc: chưa chốt, chốt xong mới ghi.
+- **Tạo âm thanh cho video: mặc định bật** (tạo âm thanh cùng lượt khi model hỗ trợ). Trong Prompt vẫn viết như bình thường tạp âm nền, sự kiện âm thanh theo giây và「không viết nhạc」, không được lược bỏ khối âm thanh chỉ vì đang bật mặc định. Chỉ tắt tạm thời với shot hát, và thuộc diện xử lý lỗi chứ không phải mặc định: thu track trước rồi khóa khẩu hình — cách làm xem mục một trong `references/methods/sound.md`.
 
-## 六、审片与交付
+## VI. Duyệt phim và Bàn giao
 
-- 建议先样片、后成片；客户要求直接成片时按客户。
-- 审片人、最多改几轮：待定。
-- 回填到哪个节点、导出到哪、归档在哪：待定。
+- Gợi ý làm bản nháp trước, thành phẩm sau; khi khách hàng yêu cầu ra thẳng thành phẩm thì làm theo khách hàng.
+- Người duyệt phim, số vòng sửa tối đa: chưa chốt.
+- Điền ngược lại vào node nào, xuất ra đâu, lưu trữ ở đâu: chưa chốt.
 
-## 七、建议偏好：短剧漫剧（确认后生效）
+## VII. Tùy chọn gợi ý: Phim ngắn / Truyện tranh động (chỉ có hiệu lực sau khi xác nhận)
 
-下面只是建议，不是已生效；逐条问过、用户点头，再写进 AGENTS.md：
+Dưới đây chỉ là gợi ý, chưa có hiệu lực; hỏi qua từng mục, người dùng gật đầu mới ghi vào `AGENTS.md`:
 
-1. 全部放一个画布：画风节点在上，资产区按角色、场景、道具分区，每集一块区域。
-2. 资产做完先入素材库，画布里留引用。
-3. 每集区域只放：本集镜头卡、视频节点。
-4. 集与集之间不复制资产节点，只引用；避免同一角色出现两版。
-5. 用户想把资产和各集分开管，才改成“资产一个画布 + 每集一个画布”。
+1. Đặt tất cả trong một canvas: node phong cách hình ảnh ở trên, khu tài sản chia theo nhân vật, bối cảnh, đạo cụ, mỗi tập một khu vực riêng.
+2. Tài sản làm xong đưa vào thư viện trước, trên canvas giữ tham chiếu.
+3. Khu vực mỗi tập chỉ đặt: thẻ shot của tập đó, node video.
+4. Giữa các tập không sao chép node tài sản, chỉ tham chiếu; tránh cùng một nhân vật xuất hiện hai phiên bản.
+5. Chỉ khi người dùng muốn quản lý tách riêng tài sản và các tập thì mới đổi thành "tài sản một canvas + mỗi tập một canvas".
 
-## 八、待确认
+## VIII. Chờ xác nhận
 
-拿不准就先问，不擅自替用户定：
+Chưa chắc chắn thì hỏi trước, không tự ý quyết thay người dùng:
 
-- 素材库是否允许同一资产被多集同时引用
-- 每集区域用集号还是标题命名
-- TTS 音色、音乐来源
-- 审片轮次上限、交付归档位置
+- Thư viện tài liệu có cho phép cùng một tài sản được nhiều tập tham chiếu đồng thời hay không
+- Khu vực mỗi tập đặt tên theo số tập hay theo tiêu đề
+- Âm sắc TTS, nguồn nhạc
+- Giới hạn số vòng duyệt phim, vị trí lưu trữ bàn giao
 
-## 九、记录格式
+## IX. Định dạng ghi chép
 
-AGENTS.md 里用短句列，不写长表。变更时在条目后补日期：
+Trong `AGENTS.md` liệt kê bằng câu ngắn, không kẻ bảng dài. Khi thay đổi thì bổ sung ngày tháng vào cuối mục:
 
 ```markdown
-## 模型
-- 图片：ToonFlow 最新全能图片，最低分辨率
-- 视频：ToonFlow 最新 Seedance，最低分辨率
+## Model
+- Hình ảnh: ToonFlow bản「全能图片」(Ảnh toàn năng) mới nhất, độ phân giải thấp nhất
+- Video: ToonFlow bản Seedance mới nhất, độ phân giải thấp nhất
 
-## 画幅
-- 主画幅：竖屏 / 横屏
-- 比例：9:16 / 16:9 / 6:7 / 1:1（项目定一个主比例）
-- 变体：要不要另出切片比例
+## Khung hình
+- Khung hình chính: Màn hình dọc / Màn hình ngang
+- Tỷ lệ: 9:16 / 16:9 / 6:7 / 1:1 (dự án chốt một tỷ lệ chính)
+- Biến thể: Có cần xuất thêm tỷ lệ cắt clip hay không
 
-## 生产偏好
-- 画布组织：全部一个画布，资产区按角色/场景/道具分，每集一块区域（2026-11-26 确认）
-- 视频生成音频：默认打开（2026-11-26 确认）
+## Tùy chọn sản xuất
+- Tổ chức canvas: Tất cả trong một canvas, khu tài sản chia theo nhân vật/bối cảnh/đạo cụ, mỗi tập một khu vực (xác nhận ngày 2026-11-26)
+- Tạo âm thanh cho video: Mặc định bật (xác nhận ngày 2026-11-26)
 ```
 
-## 十、不写进来
+## X. Không ghi vào
 
-- 具体剧情、台词、客户名
-- 一次性决定（这次先做 30 秒）
-- 尚未确认的猜测
-- 通用规则（那些在 SKILL 与 SOP）
+- Cốt truyện cụ thể, lời thoại, tên khách hàng
+- Quyết định dùng một lần (lần này làm trước 30 giây)
+- Phỏng đoán chưa được xác nhận
+- Quy tắc chung (những phần đó nằm trong SKILL và SOP)

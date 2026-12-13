@@ -1,128 +1,128 @@
-# 种草视频
+# Video gợi ý sản phẩm (Seeding)
 
-让人**收藏、去搜、进店看看**，不是当场成交。产品是"我最近在用的一件东西"，人是"一个真实用过的人"。素材常常很薄——几张商品图、一段自拍、一个使用场景也能做，一条只讲一个变化。
+Khiến người xem **lưu lại, đi tìm kiếm, ghé xem cửa hàng**, chứ không phải chốt đơn ngay tại chỗ. Sản phẩm là "một món đồ tôi đang dùng gần đây", nhân vật là "một người đã dùng thật". Tư liệu thường rất mỏng — vài tấm ảnh sản phẩm, một đoạn tự quay, một bối cảnh sử dụng cũng có thể làm được; mỗi video chỉ kể một sự thay đổi.
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：护肤、家居、穿搭、收纳、办公小物、工具清洁类的分享内容。
-- 不适用：主讲人对镜头逐条说服、要当场转化 → `salesPitch.md`；无人讲解的纯产品展示 → `productVideo.md`；投放素材 → `feedAds.md`；品牌定调 → `brandAds.md`；开箱过程为主 → `foodAndLifestyle/productUnboxing.md`。
-- **一句话判据：像"朋友在说他自己用过"，还是像"详情页在念"？** 像详情页，回 S1 重写，不靠加转场救。
+- Phù hợp: nội dung chia sẻ về chăm sóc da, đồ gia dụng, phối đồ, sắp xếp lưu trữ, phụ kiện văn phòng, dụng cụ vệ sinh.
+- Không phù hợp: người dẫn nói thẳng vào ống kính thuyết phục từng điểm, cần chuyển đổi ngay tại chỗ → `salesPitch.md`; trưng bày sản phẩm thuần túy không người thuyết minh → `productVideo.md`; tư liệu chạy quảng cáo → `feedAds.md`; định vị thương hiệu → `brandAds.md`; lấy quá trình mở hộp làm chính → `foodAndLifestyle/productUnboxing.md`.
+- **Tiêu chí phán đoán một câu: giống "bạn bè đang kể về thứ mình tự dùng", hay giống "đang đọc lại trang chi tiết sản phẩm"?** Nếu giống trang chi tiết sản phẩm, quay lại S1 viết lại, không trông chờ vào việc thêm hiệu ứng chuyển cảnh để cứu vãn.
 
-**两种方向**：分享感（先说自己遇到的问题，适合护肤、家居、穿搭、收纳）；卖点感（先给明确结果，适合工具、清洁、功能型商品）。种草绝大多数走分享感。
+**Hai hướng tiếp cận**: cảm giác chia sẻ (nói trước vấn đề bản thân gặp phải, phù hợp chăm sóc da, gia dụng, phối đồ, sắp xếp lưu trữ); cảm giác điểm bán (đưa ra kết quả rõ ràng trước, phù hợp dụng cụ, vệ sinh, sản phẩm thiên về công năng). Phần lớn video seeding đi theo hướng cảm giác chia sẻ.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi bắt tay vào làm
 
-一次一个；某一项连答两次"都行"，按保守值办：20 秒、分享感、一条只讲一个变化，说明可推翻。
+Mỗi lần hỏi một câu; nếu một mục nào đó trả lời "sao cũng được" hai lần liên tiếp, làm theo giá trị bảo thủ: 20 giây, cảm giác chia sẻ, một video chỉ nói một sự thay đổi, có ghi rõ là có thể điều chỉnh lại.
 
-1. 这条讲的是**问题**、**变化**，还是**使用感**？——三选一；三个都要，就是三条视频。
-2. 谁用过之后会觉得"这就是我"？——人群越具体，第一屏越抓人。
-3. 有没有一个**能当场看见的变化**（不是形容词）？——没有就只能做展示，不能做种草。
-4. 看完希望他做什么：收藏、搜某个词，还是进店？——只能有一个。
+1. Video này nói về **vấn đề**, **sự thay đổi**, hay **cảm nhận sử dụng**? —— Chọn 1 trong 3; muốn cả ba thì là ba video.
+2. Ai dùng xong sẽ cảm thấy "đây chính là mình"? —— Nhóm đối tượng càng cụ thể, khung hình đầu tiên càng thu hút.
+3. Có một **sự thay đổi nhìn thấy được ngay tại chỗ** (không phải tính từ) hay không? —— Nếu không thì chỉ làm được video trưng bày, không làm được video seeding.
+4. Xem xong mong họ làm gì: lưu lại, tìm một từ khóa nào đó, hay vào cửa hàng? —— Chỉ được chọn một.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 15–25 秒 | 超过 30 秒要有更硬的信息 |
-| 素材下限 | 6–8 张图就能做一条 | 主图 1 + 细节 2 + 场景 1–2 + 前后对比 1 + 收尾 1 |
-| 节奏 | 重点画面留 2–3 秒 | 每秒都换图显得急，反而不真实 |
-| 台词 | 每秒 4–5 字；20 秒版 80–100 字 | 一句一件事，留停顿 |
-| 第一屏 | 单独设计 | 不是从片子里截的 |
+| Thời lượng | 15–25 giây | Vượt quá 30 giây phải có thông tin nặng ký hơn |
+| Ngưỡng tối thiểu tư liệu | 6–8 ảnh là làm được một video | Ảnh chính 1 + chi tiết 2 + bối cảnh 1–2 + so sánh trước/sau 1 + kết thúc 1 |
+| Nhịp độ | Khung hình trọng điểm giữ 2–3 giây | Mỗi giây đều đổi ảnh sẽ tạo cảm giác vội vàng, ngược lại mất đi sự chân thực |
+| Lời thoại | 4–5 chữ mỗi giây; bản 20 giây 80–100 chữ | Một câu một việc, chừa khoảng nghỉ |
+| Khung hình đầu tiên | Thiết kế riêng | Không cắt ghép tùy tiện từ trong video |
 
-先写脚本再选图：先把图堆进时间线再想文案，最后图很多但没有主线。顺序是**脚本 → 选 6–8 张图 → 排节奏**。
+Viết kịch bản trước rồi mới chọn ảnh: chất ảnh vào timeline trước rồi mới nghĩ lời thoại sẽ khiến cuối cùng có rất nhiều ảnh nhưng không có trục chính. Trình tự là **Kịch bản → Chọn 6–8 ảnh → Sắp xếp nhịp độ**.
 
-## 四、结构
+## IV. Cấu trúc
 
-20 秒基准：
+Chuẩn 20 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này cần hoàn thành điều gì |
 |---|---|---|---|
-| 第一屏：问题或结果 | 0–2 秒 | 0–10% | 一眼看懂"这是在说我的麻烦"；不先放产品正面图 |
-| 使用场景 | 2–8 秒 | 10–40% | 具体到时间、地点、身份（"晚上十点还在改方案的时候"） |
-| 一个真实变化 | 8–16 秒 | 40–80% | 可验证的细节：收纳前后的桌面、续航到第几天、洗完有没有变形 |
-| 判断句 | 16–20 秒 | 80–100% | "适合谁 / 不适合谁" + 一个轻动作 |
+| Khung hình đầu tiên: Vấn đề hoặc Kết quả | 0–2 giây | 0–10% | Nhìn cái hiểu ngay "đang nói đúng rắc rối của mình"; không đặt ảnh chính diện sản phẩm lên trước |
+| Bối cảnh sử dụng | 2–8 giây | 10–40% | Cụ thể đến thời gian, địa điểm, vai trò ("lúc 10 giờ tối vẫn đang sửa phương án") |
+| Một sự thay đổi có thật | 8–16 giây | 40–80% | Chi tiết kiểm chứng được: mặt bàn trước và sau khi dọn, pin trụ được đến ngày thứ mấy, giặt xong có bị biến dạng không |
+| Câu nhận định | 16–20 giây | 80–100% | "Phù hợp với ai / Không phù hợp với ai" + một động tác nhẹ |
 
-15 秒版砍段不缩镜：0–2 / 2–6 / 6–12 / 12–15 秒，四段仍在。
+Bản 15 giây cắt gọn thời lượng phân đoạn chứ không thu gọn số cảnh: 0–2 / 2–6 / 6–12 / 12–15 giây, vẫn giữ đủ 4 đoạn.
 
-三段式口播骨架：**问题**（我为什么会注意到它）→ **使用感**（它帮我解决了什么）→ **判断**（适不适合哪类人）。
+Khung lời bình 3 đoạn: **Vấn đề** (tại sao tôi lại chú ý đến nó) → **Cảm nhận sử dụng** (nó đã giúp tôi giải quyết được điều gì) → **Nhận định** (phù hợp hay không phù hợp với nhóm người nào).
 
-三条硬约束：一条只讲一个变化；说"不适合谁"比说"适合谁"更可信；少用夸张判断，多写具体感受。
+Ba ràng buộc cứng: một video chỉ nói một sự thay đổi; nói "không phù hợp với ai" đáng tin hơn nói "phù hợp với ai"; hạn chế nhận định phóng đại, viết nhiều cảm nhận cụ thể.
 
-## 五、资产清单
+## V. Danh sách tài sản (Asset)
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng tham chiếu | Giải thích |
 |---|---|---|---|
-| 产品图 | 6–8 张 | 否（用真实图） | 包装上的字必须是真字 |
-| 出镜人（手、半身、口播） | 0–1 | 建议 | 跨条复用同一张脸；只出手也统一指甲、袖口、肤色 |
-| 生活场景 | 1–2 | 建议 | 书桌、厨房台面、通勤包；真实的乱度，不做样板间 |
-| 对比素材 | 1 组 | 否 | 前后对比真实拍摄，**不生成** |
-| 佐证素材 | 按需 | 否 | 成分表、检测报告、订单截图：实拍 |
+| Ảnh sản phẩm | 6–8 tấm | Không (dùng ảnh thật) | Chữ trên bao bì phải là chữ thật |
+| Người lên hình (tay, bán thân, dẫn thoại) | 0–1 | Khuyến nghị | Tái sử dụng cùng một khuôn mặt xuyên suốt các video; dù chỉ quay tay cũng phải đồng bộ móng tay, cổ tay áo, màu da |
+| Bối cảnh đời thực | 1–2 | Khuyến nghị | Bàn học/bàn làm việc, mặt bếp, túi đi làm; độ bừa bộn chân thực, không làm kiểu nhà mẫu |
+| Tư liệu so sánh | 1 bộ | Không | So sánh trước/sau quay chụp thật, **không dùng AI tạo** |
+| Tư liệu chứng minh | Theo nhu cầu | Không | Bảng thành phần, báo cáo kiểm định, ảnh chụp đơn hàng: quay chụp thực tế |
 
-生成的只能是氛围与场景，不能是证据；不生成带读数的画面（温度、重量、时长、百分比）。
+Thứ được tạo bằng AI chỉ có thể là không khí và bối cảnh, không thể là bằng chứng; không tạo các khung hình có chỉ số đo đạc (nhiệt độ, trọng lượng, thời lượng, phần trăm).
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho hạng mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、四、八 | 三段式口播，念一遍计时，超时砍句子不砍信息；改成"我一开始……后来……"的叙述 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 三（道具）、四；[光与色](../../methods/lightingAndColor.md) 一 | 产品本色不动，只调环境光 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一；[表演与动作](../../methods/actingAndMovement.md) 十一；[提示词写法](../../methods/promptWriting.md) 一 | 一镜一个信息；时间轴 2–3 个微事件（手伸过去、拿起来、放回）就够；材质写具体（布料垂坠、纸盒厚度、液体黏度）；手持感来自运镜 |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) 一 | 先出 10 秒预览看第一屏与节奏 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 口播像人话：短句、留停顿；字幕逐字对齐 |
+| S1 | [Kịch bản và Lời bình](../../methods/scriptsAndNarration.md) mục I, II, IV, VIII | Lời bình 3 đoạn, đọc thử một lượt để bấm giờ, quá giờ thì cắt câu chứ không cắt thông tin; chuyển sang lối kể "Lúc đầu tôi... sau đó..." |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) mục III (đạo cụ), IV; [Ánh sáng và Màu sắc](../../methods/lightingAndColor.md) mục I | Giữ nguyên màu gốc của sản phẩm, chỉ điều chỉnh ánh sáng môi trường |
+| S4 | [Thiết kế cảnh quay](../../methods/shotDesign.md) mục I; [Diễn xuất và Chuyển động](../../methods/actingAndMovement.md) mục XI; [Cách viết Prompt](../../methods/promptWriting.md) mục I | Một cảnh một thông tin; trục thời gian chỉ cần 2–3 vi sự kiện (tay đưa qua, cầm lên, đặt lại) là đủ; chất liệu mô tả cụ thể (độ rủ vải, độ dày hộp giấy, độ nhớt chất lỏng); cảm giác cầm tay (handheld) đến từ chuyển động máy quay |
+| S5 | [Tạo sinh và Chỉnh sửa lại](../../methods/generationAndRevision.md) mục I | Xuất trước bản xem trước 10 giây để kiểm tra khung hình đầu tiên và nhịp độ |
+| S6 | [Âm thanh](../../methods/sound.md) mục IX; [Kịch bản và Lời bình](../../methods/scriptsAndNarration.md) mục VI | Lời bình tự nhiên như người thật nói chuyện: câu ngắn, có khoảng nghỉ; phụ đề khớp từng chữ |
 
-本类目用不上：故事与剧作、分段与装配的多条拆分。
+Hạng mục này không dùng đến: cốt truyện và biên kịch phim, chia tách nhiều luồng theo phân đoạn và lắp ráp.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定方向与时长 | 一页规格 |
-| S1 | 三段式口播 + 逐句时间码 | 脚本 |
-| S2 | 数图：够不够 6–8 张、有没有能当第一屏的；缺的列补拍 | 素材表 + 补图清单 |
-| S3 | 产品图与场景图齐；出镜人做一张角色板 | 已采用素材 |
-| S4 | 一镜一信息；第一屏单独一条 | 分镜提示词 |
-| S5 | 10 秒预览 → 完整版；对比镜实拍 | 预览 + 母版 |
-| S6 | 口播、字幕、混音 | 混音 + 字幕 |
-| S7 | 按第八节验收 | 成片 |
+| S0 | Chốt hướng đi và thời lượng | Bản quy cách một trang |
+| S1 | Lời bình 3 đoạn + timecode từng câu | Kịch bản |
+| S2 | Đếm ảnh: có đủ 6–8 tấm không, có ảnh làm khung hình đầu tiên được không; liệt kê phần thiếu để chụp bổ sung | Bảng tư liệu + Danh sách chụp bổ sung ảnh |
+| S3 | Chuẩn bị đủ ảnh sản phẩm và ảnh bối cảnh; làm một bảng nhân vật cho người lên hình | Tư liệu đã duyệt dùng |
+| S4 | Một cảnh một thông tin; khung hình đầu tiên tách thành một mục riêng | Prompt Storyboard |
+| S5 | Bản xem trước 10 giây → bản hoàn chỉnh; cảnh so sánh quay chụp thực tế | Bản xem trước + Bản gốc (Master) |
+| S6 | Lời bình, phụ đề, hòa âm | Bản hòa âm + Phụ đề |
+| S7 | Nghiệm thu theo mục VIII | Thành phẩm |
 
-## 八、验收清单
+## VIII. Danh sách kiểm tra nghiệm thu
 
-- [ ] 第一屏就能看懂"这是在说我的麻烦"
-- [ ] 一条主线，只讲一个能看见的变化
-- [ ] 时长 15–25 秒；20 秒版台词 80–100 字；重点画面留 2–3 秒
-- [ ] 说了"不适合谁"；台词是口语短句
-- [ ] 商品与包装文字与真实一致
-- [ ] 对比、读数、检测报告全部实拍
+- [ ] Ngay khung hình đầu tiên đã hiểu được "đang nói rắc rối của mình"
+- [ ] Một trục chính duy nhất, chỉ kể một sự thay đổi nhìn thấy được
+- [ ] Thời lượng 15–25 giây; bản 20 giây có lời thoại 80–100 chữ; khung hình trọng điểm giữ 2–3 giây
+- [ ] Có nói "không phù hợp với ai"; lời thoại là câu ngắn văn nói
+- [ ] Sản phẩm và chữ trên bao bì khớp với thực tế
+- [ ] Cảnh so sánh, chỉ số đo đạc, báo cáo kiểm định đều quay chụp thực tế hoàn toàn
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 一眼就像广告，被划走 | 第一屏堆卖点、句子太完整 | 第一屏换成问题或结果；长句拆短 |
-| 有播放没收藏 | 结尾没有能拿走的东西 | 补一句判断 + 一个搜索词 |
-| 图堆到 8 张没有主线 | 先选图后写文案 | 回 S1 先写脚本，再按脚本选图 |
-| 像在读详情页 | 文案照抄卖点 | 删掉"显著提升"这类词 |
-| 产品颜色被改 | 为了好看调了本色 | 本色不动，只调环境光 |
-| 判断句是"适合所有人" | 不敢劝退 | 必须写出一类不适合的人 |
-| 前后对比用了商家图 | 自己没拍"之前" | 动手前先拍"之前"，对比只用自己拍的 |
+| Nhìn cái là thấy giống quảng cáo, bị lướt qua | Khung hình đầu tiên nhồi nhét điểm bán, câu cú quá hoàn chỉnh | Đổi khung hình đầu tiên sang vấn đề hoặc kết quả; tách câu dài thành câu ngắn |
+| Có lượt xem nhưng không có lượt lưu | Phần kết không có thứ gì để người xem mang về | Bổ sung một câu nhận định + một từ khóa tìm kiếm |
+| Xếp tới 8 tấm ảnh mà không có trục chính | Chọn ảnh trước rồi mới viết lời thoại | Quay lại S1 viết kịch bản trước, rồi chọn ảnh theo kịch bản |
+| Nghe như đang đọc trang chi tiết sản phẩm | Lời thoại chép nguyên văn điểm bán | Xóa các từ ngữ kiểu "cải thiện rõ rệt" |
+| Màu sắc sản phẩm bị sai lệch | Chỉnh màu gốc của sản phẩm để trông đẹp hơn | Giữ nguyên màu gốc, chỉ chỉnh ánh sáng môi trường |
+| Câu nhận định là "phù hợp với tất cả mọi người" | Không dám từ chối bớt khách hàng | Bắt buộc phải viết ra một nhóm người không phù hợp |
+| Ảnh so sánh trước/sau dùng ảnh của nhà bán hàng | Bản thân không tự chụp ảnh "trước khi dùng" | Chụp ảnh "trước khi dùng" trước khi bắt tay làm, ảnh so sánh chỉ dùng ảnh tự chụp |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định; nội dung dự án viết theo thực tế.
 
-- 需求："我买了个桌面理线盒，挺好用，想做条种草。"
-- 落值：20 秒；分享感；讲一个变化：桌下乱线收干净了；看完希望他收藏。
-- 一句话：像朋友在说"我那团线终于不拽我电脑了"。
+- Yêu cầu: "Tôi mua một hộp sắp xếp dây điện để bàn thấy dùng khá ổn, muốn làm một video seeding."
+- Chốt giá trị: 20 giây; cảm giác chia sẻ; kể một sự thay đổi: đống dây rối dưới gầm bàn đã được thu gọn sạch sẽ; xem xong mong người xem lưu lại.
+- Một câu tóm tắt: Giống như bạn bè đang kể "cuộn dây đó của tôi cuối cùng cũng không giật sập máy tính của tôi nữa rồi".
 
-三段式口播（约 90 字）：
+Lời bình 3 đoạn (khoảng 90 chữ):
 
-| 时间 | 段落 | 口播 | 画面 |
+| Thời gian | Phân đoạn | Lời bình | Hình ảnh |
 |---|---|---|---|
-| 0–2 秒 | 第一屏 | "我桌子底下这团线，上周把我电脑拽断电了。" | 桌脚下缠成一团的插线板和充电线 |
-| 2–8 秒 | 使用场景 | "晚上十点改方案，脚一勾，插头就掉。" | 一只脚勾到电线，插头弹出 |
-| 8–16 秒 | 一个变化 | "后来塞进这个盒子，插线板放里面，线从两头出来，桌下就剩一根。" | 同机位前后对比，自己拍的 |
-| 16–20 秒 | 判断 | "插头多的可以试试，就一两个插头的不用买。" | 盒子全貌，手把它推回桌角 |
+| 0–2 giây | Khung hình đầu tiên | "Cuộn dây điện dưới gầm bàn của tôi, tuần trước vừa giật mất nguồn máy tính của tôi xong." | Ổ cắm điện và dây sạc quấn thành một cục dưới chân bàn |
+| 2–8 giây | Bối cảnh sử dụng | "Mười giờ tối đang sửa phương án, chân móc nhẹ một cái, phích cắm bung ra luôn." | Một bàn chân vô tình móc vào dây điện, phích cắm bật ra |
+| 8–16 giây | Một sự thay đổi | "Sau đó nhét vào chiếc hộp này, ổ cắm đặt bên trong, dây đi ra từ hai đầu, dưới gầm bàn chỉ còn đúng một sợi." | So sánh trước/sau cùng một góc máy, tự quay |
+| 16–20 giây | Nhận định | "Ai nhiều phích cắm thì thử xem sao, còn chỉ có một hai phích thì không cần mua đâu." | Toàn cảnh chiếc hộp, bàn tay đẩy nó gọn vào góc bàn |
 
-最容易错的一处：第一屏放产品正面图。第一屏是那团线——观众先认出自己的麻烦，才会看下去。
+Chỗ dễ sai nhất: đặt ảnh chính diện sản phẩm ở khung hình đầu tiên. Khung hình đầu tiên phải là cuộn dây rối đó — khán giả nhận ra rắc rối của chính mình trước, rồi mới xem tiếp.

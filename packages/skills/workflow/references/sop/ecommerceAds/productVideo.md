@@ -1,130 +1,130 @@
-# 商品视频
+# Video sản phẩm
 
-回答一个问题：**这东西长什么样、多大、什么材质、怎么用。** 不负责让人记住品牌，也不靠一个真人说服人买。判据很硬：看完能说出"多大、什么材质、和别家差在哪"。
+Trả lời một câu hỏi: **Món đồ này trông như thế nào, kích thước bao nhiêu, chất liệu gì, dùng ra sao.** Không phụ trách việc khiến người xem nhớ thương hiệu, cũng không dựa vào người thật để thuyết phục mua hàng. Tiêu chuẩn đánh giá rất khắt khe: xem xong có thể nói ra được "kích thước bao nhiêu, chất liệu gì, khác với chỗ khác ở điểm nào".
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：平台商品主图视频、详情页视频、推荐流商品卡视频；展示外观、结构、材质、尺寸、配件、使用方式；一个 SKU，或主体不变的同款变体（换色、换尺码）。
-- 不适用：靠真人对镜头建立信任 → `salesPitch.md`；以 3 秒拦截和转化为唯一目标的投流素材 → `feedAds.md`；品牌定调 → `brandAds.md`；纯操作演示、商品只是道具 → `educationalVideos/skillTutorial.md`。
-- **一句话判据：静音看完，能不能说出"是什么、多大、什么材质"？**
+- Áp dụng: Video ảnh đại diện sản phẩm trên sàn TMĐT, video trang chi tiết sản phẩm, video thẻ sản phẩm trên luồng đề xuất; trình bày ngoại quan, cấu trúc, chất liệu, kích thước, phụ kiện, cách sử dụng; một SKU, hoặc các biến thể cùng mẫu giữ nguyên chủ thể (đổi màu, đổi kích cỡ).
+- Không áp dụng: Dựa vào người thật nói trước ống kính để tạo dựng niềm tin → `salesPitch.md`; video chạy quảng cáo lấy chặn lướt 3 giây đầu và chuyển đổi làm mục tiêu duy nhất → `feedAds.md`; định vị tông thương hiệu → `brandAds.md`; trình diễn thao tác thuần túy, sản phẩm chỉ là đạo cụ → `educationalVideos/skillTutorial.md`.
+- **Tiêu chuẩn một câu: Khi xem tắt tiếng, liệu có nói ra được "là cái gì, to cỡ nào, chất liệu gì" không?**
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，每个给两个具体选项，已知的不问。
+Hỏi từng câu một, mỗi câu đưa ra hai lựa chọn cụ thể, những thông tin đã biết thì không hỏi lại.
 
-1. **观众看完要能说出哪三件事？** "比如容量 1.2L、内胆 316 不锈钢、能进洗碗机。"——决定段落配比；超过 5 条要砍。
-2. **有实物可拍，还是只有图和参数？**——决定实拍还是生成，也决定参数敢不敢上屏。
-3. **要做多长：15 秒短版、30 秒标准版，还是 60 秒详版？**——决定每个卖点给几镜。
-4. **要不要一套素材出多尺寸（竖版、方版、横版）？**——决定构图留边。
+1. **Người xem xem xong phải nói ra được ba điều nào?** "Ví dụ như dung tích 1.2L, ruột inox 316, cho vào máy rửa bát được." — Quyết định tỷ lệ phân bổ các đoạn; nếu vượt quá 5 ý phải cắt bớt.
+2. **Có sản phẩm thật để quay không, hay chỉ có hình ảnh và thông số?** — Quyết định quay thật hay tạo sinh bằng AI, đồng thời quyết định có dám đưa thông số lên màn hình hay không.
+3. **Làm thời lượng bao nhiêu: bản ngắn 15 giây, bản tiêu chuẩn 30 giây, hay bản chi tiết 60 giây?** — Quyết định mỗi điểm bán hàng được chia mấy cảnh quay.
+4. **Có cần một bộ tư liệu xuất ra nhiều tỷ lệ khung hình (dọc, vuông, ngang) không?** — Quyết định phần chừa lề khi bố cục khung hình.
 
-"你看着办"就落：15–30 秒、三条卖点、有实物、出两种比例，说明可推翻。
+Nếu khách hàng nói "tùy bạn quyết định" thì chốt theo mức: 15–30 giây, ba điểm bán hàng, có sản phẩm thật, xuất hai tỷ lệ khung hình, đồng thời ghi chú rõ là có thể điều chỉnh lại.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 15–90 秒，主体 15–45 秒 | 按卖点复杂程度选档 |
-| 数量 | 单商品通常最多 5 条 | 前几条展示位最重要 |
-| 卖点 | 3 条 | 一个卖点 1–2 镜 |
-| 画质纪律 | 首帧不是全屏纯色；不闪屏；无大面积纯色边框；不拉伸变形；不完全无声 | |
+| Thời lượng | 15–90 giây, phổ biến 15–45 giây | Chọn mức theo độ phức tạp của điểm bán hàng |
+| Số lượng | Một sản phẩm thường tối đa 5 video | Những vị trí hiển thị đầu tiên là quan trọng nhất |
+| Điểm bán hàng | 3 điểm | Mỗi điểm bán hàng 1–2 cảnh quay |
+| Kỷ luật chất lượng hình ảnh | Khung hình đầu không phải màu trơn toàn màn hình; không nhấp nháy; không có viền màu trơn diện tích lớn; không kéo giãn biến dạng; không câm tiếng hoàn toàn | |
 
-## 四、结构
+## 4. Cấu trúc
 
-30 秒基准：
+Mốc chuẩn 30 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 定场全貌 | 0–2 秒 | 0–6.7% | 一眼看清是什么、多大；最像"实物在眼前"的角度 |
-| 三个卖点 | 2–11 秒 | 6.7–36.7% | 每个卖点一组镜：全景给位置、特写给证据；按用户在乎程度排 |
-| 尺寸规格 | 11–15.5 秒 | 36.7–51.7% | 给可比参照（手掌、A4 纸、常见同类物） |
-| 材质细节 | 15.5–20 秒 | 51.7–66.7% | 表面处理、接缝、纹理、厚薄；近到能看清工艺 |
-| 使用场景 | 20–26 秒 | 66.7–86.7% | 在真实环境里怎么被用；真实场景光 |
-| 收口 | 26–30 秒 | 86.7–100% | 回全貌或定版图；补一句规格或包装内含，不喊口号 |
+| Định khung toàn cảnh | 0–2 giây | 0–6.7% | Nhìn thoáng qua là rõ đây là cái gì, lớn cỡ nào; góc máy giống "sản phẩm thật đang ở ngay trước mắt" nhất |
+| Ba điểm bán hàng | 2–11 giây | 6.7–36.7% | Mỗi điểm bán hàng một cụm cảnh: toàn cảnh chỉ vị trí, cận cảnh đưa bằng chứng; sắp xếp theo mức độ quan tâm của người dùng |
+| Kích thước & quy cách | 11–15.5 giây | 36.7–51.7% | Đưa vật đối chiếu dễ so sánh (bàn tay, giấy A4, đồ vật cùng loại phổ biến) |
+| Chi tiết chất liệu | 15.5–20 giây | 51.7–66.7% | Xử lý bề mặt, đường nối, vân bề mặt, độ dày mỏng; đủ gần để nhìn rõ độ hoàn thiện |
+| Bối cảnh sử dụng | 20–26 giây | 66.7–86.7% | Được sử dụng như thế nào trong môi trường thật; ánh sáng bối cảnh tự nhiên |
+| Chốt hạ | 26–30 giây | 86.7–100% | Quay lại toàn cảnh hoặc ảnh chốt màn hình; bổ sung một câu thông số hoặc phụ kiện đi kèm trong hộp, không hô khẩu hiệu |
 
-15 秒档先保定场与收口的绝对时长，其余等比压缩。
+Với bản 15 giây, ưu tiên giữ nguyên thời lượng tuyệt đối của phần định khung toàn cảnh và chốt hạ, các phần còn lại nén theo tỷ lệ tương ứng.
 
-三条硬约束：每 2–3 秒换一次信息，停顿超过 4 秒观众判定"没新东西"；尺寸必须有参照物；产品颜色是本色，不是被场景光染过的颜色。
+Ba ràng buộc cứng: cứ 2–3 giây phải đổi thông tin một lần, dừng quá 4 giây người xem sẽ đánh giá là "không có gì mới"; kích thước bắt buộc phải có vật đối chiếu; màu sắc sản phẩm phải là màu thật nguyên bản, không phải màu bị nhuộm bởi ánh sáng bối cảnh.
 
-## 五、资产清单
+## 5. Danh mục tài nguyên (Asset)
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài nguyên | Có cần không | Bắt buộc làm bảng (sheet) không | Giải thích |
 |---|---|---|---|
-| 产品 | 必须 | 是（2×2 道具板） | 决定全片"是不是同一个东西" |
-| 产品变体 | 换色换尺码才要 | 每变体一板 | 新状态新名字 |
-| 使用场景 | 有场景段就要 | 建议 | 一个场景一张 |
-| 手模 | 握持、上身效果才要 | 只做手 | |
-| 参照物 | 有尺寸段就要 | 否 | 用真实常见物，不造假比例 |
-| 包装内含 | 有开箱段就要 | 建议 | 与实物清单逐项对齐 |
+| Sản phẩm | Bắt buộc | Có (bảng đạo cụ 2×2) | Quyết định toàn bộ video "có phải cùng một món đồ không" |
+| Biến thể sản phẩm | Chỉ cần khi đổi màu/đổi cỡ | Mỗi biến thể một bảng | Trạng thái mới, đặt tên mới |
+| Bối cảnh sử dụng | Cần nếu có đoạn bối cảnh | Khuyến nghị | Mỗi bối cảnh một ảnh |
+| Mẫu tay | Chỉ cần khi cầm nắm, đeo/mặc thử | Chỉ tạo phần tay | |
+| Vật đối chiếu | Cần nếu có đoạn kích thước | Không | Dùng đồ vật thật phổ biến, không bịa đặt tỷ lệ |
+| Phụ kiện trong hộp | Cần nếu có đoạn mở hộp | Khuyến nghị | Đối chiếu khớp từng mục với danh sách đồ thật |
 
-有实物时，材质与细节镜优先实拍；生成镜的产品外观必须引用同一张产品板。
+Khi có sản phẩm thật, các cảnh chất liệu và chi tiết ưu tiên quay thật; ngoại quan sản phẩm trong các cảnh tạo sinh bằng AI bắt buộc phải tham chiếu cùng một bảng sản phẩm.
 
-## 六、方法论调用
+## 6. Vận dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、六、八 | 产出不是剧本，是"卖点 → 证据镜头 → 参照物"对应表；台词可有可无 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 三（道具）、四（道具板）、六；[结构规则/资产](../../methods/formatRules/assets.md) 五；[光与色](../../methods/lightingAndColor.md) 一 | 产品板先做先验收，文字给精确文案或写空白；场景参考的暖光不能当产品本色 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 二、七、八；[表演与动作](../../methods/actingAndMovement.md) 十一；[提示词写法](../../methods/promptWriting.md) 一 | 产品镜优先平视 + 中长焦，避免广角拉歪比例；参照物与产品的相对位置写死；材质逐项写可见响应（拉丝有方向、磨砂透光看不清内部），不写"高级质感" |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) 一 | 先出 3–5 秒材质测试镜，确认材质与颜色再批量 |
-| S6 | [声音](../../methods/sound.md) 二；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 字幕只标规格、卖点关键词、活动信息；补底噪，不完全无声 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) Phần 1, 2, 6, 8 | Kết quả đầu ra không phải kịch bản văn học, mà là bảng đối chiếu "Điểm bán hàng → Cảnh bằng chứng → Vật đối chiếu"; lời thoại có cũng được, không có cũng được |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) Phần 3 (đạo cụ), 4 (bảng đạo cụ), 6; [Quy tắc cấu trúc / Tài nguyên](../../methods/formatRules/assets.md) Phần 5; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) Phần 1 | Làm bảng sản phẩm và nghiệm thu trước, phần chữ phải ghi nội dung chính xác hoặc để trống; không được lấy ánh sáng ấm của ảnh tham chiếu bối cảnh làm màu gốc sản phẩm |
+| S4 | [Thiết kế cảnh quay](../../methods/shotDesign.md) Phần 2, 7, 8; [Diễn xuất và chuyển động](../../methods/actingAndMovement.md) Phần 11; [Cách viết Prompt](../../methods/promptWriting.md) Phần 1 | Cảnh sản phẩm ưu tiên góc ngang tầm mắt + tiêu cự trung-tele, tránh ống kính góc rộng làm méo tỷ lệ; ghi cứng vị trí tương đối giữa vật đối chiếu và sản phẩm; mô tả chất liệu phải viết rõ từng phản ứng thị giác (xước phay có hướng, nhám mờ xuyên sáng nhưng không thấy rõ bên trong), tuyệt đối không viết "chất cảm cao cấp" |
+| S5 | [Tạo sinh và chỉnh sửa lại](../../methods/generationAndRevision.md) Phần 1 | Xuất trước cảnh test chất liệu 3–5 giây, xác nhận đúng chất liệu và màu sắc rồi mới sản xuất hàng loạt |
+| S6 | [Âm thanh](../../methods/sound.md) Phần 2; [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) Phần 6 | Phụ đề chỉ ghi thông số, từ khóa điểm bán hàng, thông tin khuyến mãi; bù âm nền, không để câm tiếng hoàn toàn |
 
-本类目用不上：故事与剧作、表演与动作的表演部分。
+Thể loại này không dùng đến: Cốt truyện và biên kịch, phần diễn xuất trong Diễn xuất và chuyển động.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 按第三节锁定时长、比例与数量；三条卖点必答 | 规格单 |
-| S1 | 卖点表 + 镜头对应表 | 卖点镜头表 |
-| S2 | 产品、变体、场景、参照物盘点 | 资产表 |
-| S3 | 产品板先做先验收 | 已采用资产 |
-| S4 | 一卖点一组镜，每组 1–2 镜 | 分镜提示词 |
-| S5 | 材质测试镜 → 批量；实拍与生成拼接 | 粗剪 |
-| S6 | 字幕、底噪、响度统一 | 混音版 |
-| S7 | 按第八节验收，各比例分别导出 | 各版本成片 |
+| S0 | Chốt thời lượng, tỷ lệ khung hình và số lượng theo Mục 3; bắt buộc trả lời đủ ba điểm bán hàng | Phiếu quy cách |
+| S1 | Bảng điểm bán hàng + bảng đối chiếu cảnh quay | Bảng cảnh quay điểm bán hàng |
+| S2 | Kiểm kê sản phẩm, biến thể, bối cảnh, vật đối chiếu | Bảng tài nguyên |
+| S3 | Làm và nghiệm thu bảng sản phẩm trước tiên | Tài nguyên đã phê duyệt |
+| S4 | Mỗi điểm bán hàng một cụm cảnh, mỗi cụm 1–2 cảnh | Prompt phân cảnh |
+| S5 | Cảnh test chất liệu → sản xuất hàng loạt; ghép nối quay thật và tạo sinh | Bản dựng thô (rough cut) |
+| S6 | Đồng nhất phụ đề, âm nền và độ lớn âm thanh (loudness) | Bản hòa âm (mix) |
+| S7 | Nghiệm thu theo Mục 8, xuất riêng từng tỷ lệ khung hình | Thành phẩm các phiên bản |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 三条卖点都能在画面里指出来，且与实物、参数一致
-- [ ] 尺寸段有可比参照物，比例没被镜头拉歪
-- [ ] 产品颜色与实物一致
-- [ ] 首帧不是全屏纯色，全片无闪屏
-- [ ] 比例与约定一致
-- [ ] 静音看一遍仍能看懂"是什么、多大、什么材质"
-- [ ] 包装内含与实物清单逐项对得上
+- [ ] Cả ba điểm bán hàng đều có thể chỉ ra trực tiếp trên hình ảnh, đồng thời khớp với sản phẩm thật và thông số
+- [ ] Phân đoạn kích thước có vật đối chiếu dễ so sánh, tỷ lệ không bị ống kính làm méo
+- [ ] Màu sắc sản phẩm khớp với hàng thật
+- [ ] Khung hình đầu không phải màu trơn toàn màn hình, toàn video không nhấp nháy
+- [ ] Tỷ lệ khung hình khớp với thỏa thuận
+- [ ] Tắt tiếng xem lại một lượt vẫn hiểu được "là cái gì, to cỡ nào, chất liệu gì"
+- [ ] Phụ kiện trong hộp khớp từng món với danh sách hàng thật
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 像渲染图不像实物 | 写了"高级质感""影棚光"，没写材质响应 | 逐材质写表面处理与物理；加有理由的使用痕迹 |
-| 尺寸说不清 | 没参照物，或参照物被放大 | 参照物同框、写死相对距离；必要时字幕标数字 |
-| 几个镜头像不同产品 | 没做产品板，或每镜重写外观 | 做板；每镜只引参考，删掉外观长描写 |
-| 卖点堆成参数表 | 按参数表顺序排 | 按在乎程度重排；参数进字幕不进旁白 |
-| 首帧被拒 | 纯色起幅或 logo 首帧 | 首帧换成产品全貌，定版图放结尾 |
-| 产品镜打了一圈轮廓光 | 按"高级感"拍 | 写真实场景光，轮廓光只在场景有依据时用 |
-| 生成镜里产品比实物大一圈 | 没有参照物，或参照物没写距离 | 参照物与产品同框，写死相对距离与尺寸 |
+| Trông như ảnh render 3D chứ không giống hàng thật | Viết "chất cảm cao cấp", "ánh sáng studio", không mô tả phản ứng chất liệu | Mô tả xử lý bề mặt và tính chất vật lý cho từng chất liệu; thêm dấu vết sử dụng hợp lý |
+| Kích thước nói không rõ ràng | Không có vật đối chiếu, hoặc vật đối chiếu bị phóng đại | Đặt vật đối chiếu cùng khung hình, ghi cứng khoảng cách tương đối; khi cần thiết hiển thị số đo trên phụ đề |
+| Mấy cảnh quay trông như các sản phẩm khác nhau | Không làm bảng sản phẩm, hoặc mỗi cảnh viết lại ngoại quan từ đầu | Làm bảng sản phẩm; mỗi cảnh chỉ trỏ tham chiếu, xóa đoạn mô tả dài dòng về ngoại quan |
+| Điểm bán hàng bị dồn thành bảng thông số | Sắp xếp theo thứ tự bảng thông số kỹ thuật | Sắp xếp lại theo mức độ quan tâm của người mua; đưa thông số vào phụ đề chứ không đọc trong lời bình |
+| Khung hình đầu bị từ chối | Mở đầu bằng nền màu trơn hoặc logo ở khung hình đầu | Đổi khung hình đầu thành toàn cảnh sản phẩm, đưa ảnh chốt màn hình xuống cuối video |
+| Cảnh sản phẩm đánh một vòng ánh sáng viền | Quay theo tư duy "cảm giác sang trọng" | Mô tả ánh sáng bối cảnh thật, chỉ dùng ánh sáng viền khi bối cảnh có nguồn sáng hợp lý |
+| Sản phẩm trong cảnh tạo sinh to hơn đồ thật một vòng | Không có vật đối chiếu, hoặc vật đối chiếu không ghi khoảng cách | Đặt vật đối chiếu và sản phẩm cùng khung hình, ghi cứng khoảng cách tương đối và kích thước |
 
-## 十、示例
+## 10. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："给我们 500ml 保温杯做个商品卡视频。"
-- 落值：30 秒、三条卖点、有实物；出竖版与方版。
-- 一句话：静音看完能说出"单手开盖、6 小时后还有 60°C、杯身不留指纹"。
+- Yêu cầu: "Làm giúp chúng tôi một video thẻ sản phẩm cho bình giữ nhiệt 500ml."
+- Giá trị chốt: 30 giây, ba điểm bán hàng, có sản phẩm thật; xuất bản dọc và bản vuông.
+- Tiêu chuẩn một câu: Xem tắt tiếng xong có thể nói ra được "mở nắp một tay, sau 6 tiếng vẫn còn 60°C, thân bình không bám vân tay".
 
-卖点镜头表（S1 的产物）：
+Bảng cảnh quay điểm bán hàng (đầu ra của S1):
 
-| 卖点 | 证据镜头 | 参照物 | 时间 |
+| Điểm bán hàng | Cảnh bằng chứng | Vật đối chiếu | Thời gian |
 |---|---|---|---|
-| 单手一键开盖 | 拇指按下，盖子弹开到 90° | 握杯的手 | 2–5 秒 |
-| 6 小时后还有 60°C | 温度计插进杯口，读数停留 2 秒（实拍） | 墙上的钟显示 6 小时后 | 5–8 秒 |
-| 杯身不留指纹 | 手握后松开，磨砂杯身无指印特写 | 旁边一只亮面杯留下指印 | 8–11 秒 |
+| Mở nắp bấm một tay | Ngón cái nhấn xuống, nắp bật mở góc 90° | Bàn tay cầm bình | 2–5 giây |
+| Sau 6 tiếng vẫn còn 60°C | Cắm nhiệt kế vào miệng bình, dừng hình ở số đo 2 giây (quay thật) | Đồng hồ treo tường hiển thị 6 tiếng sau | 5–8 giây |
+| Thân bình không bám vân tay | Tay nắm rồi buông ra, cận cảnh thân bình nhám không có dấu vân tay | Một chiếc bình bề mặt bóng bên cạnh để lại dấu vân tay | 8–11 giây |
 
-其余段：11–15.5 秒放进通勤包侧袋、手掌并排给尺寸；15.5–20 秒杯口螺纹与磨砂纹理特写；20–26 秒早高峰地铁上单手开盖喝水；26–30 秒回全貌 + "500ml，附杯刷"。
+Các đoạn còn lại: 11–15.5 giây nhét vào túi hông ba lô đi làm, đặt cạnh bàn tay để thể hiện kích thước; 15.5–20 giây cận cảnh ren miệng bình và vân nhám; 20–26 giây mở nắp uống nước bằng một tay trên tàu điện giờ cao điểm sáng; 26–30 giây quay lại toàn cảnh + "500ml, tặng kèm cọ rửa bình".
 
-使用场景那条可以生成，杯子外观引用产品板，地铁车厢写真实顶灯与窗外光；温度计读数那条必须实拍。
+Đoạn bối cảnh sử dụng có thể tạo sinh bằng AI, ngoại quan bình tham chiếu bảng sản phẩm, khoang tàu điện viết rõ ánh sáng đèn trần thật và ánh sáng ngoài cửa sổ; đoạn số đo nhiệt kế bắt buộc phải quay thật.
 
-最容易错的一处：6 小时保温的读数用生成画面糊过去。读数只能实拍，拍不到就不说这条卖点。
+Chỗ dễ sai nhất: Dùng hình ảnh tạo sinh để lấp liếm số đo giữ nhiệt 6 tiếng. Số đo bắt buộc phải quay thật, không quay được thì không được nêu điểm bán hàng này.

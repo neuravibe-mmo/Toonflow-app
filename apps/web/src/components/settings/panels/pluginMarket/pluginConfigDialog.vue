@@ -1,5 +1,5 @@
 <template>
-  <el-dialog v-model="visible" :title="`${plugin.displayName}配置`" width="min(520px, 94vw)" alignCenter appendToBody destroyOnClose :closeOnClickModal="false" :closeOnPressEscape="!saving" :showClose="!saving" @closed="formApi = undefined">
+  <el-dialog v-model="visible" :title="`${localizedName}配置`" width="min(520px, 94vw)" alignCenter appendToBody destroyOnClose :closeOnClickModal="false" :closeOnPressEscape="!saving" :showClose="!saving" @closed="formApi = undefined">
     <form-create v-model="formValues" v-model:api="formApi" :rule="formRules" :option="formOptions" />
     <el-alert v-if="configError" :title="configError" type="error" :closable="false" showIcon />
     <template #footer>
@@ -12,8 +12,10 @@
 <script setup lang="ts">
 import axios from "axios";
 import { computed, ref, shallowRef, toRaw, watch } from "vue";
+import { locale } from "@toonflow/i18n/vue";
 import formCreate, { type Api, type Options } from "@toonflow/provider-web/formCreate";
 import { ElMessage } from "element-plus";
+import { localizePluginConfigRules, localizePluginName } from "@/lib/pluginLocalization";
 import type { Plugin } from "./types";
 import { extensionConfig, saveExtensionConfig } from "@/pages/workspace/panels/document/extensions";
 
@@ -24,12 +26,13 @@ const formRules = shallowRef<ReturnType<typeof formCreate.copyRules>>([]);
 const formValues = ref<Record<string, unknown>>({});
 const saving = ref(false);
 const configError = ref("");
+const localizedName = computed(() => localizePluginName(plugin.type, plugin.name, plugin.displayName));
 const formOptions = computed<Options>(() => ({ form: { labelPosition: "top", size: "small", disabled: saving.value }, submitBtn: false, resetBtn: false }));
 
-watch(() => [visible.value, plugin], () => {
+watch(() => [visible.value, plugin, locale.value], () => {
   if (!visible.value) return;
   formApi.value = undefined;
-  formRules.value = formCreate.copyRules(plugin.configRules ?? []);
+  formRules.value = localizePluginConfigRules(plugin.type, plugin.name, formCreate.copyRules(plugin.configRules ?? []));
   formValues.value = structuredClone(toRaw(plugin.config ?? {}));
   configError.value = "";
 }, { immediate: true });

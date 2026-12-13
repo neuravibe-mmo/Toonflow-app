@@ -1,208 +1,208 @@
-# 表演与动作
+# Diễn xuất và Chuyển động
 
-S4 画面里有人时读：怎么把表演和动作写成镜头里可执行的指令。表演不是情绪展示，是"想要什么、什么挡着、他为此做了什么"，摄影机只是把这件事拍下来。
+Đọc mục này ở bước S4 khi trong khung hình có nhân vật: cách viết diễn xuất và chuyển động thành các chỉ dẫn thực thi được trong từng cảnh quay. Diễn xuất không phải là phô diễn cảm xúc, mà là "muốn gì, điều gì cản trở, và nhân vật đã làm gì vì điều đó"; máy quay chỉ ghi lại sự việc ấy.
 
-台词内容、声音身份、机位不在本文。人与人的距离按四区取值：亲密 < 0.5 米（爱或暴力）、个人 0.5–1.2 米（信任）、社交 1.2–3.5 米（公事、戒备）、公共 > 3.5 米（疏离、等级）；距离一变＝节拍一变。
+Nội dung thoại, danh tính giọng nói và góc máy không nằm trong tài liệu này. Khoảng cách giữa người với người được xác định theo 4 vùng: thân mật < 0.5 mét (tình yêu hoặc bạo lực), cá nhân 0.5–1.2 mét (tin tưởng), xã giao 1.2–3.5 mét (công việc, đề phòng), công cộng > 3.5 mét (xa cách, cấp bậc); khoảng cách thay đổi = nhịp (beat) thay đổi.
 
-**什么时候必须过这一层**：画面里有脸、有手、有一个人站着（哪怕只是一双手）。只有纯空镜、纯环境、无人插入镜、产品特写可以跳过。
+**Khi nào bắt buộc phải đi qua tầng này**: Khi trong khung hình có khuôn mặt, có bàn tay, có một người đang đứng (dù chỉ là một đôi bàn tay). Chỉ những cảnh không người thuần túy, cảnh môi trường thuần túy, cảnh chèn (insert) không có người, hoặc đặc tả sản phẩm mới được bỏ qua.
 
-## 一、五根支柱
+## Một. Năm trụ cột
 
-每场戏、每个角色，五根支柱缺一根表演就垮：
+Mỗi cảnh quay, mỗi nhân vật, thiếu một trong năm trụ cột thì diễn xuất sẽ sụp đổ:
 
-| 支柱 | 一句话 | 要能回答 |
+| Trụ cột | Tóm tắt một câu | Phải trả lời được |
 |---|---|---|
-| 目标 | 打给某个对手的及物动词 | 我要他做什么 |
-| 障碍与赌注 | 外部对手、时间，或内部的骄傲 | 拿不到会失去什么，而且这让他害怕 |
-| 战术 | 逼 / 哄 / 羞辱 / 求 / 挑衅 / 交易 / 威胁 / 拖 | 失败时换哪一招 |
-| 节拍 | 用一种方式要一件事的那一段 | 2–4 个，每次变化在身体上看得见 |
-| 潜台词 | 真目标与嘴上台词之差 | 他说的和他想要的差在哪 |
+| Mục tiêu | Ngoại động từ hướng thẳng tới một đối thủ cụ thể | Tôi muốn hắn làm gì |
+| Trở ngại & Mức cược | Đối thủ bên ngoài, thời gian, hoặc lòng kiêu hãnh bên trong | Không đạt được sẽ mất gì, và điều đó khiến họ sợ hãi |
+| Chiến thuật | Ép / dỗ / làm nhục / cầu xin / khiêu khích / trao đổi / đe dọa / trì hoãn | Khi thất bại thì đổi sang chiêu nào |
+| Nhịp (beat) | Một đoạn sử dụng một cách thức để đòi hỏi một điều gì đó | 2–4 nhịp, mỗi lần chuyển đổi phải nhìn thấy được trên cơ thể |
+| Ẩn ý (subtext) | Khoảng cách giữa mục tiêu thật và lời thoại nói ra miệng | Điều họ nói và điều họ thật sự muốn khác nhau ở đâu |
 
-目标必须及物："让他把钱放回桌上"可演，"他很内疚"不可演。赌注决定镜头松紧：越让角色害怕，镜头越敢往脸上推。
+Mục tiêu phải có tính tác động trực tiếp (ngoại động từ): "khiến anh ta đặt tiền lại lên bàn" có thể diễn được, còn "anh ta rất áy náy" thì không thể diễn. Mức cược quyết định độ chặt của khung hình: nhân vật càng sợ hãi, máy quay càng dám đẩy sát vào mặt.
 
-## 二、战术与节拍
+## Hai. Chiến thuật và Nhịp (Beat)
 
-一个战术演到底是死戏。活人在战术失败时会换招——从逼改成哄，从哄改成交易——换招那一下就是节拍。节拍在四处结束，每次结束都落成一次停顿、姿态变化、语速变化或视线移动：
+Một chiến thuật diễn từ đầu đến cuối là diễn chết. Người thật khi chiến thuật thất bại sẽ đổi chiêu — từ ép chuyển sang dỗ, từ dỗ chuyển sang trao đổi — khoảnh khắc đổi chiêu đó chính là nhịp. Nhịp kết thúc ở bốn tình huống, mỗi lần kết thúc đều rơi xuống thành một khoảng dừng, sự thay đổi tư thế, thay đổi tốc độ nói hoặc dịch chuyển ánh mắt:
 
-| 结束于 | 下一拍变成什么 |
+| Kết thúc tại | Nhịp tiếp theo chuyển thành gì |
 |---|---|
-| 目标达成 | 换新目标，或收进下一场 |
-| 战术失败 | 换战术动词（最常见） |
-| 新信息到达 | 目标不变，筹码或风险变了 |
-| 权力偏移 | 谁占上风变了，身体与距离先变 |
+| Đạt được mục tiêu | Đổi mục tiêu mới, hoặc khép lại sang cảnh tiếp theo |
+| Chiến thuật thất bại | Đổi động từ chiến thuật (phổ biến nhất) |
+| Thông tin mới xuất hiện | Mục tiêu giữ nguyên, nhưng quân bài hoặc rủi ro thay đổi |
+| Chuyển dịch quyền lực | Người chiếm thế thượng phong thay đổi, cơ thể và khoảng cách thay đổi trước tiên |
 
-十秒内行为毫无变化＝演平了；每两秒乱变一次＝没有因果。
+Trong mười giây hành vi không hề thay đổi = diễn bị phẳng; cứ hai giây lại đổi loạn một lần = không có nhân quả.
 
-## 三、潜台词
+## Ba. Ẩn ý (Subtext)
 
-潜台词不靠演，靠"说着假台词、追着真目标"自己漏出来。从五个标记里任选两个搭进戏：不是问题的"问题"；把同一件事问两遍；话题突然切换；不合时宜的玩笑（挡住脆弱）；短得过分的回答（"行。""当然。"）。
+Ẩn ý không dựa vào "diễn gồng", mà tự lộ ra qua việc "nói lời thoại giả, theo đuổi mục tiêu thật". Chọn bất kỳ hai trong năm dấu hiệu sau để cài vào cảnh: "câu hỏi" không phải là câu hỏi; hỏi cùng một việc hai lần; chuyển chủ đề đột ngột; câu đùa không đúng lúc (che giấu sự yếu đuối); câu trả lời ngắn quá mức ("Được.", "Tất nhiên.").
 
-填栏测试："台词说的是＿＿，他其实想的是＿＿"，两栏必须不同。
+Bài kiểm tra điền vào chỗ trống: "Lời thoại nói là ＿＿, thực ra trong lòng họ nghĩ là ＿＿", hai ô bắt buộc phải khác nhau.
 
-## 四、倾听
+## Bốn. Lắng nghe
 
-表演质量在台词之间。四条全写：
+Chất lượng diễn xuất nằm ở khoảng giữa các câu thoại. Viết đủ cả bốn quy tắc:
 
-| 标记 | 可直接用的写法 |
+| Dấu hiệu | Cách viết có thể dùng ngay |
 |---|---|
-| 反应早于话尾 | 他话还没说完，她的脸已经先答了。 |
-| 先有念头再有词 | 回答之前有一段看得见的停顿——他在决定说什么。 |
-| 评估的时刻 | 消息落下后她停住两秒：目光失焦，喉咙动了一下，然后才开口。 |
-| 来自对手的传染 | 他吼，她反而把声音压得更低。 |
+| Phản ứng trước khi dứt lời | Anh ta còn chưa nói xong, gương mặt cô ấy đã trả lời trước rồi. |
+| Có ý nghĩ trước khi thành lời | Trước khi trả lời có một khoảng dừng thấy rõ — anh ta đang quyết định sẽ nói gì. |
+| Khoảnh khắc đánh giá | Tin tức vừa rơi xuống, cô khựng lại hai giây: ánh mắt mất tiêu cự, cổ họng khẽ chuyển động, rồi mới mở miệng. |
+| Sự lây lan từ đối thủ | Anh ta gào lên, cô ấy ngược lại càng hạ giọng thấp hơn. |
 
-反应落在**对方开口之后、话尾之前**；等台词说完才反应，出来就是一张死脸。不说话的人要写"嘴唇静止，只有呼吸与眨眼"。
+Phản ứng phải rơi vào **sau khi đối phương mở miệng, trước khi câu nói kết thúc**; đợi nói hết thoại mới phản ứng thì kết quả chỉ là một khuôn mặt đơ cứng. Với người không nói thoại phải viết rõ "môi khép tĩnh, chỉ có nhịp thở và chớp mắt".
 
-## 五、身体与眼睛
+## Năm. Cơ thể và Ánh mắt
 
-**身体先于心理**，四件事写对，心理不用写：
+**Cơ thể đi trước tâm lý**, viết đúng bốn yếu tố dưới đây thì không cần tả tâm lý:
 
-| 参数 | 高 / 快 | 低 / 慢 |
+| Tham số | Cao / Nhanh | Thấp / Chậm |
 |---|---|---|
-| 重心 | 胸、下巴前送——自信、攻击 | 肩垮——疲惫、恐惧、臣服 |
-| 节奏 | 快而碎——紧张、兴奋 | 慢而省——掌控、威胁（最危险的人动得最少） |
-| 开合 | 开肩、摊开手掌 | 交叉手臂、低头 |
-| 呼吸 | 高而快——恐慌 | 低而缓——控制；憋住的呼吸＝憋住的情绪 |
+| Trọng tâm | Ngực, cằm đẩy về trước — tự tin, công kích | Vai sụp — mệt mỏi, sợ hãi, khuất phục |
+| Nhịp điệu | Nhanh và vụn — căng thẳng, phấn khích | Chậm và tiết chế — kiểm soát, đe dọa (người nguy hiểm nhất cử động ít nhất) |
+| Đóng mở | Mở vai, xòe lòng bàn tay | Khoanh tay, cúi đầu |
+| Hô hấp | Nông và nhanh — hoảng loạn | Sâu và chậm — kiểm soát; hơi thở nín lại = cảm xúc bị kìm nén |
 
-**每人一件手上事**，说话时手不停；最重的那个字落在他**停下**手上事的那一刻。手的每一句都要有接触对象："手指摩挲杯沿"合格，"手在动"不合格。一镜里手的主动作最多一个、次要动作最多一个；戒指、伤口这类固定物在镜末确认一次。
+**Mỗi người một việc trên tay**, khi nói chuyện tay không ngừng cử động; chữ nặng ký nhất rơi đúng vào khoảnh khắc nhân vật **dừng** việc đang làm trên tay. Mỗi câu tả tay đều phải có đối tượng tiếp xúc: "ngón tay miết quanh miệng cốc" đạt yêu cầu, "tay đang cử động" không đạt. Trong một cảnh quay, động tác chính của tay tối đa một, động tác phụ tối đa một; các vật cố định như nhẫn, vết thương cần xác nhận lại một lần ở cuối cảnh.
 
-**地位是做出来的**：高地位＝头稳、动作慢、凝视长、答前有停顿、占空间、动别人的东西；低地位＝忙乱、摸脸摸头发、话碎、赔笑、用眼睛请示。最好看的是地位的断裂：老板显出一秒恐惧，下属突然不笑了。
+**Địa vị được tạo ra bằng hành vi**: địa vị cao = đầu vững, động tác chậm, nhìn chằm chằm lâu, có khoảng dừng trước khi trả lời, chiếm không gian, chạm vào đồ của người khác; địa vị thấp = lúng túng vội vàng, sờ mặt sờ tóc, lời nói vụn vặt, cười gượng lấy lòng, dùng ánh mắt xin phép. Đắt giá nhất là sự đứt gãy địa vị: ông chủ lộ ra một giây sợ hãi, cấp dưới đột nhiên không cười nữa.
 
-**眼睛写得越具体越不假**，死眼是生成表演的头号破绽：
+**Ánh mắt viết càng cụ thể càng đỡ giả**, mắt chết là sơ hở số một của diễn xuất tạo sinh:
 
-1. 微扫视，对准他注意的人或物，不冻结在一个点上
-2. 眨眼频率随状态变：压力下急促连眨，掌控中缓慢平静
-3. 眼神光读起来是湿的、活的
-4. 受控的静止是被选择的：眨眼稀少、缓慢、有意，视线仍带意图移动
-5. 眼睛比头早半拍到达目标
-6. 换拍时眨眼频率、凝视稳定度、眼神温度一起变
+1. Đảo mắt vi mô, hướng trúng người hoặc vật nhân vật đang chú ý, không đóng băng tại một điểm
+2. Tần suất chớp mắt thay đổi theo trạng thái: dưới áp lực thì chớp nhanh liên hồi, khi kiểm soát thì chậm rãi bình tĩnh
+3. Ánh sáng trong mắt (catchlight) phải đọc lên thấy ướt và sống động
+4. Sự tĩnh lặng có kiểm soát là sự lựa chọn chủ động: chớp mắt thưa, chậm, có chủ đích, ánh nhìn vẫn mang ý đồ dịch chuyển
+5. Mắt tới mục tiêu sớm hơn đầu nửa nhịp
+6. Khi chuyển nhịp, tần suất chớp mắt, độ ổn định của ánh nhìn và nhiệt độ ánh mắt cùng thay đổi
 
-视线写三段路径：起点 → 途经 → 落点（画外左、画外右、某人、镜头）。看镜头与看画外一镜里二选一。
+Đường đi ánh mắt viết theo 3 đoạn: điểm xuất phát → đi qua → điểm rơi (ngoài khung hình trái, ngoài khung hình phải, một người nào đó, ống kính). Nhìn ống kính và nhìn ngoài khung hình trong một cảnh quay chỉ chọn một.
 
-**镜头越紧，动作越少**：大特写只剩眼睛和念头。
+**Ống kính càng chặt, động tác càng ít**: đại đặc tả (ECU) chỉ còn lại đôi mắt và ý nghĩ.
 
-## 六、把情绪写成可表演的指令
+## Sáu. Viết cảm xúc thành chỉ dẫn có thể diễn được
 
-模型渲染不了抽象词。"她很悲伤"等于把表演交给模型猜；要写成**哪个部位、什么顺序、到什么程度**：
+Model không thể render các từ trừu tượng. Viết "cô ấy rất buồn" đồng nghĩa giao phó diễn xuất cho model tự đoán; phải viết rõ **bộ phận nào, trình tự ra sao, đến mức độ nào**:
 
-- 每个情绪词都能指到一个部位（眼睑、嘴角、下颌、喉结、肩线、呼吸、手指）；指不到就不合格。
-- 每个抽象词至少换成两个物理项，其中至少一次写到眼睛或眼睑。
-- 表情要有时间结构：**起始状态 → 触发点 → 第二状态 → 收尾姿态**。触发点必须是画面里的事件（举杯、对视、台词落点），不能是"她想到了什么"。
+- Mỗi từ chỉ cảm xúc phải trỏ được tới một bộ phận cụ thể (mí mắt, khóe miệng, xương hàm, yết hầu, đường vai, nhịp thở, ngón tay); không trỏ tới được là không đạt.
+- Mỗi từ trừu tượng đổi thành ít nhất hai hạng mục vật lý, trong đó ít nhất một lần nhắc đến mắt hoặc mí mắt.
+- Biểu cảm phải có cấu trúc thời gian: **trạng thái khởi đầu → điểm kích hoạt → trạng thái thứ hai → tư thế kết thúc**. Điểm kích hoạt phải là một sự kiện hiện hữu trong khung hình (nâng ly, chạm mắt, điểm rơi lời thoại), tuyệt đối không được là "cô ấy nhớ tới chuyện gì đó".
 
-> 表情：平静、眼睑半垂；她把酒杯举到唇边却没有喝，右嘴角先于左嘴角慢慢扬起一点克制的笑；随后目光越过镜头，笑容淡去，停在静止的等待姿态。
+> Biểu cảm: bình tĩnh, mí mắt khép hờ; cô nâng ly rượu lên sát môi nhưng không uống, khóe miệng phải nhếch lên trước khóe miệng trái một nụ cười kiềm chế rất nhẹ; sau đó ánh mắt lướt qua ống kính, nụ cười nhạt dần rồi dừng lại ở tư thế chờ đợi tĩnh lặng.
 
-动作写"类型 + 幅度 + 速度"：小是克制，大是爆发；慢给观众读细节的时间，快是能量或惊慌。移动写清**方向、移动中面朝哪、停下后面朝哪**，再补一句锁身（"身体不转向，脸与胸口全程朝向对方"）——只写"后退一步"，会被读成先转身再后退。移动和运镜不要同时激烈。
+Động tác viết theo công thức "loại hình + biên độ + tốc độ": nhỏ là kiềm chế, lớn là bùng nổ; chậm để khán giả kịp đọc chi tiết, nhanh là năng lượng hoặc hoảng hốt. Di chuyển phải viết rõ **hướng đi, trong lúc di chuyển mặt hướng về đâu, sau khi dừng lại mặt hướng về đâu**, rồi bổ sung một câu khóa thân ("cơ thể không xoay đi, mặt và ngực suốt quá trình hướng về đối phương") — nếu chỉ viết "lùi lại một bước", model sẽ hiểu thành quay lưng rồi mới bước lùi. Không cho nhân vật di chuyển và chuyển động máy quay (camera movement) cùng lúc diễn ra dữ dội.
 
-非说话的角色也要至少一句身体指令，否则会变成雕像。
+Nhân vật không nói thoại cũng phải có ít nhất một câu chỉ dẫn cơ thể, nếu không sẽ biến thành tượng đá.
 
-**写实短剧与非写实漫剧的表演分寸不同**：竖屏写实短剧画幅窄、节奏密，靠眼神微变化加贴身强戏剧动作（攥紧纸张、把文件拍上桌面、撤步避开触碰、抬起的手停在半空）外化交锋，少排绕场踱步等吃画幅的碎步；非写实漫剧减少生活化琐碎小动作，把篇幅集中给"起势—爆发—定住"的关键姿态剪影与放大一档的反应对比，画风允许时可在喜剧缓冲拍做夸张表情反应，但正剧对峙仍要守住重心、距离与视线因果，也不改动画风锁定的头身比例。
+**Chừng mực diễn xuất của phim ngắn tả thực và phim truyện tranh/hoạt hình phi tả thực khác nhau**: phim ngắn tả thực khung dọc (9:16) khung hình hẹp, tiết tấu dày, dựa vào vi biến chuyển ánh mắt cộng thêm các động tác kịch tính cận thân mạnh mẽ (nắm chặt giấy, đập tập tài liệu xuống bàn, lùi bước tránh tiếp xúc, bàn tay giơ lên khựng lại giữa không trung) để ngoại hóa màn đối đầu, hạn chế xếp các bước đi lòng vòng tốn diện tích khung hình; phim truyện tranh/hoạt hình phi tả thực giảm bớt các động tác vụn vặt đời thường, dồn dung lượng cho đường nét tư thế then chốt "lấy đà — bùng nổ — đứng hình" và độ tương phản phản ứng được phóng đại thêm một nấc, khi phong cách vẽ cho phép có thể làm biểu cảm phản ứng cường điệu ở nhịp đệm hài hước, nhưng khi đối đầu chính kịch vẫn phải giữ vững trọng tâm, khoảng cách và nhân quả ánh mắt, đồng thời không làm biến đổi tỷ lệ đầu-thân đã khóa theo phong cách vẽ.
 
-## 七、角色主档
+## Bảy. Hồ sơ gốc nhân vật
 
-反复出现的角色写一份**表演主档**：150–220 字，一段，写一次，之后每场改写进当下。外形归资产板，音色另写一条固定的音色块，都不进主档。
+Nhân vật xuất hiện lặp lại phải viết một bản **hồ sơ diễn xuất gốc**: 150–220 chữ, một đoạn văn, viết một lần, sau đó mỗi cảnh đều viết lại cho khớp vào tình huống hiện tại. Ngoại hình thuộc về bảng tài sản (asset sheet), âm sắc viết riêng một khối cố định, đều không đưa vào hồ sơ gốc này.
 
-八条写法：只写可观察行为（不写"他很紧张"，写颤抖的下唇、沉重的吞咽）；每个习惯带扳机（`习惯 + 何时 / 为何`——没有扳机的习惯是装饰）；步态有名字并拆开重心、步幅、躯干、头；至少一个"但当……时"的转折；恰好一个软化对象；不写服装、相机、颜色；体格承载经历。
+Tám quy tắc viết: chỉ viết hành vi quan sát được (không viết "anh ta rất căng thẳng", mà viết môi dưới run rẩy, nuốt nước bọt nặng nề); mỗi thói quen đi kèm cò kích hoạt (`thói quen + khi nào / vì sao` — thói quen không có cò kích hoạt chỉ là đồ trang trí); dáng đi phải có tên gọi riêng và tách rõ trọng tâm, sải bước, thân trên, đầu; ít nhất một bước ngoặt "nhưng khi……"; chính xác một đối tượng khiến nhân vật dịu lại; không viết trang phục, máy quay, màu sắc; thể chất mang theo dấu vết trải nghiệm.
 
 ```text
-［名字］，［年龄、体格、姿态——身体就是他经历的记录］。［一句话的内在动力，解释他为什么这样动］。
-声音怎么破：［情绪上来时声音怎么变］。
-习惯：［标志性小动作 + 扳机］；［压力下的小动作 + 扳机］；［掩饰：他做什么来藏住感受］；［脸上的面具，以及它在什么条件下裂开］。
-步态：［有名字的走法：重心、节奏、落脚］。
-但当［情绪扳机］时，［姿态、步态、脸怎么变］。
-［可选：唯一能让他的脸真正软下来的人或物］。
+[Tên], [tuổi tác, thể chất, tư thế — cơ thể chính là bản ghi lại trải nghiệm của họ]. [Một câu về động lực nội tại, giải thích vì sao họ chuyển động như vậy].
+Giọng vỡ thế nào: [khi cảm xúc dâng lên thì giọng nói thay đổi ra sao].
+Thói quen: [tiểu động tác đặc trưng + cò kích hoạt]; [tiểu động tác dưới áp lực + cò kích hoạt]; [che đậy: họ làm gì để giấu cảm xúc]; [lớp mặt nạ trên gương mặt, và nó nứt ra trong điều kiện nào].
+Dáng đi: [cách đi có tên gọi: trọng tâm, nhịp điệu, bước đặt chân].
+Nhưng khi [cò kích hoạt cảm xúc], [tư thế, dáng đi, gương mặt thay đổi thế nào].
+[Tùy chọn: người hoặc vật duy nhất có thể khiến gương mặt họ thật sự dịu xuống].
 ```
 
-**每场改写，不照贴**：主档回答"他是谁"，照贴的结果是角色永远同一个姿态。五个转换：步态用不上就转移能量（坐进沙发的踱步者，变成不安的微晃、撕纸）；习惯保留扳机只换外壳；眼睛重新对准本场目标；节拍做成可见事件；声音一个字不动。只写在场角色；写成一个流畅段落。
+**Mỗi cảnh đều viết lại, không sao chép dán nguyên văn**: hồ sơ gốc trả lời "anh ta là ai", hậu quả của việc dán nguyên văn là nhân vật mãi mãi giữ một tư thế. Năm phép chuyển đổi: nếu dáng đi không dùng tới thì chuyển hóa năng lượng (người hay đi đi lại lại khi ngồi xuống sofa sẽ biến thành rung lắc nhẹ bất an, xé giấy); thói quen giữ lại cò kích hoạt chỉ đổi vỏ ngoài; ánh mắt nhắm lại vào mục tiêu của cảnh hiện tại; nhịp được làm thành sự kiện nhìn thấy được; giọng nói không sửa một chữ. Chỉ viết các nhân vật có mặt trong cảnh; viết thành một đoạn văn trôi chảy.
 
-## 八、群戏
+## Tám. Cảnh đám đông (Quần diễn)
 
-同步的群戏一眼就假——真人以波的形式反应：
+Cảnh đám đông đồng bộ nhìn một cái là thấy giả ngay — người thật phản ứng theo dạng sóng:
 
-- **反应错开**：一个人先懂，第二个半拍后懂，第三个没懂。
-- **每个事件之后，给看见它的那张脸**——反应比动作值钱。
-- **威胁出现时全部停下**：喧闹到静止的对比就是标点。
-- **移动＝动机**：贴近（升级）/ 转过身（轻蔑或藏脸）/ 别人坐着自己站着（夺取支配）/ 冲突中坐下（反直觉的权力）/ 停在门口（决定的临界点）。
-- **退化会累积**：被磨耗的角色把磨损扛在身上（更灰、更重、反应更慢），不在场与场之间重置。
+- **Phản ứng lệch nhịp**: một người hiểu trước, người thứ hai hiểu chậm nửa nhịp, người thứ ba chưa hiểu.
+- **Sau mỗi sự kiện, hãy dành hình ảnh cho gương mặt nhìn thấy nó** — phản ứng đắt giá hơn hành động.
+- **Khi mối đe dọa xuất hiện tất cả dừng lại**: sự tương phản từ ồn ào sang tĩnh lặng chính là dấu chấm câu.
+- **Di chuyển = động cơ**: áp sát (leo thang) / quay lưng đi (khinh miệt hoặc giấu mặt) / người khác ngồi còn mình đứng (giành quyền chi phối) / ngồi xuống giữa lúc xung đột (quyền lực ngược trực giác) / dừng lại ở ngưỡng cửa (điểm tới hạn của quyết định).
+- **Sự suy kiệt sẽ tích lũy**: nhân vật bị bào mòn mang theo sự hao mòn trên người (xám xịt hơn, nặng nề hơn, phản ứng chậm hơn), không tự reset giữa cảnh này với cảnh khác.
 
-## 九、怎么判"演得假"
+## Chín. Cách chẩn đoán "diễn giả"
 
-看片时先给症状编号，不许写"感觉假"；查表取修法；一次只修一种。
+Khi xem bản dựng phải đánh số triệu chứng trước, không được phép ghi "cảm giác giả"; tra bảng lấy cách sửa; mỗi lần chỉ sửa một loại.
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 脸直接"做"情绪 | 把情绪当表演目标 | 把脸从任务里拿开，写目标，给手上一件事 |
-| 第一秒就在演结局 | 角色被写成知道结局 | 只写他此刻知道的 |
-| 对方说话时一张空脸 | 反应没有提前 | 反应落在对方开口之后、话尾之前 |
-| 全场一个颜色 | 单一战术 | 标节拍，每拍换一个战术动词 |
-| 说"大"就张开手 | 手势在图解台词 | 手势先于想法、与台词相反，或者没有 |
-| 无铺垫的眼泪、暴怒 | 情绪没有代价与阶梯 | 从克制到破防搭梯子 |
-| 混混有舞者体态 | 体态没从经历推出 | 先定重心、节奏、磨损 |
-| 街头角色说书面语 | 语言没有身份的杂质 | 打断、吞尾音、重复 |
-| 眯眼、慢转头、威胁停顿 | 威胁被演成仪式 | 威胁日常化，暴力没有前奏 |
-| 所有人同时同幅反应 | 群演被当成一个开关 | 反应成波，强度各异 |
-| 静默里什么都没发生 | 静默里没装事件 | 填评估或手上事，填不上就剪 |
-| 强事件后立刻恢复 | 状态被当成开关 | 状态有惯性，余波带进下一拍 |
-| 表演在向观众眨眼 | 演员不相信情境 | 完全相信；喜剧当正剧演 |
-| 大特写上满脸小动作 | 用大动作填小画幅 | 越紧越少动 |
-| 凝视、不眨眼、眼神发干 | 眼睛没有微行为 | 按五节写眼睛六条 |
-| 写"没人动"得到冻帧 | 没有可拍的微事件 | 每 1–2 秒一个可见微事件 |
+| Mặt trực tiếp "diễn" cảm xúc | Coi cảm xúc là mục tiêu diễn xuất | Gỡ nhiệm vụ khỏi khuôn mặt, viết mục tiêu, giao cho tay một việc cụ thể |
+| Ngay giây đầu tiên đã diễn kết cục | Nhân vật bị viết như thể đã biết trước kết cục | Chỉ viết những gì nhân vật biết ở khoảnh khắc này |
+| Đối phương đang nói mà mặt trống rỗng | Phản ứng không đi trước | Phản ứng rơi vào sau khi đối phương mở miệng, trước khi dứt lời |
+| Cả cảnh chỉ một màu sắc cảm xúc | Đơn nhất một chiến thuật | Đánh dấu nhịp, mỗi nhịp đổi một động từ chiến thuật |
+| Nói "to" là dang rộng hai tay | Cử chỉ đang minh họa cho lời thoại | Cử chỉ đi trước ý nghĩ, trái ngược lời thoại, hoặc không làm cử chỉ |
+| Nước mắt, cơn thịnh nộ không có bước đệm | Cảm xúc không có cái giá và bậc thang | Bắc thang từ kiềm chế đến vỡ òa |
+| Tay anh chị có dáng đứng của vũ công | Hình thể không được suy ra từ trải nghiệm | Xác định trước trọng tâm, nhịp điệu, sự bào mòn |
+| Nhân vật đường phố nói văn viết sách vở | Ngôn ngữ thiếu tạp chất của thân phận | Ngắt lời, nuốt âm cuối, lặp lại |
+| Nheo mắt, quay đầu chậm, ngắt nhịp đe dọa | Sự đe dọa bị diễn thành nghi thức | Đời thường hóa sự đe dọa, bạo lực không cần màn dạo đầu |
+| Tất cả mọi người phản ứng cùng lúc cùng biên độ | Diễn viên quần chúng bị dùng như một công tắc | Phản ứng thành làn sóng, cường độ khác nhau |
+| Trong sự im lặng không có gì xảy ra | Không cài sự kiện vào khoảng lặng | Lấp đầy bằng khoảnh khắc đánh giá hoặc việc trên tay, không lấp được thì cắt bỏ |
+| Sau biến cố mạnh lập tức hồi phục bình thường | Trạng thái bị coi như công tắc bật tắt | Trạng thái có quán tính, dư chấn mang sang nhịp tiếp theo |
+| Diễn xuất đang nháy mắt ra hiệu với khán giả | Diễn viên không tin vào tình huống | Tin tưởng tuyệt đối; phim hài diễn nghiêm túc như chính kịch |
+| Trên khung hình ECU đầy rẫy tiểu động tác | Dùng động tác lớn để lấp khung hình nhỏ | Khung càng chặt càng ít cử động |
+| Nhìn chằm chằm, không chớp mắt, ánh mắt khô khốc | Đôi mắt thiếu vi hành vi | Viết theo 6 điều về đôi mắt ở Mục Năm |
+| Viết "không ai cử động" dẫn đến đứng hình (freeze) | Không có vi sự kiện để quay | Cứ 1–2 giây có một vi sự kiện nhìn thấy được |
 
-发布看两档：**≤ 2 分重写，主镜瞄准 ≥ 4 分**。
+Đánh giá trước khi phát hành chia hai ngưỡng: **≤ 2 điểm phải viết lại, cảnh chính nhắm tới ≥ 4 điểm**.
 
-| 分 | 状态 | 判据 |
+| Điểm | Trạng thái | Tiêu chí đánh giá |
 |---|---|---|
-| 0 | 人体模型 | 台词念了，行为没有 |
-| 1 | 朗诵者 | 被指示出来的情绪，在图解的身体 |
-| 2 | 勤奋者 | 目标能猜出来，但只有一个战术、反应迟、停顿是空的 |
-| 3 | 匠人 | 目标与节拍成立、会听对手；缺潜台词、缺意外的选择 |
-| 4 | 活人 | 连续行为、对比的战术、与台词分离的潜台词、反应先于台词、至少一个意外但真实的选择 |
-| 5 | 磁铁 | 4 全都有，并且同时演两件真话（道歉又在辩护） |
+| 0 | Ma-nơ-canh | Lời thoại đã đọc, hành vi không có |
+| 1 | Người ngâm thơ | Cảm xúc bị chỉ đạo ra bên ngoài, trên một cơ thể đang minh họa |
+| 2 | Người chăm chỉ | Đoán được mục tiêu, nhưng chỉ có một chiến thuật, phản ứng chậm, khoảng dừng bị rỗng |
+| 3 | Thợ lành nghề | Mục tiêu và nhịp đứng vững, biết nghe đối thủ; thiếu ẩn ý, thiếu lựa chọn bất ngờ |
+| 4 | Người sống | Hành vi liên tục, chiến thuật tương phản, ẩn ý tách khỏi lời thoại, phản ứng đi trước lời thoại, ít nhất một lựa chọn bất ngờ nhưng chân thực |
+| 5 | Nam châm | Có đủ cả mức 4, đồng thời diễn cùng lúc hai sự thật (vừa xin lỗi vừa biện hộ) |
 
-## 十、运动机制
+## Mười. Cơ chế chuyển động
 
-模型不知道质量，除非把质量翻译成运动。每个位移说得出**施力者、受力者、反作用**；至少一个接触点写到几何级（手在哪、脚踩哪、物体靠哪）；布料与头发永远比身体晚半拍，然后回落。
+Model không biết khối lượng là gì, trừ khi bạn dịch khối lượng thành chuyển động. Mỗi sự dịch chuyển phải nói ra được **bên phát lực, bên chịu lực, phản lực**; ít nhất một điểm tiếp xúc phải viết tới cấp độ hình học (tay đặt đâu, chân dẫm đâu, vật thể tựa vào đâu); vải vóc và tóc luôn chậm hơn cơ thể nửa nhịp, sau đó mới rơi về vị trí.
 
-**机制链不缺环**：
+**Chuỗi cơ chế không được thiếu mắt xích**:
 
-- 走：脚跟触地 → 重量转移 → 髋部移动 → 前掌蹬地 → 身体沉降
-- 跑：真实触地、抬膝、反向摆臂、躯干前倾、步幅变化
-- 持重物：手臂承重、手腕随质量转、加速与减速、轨迹连续
-- 液体：附着、滴落、积聚、染色，抛物线，留下湿痕
-- 粒子：顺风，前中后三层
+- Đi bộ: gót chân chạm đất → chuyển trọng lượng → hông dịch chuyển → mũi bàn chân đạp đất → cơ thể hạ xuống nhẹ
+- Chạy: chạm đất thật, nâng đầu gối, đánh tay ngược chiều, thân trên ngả về trước, độ dài sải bước thay đổi
+- Mang vác vật nặng: cánh tay chịu tải, cổ tay xoay theo khối lượng, gia tốc và giảm tốc, quỹ đạo liên tục
+- Chất lỏng: bám dính, nhỏ giọt, tụ lại, thấm màu, đường parabol, để lại vệt ướt
+- Hạt (particles): thuận chiều gió, chia ba lớp tiền cảnh, trung cảnh, hậu cảnh
 
-**接触五段**（打斗、碰撞、搬运按顺序写）：
+**Năm đoạn tiếp xúc** (đánh nhau, va chạm, khuân vác viết theo đúng thứ tự):
 
-| 段 | 必写 |
+| Đoạn | Bắt buộc viết |
 |---|---|
-| 接触前 | 重心转移、发力肢蓄力（没有蓄力，命中像贴图） |
-| 接触点 | 手在哪、脚踩哪、物体靠哪 |
-| 形变 | 攻击手臂先压缩再伸展；物件受压弯下、松手回弹、余震一次 |
-| 反作用 | 受力者躯干折叠后退约 40 厘米；落地弯膝、重量沉进地面 |
-| 余波 | 尘土碎屑、布料头发晚半拍回落；压痕留在原地，带到下一镜 |
+| Trước tiếp xúc | Chuyển trọng tâm, chi phát lực tích lực (không tích lực thì cú đánh trông như dán hình) |
+| Điểm tiếp xúc | Tay ở đâu, chân dẫm đâu, vật thể tựa đâu |
+| Biến dạng | Cánh tay tấn công nén lại trước rồi duỗi ra; vật thể chịu lực uốn cong xuống, buông tay thì bật lại, rung dư chấn một lần |
+| Phản lực | Thân trên của bên chịu lực gập lại lùi về sau khoảng 40 cm; tiếp đất gập gối, trọng lượng chìm xuống mặt đất |
+| Dư chấn | Bụi bặm vụn vỡ, vải vóc tóc tai rơi xuống chậm nửa nhịp; vết hằn lưu lại tại chỗ, mang sang cảnh tiếp theo |
 
-**写状态，不写过渡。** 判据：这段运动能不能用"某一拍"复述？能，写机制链；只是"从 A 到 B 的过程"，写已到达的状态。想要拔枪，写"已经是拔枪中段：枪已离开腰带，枪口正在抬起"，否则得到手在腰上摸索、枪没出来。
+**Viết trạng thái, không viết quá trình chuyển tiếp.** Tiêu chí: đoạn chuyển động này có thể thuật lại bằng "một nhịp nào đó" không? Có thì viết chuỗi cơ chế; nếu chỉ là "quá trình từ A sang B", hãy viết trạng thái đã đạt tới. Muốn rút súng, viết "đã ở giữa quá trình rút súng: súng đã rời khỏi thắt lưng, nòng súng đang nâng lên", nếu không sẽ nhận lại cảnh bàn tay mò mẫm bên hông mà súng không ra được.
 
-**时间块切动作**：一个时间块只做一个动作（"边后退边前进"不合格）；整镜动作总量不超过可用时长；变速必须声明（"全程实时"或"只在冲击瞬间放慢到四成"）。
+**Chia động tác theo khối thời gian**: một khối thời gian chỉ làm một động tác ("vừa lùi lại vừa tiến lên" không đạt); tổng lượng động tác của cả cảnh không vượt quá thời lượng khả dụng; thay đổi tốc độ bắt buộc phải khai báo ("toàn bộ thời gian thực" hoặc "chỉ làm chậm xuống còn 40% ngay khoảnh khắc va chạm").
 
-## 十一、物理：逐材质写行为
+## Mười một. Vật lý: Viết hành vi theo từng chất liệu
 
-物理块是一串**逐材质的行为句**，不是一句"重力真实、质感厚重"。湿与干分开写；三类接触各一条；写机制句不写观感句（"湿帽衫粘着身体往下坠"能执行，"重力真实"只能被猜）；后果留到下一镜。
+Khối vật lý là một chuỗi **câu hành vi theo từng chất liệu**, không phải một câu "trọng lực chân thực, chất cảm dày dặn". Ướt và khô tách riêng để viết; ba nhóm tiếp xúc mỗi nhóm một câu; viết câu cơ chế chứ không viết câu cảm quan ("áo hoodie ướt dính chặt vào người kéo trĩu xuống" thực thi được, còn "trọng lực chân thực" chỉ có thể đoán); hệ quả để lại sang cảnh tiếp theo.
 
-| 材质 / 接触 | 写法 |
+| Chất liệu / Tiếp xúc | Cách viết |
 |---|---|
-| 湿布料 | 粘着皮肤、拖、坠着走；褶皱积在关节处 |
-| 干布料 | 翻动、鼓起、回落；衣角比身体慢半拍 |
-| 湿头发 | 一缕缕慢慢剥离，发梢拖在水面上 |
-| 干头发 | 随动、回弹、落定 |
-| 水 | 挂在表面、聚成股、滴落；砸进水面立起水冠、散出水环；留下湿痕慢慢变暗 |
-| 金属 | 受压弯下、松手回弹、余震一次 |
-| 木 | 受压微微形变，榫卯一声轻响，人起身后回弹 |
-| 鞋底—地面 | 鞋底咬住地面压出印子，砂石往两侧散 |
-| 手—物 | 手掌压进物件，指节发白 |
-| 身体—家具 | 家具被压出形变、往受力方向偏；压痕留在原地 |
+| Vải ướt | Bám dính vào da, kéo lê, trì nặng khi di chuyển; nếp gấp dồn tụ tại các khớp |
+| Vải khô | Lật tung, phồng lên, rơi xuống lại; gấu áo chậm hơn cơ thể nửa nhịp |
+| Tóc ướt | Từng lọn chậm rãi tách rời, đuôi tóc kéo lê trên mặt nước |
+| Tóc khô | Chuyển động theo đà, bật nảy lại, rồi rơi ổn định |
+| Nước | Bám trên bề mặt, tụ thành dòng, nhỏ giọt; đập xuống mặt nước dựng lên vương miện nước, tỏa ra các vòng sóng; để lại vết ướt sẫm màu dần |
+| Kim loại | Chịu áp lực cong xuống, buông tay bật lại, rung dư chấn một lần |
+| Gỗ | Chịu áp lực biến dạng nhẹ, khớp mộng kêu khẽ một tiếng, người đứng dậy thì đàn hồi lại |
+| Đế giày — mặt đất | Đế giày bám chặt mặt đất ép thành vết hằn, cát sỏi văng sang hai bên |
+| Tay — đồ vật | Lòng bàn tay ấn sâu vào đồ vật, khớp đốt ngón tay trắng bệch |
+| Cơ thể — nội thất | Đồ nội thất bị đè biến dạng, lệch về phía chịu lực; vết lõm giữ nguyên tại chỗ |
 
-两段可以直接加的料：
+Hai gia vị có thể thêm trực tiếp vào:
 
-- **打击感**（只用于动作、打斗）：接触那一刻 1–2 帧白闪、3 帧顿帧、短暂震屏；攻击手臂先压缩再伸展；受力者躯干折叠后退；尘土碎屑、细拖尾。
-- **空气分层**（只用于大外景、建立镜头）：空气约占画面一半；分三层明度——高层薄云最暗、中层雾带居中、地平线亮带最亮；水面倒影重复这三层。
+- **Cảm giác va chạm / Lực đánh** (chỉ dùng cho hành động, đánh đấm): khoảnh khắc tiếp xúc có 1–2 khung hình lóe trắng, 3 khung hình khựng hình (hitstop), rung màn hình ngắn; cánh tay tấn công nén lại rồi duỗi ra; thân trên bên chịu lực gập lại lùi về sau; bụi vụn, vệt mờ chuyển động mảnh.
+- **Phân tầng không khí** (chỉ dùng cho đại ngoại cảnh, cảnh thiết lập không gian): không khí chiếm khoảng một nửa khung hình; chia ba tầng độ sáng — tầng cao mây mỏng tối nhất, tầng giữa dải sương ở mức trung bình, dải sáng đường chân trời sáng nhất; hình phản chiếu trên mặt nước lặp lại ba tầng này.
 
-动物步态与人群个体行为没有可靠写法，按因果、重量、接触三件套近似，不编四足步态。
+Dáng đi động vật và hành vi cá thể trong đám đông không có công thức cố định đáng tin cậy, hãy mô phỏng gần đúng theo bộ ba nhân quả, trọng lượng, tiếp xúc, không tự bịa ra dáng đi bốn chân.

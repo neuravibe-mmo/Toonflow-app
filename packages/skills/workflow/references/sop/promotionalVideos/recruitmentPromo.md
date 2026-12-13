@@ -1,130 +1,130 @@
-# 招聘宣传片
+# Video quảng bá tuyển dụng
 
-让人投简历：降低申请阻力，回答"我为什么要来这儿"。说服力来自可验证的细节，不来自"朝气蓬勃"。
+Khiến người xem gửi CV: giảm bớt rào cản ứng tuyển, trả lời câu hỏi "tại sao tôi phải đến đây". Sức thuyết phục đến từ những chi tiết có thể kiểm chứng, không đến từ cụm từ "tràn đầy sức trẻ".
 
-## 一、适用 / 不适用
+## Một. Phù hợp / Không phù hợp
 
-- 适用：校园招聘片、社会招聘片、雇主品牌片、宣讲会开场片、招聘网站与朋友圈投放片。主片 90–180 秒，另出竖版切片与宣讲会版。
-- 不适用：讲公司整体实力 → `companyPromo.md`；讲某个岗位的职责与操作 → `educationalVideos/skillTutorial.md`；年会、活动纪录 → `documentariesAndEvents/`。
-- **一句话判据：看完的人知不知道"来了能得到什么、怎么投"？** 只知道"公司很好"，还不是招聘片。
+- Phù hợp: video tuyển dụng sinh viên (campus), video tuyển dụng người có kinh nghiệm, video thương hiệu nhà tuyển dụng, video mở đầu hội thảo tuyển dụng, video chạy quảng cáo trên website tuyển dụng và mạng xã hội. Bản chính 90–180 giây, làm thêm bản cắt dọc và bản hội thảo tuyển dụng.
+- Không phù hợp: nói về thực lực tổng thể của công ty → `companyPromo.md`; nói về trách nhiệm và thao tác của một vị trí cụ thể → `educationalVideos/skillTutorial.md`; ghi hình tiệc tất niên, sự kiện → `documentariesAndEvents/`.
+- **Tiêu chí phán đoán một câu: Người xem xong có biết "đến đây nhận được gì, nộp hồ sơ thế nào" không?** Chỉ biết "công ty rất tốt" thì vẫn chưa phải là video tuyển dụng.
 
-## 二、开工必问
+## Hai. Bắt buộc hỏi trước khi khởi công
 
-一次一个。
+Mỗi lần một câu.
 
-1. 招谁：校招、社招、技术、蓝领，还是管培？——决定他们最担心什么。
-2. 他们现在最担心哪一件：成长、项目意义、钱、稳定，还是城市与生活？——决定三条承诺。
-3. 有哪些真实员工可以出镜（不同年限、岗位、性别）？——决定人物覆盖面。
-4. 用在什么场合（宣讲会开场、双选会循环、线上切片）？——决定时长与版本。
+1. Tuyển ai: sinh viên mới ra trường, người đã đi làm, kỹ thuật, lao động phổ thông, hay thực tập sinh quản lý? —— Quyết định điều họ lo lắng nhất.
+2. Hiện tại họ lo lắng nhất điều gì: phát triển bản thân, ý nghĩa dự án, tiền lương, sự ổn định, hay thành phố và cuộc sống? —— Quyết định ba lời cam kết.
+3. Có những nhân viên thực tế nào có thể lên hình (thâm niên, vị trí, giới tính khác nhau)? —— Quyết định độ bao phủ nhân vật.
+4. Dùng trong dịp nào (mở đầu hội thảo tuyển dụng, phát lặp lại tại ngày hội việc làm, clip cắt trực tuyến)? —— Quyết định thời lượng và các phiên bản.
 
-答不上来落保守值：120 秒主片 + 3 条竖版切片 + 无声循环版，员工原话为主，说明可推翻。
+Nếu không trả lời được thì chốt giá trị bảo toàn: video chính 120 giây + 3 clip cắt dọc + bản lặp không tiếng, lấy lời nói thật của nhân viên làm chủ đạo, nói rõ là có thể bác bỏ và sửa lại.
 
-## 三、规格
+## Ba. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 主片时长 | 90–180 秒 | 宣讲会开场版可到 3 分钟 |
-| 版本矩阵 | 1 条主片 + 2–3 条竖版切片（30–60 秒）+ 1 条无声循环版 | 切片一条只讲一件事：成长、项目或生活 |
-| 字幕 | 单行 ≤ 16 字；关键承诺上字幕 | 校招片多在手机上看 |
+| Thời lượng video chính | 90–180 giây | Bản mở đầu hội thảo tuyển dụng có thể lên tới 3 phút |
+| Ma trận phiên bản | 1 bản chính + 2–3 clip cắt dọc (30–60 giây) + 1 bản lặp không tiếng | Mỗi clip cắt chỉ nói một việc: phát triển, dự án hoặc cuộc sống |
+| Phụ đề | Một dòng ≤ 16 chữ; các cam kết then chốt phải lên phụ đề | Video tuyển dụng sinh viên phần lớn được xem trên điện thoại |
 
-先定三条承诺，再定镜头。三条承诺写不出来，先去做员工访谈，别开工。
+Chốt ba lời cam kết trước, rồi mới chốt Shot. Nếu không viết ra được ba lời cam kết, hãy đi phỏng vấn nhân viên trước, đừng vội khởi công.
 
-## 四、结构
+## Bốn. Cấu trúc
 
-120 秒主片：
+Video chính 120 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này cần hoàn thành gì |
 |---|---|---|---|
-| 真话开场 | 0–5 秒 | 0–4.2% | 一个真实动作或一句员工原话（"我第一年做废了三版"） |
-| 谁在这里工作 | 5–20 秒 | 4.2–16.7% | 三张脸、三个岗位、三个年限，让人对号入座 |
-| 承诺一：成长 | 20–45 秒 | 16.7–37.5% | 一个具体成长路径：谁带的、多久、学会了什么 |
-| 承诺二：项目 | 45–70 秒 | 37.5–58.3% | 一个说得清的项目，以及他负责哪一块 |
-| 承诺三：生活 | 70–90 秒 | 58.3–75% | 通勤、食堂、宿舍、城市；给可核的细节 |
-| 加入路径 | 90–110 秒 | 75–91.7% | 流程几步、多久出结果、在哪投、什么时候截止 |
-| 收束 | 110–120 秒 | 91.7–100% | 一句可验证的承诺 + 投递入口 |
+| Mở đầu nói thật | 0–5 giây | 0–4.2% | Một hành động thực tế hoặc một câu nói thật của nhân viên ("Năm đầu tiên tôi làm hỏng ba bản") |
+| Ai đang làm việc ở đây | 5–20 giây | 4.2–16.7% | Ba gương mặt, ba vị trí, ba mốc thâm niên, để người xem tự đối chiếu bản thân |
+| Cam kết một: Phát triển | 20–45 giây | 16.7–37.5% | Một lộ trình phát triển cụ thể: ai dẫn dắt, mất bao lâu, học được gì |
+| Cam kết hai: Dự án | 45–70 giây | 37.5–58.3% | Một dự án nói rõ ràng được, và anh ấy phụ trách mảng nào |
+| Cam kết ba: Cuộc sống | 70–90 giây | 58.3–75% | Đi lại, nhà ăn, ký túc xá, thành phố; đưa ra chi tiết có thể kiểm chứng |
+| Lộ trình gia nhập | 90–110 giây | 75–91.7% | Quy trình mấy bước, bao lâu có kết quả, nộp ở đâu, khi nào hết hạn |
+| Kết lại | 110–120 giây | 91.7–100% | Một lời cam kết có thể kiểm chứng + cổng nộp hồ sơ |
 
-切片（30–60 秒）：一条只留一条承诺 + 路径；竖版第一帧就要有人脸和一句真话。
+Clip cắt (30–60 giây): mỗi clip chỉ giữ lại một lời cam kết + lộ trình; khung hình đầu tiên của bản dọc đã phải có mặt người và một câu nói thật.
 
-三条硬约束：单条片出镜员工 ≤ 6 人；每个承诺后面跟一个可核细节（数字、地点、制度）；不出现"广阔平台""无限可能"这类无法验证的词。
+Ba ràng buộc cứng: số nhân viên lên hình trong một video ≤ 6 người; sau mỗi lời cam kết phải đi kèm một chi tiết có thể kiểm chứng (con số, địa điểm, chế độ); không xuất hiện những từ ngữ không thể kiểm chứng như "nền tảng rộng mở", "tiềm năng vô hạn".
 
-## 五、资产清单
+## Năm. Danh mục Asset
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng | Mô tả |
 |---|---|---|---|
-| 出镜员工 | 4–6 | 统一形象 | 真实员工；服装与工牌统一，不要全员西装 |
-| 工作场景 | 5–8 | 核心 3 个 | 工位、会议室、实验室、车间、食堂 |
-| 生活场景 | 2–3 | 否 | 通勤、宿舍、城市街景；真实优先 |
-| 物料 | 按需 | 否 | offer、工牌、培训手册；文字核对清楚 |
-| 数据 | 3–5 | 否 | 招聘人数、转正率、平均司龄、晋升周期；有出处 |
+| Nhân viên lên hình | 4–6 | Thống nhất hình ảnh | Nhân viên thật; trang phục và thẻ nhân viên thống nhất, không mặc vest toàn bộ |
+| Bối cảnh làm việc | 5–8 | 3 bối cảnh cốt lõi | Chỗ ngồi làm việc, phòng họp, phòng thí nghiệm, xưởng sản xuất, nhà ăn |
+| Bối cảnh sinh hoạt | 2–3 | Không | Đi lại, ký túc xá, cảnh phố xá; ưu tiên quay thật |
+| Vật phẩm/Ấn phẩm | Theo nhu cầu | Không | offer, thẻ nhân viên, sổ tay đào tạo; đối soát kỹ chữ viết |
+| Dữ liệu | 3–5 | Không | Số lượng tuyển, tỷ lệ chuyển chính thức, thâm niên trung bình, chu kỳ thăng tiến; có nguồn trích dẫn |
 
-不用演员冒充员工，不用生成人脸替代出镜人。员工不愿出镜就拍手、工位、他做的东西。生成只做空镜、转场、城市氛围。
+Không dùng diễn viên đóng giả nhân viên, không dùng khuôn mặt tạo sinh thay thế người lên hình. Nhân viên không muốn lộ mặt thì quay bàn tay, góc làm việc, thứ họ làm ra. Phần tạo sinh chỉ làm cảnh trống, chuyển cảnh, không khí thành phố.
 
-## 六、方法论调用
+## Sáu. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Hạng mục này dùng như thế nào |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一至八 | 那一句话是"来这儿能得到什么"；从访谈原话里提炼三条承诺；采访给三个问题（你第一年最难的是什么、你现在负责什么、你会推荐朋友来吗） |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、二、四；[光与色](../../methods/lightingAndColor.md) 七 | 只给需要生成的空镜场景做板；办公室与车间是两种光，不硬统一调色 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、二；[分段与装配](../../methods/segmentationAndAssembly.md) 二 | 只为空镜、转场写提示词；空镜拍工位上的东西（图纸、样品、便签），不拍抽象的手 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 实拍为主线 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 员工原声优先、保留停顿与口音，音乐压低；字幕承担承诺与路径 |
+| S1 | [Kịch bản & Lời thoại](../../methods/scriptsAndNarration.md) Một đến Tám | Một câu đó là "đến đây nhận được gì"; chắt lọc ba lời cam kết từ lời nói thật khi phỏng vấn; khi phỏng vấn đặt ba câu hỏi (năm đầu tiên điều gì khó nhất với bạn, hiện tại bạn phụ trách việc gì, bạn có giới thiệu bạn bè đến đây không) |
+| S2–S3 | [Thiết kế Asset](../../methods/assetDesign.md) Một, Hai, Bốn; [Ánh sáng & Màu sắc](../../methods/lightingAndColor.md) Bảy | Chỉ làm bảng cho các bối cảnh trống cần tạo sinh; văn phòng và xưởng sản xuất là hai loại ánh sáng khác nhau, không ép chỉnh màu đồng nhất |
+| S4 | [Thiết kế Shot](../../methods/shotDesign.md) Một, Hai; [Phân đoạn & Lắp ráp](../../methods/segmentationAndAssembly.md) Hai | Chỉ viết Prompt cho cảnh trống và chuyển cảnh; cảnh trống quay đồ vật trên bàn làm việc (bản vẽ, mẫu thử, giấy ghi chú), không quay bàn tay trừu tượng |
+| S5 | [Canvas & Bàn giao](../../methods/canvasAndDelivery.md) Ba | Quay thực tế làm tuyến chính |
+| S6 | [Âm thanh](../../methods/sound.md) Chín; [Kịch bản & Lời thoại](../../methods/scriptsAndNarration.md) Sáu | Ưu tiên giọng gốc nhân viên, giữ lại khoảng ngừng và giọng địa phương, nhạc nền nén thấp xuống; phụ đề gánh phần cam kết và lộ trình |
 
-本类目用不上：故事与剧作、表演与动作。
+Hạng mục này không dùng tới: Câu chuyện & Biên kịch, Diễn xuất & Động tác.
 
-## 七、制作流程
+## Bảy. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定招聘对象与时长版本 | 规格表 + 版本表 |
-| S1 | 3–5 个员工访谈 → 三条承诺 → 脚本 | 承诺表 + 访谈记录 + 脚本 |
-| S2 | 盘点可出镜员工与场景 | 资产表 |
-| S3 | 需生成的空镜场景做板 | 已采用资产 |
-| S4 | 采访提纲 + 空镜提示词；不写员工台词 | 提纲 + 分镜 |
-| S5 | 实拍为主线，生成补空镜与城市转场 | 素材库 + 粗剪 |
-| S6 | 原声、音乐、字幕 | 混音母版 |
-| S7 | 各版本按第八节验收；HR 核对口径 | 主片 + 切片 + 无声版 |
+| S0 | Chốt đối tượng tuyển dụng và thời lượng, phiên bản | Bảng quy cách + Bảng phiên bản |
+| S1 | Phỏng vấn 3–5 nhân viên → Ba lời cam kết → Kịch bản | Bảng cam kết + Biên bản phỏng vấn + Kịch bản |
+| S2 | Kiểm kê nhân viên có thể lên hình và bối cảnh | Bảng Asset |
+| S3 | Làm bảng cho bối cảnh trống cần tạo sinh | Asset đã duyệt |
+| S4 | Đề cương phỏng vấn + Prompt cảnh trống; không viết thoại sẵn cho nhân viên | Đề cương + Storyboard |
+| S5 | Quay thực tế làm tuyến chính, tạo sinh bổ sung cảnh trống và chuyển cảnh thành phố | Kho tư liệu + Dựng thô |
+| S6 | Giọng gốc, âm nhạc, phụ đề | Bản master trộn âm |
+| S7 | Nghiệm thu từng phiên bản theo Mục Tám; HR đối soát phát ngôn | Bản chính + Clip cắt + Bản không tiếng |
 
-## 八、验收清单
+## Tám. Danh sách nghiệm thu
 
-- [ ] 5 秒内出现真实员工与一句真话，没有航拍开场
-- [ ] 三条承诺各有一个可核细节
-- [ ] 出镜员工是真实员工，姓名岗位核对无误
-- [ ] 薪资、转正率、晋升周期有出处
-- [ ] 加入路径清楚：几步、多久、在哪投、截止时间
-- [ ] 静音看一遍，承诺与路径都在字幕上
-- [ ] 竖版单独构图，人脸不被裁
-- [ ] 片尾有可扫的投递入口
+- [ ] Trong vòng 5 giây xuất hiện nhân viên thật và một câu nói thật, không mở đầu bằng flycam
+- [ ] Ba lời cam kết mỗi cái có một chi tiết có thể kiểm chứng
+- [ ] Nhân viên lên hình là nhân viên thật, họ tên và vị trí đã được đối soát không sai sót
+- [ ] Mức lương, tỷ lệ chuyển chính thức, chu kỳ thăng tiến có nguồn trích dẫn
+- [ ] Lộ trình gia nhập rõ ràng: mấy bước, bao lâu, nộp ở đâu, thời hạn chót
+- [ ] Tắt tiếng xem lại một lượt, cam kết và lộ trình đều nằm trên phụ đề
+- [ ] Bản dọc bố cục riêng, khuôn mặt không bị cắt mất
+- [ ] Cuối video có cổng nộp hồ sơ quét được
 
-## 九、常见失败与修法
+## Chín. Lỗi thường gặp & Cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 全是航拍、笑脸、跑步 | 按企业片套路拍 | 换成员工原话与工位细节，第一帧就有人 |
-| 领导讲话占一半 | 把招聘片当内部汇报 | 领导最多一句 |
-| 只讲情怀不讲路径 | 忘了观众要投简历 | 最后 20 秒补"几步、多久、在哪投" |
-| 承诺过度 | 没和 HR 对口径 | 改成制度能支持的表述 |
-| 片子好看但没人投 | 没有行动入口 | 片尾加二维码、网址、截止日期 |
-| 三条竖版切片讲同一件事 | 切片没分工 | 成长、项目、生活各一条 |
-| 受访者都说"氛围很好" | 问题问的是感想 | 改问"今年哪一件事让你觉得值得" |
+| Toàn bộ là flycam, mặt cười, chạy bộ | Quay theo lối mòn phim doanh nghiệp | Đổi thành lời nói thật của nhân viên và chi tiết góc làm việc, khung hình đầu tiên đã có người |
+| Lãnh đạo phát biểu chiếm một nửa | Coi phim tuyển dụng như báo cáo nội bộ | Lãnh đạo tối đa một câu |
+| Chỉ nói tình cảm không nói lộ trình | Quên mất khán giả cần nộp CV | 20 giây cuối bổ sung "mấy bước, bao lâu, nộp ở đâu" |
+| Cam kết quá đà | Chưa đối soát phát ngôn với HR | Sửa thành cách diễn đạt mà chế độ công ty hỗ trợ được |
+| Phim đẹp nhưng không ai nộp hồ sơ | Không có cổng hành động | Cuối phim thêm mã QR, đường dẫn web, ngày hết hạn |
+| Ba clip cắt dọc nói cùng một việc | Clip cắt không phân công nhiệm vụ | Phát triển, dự án, cuộc sống mỗi thứ một clip |
+| Người được phỏng vấn đều nói "môi trường rất tốt" | Câu hỏi đặt ra là hỏi cảm nghĩ | Đổi sang hỏi "năm nay có việc nào khiến bạn thấy đáng giá" |
 
-## 十、示例
+## Mười. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写；表里的数字是示意，实际以 HR 书面确认为准。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định, nội dung dự án viết theo thực tế; các con số trong bảng là minh họa, thực tế lấy theo xác nhận bằng văn bản của HR.
 
-- 需求："我们是做工业机器人的，今年校招想做个片子，宣讲会开场放。"
-- 落值：120 秒主片 + 3 条竖版切片 + 无声循环版；招机械与电气专业应届生；他们最担心"进去只是打杂"。
-- 一句话：看完知道"来了三个月就能自己调一条产线，投递截止 10 月 31 日"。
+- Nhu cầu: "Chúng tôi làm về robot công nghiệp, đợt tuyển dụng sinh viên năm nay muốn làm một video để chiếu mở đầu hội thảo tuyển dụng."
+- Chốt giá trị: Video chính 120 giây + 3 clip cắt dọc + bản lặp không tiếng; tuyển sinh viên sắp tốt nghiệp ngành cơ khí và điện; điều họ lo nhất là "vào làm chỉ toàn chạy việc vặt".
+- Một câu chốt: Xem xong biết "vào làm ba tháng là tự mình hiệu chỉnh được một dây chuyền sản xuất, hạn nộp hồ sơ ngày 31 tháng 10".
 
-承诺表（从 4 个员工访谈里提炼）：
+Bảng cam kết (chắt lọc từ phỏng vấn 4 nhân viên):
 
-| 承诺 | 员工原话 | 可核细节 | 出处 |
+| Cam kết | Lời nói thật của nhân viên | Chi tiết có thể kiểm chứng | Nguồn |
 |---|---|---|---|
-| 成长 | "第一个月师傅就把示教器交给我了。" | 新人配带教师傅，三个月独立调线 | 培训制度文件 |
-| 项目 | "我第一年调的焊接线，现在在电池厂跑。" | 新人参与的真实项目 | 项目部确认 |
-| 生活 | "宿舍到车间骑车十分钟。" | 园区宿舍两人间、通勤班车 | 行政部确认 |
+| Phát triển | "Tháng đầu tiên sư phụ đã giao bộ điều khiển dạy học cho tôi rồi." | Nhân viên mới có sư phụ kèm cặp, ba tháng tự lập hiệu chỉnh dây chuyền | Văn bản quy chế đào tạo |
+| Dự án | "Dây chuyền hàn mà tôi hiệu chỉnh năm đầu tiên, giờ đang chạy trong nhà máy pin rồi." | Dự án thực tế nhân viên mới tham gia | Bộ phận dự án xác nhận |
+| Cuộc sống | "Từ ký túc xá ra xưởng đạp xe mất mười phút." | Ký túc xá khu công nghiệp phòng hai người, xe buýt đưa đón đi làm | Bộ phận hành chính xác nhận |
 
-开场 0–5 秒用第二句原话配他站在那条焊接线前；加入路径段（90–110 秒）写清：网申 → 笔试 → 两轮面试，约三周出结果，投递入口与截止日期上字幕。
+Đoạn mở đầu 0–5 giây dùng câu nói thật thứ hai đi kèm cảnh anh ấy đứng trước dây chuyền hàn đó; đoạn lộ trình gia nhập (90–110 giây) viết rõ: Nộp hồ sơ trực tuyến → Thi viết → Hai vòng phỏng vấn, khoảng ba tuần có kết quả, cổng nộp hồ sơ và hạn chót đưa lên phụ đề.
 
-最容易错的一处：员工不愿出镜就生成几个"员工"。不愿出镜就拍他的手、工位和他调过的那条线。
+Chỗ dễ sai nhất: nhân viên không muốn lên hình thì tạo sinh vài "nhân viên". Không muốn lên hình thì quay bàn tay của họ, góc làm việc của họ và dây chuyền mà họ đã hiệu chỉnh.

@@ -1,123 +1,123 @@
-# 生成与返修
+# Tạo sinh và chỉnh sửa lại
 
-S5 用：开抽之前定预算和过线标准；一镜不对时归到哪一层、先动哪一处、什么时候止损。具体修法在各对应方法里，本文负责分诊和纪律。
+Dùng cho S5: định ngân sách và tiêu chuẩn đạt trước khi bắt đầu tạo thử; khi một cú máy không ổn thì quy về tầng nào, sửa chỗ nào trước và khi nào cắt lỗ. Cách sửa cụ thể nằm trong từng phương pháp tương ứng, tài liệu này phụ trách phân loại chẩn đoán và kỷ luật thực thi.
 
-每一次生成都要先问用户：生成什么、几张或几条、用来确认什么。
+Mỗi lần tạo sinh đều phải hỏi người dùng trước: tạo gì, bao nhiêu ảnh hoặc bao nhiêu video, dùng để xác nhận điều gì.
 
-## 一、开抽之前：预算与过线标准
+## I. Trước khi tạo thử: Ngân sách và tiêu chuẩn đạt
 
-开抽之前就写下"抽几次、什么算过"，别抽到一半凭心情决定。问用户要授权时，把这两样一起说清。
+Trước khi bấm tạo phải viết rõ "tạo thử mấy lần, thế nào là đạt", đừng tạo được nửa chừng rồi quyết định theo cảm tính. Khi xin phép người dùng, hãy nói rõ cả hai điều này.
 
-| 镜头 | 预算 |
+| Cú máy | Ngân sách |
 |---|---|
-| 主镜 | 4–8 次，超过就改词 |
-| 过场、交代 | 2–3 次 |
-| 群像、多人对话、复杂手部、镜面与水面 | 6–12 次，先拆镜降难度 |
-| 低分辨率试抽 | 2–4 次 |
+| Cú máy chính | 4–8 lần, quá mức thì sửa prompt |
+| Chuyển cảnh, giới thiệu bối cảnh | 2–3 lần |
+| Quần thể, đối thoại nhiều người, bàn tay phức tạp, mặt gương và mặt nước | 6–12 lần, tách cú máy giảm độ khó trước |
+| Tạo thử độ phân giải thấp | 2–4 lần |
 
-写下用途分配再动手："本镜预算 6 次：3 次同词、2 次换光向、1 次换机位"。主镜只抽 2 次、过场却抽 8 次，是最常见的预算错位。
+Viết rõ phân bổ mục đích rồi mới bắt tay làm: "Ngân sách cú máy này 6 lần: 3 lần cùng prompt, 2 lần đổi hướng sáng, 1 lần đổi góc máy". Cú máy chính chỉ tạo 2 lần mà cảnh chuyển lại tạo tới 8 lần là lỗi phân bổ ngân sách phổ biến nhất.
 
-**五项各打 1–5 分**：
+**Chấm 1–5 điểm cho từng hạng mục trong 5 tiêu chí**:
 
-| 项 | 1 分（直接弃） | 5 分（主镜想要的） |
+| Hạng mục | 1 điểm (Bỏ ngay) | 5 điểm (Mức mong muốn cho cú máy chính) |
 |---|---|---|
-| 脸 | 换了人、五官漂移、死眼 | 极端表情下仍是同一个人，眼神有微行为 |
-| 光 | 平光、脸被补亮、没有真正的黑、光向反了 | 单一动机光源、明暗比可数、高光只在允许处 |
-| 空间 | 越轴、瞬移、家具漂移、纵深塌平 | 机位与轴线全对，地标距离与参考一致 |
-| 动作 | 漂浮、穿模、不成形 | 重量转移、接触点、布料延迟都在 |
-| 表演 | 挤表情、等提示、死脸 | 连续行为、反应先于台词、一个意外但真实的选择 |
+| Khuôn mặt | Đổi sang người khác, ngũ quan trôi lệch, mắt vô hồn | Dù biểu cảm cực đoan vẫn là cùng một người, ánh mắt có vi hành vi |
+| Ánh sáng | Ánh sáng bẹt, mặt bị bù sáng, không có vùng đen thực sự, ngược hướng sáng | Nguồn sáng có động cơ duy nhất, tỷ lệ sáng tối đếm được, điểm sáng (highlight) chỉ xuất hiện ở nơi cho phép |
+| Không gian | Vượt trục, dịch chuyển tức thời, đồ đạc trôi lệch, chiều sâu bị xẹp phẳng | Góc máy và trục máy đúng hết, khoảng cách các mốc địa hình khớp với ảnh tham chiếu |
+| Động tác | Trôi lơ lửng, xuyên vật thể, biến dạng không thành hình | Đều có sự chuyển trọng lượng, điểm tiếp xúc, độ trễ của vải vóc |
+| Diễn xuất | Cố nặn biểu cảm, đứng chờ lệnh, mặt đơ | Hành vi liên tục, phản ứng đến trước lời thoại, có một lựa chọn bất ngờ nhưng chân thực |
 
-弃与过：任一项 1 分立即弃；脸、光、空间任一低于 3 分弃；主镜总分 ≥ 17 且表演 ≥ 4 才过；过场总分 ≥ 12 且脸 ≥ 3 就过。抽完只打勾排序，不再商量。
+Loại và đạt: bất kỳ hạng mục nào 1 điểm thì bỏ ngay; khuôn mặt, ánh sáng hoặc không gian có bất kỳ mục nào dưới 3 điểm thì bỏ; cú máy chính tổng điểm ≥ 17 và diễn xuất ≥ 4 mới đạt; cảnh chuyển tổng điểm ≥ 12 và khuôn mặt ≥ 3 là đạt. Tạo xong chỉ đánh dấu và xếp hạng, không bàn bạc thêm.
 
-**抽 20 条选不出一条，是标准没写，不是数量不够。** 评价一条提示词写得好不好，看"5 次里中几次"，不看"这一次中没中"。
+**Tạo 20 bản không chọn nổi một bản là do chưa viết tiêu chuẩn, không phải do chưa đủ số lượng.** Đánh giá một prompt viết có tốt hay không phải nhìn vào "trong 5 lần trúng mấy lần", chứ không nhìn vào "lần này có trúng hay không".
 
-## 二、分诊：先钉到层，再上阶梯
+## II. Chẩn đoán phân loại: Chốt vào tầng trước, rồi mới leo từng nấc
 
-改之前先把症状钉到一层：
+Trước khi sửa, phải chốt triệu chứng vào đúng một tầng:
 
-| 看到的 | 层 | 先查什么 |
+| Điều nhìn thấy | Tầng | Kiểm tra gì trước |
 |---|---|---|
-| 下一镜换了人、换了脸 | 身份 | 是否只挂了一张身份参考；外貌描写是否和参考图竞争；身份锁写没写 |
-| 镜头滑向中景、该压缩的没压缩、脸变形 | 光学 | 一镜是否锁死一个视角；是否写了视角 + 距离 + 结果；有没有写"超广角拍脸" |
-| 画面平、脸被补亮、没有真正的黑 | 光 | 曝光优先、允许的高光、明暗比、光向是否写明 |
-| 动作飘、道具没重量、像游戏引擎 | 运动与物理 | 接触点、重量转移、在途状态写没写；动作总量是否超时长 |
-| 机位一动空间就散、越轴、瞬移、道具变两个 | 空间与尺度 | 每场是否有一份不变的空间地图；轴线、地标距离、物件数量写没写 |
-| 脸在演、身体在休息、死眼、群演同步 | 表演 | 有没有目标与战术；反应是否早于话尾；每 1–2 秒有没有可见微事件 |
-| 台词、嘴型、音色跨镜漂 | 台词与声音 | 音色块是否逐字一致；不说话的人是否写了嘴唇静止 |
-| 上一镜的人或物混进本镜、多出一个人 | 上下文 | 正文里有没有"之前、同上、接上一镜"；参考是否只挂本镜出场的 |
-| 越禁越出现 | 负向 | 描述性正文里有没有"不要 X"；改成正面状态 |
-| 板上的轮廓光、影棚光进了每个镜头 | 板与镜头的分界 | 板上是否有边缘光或影棚光；板只交身份、结构、本色 |
+| Sang cú máy sau bị đổi người, đổi mặt | Danh tính | Có phải chỉ gắn một ảnh tham chiếu danh tính không; mô tả ngoại hình có đang cạnh tranh với ảnh tham chiếu không; đã viết khóa danh tính chưa |
+| Cú máy trượt về trung cảnh, chỗ cần nén không nén được, mặt bị méo | Quang học | Một cú máy có khóa cứng một góc nhìn không; đã viết đủ góc nhìn + khoảng cách + kết quả chưa; có viết "góc siêu rộng quay mặt" không |
+| Khung hình bẹt, mặt bị bù sáng, không có vùng đen thực sự | Ánh sáng | Đã viết rõ ưu tiên phơi sáng, điểm sáng (highlight) được phép, tỷ lệ sáng tối và hướng sáng chưa |
+| Động tác bay lơ lửng, đạo cụ không có trọng lượng, giống game engine | Chuyển động và vật lý | Đã viết điểm tiếp xúc, chuyển trọng lượng, trạng thái đang di chuyển chưa; tổng lượng động tác có vượt quá thời lượng không |
+| Máy vừa nhúc nhích là không gian vỡ, vượt trục, dịch chuyển tức thời, đạo cụ nhân đôi thành hai | Không gian và tỷ lệ | Mỗi cảnh có một bản đồ không gian bất biến không; đã viết trục máy, khoảng cách mốc địa hình và số lượng vật thể chưa |
+| Mặt đang diễn còn cơ thể nghỉ ngơi, mắt vô hồn, diễn viên quần chúng đồng bộ nhau | Diễn xuất | Có mục tiêu và chiến thuật chưa; phản ứng có sớm hơn cuối câu thoại không; mỗi 1–2 giây có vi sự kiện khả kiến nào không |
+| Lời thoại, khẩu hình, âm sắc trôi lệch qua các cú máy | Lời thoại và âm thanh | Khối mô tả âm sắc có nhất quán từng chữ một không; người không nói có viết rõ môi khép tĩnh không |
+| Người hoặc vật ở cú máy trước lẫn vào cú máy này, dư ra một người | Ngữ cảnh | Trong nội dung chính có viết "trước đó, như trên, tiếp cú máy trước" không; tham chiếu có chỉ gắn những gì xuất hiện trong cú máy này không |
+| Càng cấm càng xuất hiện | Phủ định | Trong phần mô tả có viết "không được X" không; đổi sang trạng thái khẳng định |
+| Ánh sáng viền hoặc ánh sáng studio trên bảng tham chiếu lọt vào mọi cú máy | Ranh giới giữa bảng tham chiếu và cú máy | Trên bảng tham chiếu có ánh sáng viền hoặc ánh sáng studio không; bảng tham chiếu chỉ truyền đạt danh tính, cấu trúc và màu gốc |
 
-然后按五档**一次只上一档**：
+Sau đó leo theo 5 nấc, **mỗi lần chỉ tăng một nấc**:
 
-1. **改词**：描述、单位、视角、锁。最便宜，第一次失败只许动这一档。
-2. **改参考或资产**：同一处第二次坏，才允许动资产。只坏过一次就重做板，会把好板重做三遍而问题还在提示词里。
-3. **改参数**：换条数、换时长、换视角、唱歌镜临时关生成音频。
-4. **改内容**：动作在时长内做不完、复杂动作放在中段，回分镜改：过渡动作改成已到达的状态，一镜两个大动作拆开。
-5. **只能绕**：模型先验，见四。
+1. **Sửa prompt**: mô tả, đơn vị, góc nhìn, các khóa. Chi phí thấp nhất, lần thất bại đầu tiên chỉ được phép động vào nấc này.
+2. **Sửa tham chiếu hoặc tài sản**: cùng một chỗ hỏng đến lần thứ hai mới được phép động vào tài sản. Mới hỏng một lần đã làm lại bảng tham chiếu thì sẽ làm lại bảng tốt tới ba lần trong khi vấn đề vẫn nằm ở prompt.
+3. **Sửa tham số**: đổi số đoạn, đổi thời lượng, đổi góc nhìn, cú máy hát tạm tắt tạo âm thanh.
+4. **Sửa nội dung**: động tác không làm kịp trong thời lượng, động tác phức tạp đặt ở đoạn giữa thì quay lại Storyboard sửa: đổi động tác chuyển tiếp thành trạng thái đã hoàn thành, tách hai động tác lớn trong một cú máy ra riêng.
+5. **Chỉ có thể đi vòng**: thiên kiến sẵn có của model, xem mục IV.
 
-三条纪律：**只补失败的那一段**，不整条重写——会把对的部分一起丢掉，下一版也没法比较。**回读参考素材，不回读上一版提示词**——连续几版都打在错的那一端，通常是描述已经和素材脱钩。**说得出错在哪一层再改**；文本自检通过但结果仍偏，记为生成偏差，不倒推改剧情，也不承诺改几句就一定成。
+Ba kỷ luật: **Chỉ vá đúng đoạn bị lỗi**, không viết lại toàn bộ — làm vậy sẽ vứt bỏ luôn phần đã đúng và phiên bản sau cũng không thể đối chiếu. **Đọc lại tư liệu tham chiếu, không đọc lại prompt phiên bản trước** — nhiều phiên bản liên tiếp đều lệch về cùng một phía sai thường là do mô tả đã tách rời khỏi tư liệu. **Nói rõ được sai ở tầng nào rồi mới sửa**; nếu văn bản tự kiểm tra đã đạt nhưng kết quả vẫn lệch thì ghi nhận là sai lệch tạo sinh, không suy ngược lại để sửa cốt truyện, và cũng không cam kết sửa vài câu là chắc chắn thành công.
 
-## 三、同词重抽，还是改
+## III. Tạo lại với cùng prompt, hay là sửa
 
-| 类别 | 例子 | 处置 |
+| Phân loại | Ví dụ | Cách xử lý |
 |---|---|---|
-| 抽得出来 | 构图轻微偏、光比略偏、手位高低、动作快慢、表演的随机细节 | 同词重抽 |
-| 抽不出来 | 身份漂移、越轴瞬移、漂浮穿模、镜头性格错、参考构图被继承、冒出文字水印、群像同步 | 改词 / 改参考 |
-| 灰区 | 复杂手部、多人对话、镜面水面、拥挤人群 | 先拆镜降难度，再给小预算 |
+| Tạo lại ra được | Bố cục lệch nhẹ, tỷ lệ sáng tối hơi lệch, vị trí tay cao thấp, tốc độ động tác nhanh chậm, chi tiết ngẫu nhiên của diễn xuất | Tạo lại với cùng prompt |
+| Tạo lại không ra được | Trôi danh tính, vượt trục và dịch chuyển tức thời, trôi lơ lửng và xuyên vật thể, sai đặc tính ống kính, bố cục ảnh tham chiếu bị kế thừa cứng, tự mọc chữ hoặc watermark, quần thể đồng bộ động tác | Sửa prompt / Sửa tham chiếu |
+| Vùng xám | Bàn tay phức tạp, đối thoại nhiều người, mặt gương mặt nước, đám đông chật chội | Tách cú máy giảm độ khó trước, rồi cấp ngân sách nhỏ |
 
-四条纪律：
+Bốn kỷ luật:
 
-1. **一轮只变一个量**：种子、一句措辞、一张参考、换模型，一次只动一样。
-2. **前 2–3 次用原词重抽**，先排除随机性，再谈改词。
-3. **同词三次不中就停**，改词、改参考或拆镜，然后重新数三次。不许在同一条词上抽到第九次。
-4. **命中就归档**，写清它锚住的是什么：脸、光、几何还是构图。
+1. **Một vòng chỉ đổi một biến số**: seed, một câu diễn đạt, một ảnh tham chiếu, đổi model — mỗi lần chỉ động vào một thứ.
+2. **2–3 lần đầu tạo lại bằng prompt gốc**, loại trừ yếu tố ngẫu nhiên trước rồi mới bàn đến chuyện sửa prompt.
+3. **Cùng một prompt quá ba lần không trúng thì dừng**, sửa prompt, sửa tham chiếu hoặc tách cú máy, sau đó đếm lại từ đầu ba lần. Không được phép tạo đến lần thứ chín trên cùng một prompt.
+4. **Trúng là lưu trữ ngay**, ghi rõ nó đã neo giữ được yếu tố nào: khuôn mặt, ánh sáng, hình học hay bố cục.
 
-低分辨率里选中不等于成片：记下参数 → 同词升档重跑 → 重新打一次脸分。升档后脸崩、皮肤发蜡，说明这条只在低分辨率成立。
+Được chọn ở độ phân giải thấp không đồng nghĩa với thành phẩm: ghi lại tham số → chạy lại cùng prompt ở mức độ phân giải cao hơn → chấm lại điểm khuôn mặt một lần nữa. Nếu sau khi nâng độ phân giải mà mặt vỡ, da bóng sáp thì chứng tỏ bản này chỉ đứng vững ở độ phân giải thấp.
 
-## 四、修不了的：模型先验
+## IV. Những thứ không sửa được: Thiên kiến sẵn có của model
 
-连改两版仍同一症状，先在这张表里裁定。命中就换结构，不再加描述。
+Sửa liền hai phiên bản vẫn cùng một triệu chứng thì đối chiếu phán quyết trong bảng này trước. Trúng mục nào thì đổi cấu trúc ngay, không thêm mô tả nữa.
 
-| 看到的 | 病因 | 怎么办 |
+| Điều nhìn thấy | Nguyên nhân gốc | Cách xử lý |
 |---|---|---|
-| 平光、脸被补亮 | 补光先验 | 半可修：写死逆光曝光、允许脸进深阴影；仍平就改侧逆光构图或夜景 |
-| 越禁越出现 | 否定把概念注入画面 | 可修：改正面句，两侧夹住 |
-| 15 人以上塌成 3–5 人 | 人群被当成可数个体 | 绕：人群当资产 + 前景配角，写边缘身体不写人数 |
-| 写"超广角"一拍脸就变形 | 取最广的刻板印象 | 绕：写度数加距离 |
-| 复合运镜被平均 | 一镜两种运镜 | 绕：只留一条主轴 |
-| 嘴对空、拒绝唱歌 | 能力缺失 | 绕：先录轨、关生成音频、锁嘴型、后期铺轨 |
-| 形容词没有约束力 | 装饰词扩大采样空间 | 可修：换成可检查的事实 |
-| 尾条只剩一两秒 | 时长机制 | 绕：重排条数，改成均分 |
-| 器材词几乎无效 | 视频模型不认器材 | 绕：视频写结果，器材词只给图片 |
+| Ánh sáng bẹt, mặt bị bù sáng | Thiên kiến bù sáng | Sửa được một phần: viết cứng phơi sáng ngược sáng, cho phép khuôn mặt đi vào vùng tối sâu; vẫn bẹt thì đổi sang bố cục ngược sáng chếch bên hoặc cảnh đêm |
+| Càng cấm càng xuất hiện | Phủ định lại bơm khái niệm vào khung hình | Sửa được: đổi sang câu khẳng định, kẹp chặt từ hai phía |
+| Trên 15 người bị sụp xuống còn 3–5 người | Đám đông bị xem như các cá thể đếm được | Đi vòng: xem đám đông như tài sản nền + diễn viên phụ tiền cảnh, viết cơ thể ở rìa khung hình chứ không viết số lượng người |
+| Viết "góc siêu rộng" hễ quay mặt là bị méo | Model lấy khuôn mẫu rập khuôn rộng nhất | Đi vòng: viết số độ cộng với khoảng cách |
+| Vận động máy phức hợp bị trung bình hóa | Hai kiểu vận động máy trong một cú máy | Đi vòng: chỉ giữ lại một trục chính |
+| Miệng khớp khoảng không, từ chối hát | Thiếu hụt năng lực | Đi vòng: thu âm trước, tắt tạo âm thanh, khóa khẩu hình, hậu kỳ lồng âm thanh sau |
+| Tính từ không có lực ràng buộc | Từ trang trí làm phình không gian lấy mẫu | Sửa được: đổi thành các sự kiện thực tế có thể kiểm tra được |
+| Đoạn cuối chỉ còn một hai giây | Cơ chế phân bổ thời lượng | Đi vòng: sắp xếp lại số đoạn, đổi thành chia đều |
+| Từ khóa thiết bị quay hầu như vô hiệu | Model video không nhận biết thiết bị | Đi vòng: video viết kết quả thị giác, từ khóa thiết bị chỉ dùng cho ảnh tĩnh |
 
-裁定成"绕"的，把绕法写进项目状态文件，下一版直接用。
+Mục nào được phán quyết là "Đi vòng", hãy ghi cách đi vòng đó vào tệp trạng thái dự án để phiên bản sau dùng thẳng.
 
-## 五、止损：看失败同不同形
+## V. Cắt lỗ: Xem thất bại có đồng dạng hay không
 
-- **每次坏在同一处（同形）** → 只改那一行词，别动结构。
-- **每次坏法都不一样（不同形）** → 简化镜头，不简化句子：拆两半、删一个动作、换角度。
-- 同一镜换到十几版还没过，就换镜头，不换句子。到这一步说明它已在模型能力边界外，继续打是沉没成本。
-- 过了止损线不再提交原措辞。只删形容词没有用——镜头本身装不下，删词救不了。
+- **Mỗi lần đều hỏng ở cùng một chỗ (đồng dạng)** → chỉ sửa đúng dòng prompt đó, đừng động vào cấu trúc.
+- **Mỗi lần hỏng một kiểu khác nhau (khác dạng)** → đơn giản hóa cú máy, không đơn giản hóa câu chữ: tách làm đôi, bỏ một động tác, đổi góc máy.
+- Cùng một cú máy đổi tới mười mấy phiên bản vẫn chưa đạt thì đổi cú máy, không đổi câu chữ nữa. Đến bước này chứng tỏ nó đã nằm ngoài giới hạn năng lực của model, tiếp tục đánh vào chỉ là chi phí chìm.
+- Đã vượt ngưỡng cắt lỗ thì không gửi lại câu chữ gốc nữa. Chỉ xóa tính từ cũng vô ích — bản thân cú máy không chứa nổi thì xóa chữ không cứu được.
 
-> 例：门怎么都撞不开，演员在门口磨蹭后冻住。解法是把"已在破门中"写到这一条开头，接近的过程另起一镜。
+> Ví dụ: Húc cửa mãi không mở được, diễn viên loay hoay ở cửa rồi đứng đơ ra. Cách giải quyết là viết "đã ở trong trạng thái đang phá cửa" vào đầu đoạn này, còn quá trình tiến lại gần thì tách thành một cú máy khác.
 
-## 六、失败先归到一个词
+## VI. Khi thất bại, quy về một từ khóa trước
 
-返工时先问：这次失败能不能归到**一个词**？能，就记进项目的触发词台账，按词族清，不按单词清：
+Khi làm lại, hãy hỏi trước: lần thất bại này có quy về được **một từ khóa** không? Nếu có, hãy ghi vào sổ theo dõi từ kích hoạt của dự án, dọn theo nhóm từ chứ không dọn theo từng từ đơn lẻ:
 
-| 触发词（词族） | 模型实际做了什么 | 改成什么 |
+| Từ kích hoạt (nhóm từ) | Model thực tế đã làm gì | Đổi thành gì |
 |---|---|---|
-| 柔、柔和、轻轻地 | 柔光、柔焦、软影 | 低、轻、小、微弱 |
+| mềm mại, dịu nhẹ, khẽ khàng (nhóm từ gốc: 柔、柔和、轻轻地) | Ánh sáng dịu, soft focus (lấy nét mềm), bóng đổ mềm | Thấp, nhẹ, nhỏ, yếu ớt |
 
-只记"眼睛看起来很假"这种现象，下次无法检索，照犯；只记单词不记词族，"轻柔"就会漏掉。
+Nếu chỉ ghi lại hiện tượng kiểu "mắt trông rất giả", lần sau sẽ không thể tra cứu và vẫn mắc lại y nguyên; nếu chỉ ghi từ đơn lẻ mà không ghi nhóm từ, thì từ "dịu nhẹ" (轻柔) sẽ bị lọt lưới.
 
-## 七、把判断固化成规则
+## VII. Đóng khung phán đoán thành quy tắc
 
-规则库是伤疤录，不是美学宣言：只有"因为没写它而废过一个镜头"的判断才值得固化。写之前过三问：
+Kho quy tắc là sổ ghi vết sẹo, không phải tuyên ngôn thẩm mỹ: chỉ những phán đoán kiểu "từng làm hỏng một cú máy vì không viết nó" mới đáng được cố định hóa. Trước khi viết, trả lời ba câu hỏi:
 
-1. 跨镜会复现吗？偶发的只记日志。
-2. 能绑到具体的块或槽吗？答不出"改哪里"的不写。
-3. 只在这部片成立吗？是就写进项目状态文件或画布上的规则节点；跨片都成立，才提议改进本 skill 的方法论。
+1. Có lặp lại qua các cú máy khác không? Nếu chỉ xảy ra ngẫu nhiên thì chỉ ghi nhật ký.
+2. Có gắn được vào khối hoặc vị trí cụ thể nào không? Không trả lời được "sửa ở đâu" thì không viết.
+3. Chỉ đúng trong bộ phim này thôi sao? Nếu đúng thì ghi vào tệp trạng thái dự án hoặc node quy tắc trên canvas; chỉ khi đúng xuyên suốt nhiều phim mới đề xuất cải tiến phương pháp luận của skill này.
 
-条目一律三段式：**症状 → 修法 → 放进哪一块**。新坑追加新条目，旧条目不重排不删除。规则写了不等于被遵守：定期拿几条已通过的提示词回查，规则没被执行就补，不把"写进文档"当成"生效"。
+Mọi mục đều theo cấu trúc ba phần: **Triệu chứng → Cách sửa → Đặt vào khối nào**. Gặp lỗi mới thì nối thêm mục mới, mục cũ không sắp xếp lại và không xóa bỏ. Viết quy tắc không đồng nghĩa với việc quy tắc được tuân thủ: định kỳ lấy vài prompt đã đạt để đối chiếu kiểm tra lại, quy tắc nào chưa được thực thi thì bổ sung ngay, không coi "đã viết vào tài liệu" là "đã có hiệu lực".

@@ -1,137 +1,137 @@
-# 访谈播客
+# Podcast phỏng vấn
 
-交付**一段对话里被剪出来的判断链**：他为什么这么想、被什么逼出来的、什么条件下他自己会推翻。判据：没听过原片的人只看这一条，能不能说出嘉宾的一个判断和它的前提？只记住一句狠话，就是切片失败。主体是两个人的关系，信息藏在追问里，不在旁白里。
+Bàn giao **một chuỗi lập luận được cắt ra từ cuộc đối thoại**: tại sao họ nghĩ như vậy, điều gì đã thúc đẩy họ, và trong điều kiện nào chính họ sẽ tự bác bỏ. Tiêu chí: người chưa từng nghe bản gốc chỉ xem riêng clip này có thể nêu được một nhận định của khách mời cùng tiền đề của nó không? Nếu chỉ nhớ mỗi một câu nói sốc thì đoạn cắt đó coi như thất bại. Chủ thể là mối quan hệ giữa hai người, thông tin nằm trong những câu hỏi truy vấn chứ không nằm trong lời bình.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：双人或多人的长对谈、嘉宾访谈、圆桌；从直播或录制里二次剪出的观点切片。
-- 不适用：单人讲授 → `scienceExplainer.md` / `courseVideo.md` / `lectureClips.md`；以被访者为素材的人物片 → `documentariesAndEvents/personalDocumentary.md`；连麦卖货 → `ecommerceAds/`；虚构对话 → `shortDrama/`。
-- **前提**：主线是剪辑，生成只补空镜与图形——如果用户只要纯剪辑、不需要任何生成，按 `sopRouting.md` 一说明边界。
+- Áp dụng: Đối thoại dài hai người hoặc nhiều người, phỏng vấn khách mời, tọa đàm bàn tròn; các clip cắt quan điểm trích từ livestream hoặc bản ghi hình.
+- Không áp dụng: Một người giảng giải → `scienceExplainer.md` / `courseVideo.md` / `lectureClips.md`; phim chân dung lấy nhân vật được phỏng vấn làm tư liệu → `documentariesAndEvents/personalDocumentary.md`; livestream bán hàng nối máy → `ecommerceAds/`; đối thoại hư cấu → `shortDrama/`.
+- **Tiền đề**: Tuyến chính là dựng phim, việc tạo sinh AI chỉ dùng để bù cảnh trung gian (B-roll) và đồ họa — nếu người dùng chỉ cần dựng thuần túy, không cần tạo sinh bất kỳ thứ gì, giải thích ranh giới theo mục I của `sopRouting.md`.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc khi khởi động
 
-一次一个，每个给两个具体选项。
+Hỏi từng câu một, mỗi câu đưa ra hai lựa chọn cụ thể.
 
-1. **给谁听？** "想听这个人怎么想事，还是想听一件具体的事？"——前者剪观点，后者剪情节。
-2. **几轨素材？** "分轨录的，还是只有一路混录？"——混录只能整段用，跳剪会破音。
-3. **一条长的，还是一串短的？** "20–60 分钟完整版，还是 30–60 秒观点切片？"
+1. **Cho ai nghe?** "Muốn nghe người này tư duy về sự việc như thế nào, hay muốn nghe một câu chuyện cụ thể?"——Vế trước dựng theo quan điểm, vế sau dựng theo tình tiết.
+2. **Tư liệu mấy track âm thanh?** "Thu tách track riêng, hay chỉ có một đường mix chung?"——Bản mix chung chỉ có thể dùng nguyên đoạn, jump cut sẽ bị vỡ tiếng.
+3. **Một bản dài, hay một chuỗi clip ngắn?** "Bản đầy đủ 20–60 phút, hay các clip quan điểm 30–60 giây?"
 
-"你看着办"就落：分轨双人、45 秒切片、原话保留，说明可推翻。
+Nếu trả lời "tùy bạn quyết định", chốt phương án: hai người tách track, clip 45 giây, giữ nguyên lời gốc, kèm ghi chú có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 长版时长 | 20–60 分钟 | 一集装不下，按"问题"拆两集 |
-| 切片时长 | 30–60 秒 | 钩子型取 30 秒；干货型 45–60 秒 |
-| 切片产出 | 每 6–8 分钟原片 1 条 | 60 分钟原片出 7–10 条；少于 7 条回 S2 重切，不硬凑 |
-| 字幕 | 全程硬字幕；切片关键词高亮 | 静音可读 |
-| 机位 | 主机位中景 + 反打 + 手部桌面特写 | 只有一台机器时用不超过 1.15 倍的数字变焦做假反打 |
-| 剪辑纪律 | 不剪掉限定条件只留结论；不把假设说成事实；切片第一句在原片里必须成立 | |
+| Thời lượng bản dài | 20–60 phút | Nếu một tập không chứa hết, tách làm hai tập theo "câu hỏi" |
+| Thời lượng clip cắt | 30–60 giây | Dạng hook lấy 30 giây; dạng kiến thức cô đọng lấy 45–60 giây |
+| Sản lượng clip cắt | 1 clip trên mỗi 6–8 phút bản gốc | Bản gốc 60 phút ra 7–10 clip; ít hơn 7 clip thì quay lại S2 cắt lại, không gượng ép cho đủ |
+| Phụ đề | Phụ đề cứng xuyên suốt; highlight từ khóa ở clip cắt | Tắt tiếng vẫn đọc hiểu được |
+| Góc máy | Máy chính góc trung cảnh (MS) + góc đảo chiều (reverse shot) + cận cảnh tay và mặt bàn | Nếu chỉ có một máy thì dùng zoom số tối đa 1,15 lần để giả lập góc đảo chiều |
+| Kỷ luật dựng | Không cắt bỏ điều kiện giới hạn chỉ giữ kết luận; không biến giả định thành sự thật; câu đầu tiên của clip cắt phải đứng vững trong ngữ cảnh bản gốc | |
 
-## 四、结构
+## IV. Cấu trúc
 
-长版按"问题"分章，不按时间分章；每章标题是一句能被搜索的问句：
+Bản dài chia chương theo "câu hỏi", không chia theo thời gian; tiêu đề mỗi chương là một câu hỏi có thể tìm kiếm được:
 
-| 段落 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Tỷ trọng | Phân đoạn này cần hoàn thành điều gì |
 |---|---|---|
-| 冷开场 | 0–3% | 一句最有信息量的原话或一个反问 |
-| 他是谁 | 3–6% | 只给理解下面这段所必需的那一条身份 |
-| 第一问 | 6–25% | 把他放回具体处境：当时能选什么、不能选什么 |
-| 追问 | 25–55% | 追一层代价、一个反例——访谈和聊天的分界 |
-| 翻面 | 55–75% | 他自己推翻自己一次，或承认一件不利的事 |
-| 回到当下 | 75–92% | 这段经历改变了他现在哪个做法 |
-| 收 | 92–100% | 一句他自己的话，不加主持人总结 |
+| Mở đầu lạnh (Cold open) | 0–3% | Một câu nói gốc giàu thông tin nhất hoặc một câu hỏi vặn lại |
+| Họ là ai | 3–6% | Chỉ cung cấp đúng một thông tin danh tính cần thiết để hiểu đoạn dưới |
+| Câu hỏi đầu tiên | 6–25% | Đặt họ trở lại hoàn cảnh cụ thể: lúc đó có thể chọn gì, không thể chọn gì |
+| Truy vấn | 25–55% | Hỏi sâu thêm một tầng cái giá phải trả, một phản ví dụ — ranh giới giữa phỏng vấn và trò chuyện |
+| Lật ngược vấn đề | 55–75% | Tự họ bác bỏ chính mình một lần, hoặc thừa nhận một điều bất lợi |
+| Trở về hiện tại | 75–92% | Trải nghiệm đó đã thay đổi cách làm nào của họ ở hiện tại |
+| Kết | 92–100% | Một câu nói của chính họ, không thêm phần tóm tắt của người dẫn |
 
-切片 60 秒：
+Clip cắt 60 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này cần hoàn thành điều gì |
 |---|---|---|---|
-| 钩子 | 0–3 秒 | 0–5% | 结论或反常识原话，直接开口 |
-| 身份 | 3–9 秒 | 5–15% | 谁、在什么位置上说；一句字幕解决 |
-| 追问 | 9–51 秒 | 15–85% | 一个追问 + 他给出的理由与代价；没有追问就回原片重切 |
-| 落点 | 51–60 秒 | 85–100% | 一句可复述的话，或"完整版见主页" |
+| Hook | 0–3 giây | 0–5% | Kết luận hoặc câu nói gốc đi ngược nhận thức thông thường, vào thẳng vấn đề |
+| Danh tính | 3–9 giây | 5–15% | Ai đang nói, nói từ vị thế nào; xử lý gọn bằng một dòng phụ đề |
+| Truy vấn | 9–51 giây | 15–85% | Một câu truy vấn + lý do và cái giá họ đưa ra; không có truy vấn thì quay về bản gốc cắt lại |
+| Điểm rơi | 51–60 giây | 85–100% | Một câu có thể thuật lại dễ dàng, hoặc "xem bản đầy đủ tại trang chủ" |
 
-三条硬约束：切片第一秒必须有人正在说话；字幕只能补身份，不能补因果；长版删掉的内容切片不能复活（两版共用一份"已删清单"）。
+Ba ràng buộc cứng: giây đầu tiên của clip cắt phải có người đang nói; phụ đề chỉ được bổ sung danh tính, không được bổ sung quan hệ nhân quả; nội dung đã bị cắt bỏ ở bản dài không được phép hồi sinh trong clip cắt (hai phiên bản dùng chung một "Danh sách đã cắt bỏ").
 
-## 五、资产清单
+## V. Danh mục tài nguyên
 
-| 资产 | 要不要 | 做板 | 说明 |
+| Tài nguyên | Có cần không | Làm bảng chuẩn (board) | Giải thích |
 |---|---|---|---|
-| 场地主视图 | 必须 | 是（仅当要生成空镜时） | 谁坐哪、灯从哪来、背景有什么；跨期复用 |
-| 出镜人 | 必须 | **不做板** | 真人只走实拍，不生成 |
-| 身份条 / 引用卡 | 必须 | 图形规范 | 全片同版式 |
-| 关键词卡 | 切片要 | 图形规范 | 一屏不超过 6 字 |
-| 空镜与桌面插入 | 转场用 | 否 | 当天拍的优先 |
-| 转写稿 | 必须 | — | 逐句时间码按稿选段 |
+| Ảnh tổng quan bối cảnh | Bắt buộc | Có (chỉ khi cần tạo sinh B-roll) | Ai ngồi đâu, ánh sáng tới từ đâu, hậu cảnh có gì; tái sử dụng qua nhiều kỳ |
+| Người lên hình | Bắt buộc | **Không làm bảng chuẩn** | Người thật chỉ dùng quay thực tế, không tạo sinh |
+| Thanh danh tính / Thẻ trích dẫn | Bắt buộc | Quy chuẩn đồ họa | Đồng bộ một bố cục cho cả video |
+| Thẻ từ khóa | Clip cắt cần | Quy chuẩn đồ họa | Một màn hình không quá 6 chữ |
+| B-roll và cảnh chèn mặt bàn | Dùng chuyển cảnh | Không | Ưu tiên cảnh quay cùng ngày hôm đó |
+| Bản gỡ băng (Transcript) | Bắt buộc | — | Chọn đoạn dựa theo mã thời gian từng câu trên bản gỡ băng |
 
-**不做证明性画面**：聊天记录、证件、病历、判决书用真实素材或不做；生成一张"看起来像真的"截图，是这个类目最严重的失败。
+**Không tạo hình ảnh mang tính chứng minh**: tin nhắn trò chuyện, giấy tờ tùy thân, hồ sơ bệnh án, bản án phải dùng tư liệu thật hoặc không dùng; tạo sinh một ảnh chụp màn hình "trông như thật" là lỗi nghiêm trọng nhất ở thể loại này.
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、四、五、八 | 不写剧本，写"问题清单 + 章节表"：一章一个问句，按追问链排 |
-| S2–S3 | — | 只做场地主视图（需要补空镜时）与字幕卡模板；人物不做板 |
-| S4 | [光与色](../../methods/lightingAndColor.md) 七；[提示词写法](../../methods/promptWriting.md) 二 | 只给空镜、桌面插入写提示词；与现场同一套光、同一色温；每条注明"补拍"或"插入"，不冒充现场 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 主线是剪辑：多机位对齐、跳剪、去口癖与长停顿 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 原声不换配音；响度统一；关键词高亮，不做满屏花字 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) I, IV, V, VIII | Không viết kịch bản thoại, viết "Danh sách câu hỏi + Bảng chương": mỗi chương một câu hỏi, sắp xếp theo chuỗi truy vấn |
+| S2–S3 | — | Chỉ làm ảnh tổng quan bối cảnh (khi cần bù B-roll) và mẫu thẻ phụ đề; nhân vật không làm bảng chuẩn |
+| S4 | [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) VII; [Cách viết Prompt](../../methods/promptWriting.md) II | Chỉ viết Prompt cho B-roll và cảnh chèn mặt bàn; dùng cùng hệ thống ánh sáng và nhiệt độ màu với hiện trường; mỗi mục ghi rõ "quay bổ sung" hoặc "chèn thêm", không mạo danh cảnh quay trực tiếp |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Tuyến chính là dựng phim: đồng bộ đa góc máy, jump cut, cắt bỏ từ đệm và khoảng lặng dài |
+| S6 | [Âm thanh](../../methods/sound.md) IX; [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) VI | Giữ nguyên giọng gốc không thay lồng tiếng; chuẩn hóa âm lượng (loudness); highlight từ khóa, không làm chữ màu mè kín màn hình |
 
-本类目用不上：故事与剧作、资产设计的角色部分、表演与动作。
+Không dùng tới ở thể loại này: cốt truyện và biên kịch, phần nhân vật trong thiết kế tài nguyên, diễn xuất và hành động.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定交付形态（长版 + 几条切片） | 规格 |
-| S1 | 问题清单 + 章节表 + 切片候选 | 章节表 + 候选段（带时间码） |
-| S2 | 盘人、场地、旧素材；转写稿切候选段 | 素材表 |
-| S3 | 场地主视图、字幕卡模板 | 模板 |
-| S4 | 空镜与图形动画提示词（可空） | 补镜清单 |
-| S5 | 剪辑长版 → 切片 | 长版 + 切片 |
-| S6 | 字幕、响度、关键词 | 混音 + 字幕 |
-| S7 | 长版与切片分开验收；附已删清单 | 成片 + 附件 |
+| S0 | Chốt hình thức bàn giao (bản dài + số lượng clip cắt) | Quy cách |
+| S1 | Danh sách câu hỏi + Bảng chương + ứng viên clip cắt | Bảng chương + đoạn ứng viên (kèm mã thời gian) |
+| S2 | Rà soát người, bối cảnh, tư liệu cũ; cắt đoạn ứng viên trên bản gỡ băng | Bảng tư liệu |
+| S3 | Ảnh tổng quan bối cảnh, mẫu thẻ phụ đề | Mẫu (Template) |
+| S4 | Prompt cho B-roll và hoạt họa đồ họa (có thể trống) | Danh sách cảnh bổ sung |
+| S5 | Dựng bản dài → clip cắt | Bản dài + clip cắt |
+| S6 | Phụ đề, độ lớn âm lượng, từ khóa | Bản mix âm thanh + phụ đề |
+| S7 | Nghiệm thu riêng bản dài và clip cắt; đính kèm danh sách đã cắt bỏ | Thành phẩm + phụ lục |
 
-## 八、验收清单
+## VIII. Danh sách kiểm tra nghiệm thu
 
-- [ ] 长版 20–60 分钟；每章标题是一句问句
-- [ ] 冷开场第一句在原片里成立
-- [ ] 切片 30–60 秒；60 分钟原片出 7–10 条
-- [ ] 每个切片第一秒有人在说话，6 秒内知道在讲什么
-- [ ] 每段追问后面有一层代价或一个反例
-- [ ] 没有旁白替嘉宾总结
-- [ ] 字幕与转写稿逐字核对
+- [ ] Bản dài 20–60 phút; tiêu đề mỗi chương là một câu hỏi
+- [ ] Câu đầu tiên của phần mở đầu lạnh đứng vững trong bản gốc
+- [ ] Clip cắt 30–60 giây; 60 phút bản gốc cho ra 7–10 clip
+- [ ] Mỗi clip cắt ngay giây đầu tiên phải có người đang nói, trong vòng 6 giây biết được đang nói về chuyện gì
+- [ ] Sau mỗi đoạn truy vấn có thêm một tầng cái giá phải trả hoặc một phản ví dụ
+- [ ] Không có lời bình tóm tắt thay cho khách mời
+- [ ] Phụ đề được đối chiếu từng chữ với bản gỡ băng
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 长版像录音转写 | 按时间剪 | 一章一个问句，删寒暄与重复 |
-| 切片点开不知道在讲什么 | 从半句话开始 | 前 3 秒给结论，3–9 秒一句字幕补身份 |
-| 意思被剪歪 | 钩子句离开上下文不成立 | 换钩子，或在钩子后立刻补前提 |
-| 竖版裁得只剩半张脸 | 直接中心裁 | 上下分屏或焦点跟随，按人物位置重排 |
-| 混录素材跳剪破音 | 只有一路音轨 | 不跳剪，用插入镜与字幕卡遮断点 |
-| 主持人话比嘉宾多 | 追问变成了发言 | 追问只留一句，其余剪掉 |
+| Bản dài giống như bản gỡ băng thu âm | Dựng theo trình tự thời gian | Mỗi chương một câu hỏi, xóa bỏ lời chào hỏi xã giao và đoạn lặp lại |
+| Bấm vào clip cắt không hiểu đang nói gì | Bắt đầu từ một câu nói dở chừng | 3 giây đầu đưa kết luận, giây 3–9 dùng một dòng phụ đề bổ sung danh tính |
+| Ý nghĩa bị cắt sai lệch | Câu hook tách khỏi ngữ cảnh không còn đúng | Đổi hook khác, hoặc bổ sung tiền đề ngay sau hook |
+| Bản dọc cắt xén chỉ còn nửa khuôn mặt | Cắt thẳng vào trung tâm khung hình | Chia màn hình trên dưới hoặc bám theo tâm điểm, sắp xếp lại theo vị trí nhân vật |
+| Tư liệu mix chung bị vỡ tiếng khi jump cut | Chỉ có một track âm thanh | Không jump cut, dùng cảnh chèn và thẻ phụ đề để che điểm ngắt |
+| Người dẫn nói nhiều hơn khách mời | Truy vấn biến thành phát biểu | Câu truy vấn chỉ giữ lại một câu, phần còn lại cắt bỏ |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định, nội dung dự án viết theo thực tế.
 
-- 需求："我们录了一期 60 分钟的对谈，嘉宾是做了 20 年的乡村医生。"
-- 落值：分轨双人；长版 45 分钟 + 8 条切片；原话保留。
-- 一句话：看完能说出"他三次拒绝进城，代价是一年只见女儿四次"。
+- Yêu cầu: "Chúng tôi vừa thu một buổi trò chuyện 60 phút, khách mời là bác sĩ thôn đã làm nghề 20 năm."
+- Chốt phương án: hai người tách track; bản dài 45 phút + 8 clip cắt; giữ nguyên lời gốc.
+- Tóm tắt một câu: Xem xong có thể nói được "ông đã ba lần từ chối lên thành phố, cái giá là một năm chỉ gặp con gái bốn lần".
 
-章节表（每章一个问句）：
+Bảng chương (mỗi chương một câu hỏi):
 
-| 章 | 问句标题 | 原片时间码 |
+| Chương | Tiêu đề câu hỏi | Mã thời gian bản gốc |
 |---|---|---|
-| 1 | 一个村医一天要走多少路？ | 00:03:20–00:11:40 |
-| 2 | 为什么三次拒绝城里的医院？ | 00:11:40–00:24:10 |
-| 3 | 他什么时候想过放弃？ | 00:24:10–00:36:00 |
-| 4 | 现在他每天先做哪件事？ | 00:36:00–00:44:30 |
+| 1 | Một bác sĩ thôn một ngày phải đi bao nhiêu cây số? | 00:03:20–00:11:40 |
+| 2 | Tại sao ba lần từ chối bệnh viện trên thành phố? | 00:11:40–00:24:10 |
+| 3 | Khi nào ông từng nghĩ đến chuyện bỏ cuộc? | 00:24:10–00:36:00 |
+| 4 | Hiện tại mỗi ngày việc đầu tiên ông làm là gì? | 00:36:00–00:44:30 |
 
-切片 60 秒（取自第 2 章）：0–3 秒"我拒绝过三次进城。"；3–9 秒字幕"乡村医生，从业 20 年"；9–51 秒主持人追问"第三次为什么也拒绝"，他讲出代价："那年村里只剩我一个医生，我女儿在城里上学，一年见四次。"；51–60 秒落点"完整版见主页"。
+Clip cắt 60 giây (lấy từ chương 2): 0–3 giây "Tôi đã ba lần từ chối lên thành phố."; 3–9 giây phụ đề "Bác sĩ thôn, làm nghề 20 năm"; 9–51 giây người dẫn truy vấn "Tại sao lần thứ ba ông vẫn từ chối", ông kể ra cái giá: "Năm đó cả làng chỉ còn mình tôi là bác sĩ, con gái tôi đi học trên thành phố, một năm gặp nhau bốn lần."; 51–60 giây điểm rơi "Xem bản đầy đủ tại trang chủ".
 
-最容易错的一处：钩子只剪"我拒绝过三次进城"，后面的前提没跟上，听起来像在炫耀。钩子之后立刻补"那年村里只剩我一个医生"。
+Chỗ dễ sai nhất: hook chỉ cắt mỗi câu "Tôi đã ba lần từ chối lên thành phố", tiền đề phía sau không theo kịp, nghe giống như đang khoe khoang. Ngay sau hook phải nối tiếp câu "Năm đó cả làng chỉ còn mình tôi là bác sĩ".

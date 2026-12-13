@@ -1,76 +1,76 @@
-# 输入与剧本
+# Đầu vào và kịch bản
 
-> **Seedance 硬隔离：** 本文件只用于剧本尚未定稿时的创作/改编，或非 Seedance 的文本制作。用户已经给出定稿剧本/时间轴并要求 Seedance 2.0/2.5 提示词时，**不得读取或套用本文件**，直接执行主 `SKILL.md` 内嵌 PART A。尤其不得用本文件的时长、连续性或改编方法覆盖 PART A。
+> **Cách ly cứng cho Seedance:** Tệp này chỉ dùng cho việc sáng tác/chuyển thể khi kịch bản chưa chốt bản chính thức, hoặc cho sản xuất văn bản không phải Seedance. Khi người dùng đã đưa ra kịch bản/timeline đã chốt bản chính thức và yêu cầu prompt cho Seedance 2.0/2.5, **không được đọc hoặc áp dụng tệp này**, mà thực hiện thẳng PART A được nhúng trong `SKILL.md` chính. Đặc biệt không được dùng thời lượng, tính liên tục hoặc phương pháp chuyển thể của tệp này để ghi đè lên PART A.
 
-在写作、小说改编、定稿剧本接入或续作时读取。本次完整剧本是后续资产与视频的剧情依据；“完整”指约定范围，不要求先写整季或整部小说。
+Đọc khi viết mới, chuyển thể tiểu thuyết, tiếp nhận kịch bản đã chốt hoặc làm phần tiếp theo. Kịch bản hoàn chỉnh lần này là căn cứ cốt truyện cho tài nguyên và video về sau; "hoàn chỉnh" có nghĩa là trong phạm vi đã thống nhất, không yêu cầu phải viết xong cả mùa phim hay cả bộ tiểu thuyết trước.
 
-进行创意开发、诊断、大纲或续作构思时读取[故事开发方法](methods/storyDevelopment.md)，用人物选择和事件因果支撑内容；把故事写成剧本、改编心理与对白或解决时长时读取[剧本改编方法](methods/screenAdaptation.md)。方法推导直接写入下述成果。已有定稿仅做制作提取时，按实际疑点查阅，不启动重写。
+Đọc [Phương pháp phát triển câu chuyện](methods/storyDevelopment.md) khi phát triển ý tưởng, chẩn đoán, lập đề cương hoặc lên ý tưởng phần tiếp theo, dùng lựa chọn của nhân vật và quan hệ nhân quả của sự kiện để nâng đỡ nội dung; đọc [Phương pháp chuyển thể kịch bản](methods/screenAdaptation.md) khi viết câu chuyện thành kịch bản, chuyển thể tâm lý với lời thoại hoặc giải quyết bài toán thời lượng. Kết quả suy luận phương pháp được ghi thẳng vào các đầu ra nêu dưới đây. Khi đã có bản chốt chỉ trích xuất dữ liệu sản xuất, chỉ tra cứu theo điểm nghi vấn thực tế, không khởi động việc viết lại.
 
-## 先锁定本次范围
+## Khóa chặt phạm vi lần này trước
 
-从现有消息和文件提取：本次要交什么、采用哪个版本、改编或修改范围、时长或画幅硬要求、语言、风格及声音要求。已有信息直接沿用；确实缺少且会改变作品的再问。
+Trích xuất từ tin nhắn và tệp hiện có: lần này cần bàn giao gì, dùng phiên bản nào, phạm vi chuyển thể hoặc chỉnh sửa, yêu cầu cứng về thời lượng hoặc tỷ lệ khung hình, ngôn ngữ, phong cách và yêu cầu âm thanh. Thông tin đã có thì dùng tiếp ngay; những gì thực sự thiếu và làm thay đổi tác phẩm mới hỏi lại.
 
-实际制作按[画布执行](canvasExecution.md)保存原文、当前剧本和必要简报；收到资料并不意味着获得任意改编范围。只做到文稿阶段仍可在画布文本节点交付，用户明确仅要对话文字或阅读建议时直接回复，不操作画布。
+Việc sản xuất thực tế thực hiện theo [Thực thi trên canvas](canvasExecution.md) để lưu văn bản gốc, kịch bản hiện tại và bản tóm tắt yêu cầu (brief) cần thiết; việc nhận được tư liệu không đồng nghĩa với việc được quyền chuyển thể tùy ý. Nếu chỉ làm tới giai đoạn văn bản thì vẫn có thể bàn giao ở node văn bản trên canvas; khi người dùng nói rõ chỉ cần chữ trong hội thoại hoặc góp ý đọc hiểu thì trả lời trực tiếp, không thao tác trên canvas.
 
-## 小说或故事改编
+## Chuyển thể tiểu thuyết hoặc câu chuyện
 
-1. 读到约定范围的完整原文。长文本分批读取时记录章节或段落覆盖范围、未读部分及下次准确起点；不从摘要或截断内容宣称读完。整部长篇先确定本次选段或分集目标，保留全局人物和未解信息索引。
-2. 提取会影响改编的事件顺序、人物关系、动机、重要对白、时间地点、物件变化和未解问题。简短故事可直接写入制作简报，复杂故事用下表追踪，避免另造一套冗长报告。
-3. 将叙述和心理转为可见行动、可听对白、原文已有旁白或必要的画内文字。涉及新增对白、删并事件、改叙事视角或揭开悬念时，作为改编提案展示；未经确认不冒充原著事实。
-4. 按本次约定的忠实度检查因果和信息覆盖。不得把重要背景只留在幕后人物卡，却声称成片已经表达；也不为了表现背景凭空新增实体人物或解释未知机制。
+1. Đọc đủ toàn bộ văn bản gốc trong phạm vi đã thống nhất. Khi đọc theo đợt đối với văn bản dài, ghi lại phạm vi chương hoặc đoạn đã phủ, phần chưa đọc và điểm bắt đầu chính xác cho lần sau; không được tuyên bố đã đọc xong chỉ từ bản tóm tắt hoặc nội dung bị cắt xén. Với tác phẩm dài kỳ trọn bộ, trước tiên cần xác định đoạn trích chọn hoặc mục tiêu phân tập lần này, giữ lại chỉ mục nhân vật toàn cục và các thông tin chưa giải mã.
+2. Trích xuất trình tự sự kiện, quan hệ nhân vật, động cơ, lời thoại quan trọng, thời gian địa điểm, biến đổi của đồ vật và các vấn đề chưa giải quyết có ảnh hưởng tới chuyển thể. Câu chuyện ngắn có thể viết thẳng vào brief sản xuất, câu chuyện phức tạp dùng bảng dưới đây để theo dõi, tránh đẻ thêm một bộ báo cáo dài dòng.
+3. Chuyển phần tự sự và tâm lý thành hành động nhìn thấy được, lời thoại nghe thấy được, lời bình có sẵn trong nguyên tác hoặc chữ trên khung hình (on-screen text) cần thiết. Khi liên quan đến thêm lời thoại mới, gộp/xóa sự kiện, đổi góc nhìn kể chuyện hoặc lật mở nút thắt, phải trình bày dưới dạng đề xuất chuyển thể; chưa được xác nhận thì không được mạo nhận là sự thật của nguyên tác.
+4. Kiểm tra quan hệ nhân quả và độ phủ thông tin theo mức độ trung thành đã thống nhất lần này. Không được để thông tin nền quan trọng chỉ nằm ở thẻ nhân vật hậu trường mà lại tuyên bố thành phẩm đã thể hiện được; cũng không được tự bịa thêm nhân vật thực thể hoặc giải thích cơ chế chưa biết chỉ để biểu đạt bối cảnh.
 
-| 原文位置或事实 | 本次是否采用 | 剧本中的视听表达 | 改编补充或待确认项 |
+| Vị trí hoặc chi tiết trong nguyên tác | Lần này có sử dụng không | Biểu đạt nghe nhìn trong kịch bản | Bổ sung chuyển thể hoặc mục chờ xác nhận |
 |---|---|---|---|
-| 填实际章节、事件或对白 | 保留、经确认压缩或范围外 | 对应场次、动作、对白、画内文字或旁白 | 仅记实质变化 |
+| Điền chương, sự kiện hoặc lời thoại thực tế | Giữ lại, nén gọn có xác nhận hoặc nằm ngoài phạm vi | Cảnh tương ứng, hành động, lời thoại, chữ trên khung hình hoặc lời bình | Chỉ ghi thay đổi thực chất |
 
-用户要求诊断时指出具体内容问题并给可执行改法；能在授权范围内解决的继续处理，不设置“诊断不通过就永远停工”的关口。
+Khi người dùng yêu cầu chẩn đoán, hãy chỉ ra vấn đề nội dung cụ thể và đưa ra cách sửa thực thi được; những phần giải quyết được trong phạm vi cho phép thì xử lý tiếp, không dựng rào cản kiểu "chẩn đoán không đạt là dừng thi công vĩnh viễn".
 
-## 已定稿剧本直接进入制作
+## Kịch bản đã chốt bản chính thức đưa thẳng vào sản xuất
 
-保存并固定用户指定的原稿版本，保留场号、事件、对白、OS/VO和明确的制作要求。直接提取制作资料，不再进入从零构思、策划、大纲或重新编剧。
+Lưu và cố định phiên bản bản thảo gốc do người dùng chỉ định, giữ nguyên số cảnh, sự kiện, lời thoại, OS/VO và các yêu cầu sản xuất rõ ràng. Trích xuất thẳng tư liệu sản xuất, không quay lại bước lên ý tưởng từ số không, lập đề án, viết đề cương hay biên kịch lại.
 
-可从原稿提取的剧情事实，等价满足后续制作的内容输入；制作简报负责补齐实际执行选择，不要求补出不存在的上游文件。若目标是 Seedance，定稿后直接进入主 PART A，不经过另一套分镜规则。角色未写性别、职业、动机、生平时保持未提及；外形、声线或空间缺项只补本次画面确实需要的设计。
+Các dữ kiện cốt truyện trích xuất được từ bản gốc có giá trị đáp ứng tương đương đầu vào nội dung cho khâu sản xuất tiếp theo; brief sản xuất chịu trách nhiệm lấp đầy các lựa chọn thực thi thực tế, không yêu cầu phải bù thêm tài liệu đầu nguồn không tồn tại. Nếu mục tiêu là Seedance, sau khi chốt bản thảo thì đi thẳng vào PART A chính, không đi qua một bộ quy tắc phân cảnh khác. Nhân vật chưa ghi giới tính, nghề nghiệp, động cơ, tiểu sử thì giữ nguyên là chưa đề cập; phần thiếu về ngoại hình, chất giọng hoặc không gian chỉ bổ sung những thiết kế mà khung hình lần này thực sự cần.
 
-| 制作资料 | 从定稿提取或处理 |
+| Tư liệu sản xuất | Trích xuất hoặc xử lý từ bản chốt |
 |---|---|
-| 剧情和声音 | 按原文保留场次、事件、完整对白及说话人，区分画内对白、画外音、旁白 |
-| 角色与状态 | 出场范围、已知身份、造型、随身物及剧情触发的变化 |
-| 场景和道具 | 实际空间、陈设关系、关键物件的起止状态与持有人 |
-| 规格与视觉 | 沿用明确的时长、画幅、画风；缺少的必要选择给简短提案 |
-| 已有素材 | 指定的图片、视频、音频及采用用途，核实文件和适用范围 |
+| Cốt truyện và âm thanh | Giữ nguyên số cảnh, sự kiện, lời thoại đầy đủ và người nói theo nguyên văn, phân biệt thoại trong hình, thoại ngoài hình (OS), lời bình (VO) |
+| Nhân vật và trạng thái | Phạm vi xuất hiện, thân phận đã biết, tạo hình, vật mang theo bên người và thay đổi do cốt truyện kích hoạt |
+| Bối cảnh và đạo cụ | Không gian thực tế, quan hệ bài trí, trạng thái đầu-cuối và người nắm giữ của các đồ vật mấu chốt |
+| Quy cách và thị giác | Dùng tiếp thời lượng, tỷ lệ khung hình, phong cách hình ảnh đã rõ; đưa ra đề xuất ngắn gọn cho các lựa chọn cần thiết còn thiếu |
+| Tư liệu sẵn có | Ảnh, video, âm thanh đã chỉ định và mục đích sử dụng, xác minh tệp và phạm vi áp dụng |
 
-例如只有定稿剧本和两张已确认角色图时，下一步是检查这些图是否覆盖造型、提取环境及道具需求；不是要求用户补策划书。参考图未覆盖服装或全身时说明实际缺口，只补必要部分，保留身份。
+Ví dụ, nếu chỉ có kịch bản đã chốt và hai ảnh nhân vật đã xác nhận, bước tiếp theo là kiểm tra xem các ảnh đó đã phủ đủ tạo hình chưa, trích xuất nhu cầu môi trường và đạo cụ; không phải yêu cầu người dùng nộp thêm bản kế hoạch dự án. Khi ảnh tham chiếu chưa phủ trang phục hoặc toàn thân thì nêu rõ phần thiếu thực tế, chỉ bổ sung phần cần thiết và giữ nguyên danh tính nhân vật.
 
-若原稿的硬时长与完整对白、动作明显冲突，给出依据及拆段、延长或调整的选择。未获改稿授权时不删台词或改结局，也不把模型支持的时长当作剧情可以容纳的证明。
+Nếu thời lượng cứng của bản thảo gốc xung đột rõ rệt với lời thoại đầy đủ và hành động, hãy đưa ra căn cứ cùng các lựa chọn chia đoạn, kéo dài hoặc điều chỉnh. Khi chưa được ủy quyền sửa bản thảo thì không được cắt lời thoại hay đổi cái kết, cũng không lấy thời lượng mà mô hình hỗ trợ làm bằng chứng rằng cốt truyện có thể nhồi vừa chừng đó.
 
-## 从创意写到可制作剧本
+## Viết từ ý tưởng thành kịch bản sản xuất được
 
-围绕“谁想要什么、遇到什么阻碍、如何行动、付出什么、结果改变了什么”补齐故事。类型、结构与反转服务于本次作品，不强制五段式、固定爆点、固定题材或每场反转。
+Bổ sung câu chuyện xoay quanh "ai muốn gì, gặp trở ngại gì, hành động ra sao, trả giá gì, kết quả thay đổi điều gì". Thể loại, cấu trúc và cú ngoặt (plot twist) phục vụ cho tác phẩm lần này, không ép buộc mô hình năm hồi, điểm bùng nổ cố định, đề tài cố định hay cảnh nào cũng phải lật kèo.
 
-把故事写为有场次、空间与时段、人物、连续动作、对白和声音的可视听文本。明确每场推进的事件或信息，使用能拍出的行为表达情绪；人物小传只补解释行为所需部分，不与剧本互相等待。
+Viết câu chuyện thành văn bản nghe nhìn có phân cảnh, không gian và thời điểm, nhân vật, hành động liên tục, lời thoại và âm thanh. Xác định rõ sự kiện hoặc thông tin được đẩy tiến trong mỗi cảnh, dùng hành vi quay được để biểu đạt cảm xúc; tiểu sử tóm tắt nhân vật chỉ bổ sung phần cần để giải thích hành vi, không để tiểu sử và kịch bản chờ nhau.
 
-推荐的紧凑交付格式：
+Định dạng bàn giao gọn nhẹ được khuyến nghị:
 
 ```text
-本次范围与目标：
-已确定的视觉、语言和声音要求：
-总时长估算及硬约束：
+Phạm vi và mục tiêu lần này:
+Các yêu cầu về hình ảnh, ngôn ngữ và âm thanh đã chốt:
+Ước tính tổng thời lượng và ràng buộc cứng:
 
-场01｜空间与时段｜出场人物
-人物的位置、起始状态、行动、阻力与可见结果。
-人物名：完整对白。
-必要的 OS/VO、音乐、音效、字幕或画内文字。
-本场结束状态及转场。
+Cảnh 01｜Không gian và thời điểm｜Nhân vật xuất hiện
+Vị trí, trạng thái ban đầu, hành động, trở ngại và kết quả nhìn thấy được của nhân vật.
+Tên nhân vật: Lời thoại đầy đủ.
+OS/VO, âm nhạc, hiệu ứng âm thanh, phụ đề hoặc chữ trên khung hình cần thiết.
+Trạng thái kết thúc cảnh này và chuyển cảnh.
 ```
 
-已有剧本保留其格式；模板不构成要求用户重新排版的理由。用户同时要求资产方案时，可据当前剧本草案提取[资产](assets.md)需求与设计提案，一并提交审阅，标明它们尚依赖该草案。关键选择确认并固定剧本版本后，再制作正式资产。
+Kịch bản có sẵn vẫn giữ nguyên định dạng của nó; khuôn mẫu không phải lý do để yêu cầu người dùng dàn trang lại. Khi người dùng đồng thời yêu cầu phương án tài nguyên, có thể trích xuất nhu cầu và đề xuất thiết kế [Tài nguyên](assets.md) dựa trên bản nháp kịch bản hiện tại, gửi duyệt cùng lúc và ghi rõ chúng vẫn phụ thuộc vào bản nháp đó. Sau khi các lựa chọn then chốt được xác nhận và cố định phiên bản kịch bản, mới tiến hành làm tài nguyên chính thức.
 
-## 时长与连续性
+## Thời lượng và tính liên tục
 
-时长依据对白自然语速、完整行动、阅读画内信息、反应停顿和转场估算；可并行发生的声音与动作不重复累计。说明估算与硬限制，只有存在实质取舍时比较完整版和压缩版，不强制每次提交两套方案。
+Thời lượng được ước tính dựa trên tốc độ nói tự nhiên của lời thoại, hành động trọn vẹn, thời gian đọc thông tin trên khung hình, khoảng dừng phản ứng và chuyển cảnh; âm thanh và hành động xảy ra song song thì không cộng dồn lặp lại. Nêu rõ phần ước tính và giới hạn cứng, chỉ so sánh bản đầy đủ và bản rút gọn khi có sự đánh đổi thực chất, không ép mỗi lần đều phải nộp hai phương án.
 
-剧情时长、模型单次支持时长、素材总时长和最终剪辑时长分别记录。根据实时模型能力把完整事件划入片段，不固定每段秒数、段数或统一上下限；模型不支持时给兼容方案，不悄悄丢事件。
+Thời lượng cốt truyện, thời lượng mô hình hỗ trợ trong một lần tạo, tổng thời lượng tư liệu thô và thời lượng dựng cuối cùng được ghi nhận riêng biệt. Chia các sự kiện trọn vẹn vào từng phân đoạn dựa trên năng lực thực tế của mô hình, không ấn định cứng số giây mỗi đoạn, số đoạn hay ngưỡng trên/dưới thống nhất; khi mô hình không hỗ trợ thì đưa phương án tương thích, không âm thầm làm rơi mất sự kiện.
 
-续集读取用户指定的历史及已采用版本，提取已发生事件、人物状态、道具归属、空间变化和未解钩子。新提案不登记成历史事实；旧剧本与采用视频不一致时列明差异，不自行选择其一改写连续性。
+Phần tiếp theo (sequel) đọc lịch sử và phiên bản đã chốt do người dùng chỉ định, trích xuất các sự kiện đã xảy ra, trạng thái nhân vật, quyền sở hữu đạo cụ, biến đổi không gian và các đầu mối chưa giải quyết. Đề xuất mới không được ghi nhận thành sự thật lịch sử; khi kịch bản cũ và video đã duyệt không khớp nhau thì liệt kê rõ sự khác biệt, không tự ý chọn một bên để viết lại tính liên tục.
 
-局部修订沿实际使用关系检查受影响的资产、片段、声音与交界状态。保留未受影响的确认；修改事件和造型时先更新权威剧本或制作资料，再更新相关提示词。版本保存与恢复见[状态与交付](stateAndDelivery.md)。
+Khi chỉnh sửa cục bộ, kiểm tra theo quan hệ sử dụng thực tế các tài nguyên, phân đoạn, âm thanh và trạng thái tiếp giáp bị ảnh hưởng. Giữ lại các xác nhận không bị ảnh hưởng; khi sửa sự kiện và tạo hình phải cập nhật kịch bản chuẩn hoặc tư liệu sản xuất trước, rồi mới cập nhật các prompt liên quan. Việc lưu phiên bản và khôi phục xem tại [Trạng thái và bàn giao](stateAndDelivery.md).

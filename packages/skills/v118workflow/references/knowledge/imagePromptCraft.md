@@ -1,73 +1,73 @@
-# 分镜图提示词与首帧知识
+# Kiến thức về Prompt ảnh Storyboard và khung hình đầu (First Frame)
 
-用于首帧路线或用户确认需要分镜图的制作单元。输入是确认分镜及已采用资产图；这是把同一画面转成模型可执行描述，不是第二次创作剧情。先读本文件，涉及风格时只读 [视觉风格](visualStyles.md) 中已确认条目；角色/场景资产设计缺项回 [资产设计](assetDesign.md) 及资产阶段。
+Dùng cho luồng khung hình đầu (First Frame) hoặc các đơn vị sản xuất mà người dùng đã xác nhận cần ảnh Storyboard. Đầu vào là bảng phân cảnh đã xác nhận và ảnh tài sản (Asset) đã áp dụng; đây là việc chuyển đổi cùng một khung hình đó thành mô tả mà model có thể thực thi, không phải sáng tác lại cốt truyện lần thứ hai. Hãy đọc tài liệu này trước; khi liên quan đến phong cách, chỉ đọc các mục đã xác nhận trong [Phong cách thị giác](visualStyles.md); nếu thiếu thiết kế tài sản nhân vật/bối cảnh thì quay lại [Thiết kế tài sản](assetDesign.md) và giai đoạn tài sản.
 
-## 输入与模型边界
+## Đầu vào và ranh giới của model
 
-v1.1.8 通用提示词技巧提供 Seedream 中文段落与 Nanobanana/Gemini 英文 JSON 两套参考图模板，前提是已经有真实参考图。它们是旧版写作模板，不保证今天同名模型支持同样的输入、负向提示词字段或参数。
+Kỹ thuật Prompt tổng quát v1.1.8 cung cấp hai bộ mẫu ảnh tham chiếu gồm đoạn văn tiếng Trung cho Seedream và JSON tiếng Anh cho Nanobanana/Gemini, với điều kiện tiên quyết là đã có ảnh tham chiếu thực tế. Đây là các mẫu viết phiên bản cũ, không đảm bảo các model cùng tên hiện nay hỗ trợ cùng loại đầu vào, trường Negative Prompt hay tham số giống như vậy.
 
-按当前节点模型和完整 schema 选择：Seedream 可采用下面的中文模板；Nanobanana/Gemini 可采用结构化模板；其他已确认图像模型保留相同画面与一致性约束，调整为其支持的提示词表达。未指定模型时先核对可用选择，不沿用旧文“默认 Seedream”；不能因为缺图把参考一致性制作悄悄改成文生图。
+Lựa chọn theo model của node hiện tại và schema đầy đủ: Seedream có thể sử dụng mẫu tiếng Trung bên dưới; Nanobanana/Gemini có thể sử dụng mẫu có cấu trúc; các model tạo ảnh đã xác nhận khác giữ nguyên khung hình và các ràng buộc tính nhất quán tương tự, điều chỉnh sang cách diễn đạt Prompt mà model đó hỗ trợ. Khi chưa chỉ định model, cần đối chiếu các tùy chọn khả dụng trước, không mặc nhiên dùng theo tài liệu cũ là "mặc định Seedream"; không được vì thiếu ảnh mà âm thầm đổi quy trình sản xuất nhất quán theo ảnh tham chiếu thành tạo ảnh từ văn bản (Text-to-Image).
 
-参考图须通过 [画布执行](../canvasOperations.md) 的素材节点与连线实际传入。旧 @图N、reference_images、ControlNet 只是旧文适配说明，不在当前画布请求中手工添加这些参数。下面示例采用宿主常见的 {{ref N}}；正式编号必须来自当前真实连接与排序，实际适配采用其他语法时先核实映射。
+Ảnh tham chiếu phải được truyền vào thực tế thông qua node tư liệu và đường nối của [Thực thi Canvas](../canvasOperations.md). Các tham số cũ như @图N, reference_images, ControlNet chỉ là hướng dẫn tương thích trong tài liệu cũ, không thêm thủ công các tham số này vào yêu cầu Canvas hiện tại. Ví dụ bên dưới sử dụng cú pháp {{ref N}} phổ biến của host; số thứ tự chính thức phải lấy từ kết nối và thứ tự thực tế hiện tại, nếu bộ điều hợp thực tế dùng cú pháp khác thì cần xác minh ánh xạ trước.
 
-## 从分镜到单帧
+## Từ Storyboard đến khung hình đơn
 
-完整保留画面中的主体、关键物件、空间层次、关系与情绪；时序只取这一帧能表达的状态，后续动作仍留在视频说明中。词数紧张时先减修饰词，不能删掉信件、指示物、接触关系等叙事信息。
+Giữ lại trọn vẹn chủ thể, vật thể then chốt, tầng lớp không gian, mối quan hệ và cảm xúc trong khung hình; về mặt thời gian chỉ lấy trạng thái mà khung hình này có thể biểu đạt, các hành động tiếp theo vẫn để lại trong mô tả video. Khi số lượng từ bị hạn chế, hãy lược bớt từ bổ nghĩa trước, tuyệt đối không được xóa bỏ các thông tin tự sự như thư từ, vật chỉ dẫn, quan hệ tiếp xúc, v.v.
 
-| 输入性质 | 单帧处理 | 视频说明保留什么 |
+| Tính chất đầu vào | Xử lý khung hình đơn | Phần mô tả video giữ lại gì |
 |---|---|---|
-| 静态瞬间：停步仰望、站立凝视、冷笑、伏案书写 | 直接保留该状态，不改成“即将” | 后续有变化时才写动作演进 |
-| 连续过程：走过长廊、挥剑斩下、转身离去 | 取已确认动作的真实起始凝固态，不画结果态或抽象预备姿势 | 完整路径、速度、结束状态与时序 |
-| 景别变化：远景→中景、近景→特写 | 精确取左侧起始景别；远景不能擅自升级成大远景 | 全部运镜路径与落幅 |
-| 黑场淡入、叠化 | 区分转场与首张可用内容图；模型需要可辨识参考时不把全黑图当稳定身份参考 | 已确认转场的发生位置；能力冲突时询问处理方案 |
-| 已确定末帧 | 使用该单元确认结束状态，与首帧保持身份/空间一致 | 首尾之间真正发生的变化 |
+| Khoảnh khắc tĩnh: dừng bước ngước nhìn, đứng chăm chú nhìn, cười lạnh, cúi đầu viết bên bàn | Giữ nguyên trạng thái đó, không đổi thành "sắp sửa" | Chỉ viết diễn tiến hành động khi sau đó có sự thay đổi |
+| Quá trình liên tục: bước qua hành lang dài, vung kiếm chém xuống, quay người bỏ đi | Lấy trạng thái đông cứng khởi đầu thực tế của hành động đã xác nhận, không vẽ trạng thái kết quả hay tư thế chuẩn bị trừu tượng | Quỹ đạo hoàn chỉnh, tốc độ, trạng thái kết thúc và trình tự thời gian |
+| Thay đổi cỡ cảnh: Toàn cảnh (WS) → Trung cảnh (MS), Cận cảnh (CU) → Đặc tả (ECU) | Lấy chính xác cỡ cảnh khởi đầu ở bên trái; toàn cảnh không được tự ý nâng cấp thành đại toàn cảnh | Toàn bộ đường đi chuyển động máy (Camera Movement) và điểm dừng khung hình |
+| Màn hình đen Fade In, hòa tan (Dissolve) | Phân biệt hiệu ứng chuyển cảnh với ảnh nội dung khả dụng đầu tiên; khi model cần tham chiếu có thể nhận diện thì không lấy ảnh đen tuyền làm tham chiếu danh tính ổn định | Vị trí xảy ra chuyển cảnh đã xác nhận; khi xung đột năng lực model thì hỏi phương án xử lý |
+| Khung hình cuối (Last Frame) đã xác định | Sử dụng trạng thái kết thúc đã xác nhận của đơn vị đó, giữ nhất quán về danh tính/không gian với khung hình đầu | Sự thay đổi thực sự xảy ra giữa đầu và cuối |
 
-只有分镜确实描述“剑已举至头顶随后劈下”，首帧才选举剑状态；不能凭“挥剑”自行发明错误握法、剑尖朝向或攻击目标。转换不是把所有动词都退回尚未开始。
+Chỉ khi phân cảnh mô tả rõ "kiếm đã giơ lên quá đầu sau đó chém xuống" thì khung hình đầu mới chọn trạng thái giơ kiếm; không thể dựa vào từ "vung kiếm" để tự bịa ra cách cầm sai, hướng mũi kiếm hoặc mục tiêu tấn công. Việc chuyển đổi không phải là đẩy lùi mọi động từ về trạng thái chưa bắt đầu.
 
-### 字段映射
+### Ánh xạ trường dữ liệu
 
-| 分镜信息 | 图像提示词落点 |
+| Thông tin phân cảnh | Vị trí đặt trong Prompt ảnh |
 |---|---|
-| 场景、主体、物件与画面描述 | 画面主段 / scene_and_framing + subject_and_action，逐项保留 |
-| 景别、角度 | 明确构图、裁切范围、观察方向；词汇见 [镜头知识](shotCraft.md) |
-| 动作、姿态、朝向、空间 | 依首帧判断保留该瞬间状态，并写谁在左/右、看谁、持有什么 |
-| 情绪 | 已确认的表情、眼线、肌肉或姿态，不换成另一情绪 |
-| 已采用场景光照与风格 | 从真实参考继承，不另造相冲突的文字方案 |
-| 运镜、台词、音效 | 留在本集视频说明，不写成图上字幕、运动拼贴或声音文字 |
-| 资产来源 | 真实媒体输入与用途对应，画布文本记录源节点/版本/本集引用节点 |
+| Bối cảnh, chủ thể, vật thể và mô tả khung hình | Đoạn chính khung hình / scene_and_framing + subject_and_action, giữ lại từng mục một |
+| Cỡ cảnh, góc máy | Làm rõ bố cục, phạm vi cắt khung (framing/crop), hướng quan sát; từ vựng xem tại [Kiến thức ống kính](shotCraft.md) |
+| Hành động, tư thế, hướng quay, không gian | Dựa theo đánh giá khung hình đầu để giữ lại trạng thái khoảnh khắc đó, đồng thời ghi rõ ai ở bên trái/phải, nhìn ai, đang cầm vật gì |
+| Cảm xúc | Biểu cảm, đường mắt, cơ mặt hoặc tư thế đã xác nhận, không đổi sang cảm xúc khác |
+| Ánh sáng bối cảnh và phong cách đã áp dụng | Kế thừa từ tham chiếu thực tế, không tự tạo phương án mô tả bằng chữ gây xung đột |
+| Chuyển động máy, lời thoại, hiệu ứng âm thanh (SFX) | Giữ lại trong phần mô tả video của tập này, không viết thành phụ đề trên ảnh, ảnh ghép chuyển động hay chữ mô tả âm thanh |
+| Nguồn tài sản | Đầu vào media thực tế tương ứng với mục đích sử dụng, văn bản trên Canvas ghi nhận node nguồn / phiên bản / node tham chiếu trong tập này |
 
-旧通用技巧要求“画面→光影→风格”三段，最终面板文档却排除独立光影设计。这里保留画面优先与短风格约束，默认光影由已采用场景图承担；仅当用户/确认分镜明确需要文字约束且与参考一致时补充，不凭空补旧模板的光影字段。
+Kỹ thuật tổng quát cũ yêu cầu 3 đoạn "Khung hình → Ánh sáng & bóng đổ → Phong cách", nhưng tài liệu bảng điều khiển cuối cùng lại loại bỏ thiết kế ánh sáng độc lập. Tại đây giữ nguyên ưu tiên khung hình và ràng buộc phong cách ngắn, mặc định ánh sáng do ảnh bối cảnh đã áp dụng đảm nhận; chỉ bổ sung khi người dùng/phân cảnh đã xác nhận yêu cầu rõ ràng ràng buộc bằng chữ và khớp với ảnh tham chiếu, không tự ý điền thêm trường ánh sáng của mẫu cũ.
 
-## 位置与身份
+## Vị trí và danh tính
 
-从确认分镜读取本场基准与变化点，继承左右、前后、朝向和道具归属。缺乏明确方向时可参照互动对象提出方案，不能在每张图独立随机决定；影响连续性的缺项先回分镜确认。
+Đọc chuẩn mực và điểm thay đổi của phân cảnh này từ bảng phân cảnh đã xác nhận, kế thừa vị trí trái/phải, trước/sau, hướng quay và quyền sở hữu đạo cụ. Khi thiếu hướng rõ ràng có thể dựa vào đối tượng tương tác để đề xuất phương án, không được quyết định ngẫu nhiên độc lập ở từng ảnh; các thiếu sót ảnh hưởng đến tính liên tục cần quay lại bảng phân cảnh để xác nhận trước.
 
-两个角色对话可以写“{{ref 1}} 位于左前，3/4 正面朝右看向 {{ref 2}}；{{ref 2}} 位于右后，面朝左”；不能只写“双人对话”让模型自行交换身份。过肩镜须说明哪位是前景肩背，哪位在焦点位置。人物转向只能发生在分镜已有变化点，之后沿用新状态。
+Cuộc đối thoại giữa hai nhân vật có thể viết "{{ref 1}} đứng ở phía trước bên trái, mặt chính diện 3/4 hướng sang phải nhìn {{ref 2}}; {{ref 2}} đứng ở phía sau bên phải, mặt hướng sang trái"; không thể chỉ viết "hai người đối thoại" để model tự ý hoán đổi danh tính. Góc máy qua vai (OTS) phải nêu rõ ai là vai/lưng ở tiền cảnh, ai đang ở vị trí lấy nét. Việc nhân vật quay người chỉ được xảy ra tại điểm thay đổi đã có trong phân cảnh, sau đó tiếp tục dùng trạng thái mới.
 
-为不同角色保留各自来源和稳定辨识特征；避免同款分身，但不得删除剧情明确需要的相似角色。镜面或水面中的形象仍属于原角色，遵守 [空间与连续性](shotCraft.md#空间与连续性)，不凭“镜像”增加一个真人，也不机械翻转所有反射。
+Giữ lại nguồn gốc riêng và các đặc điểm nhận dạng ổn định cho từng nhân vật khác nhau; tránh tạo bản sao giống hệt nhau, nhưng không được xóa bỏ nhân vật giống nhau nếu cốt truyện yêu cầu rõ ràng. Hình ảnh phản chiếu trong gương hoặc mặt nước vẫn thuộc về nhân vật gốc, tuân thủ [Không gian và tính liên tục](shotCraft.md#空间与连续性), không dựa vào "hình ảnh phản chiếu" để thêm một người thật khác, cũng không lật ngược máy móc mọi hình ảnh phản chiếu.
 
-## Seedream 中文参考模板
+## Mẫu tham chiếu tiếng Trung Seedream
 
-只为当前一镜填写一个版本，所有编号、主体和内容须替换为已验证输入。下面为提示词正文模板，不是 API 参数：
+Chỉ điền một phiên bản cho một cú máy (shot) hiện tại, mọi số thứ tự, chủ thể và nội dung phải được thay thế bằng đầu vào đã xác minh. Dưới đây là mẫu nội dung chính của Prompt, không phải tham số API:
 
 ~~~text
-{{ref 1}} 为角色A参考，{{ref 2}} 为角色B参考，{{ref 3}} 为本场景参考。
+{{ref 1}} là tham chiếu Nhân vật A, {{ref 2}} là tham chiếu Nhân vật B, {{ref 3}} là tham chiếu bối cảnh này.
 
-【画面】在 {{ref 3}} 的已确认空间内，[起始景别及角度]。
-{{ref 1}} 位于[明确位置]，面朝[方向/对象]，[该瞬间动作与表情]；
-{{ref 2}} 位于[明确位置]，[状态与互动关系]。
-[分镜中其他关键物件、空间层次和可见信息，不删不添]。
+【Khung hình】Trong không gian đã xác nhận của {{ref 3}}, [cỡ cảnh khởi đầu và góc máy].
+{{ref 1}} ở tại [vị trí rõ ràng], mặt hướng về [hướng/đối tượng], [hành động và biểu cảm tại khoảnh khắc đó];
+{{ref 2}} ở tại [vị trí rõ ràng], [trạng thái và quan hệ tương tác].
+[Các vật thể then chốt, tầng lớp không gian và thông tin hiển thị khác trong phân cảnh, không xóa không thêm].
 
-【风格与一致性】[当前确认风格的必要短锚点]。
-保持各参考角色的面部、发型、服饰与既定状态；沿用场景参考的空间和既定光照。
-主体清晰，[符合当前画风的线条/材质质量要求]；无额外画外字幕、水印或界面覆盖文字。
+【Phong cách và tính nhất quán】[Các điểm neo ngắn cần thiết của phong cách đã xác nhận hiện tại].
+Giữ nguyên khuôn mặt, kiểu tóc, trang phục và trạng thái đã định của từng nhân vật tham chiếu; giữ nguyên không gian và ánh sáng đã định của ảnh tham chiếu bối cảnh.
+Chủ thể rõ nét, [yêu cầu chất lượng đường nét/chất liệu phù hợp với phong cách vẽ hiện tại]; không có phụ đề ngoài khung hình, watermark hoặc chữ phủ giao diện phát sinh thêm.
 ~~~
 
-正文中的主体通过相应真实引用标记与名称明确对应，不能只在开头列参考，正文却写含糊“他/她”。不再追加一份英文复述造成不同画面。旧模板没有独立负向词段；当前若只暴露一个 prompt 字符串，就把必要排除项写进正文，不发明 negativePrompt 参数。
+Chủ thể trong phần nội dung chính phải tương ứng rõ ràng thông qua thẻ tham chiếu thực tế và tên gọi phù hợp, không thể chỉ liệt kê tham chiếu ở phần đầu còn trong nội dung chính lại viết mơ hồ là "anh ấy/cô ấy". Không viết thêm một bản diễn đạt lại bằng tiếng Anh gây ra khung hình khác biệt. Mẫu cũ không có đoạn từ phủ định độc lập; hiện tại nếu chỉ mở ra một chuỗi prompt duy nhất thì viết các mục cần loại trừ vào ngay trong nội dung chính, không tự bịa ra tham số negativePrompt.
 
-## Nanobanana/Gemini 结构化参考模板
+## Mẫu tham chiếu có cấu trúc Nanobanana/Gemini
 
-这是传给 prompt 的结构化文本；JSON 字段是写作组织方式，不代表当前模型 API 实际存在这些参数。参考图片仍需真实连接，不能仅把 URL 写进 JSON。
+Đây là văn bản có cấu trúc được truyền vào prompt; các trường JSON là cách tổ chức nội dung viết, không có nghĩa là API của model hiện tại thực sự tồn tại các tham số này. Ảnh tham chiếu vẫn cần được kết nối thực tế, không thể chỉ viết URL vào trong JSON.
 
 ~~~json
 {
@@ -94,34 +94,34 @@ v1.1.8 通用提示词技巧提供 Seedream 中文段落与 Nanobanana/Gemini �
 }
 ~~~
 
-角色参考可以有多项，编号保持真实全体输入序列，不能把全局第 3 个输入重编号为“角色1”。场景/道具引用在 shot 中明确指向实际编号，不冒充角色。确需已确认的光照文字约束时可加 lighting 字段；没有该需求便不为填满旧模板额外设计。negative 仅为提示词文字中的排除项，是否支持独立负向参数仍以节点 schema 为准。
+Tham chiếu nhân vật có thể có nhiều mục, số thứ tự phải giữ đúng chuỗi đầu vào tổng thể thực tế, không được đánh số lại đầu vào thứ 3 toàn cục thành "Nhân vật 1". Tham chiếu bối cảnh/đạo cụ trong shot phải trỏ rõ tới số thứ tự thực tế, không giả danh nhân vật. Khi thực sự cần ràng buộc ánh sáng bằng chữ đã xác nhận thì có thể thêm trường lighting; nếu không có nhu cầu này thì không thiết kế thêm chỉ để lấp đầy mẫu cũ. negative chỉ là mục loại trừ nằm trong văn bản Prompt; việc có hỗ trợ tham số phủ định độc lập hay không vẫn phải căn cứ theo schema của node.
 
-## 单帧转换示例
+## Ví dụ chuyển đổi khung hình đơn
 
-确认分镜为：“站厅出口，右侧指示牌；角色A 背着包停步仰望，手攥车票，左前位、3/4 正面朝右；全景固定；紧张但已作决定。”真实输入为人物、背包、车票、站厅四张参考。
+Phân cảnh đã xác nhận là: "Lối ra sảnh nhà ga, biển chỉ dẫn bên phải; Nhân vật A đeo ba lô dừng bước ngước nhìn, tay nắm chặt vé tàu, vị trí trước bên trái, mặt chính diện 3/4 hướng sang phải; Toàn cảnh cố định; căng thẳng nhưng đã đưa ra quyết định." Đầu vào thực tế gồm bốn ảnh tham chiếu: nhân vật, ba lô, vé tàu, sảnh nhà ga.
 
-可写：
+Có thể viết:
 
 ~~~text
-{{ref 1}} 为角色A，{{ref 2}} 为背包，{{ref 3}} 为车票，{{ref 4}} 为站厅。
-【画面】{{ref 4}} 出口的全景构图，右侧保留确认的指示牌。{{ref 1}} 在左前位置停步，身体3/4正面朝右，仰望右侧指示牌，背着 {{ref 2}}，手中攥着 {{ref 3}}；眼神紧张但稳定。保留站厅前后空间关系。
-【风格与一致性】沿用已确认风格及参考形象、场景状态；主体清晰，无额外字幕、水印和界面覆盖。
+{{ref 1}} là Nhân vật A, {{ref 2}} là ba lô, {{ref 3}} là vé tàu, {{ref 4}} là sảnh nhà ga.
+【Khung hình】Bố cục toàn cảnh tại lối ra của {{ref 4}}, bên phải giữ nguyên biển chỉ dẫn đã xác nhận. {{ref 1}} dừng bước ở vị trí phía trước bên trái, cơ thể hướng chính diện 3/4 sang phải, ngước nhìn biển chỉ dẫn bên phải, đeo {{ref 2}}, tay nắm chặt {{ref 3}}; ánh mắt căng thẳng nhưng kiên định. Giữ nguyên quan hệ không gian trước sau của sảnh nhà ga.
+【Phong cách và tính nhất quán】Kế thừa phong cách đã xác nhận cùng tạo hình tham chiếu và trạng thái bối cảnh; chủ thể rõ nét, không có phụ đề, watermark và lớp phủ giao diện phát sinh thêm.
 ~~~
 
-不能把“停步仰望”改为“正要抬头”，不能漏车票，不能为了画面好看添花瓣，也不能把未确认的人群、灯色写成事实。视频里的台词和车站环境音另留在视频说明，不出现在单帧提示词中。
+Không được đổi "dừng bước ngước nhìn" thành "đang chuẩn bị ngẩng đầu", không được bỏ sót vé tàu, không được thêm cánh hoa chỉ để khung hình đẹp hơn, cũng không được viết đám đông hay màu đèn chưa xác nhận thành sự thật. Lời thoại và âm thanh môi trường nhà ga trong video được giữ riêng ở phần mô tả video, không xuất hiện trong Prompt khung hình đơn.
 
-## 质量与忠实性检查
+## Kiểm tra chất lượng và tính trung thực
 
-- 逐项回溯分镜：主体/关键物件是否齐全，场景是否同一地点，起始景别/角度是否正确，动作语义与情绪是否一致，朝向是否沿基准。
-- 风格与画质词是辅助；避免堆词覆盖画面主体。旧技巧将 film grain、柔焦、失焦等列为降质风险；用户确认胶片颗粒、空气透视或风格性柔化时保留意图，并明确主体/关键细节应清楚，不能把风格本身判成错误。
-- 景深可写 background bokeh, subject in sharp focus，不把背景虚化扩散成全图失焦；雾、烟和反射扭曲只在分镜确有需要时出现。
-- 默认排除画外字幕、水印、UI；故事世界中的牌匾、信件、短信屏幕和道具文字若是确认信息，原文和存在方式必须保留，不能用“no text”一并删除。文字生成不可靠时记录需用户核对的内容。
-- 同场批量逐镜处理，不跳行、不合并；身份/场景锚点保持一致，表情、动作、构图依各镜变化；模型/模式变更需检查原确认是否仍覆盖。
+- Đối chiếu ngược từng mục với bảng phân cảnh: chủ thể/vật thể then chốt có đầy đủ không, bối cảnh có cùng một địa điểm không, cỡ cảnh/góc máy khởi đầu có chính xác không, ngữ nghĩa hành động và cảm xúc có nhất quán không, hướng quay có theo đúng chuẩn mực không.
+- Từ khóa phong cách và chất lượng ảnh chỉ mang tính bổ trợ; tránh nhồi nhét từ khóa làm lấn át chủ thể khung hình. Kỹ thuật cũ liệt kê film grain, làm mờ mềm (soft focus), mất nét (out of focus) vào nhóm rủi ro giảm chất lượng; khi người dùng xác nhận hiệu ứng hạt phim, phối cảnh khí quyển hoặc làm mềm mang tính phong cách thì giữ lại ý đồ đó, đồng thời nêu rõ chủ thể/chi tiết then chốt phải rõ ràng, không thể quy chụp bản thân phong cách là lỗi.
+- Độ sâu trường ảnh có thể viết background bokeh, subject in sharp focus, không để việc xóa phông lan rộng thành mất nét toàn ảnh; sương mù, khói và biến dạng phản chiếu chỉ xuất hiện khi phân cảnh thực sự có nhu cầu.
+- Mặc định loại trừ phụ đề ngoài khung hình, watermark, UI; các chữ trên biển hiệu, thư từ, màn hình tin nhắn và văn bản trên đạo cụ trong thế giới câu chuyện nếu là thông tin đã xác nhận thì nguyên văn và cách thức tồn tại phải được giữ lại, không được dùng "no text" để xóa sạch cùng lúc. Khi việc tạo chữ không đáng tin cậy thì ghi lại nội dung cần người dùng đối chiếu kiểm tra.
+- Xử lý hàng loạt từng cú máy trong cùng một phân cảnh, không nhảy dòng, không gộp dòng; các điểm neo danh tính/bối cảnh giữ nhất quán, biểu cảm, hành động và bố cục thay đổi theo từng cú máy; khi đổi model/chế độ cần kiểm tra xem xác nhận ban đầu có còn bao phủ được không.
 
-## 写入本集画布
+## Ghi vào Canvas của tập này
 
-每个实际需图单元保留：分镜来源与版本、首帧/末帧选择理由、起始景别与状态、当前模板/模型、完整执行提示词、真实参考映射。提示词通过节点函数写入，结构化说明写本集已有文本节点；节点字段以 schema 为准。
+Mỗi đơn vị thực tế cần tạo ảnh phải giữ lại: nguồn và phiên bản phân cảnh, lý do chọn khung hình đầu/khung hình cuối, cỡ cảnh và trạng thái khởi đầu, mẫu/model hiện tại, Prompt thực thi hoàn chỉnh, ánh xạ tham chiếu thực tế. Prompt được ghi thông qua hàm node, phần giải thích có cấu trúc được ghi vào node văn bản hiện có của tập này; các trường của node lấy theo schema.
 
-在“图像转换检查”记录逐项结果和未解决项，回读生成节点 prompt 与引用。生成成功后还要实际看图，确认身份、手部、接触关系、位置朝向及关键文字，不能以提示词检查替代图片验收。没有图像查看能力时保留待用户预览状态。
+Ghi lại kết quả từng mục và các mục chưa được giải quyết vào "Kiểm tra chuyển đổi hình ảnh", đọc lại prompt và tham chiếu của node tạo ảnh. Sau khi tạo thành công còn phải xem ảnh thực tế để xác nhận danh tính, bàn tay, quan hệ tiếp xúc, vị trí hướng quay và chữ viết then chốt, không thể lấy việc kiểm tra Prompt để thay thế nghiệm thu hình ảnh. Khi không có khả năng xem ảnh thì giữ ở trạng thái chờ người dùng xem trước.
 
-依据 v1.1.8（cd3e7c4）的 production_skills/storyboard_prompt_techniques.md 与 production_execution_storyboard_panel.md。景别术语和反射关系按实际构图校正；旧模型模板、旧引用字样及光影字段冲突按上述边界迁移。
+Dựa theo production_skills/storyboard_prompt_techniques.md và production_execution_storyboard_panel.md của v1.1.8 (cd3e7c4). Thuật ngữ cỡ cảnh và quan hệ phản chiếu được hiệu chỉnh theo bố cục thực tế; mẫu model cũ, ký hiệu tham chiếu cũ và xung đột trường ánh sáng được chuyển đổi theo ranh giới nêu trên.

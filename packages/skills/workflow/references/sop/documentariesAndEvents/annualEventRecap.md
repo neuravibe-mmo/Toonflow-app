@@ -1,137 +1,137 @@
-# 年会回顾
+# Tổng kết sự kiện cuối năm
 
-一年的事，事后讲给内部人听：尾牙、年度大会、颁奖礼上播，或会后发给全员。它管的是集体记忆——谁被看见、谁被点名、哪件事算数。判据：散场后有人问"那个镜头是谁"，这条就成了。
+Những chuyện cả một năm, sau đó kể lại cho người nội bộ nghe: chiếu trong tiệc tất niên, đại hội tổng kết năm, lễ vinh danh, hoặc gửi cho toàn thể nhân viên sau sự kiện. Thứ nó phụ trách là ký ức tập thể — ai được nhìn thấy, ai được gọi tên, việc nào được ghi nhận. Tiêu chuẩn đánh giá: tan tiệc rồi mà có người hỏi "cảnh đó là ai vậy", thế là video này thành công.
 
-## 一、适用 / 不适用
+## Một, Áp dụng / Không áp dụng
 
-- 适用：2–10 分钟的年度回顾、访谈感谢、综合版与个人表彰单条。
-- 不适用：开场定调 → `eventOpening.md`；对外品牌片 → `promotionalVideos/companyPromo.md`；当晚发的 30 秒花絮 → 另开一条，别挤进回顾片。
-- **一句话判据：片里每个部门都能找到自己人吗？** 找不到，现场就会有人低头玩手机。
+- Áp dụng: video tổng kết năm dài 2–10 phút, phỏng vấn tri ân, bản tổng hợp và video lẻ vinh danh cá nhân.
+- Không áp dụng: định tông mở màn → `eventOpening.md`; phim thương hiệu đối ngoại → `promotionalVideos/companyPromo.md`; clip hậu trường 30 giây đăng ngay trong đêm → tách thành một video riêng, đừng nhồi vào video tổng kết.
+- **Tiêu chuẩn đánh giá trong một câu: mỗi phòng ban trong video có tìm thấy người của mình không?** Không tìm thấy thì ở hiện trường sẽ có người cúi đầu bấm điện thoại.
 
-## 二、开工必问
+## Hai, Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。第 2、3 题决定片长与素材能不能用，问完再谈创意。
+Mỗi lần hỏi một câu. Câu 2 và câu 3 quyết định thời lượng và việc tư liệu có dùng được không, hỏi xong rồi mới bàn sáng tạo.
 
-1. 给谁看：全员、管理层，还是客户也在场？——决定重点放业务节点还是内部花絮。
-2. 播在哪一段：开场前、颁奖中，还是散场前？一共能给几分钟？——决定版本与现场上限。
-3. 有没有"必须出现"的人，和"绝对不能出现"的人？
-4. 素材在哪：共享盘、各人手机，还是市场部一个人手上？
-5. 谁审片、能改几轮？
+1. Chiếu cho ai xem: toàn thể nhân viên, ban lãnh đạo, hay có cả khách hàng tại hiện trường? — Quyết định trọng tâm đặt vào các cột mốc kinh doanh hay hậu trường nội bộ.
+2. Chiếu vào đoạn nào: trước khai mạc, giữa lễ trao giải, hay trước khi tan tiệc? Tổng cộng cho được mấy phút? — Quyết định phiên bản và mức trần thời lượng tại hiện trường.
+3. Có ai "bắt buộc phải xuất hiện", và ai "tuyệt đối không được xuất hiện" không?
+4. Tư liệu đang nằm ở đâu: ổ đĩa dùng chung, điện thoại từng người, hay trong tay một người bên phòng marketing?
+5. Ai duyệt video, được sửa tối đa mấy vòng?
 
-答不上来落保守值：年度回顾型、制作 3 分钟、现场 2–3 分钟、带音乐与纯人声两版，说明可推翻。
+Nếu không trả lời được thì chốt theo giá trị an toàn: dạng tổng kết năm, bản sản xuất 3 phút, bản chiếu tại hiện trường 2–3 phút, xuất hai bản có nhạc và chỉ giọng người, ghi rõ có thể điều chỉnh lại nếu cần.
 
-## 三、规格
+## Ba, Quy cách
 
-版本矩阵，制作时长与现场上限分开写；现场版从制作版里裁，不另拍：
+Ma trận phiên bản, tách riêng thời lượng sản xuất và mức trần tại hiện trường; bản chiếu tại hiện trường cắt từ bản sản xuất, không quay riêng:
 
-| 版本 | 制作时长 | 现场播放上限 | 用途 |
+| Phiên bản | Thời lượng sản xuất | Mức trần phát tại hiện trường | Mục đích sử dụng |
 |---|---|---|---|
-| 年度回顾型 | 3–4 分钟 | 2–3 分钟 | 开场前或散场前 |
-| 访谈感谢型 | 3–6 分钟 | 3–5 分钟 | 颁奖间隙、内部场 |
-| 综合版 | 5–10 分钟 | 5–7 分钟 | 现场用 5–7 分钟版；长版会后传播 |
-| 个人表彰单条 | 60–90 秒 | 30–90 秒 | 颁奖时逐人放 |
+| Dạng tổng kết năm | 3–4 phút | 2–3 phút | Trước khai mạc hoặc trước khi tan tiệc |
+| Dạng phỏng vấn tri ân | 3–6 phút | 3–5 phút | Xen kẽ trao giải, sự kiện nội bộ |
+| Bản tổng hợp | 5–10 phút | 5–7 phút | Hiện trường dùng bản 5–7 phút; bản dài lan tỏa sau sự kiện |
+| Video lẻ vinh danh cá nhân | 60–90 giây | 30–90 giây | Chiếu lần lượt từng người khi trao giải |
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 备用音轨 | 另出一版无音乐、纯人声 | |
-| 字幕 | 访谈全部烧字幕，另存一份外挂字幕 | |
-| 排期 | 提前 6 周定版本与名单，4 周拍完访谈收齐素材，3 周出初版，改不超过 2 轮，提前 2–3 天交场地方 | |
+| Track âm thanh dự phòng | Xuất thêm một bản không nhạc, chỉ có giọng người | |
+| Phụ đề | Toàn bộ phỏng vấn đều burn-in phụ đề, lưu riêng thêm một bản phụ đề rời | |
+| Lịch trình | Chốt phiên bản và danh sách trước 6 tuần, quay xong phỏng vấn và gom đủ tư liệu trước 4 tuần, ra bản nháp đầu trước 3 tuần, sửa không quá 2 vòng, bàn giao cho bên địa điểm trước 2–3 ngày | |
 
-## 四、结构
+## Bốn, Cấu trúc
 
-3 分钟基准；改 4 或 5 分钟按比例放，快剪段固定不超过 20 秒，差额从当晚高光里调：
+Lấy mốc chuẩn 3 phút; nếu đổi sang 4 hoặc 5 phút thì giãn theo tỷ lệ, đoạn cắt nhanh giữ cố định không quá 20 giây, phần chênh lệch điều chỉnh từ đoạn cao trào trong đêm:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này phải hoàn thành việc gì |
 |---|---|---|---|
-| 年度节点快剪 | 0–20 秒 | 0–11.1% | 项目、签约、发货、团建，一秒一个，先把"这一年"框住 |
-| 当晚高光 | 20–108 秒 | 11.1–60% | 颁奖、节目、抽奖，每段不超过 15 秒 |
-| 员工原话 | 108–144 秒 | 60–80% | 3–4 人，每人一句"今年最想说的一句话" |
-| 合影与明年 | 144–171 秒 | 80–95% | 全员合影 + 一行目标字，不喊口号 |
-| 收尾镜头 | 171–180 秒 | 95–100% | 散场、收场、关灯，给一个"结束"的实感 |
+| Cắt nhanh cột mốc năm | 0–20 giây | 0–11.1% | Dự án, ký kết, giao hàng, team building, mỗi giây một cảnh, đóng khung lại "cả một năm nay" trước |
+| Cao trào trong đêm | 20–108 giây | 11.1–60% | Trao giải, tiết mục văn nghệ, bốc thăm trúng thưởng, mỗi đoạn không quá 15 giây |
+| Lời thật của nhân viên | 108–144 giây | 60–80% | 3–4 người, mỗi người một câu "điều muốn nói nhất trong năm nay" |
+| Ảnh tập thể và năm tới | 144–171 giây | 80–95% | Ảnh tập thể toàn công ty + một dòng chữ mục tiêu, không hô khẩu hiệu |
+| Cú máy kết thúc | 171–180 giây | 95–100% | Tan tiệc, thu dọn sân khấu, tắt đèn, tạo cảm giác thực tế về sự "kết thúc" |
 
-四条规则：回顾型超过 4 分钟除了当事人没人看完，想放更多就拆一条专题；现场版按上限压；每个部门至少一张脸；访谈只给"一句"——说 30 秒剪到 8 秒。
+Bốn quy tắc: dạng tổng kết quá 4 phút thì trừ người trong cuộc ra chẳng ai xem hết, muốn đưa nhiều hơn thì tách thành một video chuyên đề riêng; bản hiện trường nén theo mức trần; mỗi phòng ban ít nhất một gương mặt; phỏng vấn chỉ lấy "một câu" — nói 30 giây cắt xuống còn 8 giây.
 
-## 五、资产清单
+## Năm, Danh mục Asset
 
-| 资产 | 要不要 | 说明 |
+| Asset | Có cần không | Ghi chú |
 |---|---|---|
-| 年度素材库 | 必须 | 按季度建共享夹；手机压缩图上大屏必糊 |
-| 当晚必拍清单 | 必须 | 签到、进场表情、后台、上台前、颁奖握手、下台被围、抽奖、碰杯、老员工被点名、散场合影 |
-| 受访者名单与问题单 | 必须 | 问具体的：今年最有成就感的一件事；哪个瞬间觉得这份工作值得 |
-| 年度数字 | 必须 | 营收、出货、人数、年限，每个数字有签字人 |
-| 历史照片 | 按需 | 来源与年份逐张记 |
-| 字卡与数据动效样式 | 必须 | 全片统一 |
+| Kho tư liệu năm | Bắt buộc | Tạo thư mục chia sẻ theo quý; ảnh nén từ điện thoại đưa lên màn hình lớn chắc chắn vỡ nét |
+| Danh sách cảnh bắt buộc quay trong đêm | Bắt buộc | Check-in, biểu cảm lúc bước vào, hậu trường, trước khi lên sân khấu, bắt tay trao giải, xuống sân khấu được vây quanh, bốc thăm, nâng ly, nhân viên lâu năm được gọi tên, chụp ảnh tập thể lúc tan tiệc |
+| Danh sách người phỏng vấn và bộ câu hỏi | Bắt buộc | Hỏi chuyện cụ thể: việc thấy tự hào nhất trong năm nay; khoảnh khắc nào thấy công việc này đáng giá |
+| Số liệu cả năm | Bắt buộc | Doanh thu, sản lượng xuất hàng, quân số, thâm niên, mỗi con số đều có người ký xác nhận |
+| Ảnh tư liệu cũ | Theo nhu cầu | Ghi rõ nguồn và năm cho từng ảnh |
+| Mẫu hiệu ứng chữ (title card) và đồ họa số liệu | Bắt buộc | Thống nhất toàn video |
 
-主体是既有素材与实拍。**真人不进生成池**：员工的脸只用真实素材，缺镜头就补拍，不生成"像员工的人"。生成只做字卡动效、数据动效、拍不到的空镜。
+Phần chính là tư liệu sẵn có và quay thực tế. **Người thật không đưa vào nhóm tạo sinh AI**: gương mặt nhân viên chỉ dùng tư liệu thật, thiếu cảnh thì quay bổ sung, không tạo ra "người giống nhân viên". Tạo sinh AI chỉ dùng cho hiệu ứng chữ (title card), đồ họa số liệu và cảnh không người (empty shot) không quay được.
 
-## 六、方法论调用
+## Sáu, Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Hạng mục này dùng như thế nào |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、四、七 | 不写故事，写素材清单 + 时间线：哪个月发生什么、谁在场；访谈给问题不给稿 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 二 | 不做角色板；盘人物名单表与年度事件表；只做字卡与数据动效的样式板 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 七；[提示词写法](../../methods/promptWriting.md) 二 | 补空镜只写场景、视角、光、声音，不写角色与表演——一写就假；字卡字号、位置、出现时机写成常量 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三、五 | 三机位：主机位全景、侧机位 45 度抓表情、游机走桌 |
-| S6 | [声音](../../methods/sound.md) 二、九 | 现场同期声基本不可用：单独录主持人话筒线对时间轴，重要发言补录；环境声、动作声、配乐分开记 |
+| S1 | [Kịch bản và lời bình](../../methods/scriptsAndNarration.md) Một, Bốn, Bảy | Không viết truyện, viết danh mục tư liệu + dòng thời gian: tháng nào xảy ra chuyện gì, ai có mặt; phỏng vấn chỉ đưa câu hỏi chứ không đưa kịch bản thoại |
+| S2–S3 | [Thiết kế Asset](../../methods/assetDesign.md) Hai | Không làm bảng thiết kế nhân vật; lập bảng danh sách nhân vật và bảng sự kiện năm; chỉ làm bảng mẫu phong cách cho hiệu ứng chữ và đồ họa số liệu |
+| S4 | [Thiết kế cú máy](../../methods/shotDesign.md) Bảy; [Cách viết Prompt](../../methods/promptWriting.md) Hai | Khi bù cảnh không người chỉ viết bối cảnh, góc nhìn, ánh sáng, âm thanh, không viết nhân vật và diễn xuất — hễ viết vào là giả; cỡ chữ, vị trí, thời điểm xuất hiện của chữ viết thành hằng số |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) Ba, Năm | Ba máy quay: máy chính toàn cảnh, máy phụ góc 45 độ bắt biểu cảm, máy cơ động đi giữa các bàn |
+| S6 | [Âm thanh](../../methods/sound.md) Hai, Chín | Âm thanh hiện trường thu trực tiếp cơ bản không dùng được: ghi riêng đường micro của MC để khớp trục thời gian, phát biểu quan trọng thu bổ sung; tiếng môi trường, tiếng hành động, nhạc nền ghi tách riêng |
 
-本类目用不上：故事与剧作、表演与动作、分段与装配的多条拆分。
+Hạng mục này không dùng tới: câu chuyện và biên kịch, diễn xuất và động tác, tách nhiều nhánh cho phân đoạn và lắp ráp.
 
-## 七、制作流程
+## Bảy, Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定版本与两个时长（制作版、现场上限），写进确认单 | 确认单 |
-| S1 | 素材清单 + 时间线 + 访谈问题单 | 三张表 |
-| S2 | 人物名单表、年度事件表 | 两张表 |
-| S3 | 字卡与数据动效样式板 | 样式板 |
-| S4 | 空镜与动效提示词（可空） | 补镜清单 |
-| S5 | 当晚三机位拍摄 + 素材拼接 | 粗剪 |
-| S6 | 话筒线对轴、访谈字幕、带音乐与纯人声两版 | 混音 |
-| S7 | 定版前彩排实播；竖版单独取景；文件名带版次 | 交付包 |
+| S0 | Chốt phiên bản và hai mức thời lượng (bản sản xuất, mức trần hiện trường), ghi vào phiếu xác nhận | Phiếu xác nhận |
+| S1 | Danh mục tư liệu + dòng thời gian + bộ câu hỏi phỏng vấn | Ba bảng |
+| S2 | Bảng danh sách nhân vật, bảng sự kiện năm | Hai bảng |
+| S3 | Bảng mẫu phong cách hiệu ứng chữ và đồ họa số liệu | Bảng mẫu phong cách |
+| S4 | Prompt cảnh không người và hiệu ứng động (có thể để trống) | Danh sách cảnh quay/tạo bổ sung |
+| S5 | Quay 3 máy trong đêm + ghép tư liệu | Bản dựng thô |
+| S6 | Khớp trục đường micro, phụ đề phỏng vấn, hai bản có nhạc và chỉ giọng người | Bản phối âm (mix) |
+| S7 | Chiếu thử thực tế khi tổng duyệt trước khi chốt bản; bản dọc lấy khung hình riêng; tên tệp có số phiên bản | Gói bàn giao |
 
-## 八、验收清单
+## Tám, Danh sách nghiệm thu
 
-- [ ] 每个部门都至少出现一个人
-- [ ] 三个"年度必须提到"的事件都在
-- [ ] 片长按版本矩阵的现场上限
-- [ ] 访谈全部有字幕，方言口音能看懂
-- [ ] 所有数字有出处，与公司口径一致
-- [ ] 带音乐版与纯人声版各一份
-- [ ] 竖版单独取景，不是裁中间
-- [ ] 现场彩排实播过，播完能干净退出
+- [ ] Mỗi phòng ban đều có ít nhất một người xuất hiện
+- [ ] Ba sự kiện "nhất định phải nhắc tới trong năm" đều có mặt
+- [ ] Thời lượng tuân theo mức trần hiện trường trong ma trận phiên bản
+- [ ] Toàn bộ phỏng vấn đều có phụ đề, giọng địa phương nghe vẫn hiểu được qua chữ
+- [ ] Mọi con số đều có nguồn xuất xứ, thống nhất với thông cáo của công ty
+- [ ] Có đủ một bản kèm nhạc và một bản chỉ giọng người
+- [ ] Bản dọc được chọn khung hình riêng, không phải cắt xén phần giữa từ bản ngang
+- [ ] Đã chiếu chạy thử thực tế ở buổi tổng duyệt, chiếu xong thoát ra gọn gàng
 
-## 九、常见失败与修法
+## Chín, Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 太长，散场前没人看 | 什么都想放 | 回顾压到 2–3 分钟，想放的另做专题 |
-| 只有领导，没有一线 | 素材来源偏 | 按部门补脸 |
-| 访谈像念稿 | 问的是感想 | 问一件具体的事；先聊十分钟再开机 |
-| 改到最后一刻 | 没限轮次 | 修改控制在 2 轮，定版后只改错字 |
-| 漏掉当年的大事 | 靠回忆 | 用年度事件表逐条对 |
-| 获奖名单念错名字 | 没核对 | 名单向 HR 拿书面版逐字核 |
-| 新员工完全没出现 | 素材只来自老员工手机 | 盘点时按入职年份看一遍，补拍新员工 |
+| Quá dài, trước khi tan tiệc chẳng ai xem | Cái gì cũng muốn nhét vào | Nén video tổng kết xuống 2–3 phút, phần muốn đưa thêm làm thành chuyên đề riêng |
+| Chỉ thấy lãnh đạo, không thấy tuyến đầu | Nguồn tư liệu bị lệch | Bù gương mặt theo từng phòng ban |
+| Phỏng vấn nghe như đọc bài văn mẫu | Hỏi toàn cảm nghĩ chung chung | Hỏi một chuyện cụ thể; trò chuyện mười phút trước rồi mới bấm máy |
+| Sửa tới tận phút chót | Không giới hạn số vòng sửa | Khống chế chỉnh sửa trong 2 vòng, sau khi chốt bản chỉ sửa lỗi chính tả |
+| Bỏ sót sự kiện lớn trong năm | Dựa vào trí nhớ | Đối chiếu từng mục theo bảng sự kiện năm |
+| Đọc sai tên người nhận giải | Không đối chiếu | Lấy danh sách văn bản từ bộ phận HR rà soát từng chữ |
+| Nhân viên mới hoàn toàn không xuất hiện | Tư liệu chỉ lấy từ điện thoại nhân viên cũ | Lúc kiểm kê rà lại một lượt theo năm gia nhập công ty, quay bổ sung nhân viên mới |
 
-## 十、示例
+## Mười, Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định; nội dung dự án viết theo thực tế.
 
-- 需求："300 人的公司年会，散场前放一段回顾。"
-- 落值：年度回顾型，制作 3 分钟、现场上限 3 分钟；给全员看；必须出现：第一个海外订单、新厂区搬迁、年度客户奖；素材在共享盘和各部门手机里。
-- 一句话：8 个部门在片里都找得到自己人。
+- Yêu cầu: "Tiệc cuối năm công ty 300 người, chiếu một đoạn tổng kết trước khi tan tiệc."
+- Giá trị chốt: Dạng tổng kết năm, bản sản xuất 3 phút, mức trần hiện trường 3 phút; chiếu cho toàn thể nhân viên; bắt buộc xuất hiện: đơn hàng nước ngoài đầu tiên, chuyển sang nhà máy mới, giải thưởng khách hàng của năm; tư liệu nằm trên ổ đĩa dùng chung và điện thoại các phòng ban.
+- Một câu chốt: Cả 8 phòng ban trong video đều tìm thấy người của mình.
 
-年度事件表（S2 的产物，节选）：
+Bảng sự kiện năm (đầu ra của S2, trích đoạn):
 
-| 月 | 事件 | 谁在场 | 素材在哪 |
+| Tháng | Sự kiện | Ai có mặt | Tư liệu ở đâu |
 |---|---|---|---|
-| 3 月 | 第一个海外订单发货 | 仓储部、外贸部 | 共享盘 /03 |
-| 6 月 | 新厂区搬迁 | 全员 | 行政部手机 + 共享盘 /06 |
-| 11 月 | 拿下年度客户奖 | 销售部 | 市场部 |
+| Tháng 3 | Giao đơn hàng nước ngoài đầu tiên | Phòng Kho vận, Phòng Ngoại thương | Ổ đĩa dùng chung /03 |
+| Tháng 6 | Chuyển sang khu nhà máy mới | Toàn thể nhân viên | Điện thoại Phòng Hành chính + Ổ đĩa dùng chung /06 |
+| Tháng 11 | Giành giải thưởng khách hàng của năm | Phòng Kinh doanh | Phòng Marketing |
 
-部门覆盖表：研发 ✓ / 生产 ✓ / 仓储 ✓ / 外贸 ✓ / 销售 ✓ / 财务 ✗（补拍） / 行政 ✓ / 人事 ✗（补拍）。
+Bảng độ phủ phòng ban: R&D ✓ / Sản xuất ✓ / Kho vận ✓ / Ngoại thương ✓ / Kinh doanh ✓ / Tài chính ✗ (quay bổ sung) / Hành chính ✓ / Nhân sự ✗ (quay bổ sung).
 
-结构落地：0–20 秒三个事件各 2 秒加 14 秒其他节点快剪；20–108 秒当晚颁奖、节目、抽奖，每段不超过 15 秒；108–144 秒 4 个人各一句"今年最想说的一句话"；144–171 秒全员合影 + 一行明年目标；171–180 秒散场关灯。
+Triển khai cấu trúc: 0–20 giây gồm ba sự kiện mỗi sự kiện 2 giây cộng 14 giây cắt nhanh các cột mốc khác; 20–108 giây gồm trao giải, tiết mục văn nghệ, bốc thăm trong đêm, mỗi đoạn không quá 15 giây; 108–144 giây gồm 4 người mỗi người một câu "điều muốn nói nhất trong năm nay"; 144–171 giây là ảnh tập thể toàn công ty + một dòng mục tiêu năm tới; 171–180 giây là cảnh tan tiệc tắt đèn.
 
-最容易错的一处：财务和人事没素材就算了。漏一个部门，现场就有一桌人低头看手机，开拍前补拍。
+Chỗ dễ sai nhất: thấy Phòng Tài chính và Phòng Nhân sự không có tư liệu thì cho qua luôn. Thiếu một phòng ban là ở hiện trường sẽ có nguyên một bàn người cúi đầu xem điện thoại, phải quay bổ sung trước khi bấm máy.

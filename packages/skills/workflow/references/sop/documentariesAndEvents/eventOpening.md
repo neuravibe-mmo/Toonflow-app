@@ -1,149 +1,149 @@
-# 活动开场
+# Video mở màn sự kiện
 
-现场要播的开场片：年会、发布会、论坛、颁奖礼、展会，放在"灯暗下去"到"主持人开口"之间。它是一条**舞台装置**，只在一个晚上、一块屏、一个时间点上生效。判据只有一条：灯暗到主持人开口这段空档，观众有没有抬头看屏。
+Video mở màn chiếu trực tiếp tại sự kiện: tiệc tất niên, lễ ra mắt sản phẩm, diễn đàn, lễ trao giải, triển lãm, được phát vào khoảng thời gian từ lúc "đèn tắt tối" đến khi "MC bắt đầu nói". Đây là một **thiết bị sân khấu**, chỉ phát huy hiệu lực trong đúng một buổi tối, trên một màn hình và tại một thời điểm duy nhất. Tiêu chí đánh giá chỉ có một: trong khoảng trống từ lúc tắt đèn đến khi MC lên tiếng, khán giả có ngẩng đầu nhìn lên màn hình hay không.
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：主片 3–6 分钟，另出 90–120 秒短版，在现场大屏播放。
-- 不适用：会后传播 → `annualEventRecap.md`；对外品牌叙事 → `promotionalVideos/companyPromo.md`；线上首发 → `promotionalVideos/productPromo.md`。
-- **一句话判据：离开那块屏和那个时间点，这条片还需要成立吗？** 不需要，才是活动开场。
+- Phù hợp: bản chính 3–6 phút, xuất thêm bản ngắn 90–120 giây, trình chiếu trên màn hình lớn tại hiện trường.
+- Không phù hợp: truyền thông sau sự kiện → `annualEventRecap.md`; kể chuyện thương hiệu đối ngoại → `promotionalVideos/companyPromo.md`; ra mắt trực tuyến → `promotionalVideos/productPromo.md`.
+- **Tiêu chí chốt trong một câu: Rời khỏi màn hình đó và thời điểm đó, video này có còn cần đứng vững độc lập không?** Không cần, thì mới đúng là video mở màn sự kiện.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-一次一个。第 1 题问错，后面全白做。
+Mỗi lần một câu. Sai câu số 1 thì toàn bộ phần sau coi như làm công cốc.
 
-1. **那块屏的物理比例与像素是多少？** 要具体数字，不要"高清"。——画幅由屏定，覆盖项目默认画幅。
-2. 从灯暗到主持人第一句话，中间有多少秒？——决定片长。
-3. 现场谁在放、用什么设备放、有没有彩排？
-4. 需不需要带角标版？有没有第二块屏或同步直播？
-5. 要不要在片里"念出成绩"（数字、奖项、人名）？出处谁签字？
+1. **Tỷ lệ vật lý và độ phân giải (pixel) của màn hình đó là bao nhiêu?** Phải là con số cụ thể, không trả lời "HD/Full HD". —— Khung hình do màn hình quyết định, ghi đè khung hình mặc định của dự án.
+2. Từ lúc đèn tắt đến câu nói đầu tiên của MC có bao nhiêu giây? —— Quyết định thời lượng phim.
+3. Tại hiện trường ai là người bấm phát, phát bằng thiết bị gì, có tổng duyệt (rehearsal) không?
+4. Có cần bản có logo góc (corner bug) không? Có màn hình thứ hai hoặc phát trực tiếp (livestream) đồng thời không?
+5. Có cần "đọc thành tích" (con số, giải thưởng, tên người) trong video không? Nguồn số liệu do ai ký xác nhận?
 
-屏体参数没有保守值，拿不到就不动手；其余答不上来落保守值：主片 4 分钟 + 105 秒短版、四件套 + 无音乐音轨，说明可推翻。
+Thông số màn hình không có giá trị bảo toàn, chưa lấy được thì chưa bắt tay vào làm; các câu còn lại nếu không trả lời được thì chốt về giá trị bảo toàn: bản chính 4 phút + bản ngắn 105 giây, bộ 4 phiên bản + track âm thanh không nhạc nền, và nêu rõ có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 版本 | 角标 | 时长 | 用途 |
+| Phiên bản | Logo góc | Thời lượng | Công dụng |
 |---|---|---|---|
-| 长版·带角标 | 有 | 3–6 分钟 | 主屏播出 |
-| 长版·去角标 | 无 | 3–6 分钟 | 转播、回放、二次使用 |
-| 短版·带角标 | 有 | 90–120 秒 | 流程压缩时的替补 |
-| 短版·去角标 | 无 | 90–120 秒 | 会后物料 |
-| 无音乐音轨 | — | 同长版 | 现场调音、换曲 |
+| Bản dài · Có logo góc | Có | 3–6 phút | Phát trên màn hình chính |
+| Bản dài · Không logo góc | Không | 3–6 phút | Tiếp sóng, phát lại, tái sử dụng |
+| Bản ngắn · Có logo góc | Có | 90–120 giây | Phương án dự phòng khi rút gọn lịch trình |
+| Bản ngắn · Không logo góc | Không | 90–120 giây | Tư liệu sau sự kiện |
+| Track âm thanh không nhạc nền | — | Bằng bản dài | Cân chỉnh âm thanh tại chỗ, đổi nhạc |
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 画幅 | 按屏定：常见 16:9、32:9、6:1 | 读视频文件的实际显示比例核对，不用播放器窗口量 |
-| 落版 | 末帧定格 2–3 秒 | |
-| 安全区 | 按屏的实际比例单独排 | 不套 16:9 模板 |
+| Khung hình | Theo màn hình: phổ biến `16:9`, `32:9`, `6:1` | Đọc tỷ lệ hiển thị thực tế của tệp video để đối chiếu, không đo bằng cửa sổ trình phát |
+| Màn hình kết (Endboard) | Đứng hình (freeze frame) khung cuối 2–3 giây | |
+| Vùng an toàn (Safe area) | Căn chỉnh riêng theo tỷ lệ thực tế của màn hình | Không áp khung mẫu `16:9` |
 
-## 四、结构
+## IV. Cấu trúc
 
-主片 4 分钟基准；换 3 或 6 分钟，落版固定最后 2–3 秒，差额从抬升段扣，其余等比：
+Bản chính lấy chuẩn 4 phút; nếu đổi sang 3 hoặc 6 phút, màn hình kết (endboard) cố định 2–3 giây cuối, phần chênh lệch trừ/cộng vào đoạn đẩy cao trào, các phần còn lại chia theo tỷ lệ tương ứng:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Nhiệm vụ cần hoàn thành của đoạn này |
 |---|---|---|---|
-| 起 | 0–5 秒 | 0–2% | 一记重音 + 一个画面；让人知道"开始了" |
-| 定调 | 5–36 秒 | 2–15% | 主题字或符号出现，交代今晚的调子（不是公司简介） |
-| 讲事一 | 36–108 秒 | 15–45% | 实拍 + 数字：这一年做成了什么，用人和场景说 |
-| 讲事二 | 108–168 秒 | 45–70% | 第二组事实：规模、突破，或一个人的一天 |
-| 抬升 | 168–238 秒 | 70–99% | 集体镜头、快剪，音乐推到最响 |
-| 落版 | 238–240 秒 | 99–100% | 主题字 + 标识，定格；不加"谢谢观看" |
+| Khởi phát | 0–5 giây | 0–2% | Một tiếng nhấn mạnh + một khung hình; khiến mọi người biết "đã bắt đầu rồi" |
+| Định tông | 5–36 giây | 2–15% | Chữ chủ đề hoặc biểu tượng xuất hiện, thiết lập không khí của đêm sự kiện (không phải giới thiệu công ty) |
+| Kể chuyện I | 36–108 giây | 15–45% | Quay thực tế + con số: năm qua đã làm được gì, kể bằng con người và bối cảnh |
+| Kể chuyện II | 108–168 giây | 45–70% | Nhóm sự thật thứ hai: quy mô, bước đột phá, hoặc một ngày của một con người |
+| Đẩy cao trào | 168–238 giây | 70–99% | Cảnh tập thể, cắt dựng nhanh, đẩy âm nhạc lên mức vang nhất |
+| Màn hình kết (Endboard) | 238–240 giây | 99–100% | Chữ chủ đề + logo, đứng hình; không thêm dòng "Cảm ơn đã theo dõi" |
 
-短版 105 秒，内容取自长版，不重拍：起 0–3、定调 3–10、讲事（一个数字 + 一个人）10–45、抬升 45–102、落版 102–105 秒。
+Bản ngắn 105 giây lấy nội dung từ bản dài, không quay lại: Khởi phát 0–3, Định tông 3–10, Kể chuyện (một con số + một con người) 10–45, Đẩy cao trào 45–102, Màn hình kết 102–105 giây.
 
-两条规则：实拍段讲事，图形段定调，交替推进——全实拍在超宽屏上显平，全图形会空；切点密度按屏宽定——超宽屏上视线横向游走，切得比 16:9 慢（约 20 秒一切）。
+Hai quy tắc: đoạn quay thực tế dùng để kể chuyện, đoạn đồ họa dùng để định tông, đan xen luân phiên —— toàn bộ quay thực tế trên màn hình siêu rộng sẽ bị phẳng, còn toàn bộ đồ họa sẽ bị rỗng; mật độ điểm cắt tính theo độ rộng màn hình —— trên màn hình siêu rộng mắt người quét ngang, nên cắt chậm hơn so với `16:9` (khoảng 20 giây mới cắt một lần).
 
-## 五、资产清单
+## V. Danh mục tài nguyên
 
-- 屏体参数表：物理尺寸、像素、显示比例、亮度、播放器型号——一张表，甲方签字
-- 场地与人物实拍：厂房、门店、工位、一线的人
-- 年度数字：每个数字有出处和签字人
-- 品牌角标：带与不带两套，位置按屏的比例单独排
-- 音乐：主音乐轨 + 一条无音乐音轨
-- 生成画面：只做图形段与实拍补不上的氛围镜
+- Bảng thông số màn hình: kích thước vật lý, độ phân giải pixel, tỷ lệ hiển thị, độ sáng, model bộ phát —— một bảng duy nhất, bên A ký xác nhận
+- Tư liệu quay thực tế bối cảnh và con người: nhà xưởng, cửa hàng, bàn làm việc, nhân sự tuyến đầu
+- Số liệu tổng kết năm: mỗi con số phải có nguồn gốc và người ký duyệt
+- Logo góc thương hiệu: hai bộ có và không có, vị trí căn riêng theo tỷ lệ màn hình
+- Âm nhạc: track nhạc chính + một track âm thanh không nhạc nền
+- Hình ảnh AI tạo sinh: chỉ làm cho đoạn đồ họa và các cảnh không khí mà quay thực tế không bù vào được
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách áp dụng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 二、五、七 | 不写分镜表，写现场时间轴：灯暗 T+0、出字 T+3 秒、进落版、结束、主持人上台 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一 | 只做角标与主题字（矢量，按屏比例排安全区）；不做角色板 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 三；[分段与装配](../../methods/segmentationAndAssembly.md) 二；[提示词写法](../../methods/promptWriting.md) 二 | 生成模型的画幅上限通常到 21:9：32:9、6:1 屏先生成 21:9 再左右补画，或整段走实拍与图形，不按 16:9 中心构图裁后拉伸；标识位置与字号写成常量；数字与标语不交给模型生成 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三、五 | 实拍与图形分开做，后期交替；四件套 + 音轨一次交齐 |
-| S6 | [声音](../../methods/sound.md) 九 | 音量按现场扩声校，不按耳机校 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) II, V, VII | Không viết bảng phân cảnh (storyboard), mà viết trục thời gian hiện trường: tắt đèn T+0, hiện chữ T+3 giây, vào màn hình kết, kết thúc, MC lên sân khấu |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) I | Chỉ làm logo góc và chữ chủ đề (vector, xếp vùng an toàn theo tỷ lệ màn hình); không làm bảng thiết kế nhân vật |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) III; [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) II; [Cách viết Prompt](../../methods/promptWriting.md) II | Giới hạn khung hình của model tạo sinh thường lên tới `21:9`: màn hình `32:9`, `6:1` cần tạo sinh ở `21:9` trước rồi mở rộng khung hai bên trái phải (outpainting), hoặc cả đoạn chạy bằng quay thực tế và đồ họa, không cắt từ bố cục trung tâm `16:9` rồi kéo giãn; vị trí logo và cỡ chữ viết thành hằng số; con số và khẩu hiệu không giao cho model tạo sinh |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III, V | Làm riêng phần quay thực tế và đồ họa, hậu kỳ ghép xen kẽ; giao đủ một lần bộ 4 phiên bản + track âm thanh |
+| S6 | [Âm thanh](../../methods/sound.md) IX | Cân chỉnh âm lượng theo hệ thống loa khuếch đại tại hiện trường, không cân chỉnh theo tai nghe |
 
-本类目用不上：故事与剧作、表演与动作。
+Danh mục này không dùng tới: Câu chuyện và kịch tính, Diễn xuất và hành động.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 第一件事要屏体参数与流程表；没有参数不动手 | 屏体参数表 + 规格 |
-| S1 | 现场时间轴 | 时间轴 |
-| S2 | 实拍素材、年度数字、角标、音乐盘点；播放清单 | 素材表 + 播放清单 |
-| S3 | 角标与主题字 | 图形资产 |
-| S4 | 图形段与氛围补镜提示词 | 补镜清单 |
-| S5 | 按屏比例取景，实拍与图形交替拼接 | 长版 + 短版 |
-| S6 | 音乐、音效、按现场扩声校音量 | 混音 + 无音乐音轨 |
-| S7 | 五件齐；现场彩排实播一遍；两个介质各存一份 | 交付包 |
+| S0 | Việc đầu tiên là lấy bảng thông số màn hình và kịch bản chạy chương trình; chưa có thông số chưa làm | Bảng thông số màn hình + Quy cách |
+| S1 | Trục thời gian hiện trường | Trục thời gian (Timeline) |
+| S2 | Kiểm kê tư liệu quay thực tế, số liệu năm, logo góc, âm nhạc; danh sách phát (playlist) | Bảng tư liệu + Danh sách phát |
+| S3 | Logo góc và chữ chủ đề | Tài nguyên đồ họa |
+| S4 | Prompt cho đoạn đồ họa và cảnh bù không khí | Danh sách cảnh bù |
+| S5 | Lấy khung hình theo tỷ lệ màn hình, ghép xen kẽ quay thực tế và đồ họa | Bản dài + Bản ngắn |
+| S6 | Nhạc, hiệu ứng âm thanh (SFX), cân chỉnh âm lượng theo hệ thống loa hiện trường | Bản mix + Track âm thanh không nhạc nền |
+| S7 | Đủ 5 tệp; chạy phát thử thực tế trong buổi tổng duyệt hiện trường; lưu hai bản dự phòng trên hai thiết bị lưu trữ | Gói bàn giao |
 
-彩排不是可选项：播不出来、声音只从笔记本出来、播完主持人话筒没切回来——这三种事故每年都在发生。
+Tổng duyệt không phải là lựa chọn tùy ý: không phát lên được, âm thanh chỉ kêu ở laptop, phát xong không bật lại micro cho MC —— ba sự cố này năm nào cũng xảy ra.
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 文件显示比例与屏体比例一致
-- [ ] 关键文字、标识都在安全区内，超宽画面单独排过版
-- [ ] 灯全暗时前 3 秒能看清主画面
-- [ ] 主片 3–6 分钟、短版 90–120 秒，两版都能独立看懂
-- [ ] 落版定格 2–3 秒，没有提前黑屏
-- [ ] 五件齐：长、短 × 带、去角标 + 无音乐音轨
-- [ ] 超宽画面没有硬拉，补画接缝看不出来
-- [ ] 每个数字有出处与签字人
-- [ ] 彩排实播过：满屏、音量合适、播完干净退出
+- [ ] Tỷ lệ hiển thị của tệp khớp với tỷ lệ màn hình
+- [ ] Chữ và logo quan trọng đều nằm trong vùng an toàn, khung hình siêu rộng đã được dàn trang riêng
+- [ ] Khi đèn tắt hoàn toàn, trong 3 giây đầu nhìn rõ được hình ảnh chính
+- [ ] Bản chính 3–6 phút, bản ngắn 90–120 giây, cả hai bản đều xem hiểu độc lập
+- [ ] Màn hình kết đứng hình 2–3 giây, không bị cắt sang màn hình đen sớm
+- [ ] Đủ 5 tệp: dài, ngắn × có, không logo góc + track âm thanh không nhạc nền
+- [ ] Khung hình siêu rộng không bị kéo giãn gượng ép, không lộ vết nối khi mở rộng khung hình
+- [ ] Mỗi con số đều có nguồn gốc và người ký duyệt
+- [ ] Đã phát thử thực tế khi tổng duyệt: đầy màn hình, âm lượng phù hợp, phát xong thoát gọn gàng
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 人和字被拉变形 | 拿 16:9 拉伸铺满 | 按屏的真实比例重排 |
-| 文字贴边 | 套了 16:9 安全区 | 按超宽重定安全区，落版单独摆 |
-| 开头 30 秒只有 logo 动画 | 标识放错位置 | 前 15 秒内出现一个"事"，标识放落版 |
-| 片子比流程长 | 没按流程反推片长 | 删段落，不删落版 |
-| 只交一个版本 | 没做版本矩阵 | 四件套一次交齐，加无音乐音轨 |
-| 正式开场时声音比彩排小 | 彩排时场内没人 | 满场会吸音，按满场留出音量余量，开场前再听一次 |
-| 落版后主持人没接上 | 时间轴没给主持人 | 时间轴写清"结束后几秒主持人开口"，交给主持与导播 |
+| Người và chữ bị kéo biến dạng | Lấy bản `16:9` kéo giãn cho đầy màn | Dàn lại theo đúng tỷ lệ thực tế của màn hình |
+| Chữ dính sát mép | Áp vùng an toàn của `16:9` | Xác định lại vùng an toàn theo tỷ lệ siêu rộng, đặt riêng vị trí màn hình kết |
+| 30 giây đầu chỉ có animation logo | Đặt sai vị trí logo | Trong 15 giây đầu phải xuất hiện một "sự việc", đặt logo ở màn hình kết |
+| Thời lượng video dài hơn kịch bản chương trình | Không tính ngược thời lượng phim từ kịch bản chạy chương trình | Cắt bớt phân đoạn ở giữa, không cắt màn hình kết |
+| Chỉ bàn giao một phiên bản | Không làm ma trận phiên bản | Giao đủ một lần bộ 4 phiên bản, kèm track âm thanh không nhạc nền |
+| Lúc khai mạc chính thức âm thanh nhỏ hơn lúc tổng duyệt | Lúc tổng duyệt trong hội trường chưa có người | Hội trường kín người sẽ hút âm, phải chừa khoảng dự phòng âm lượng theo mức kín khán giả, nghe kiểm tra lại trước giờ khai mạc |
+| Sau màn hình kết MC không bắt nhịp kịp | Không đưa trục thời gian cho MC | Trục thời gian phải ghi rõ "kết thúc bao nhiêu giây thì MC mở lời", giao cho cả MC và đạo diễn sân khấu |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写；屏体参数是示意。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cứng, nội dung dự án viết theo thực tế; thông số màn hình chỉ mang tính minh họa.
 
-- 需求："公司年会开场片，舞台是一块很宽的屏。"
-- 落值：屏体比例 6:1（甲方签字的参数表）；从灯暗到主持人开口 4 分钟；现场有导播，提前一天彩排。
+- Yêu cầu: "Video mở màn tiệc tất niên công ty, sân khấu có một màn hình rất rộng."
+- Chốt giá trị: tỷ lệ màn hình `6:1` (theo bảng thông số bên A ký duyệt); từ lúc tắt đèn đến lúc MC mở lời là 4 phút; tại hiện trường có đạo diễn hình, tổng duyệt trước một ngày.
 
-屏体参数表（S0 的产物）：
+Bảng thông số màn hình (đầu ra của S0):
 
-| 项 | 值 |
+| Hạng mục | Giá trị |
 |---|---|
-| 物理尺寸 | 18 米 × 3 米 |
-| 像素 | 5760 × 960 |
-| 显示比例 | 6:1 |
-| 播放器 | 型号按场地方提供，提前一天测试 |
+| Kích thước vật lý | 18 mét × 3 mét |
+| Độ phân giải pixel | 5760 × 960 |
+| Tỷ lệ hiển thị | `6:1` |
+| Bộ phát | Model do bên địa điểm tổ chức cung cấp, kiểm tra trước một ngày |
 
-现场时间轴（S1 的产物）：
+Trục thời gian hiện trường (đầu ra của S1):
 
-| 时刻 | 发生什么 |
+| Thời điểm | Sự kiện diễn ra |
 |---|---|
-| T+0 | 灯全暗 |
-| T+0.3 秒 | 一记鼓声，画面亮起：一线工人推开厂房大门 |
-| T+5 秒 | 主题字出现 |
-| T+36 秒 | 讲事一：今年第一条全自动产线投产 |
-| T+108 秒 | 讲事二：一位质检员的一天 |
-| T+168 秒 | 抬升：全员合影快剪，音乐推到最响 |
-| T+238 秒 | 落版：主题字 + 标识，定格 |
-| T+240 秒 | 黑场，主持人话筒打开 |
+| `T+0` | Đèn tắt tối hoàn toàn |
+| `T+0.3` giây | Một tiếng trống vang lên, màn hình sáng bừng: công nhân tuyến đầu đẩy mở cánh cửa lớn nhà xưởng |
+| `T+5` giây | Chữ chủ đề xuất hiện |
+| `T+36` giây | Kể chuyện I: dây chuyền sản xuất tự động hoàn toàn đầu tiên của năm nay chính thức vận hành |
+| `T+108` giây | Kể chuyện II: một ngày của một nhân viên kiểm tra chất lượng |
+| `T+168` giây | Đẩy cao trào: cắt nhanh ảnh chụp tập thể toàn bộ nhân viên, đẩy âm nhạc lên mức vang nhất |
+| `T+238` giây | Màn hình kết: chữ chủ đề + logo, đứng hình |
+| `T+240` giây | Màn hình đen (fade out), micro của MC được mở lên |
 
-定调段的图形背景由生成完成：先按 21:9 生成，再左右补画到 6:1，标识和主题字后期合成。
+Nền đồ họa của đoạn định tông được hoàn thiện bằng AI tạo sinh: tạo sinh theo tỷ lệ `21:9` trước, sau đó mở rộng khung hình hai bên trái phải (outpainting) lên `6:1`, logo và chữ chủ đề được tổng hợp ở khâu hậu kỳ.
 
-最容易错的一处：拿 16:9 素材直接拉宽铺满 6:1。人会被拉扁，必须按 6:1 重新取景或补画。
+Chỗ dễ sai nhất: lấy trực tiếp tư liệu `16:9` kéo giãn ra cho kín màn `6:1`. Hình người sẽ bị kéo dẹt, bắt buộc phải lấy khung hình lại hoặc mở rộng khung hình theo đúng tỷ lệ `6:1`.

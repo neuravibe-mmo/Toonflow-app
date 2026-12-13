@@ -1,249 +1,249 @@
-# 故事与剧作
+# Kịch bản và Phát triển câu chuyện
 
-S1 叙事类内容的方法：从一个想法或一部小说，写出能一集接一集看的剧本。核心只有一件事——**保住"人物被逼着做选择"的因果**，其余都可以换。
+Phương pháp cho nội dung tự sự S1: từ một ý tưởng hoặc một cuốn tiểu thuyết, viết ra kịch bản có thể xem liền mạch từ tập này sang tập khác. Cốt lõi chỉ có một điều — **giữ vững mối nhân quả "nhân vật bị ép phải đưa ra lựa chọn"**, mọi thứ khác đều có thể thay đổi.
 
-本文只管写什么、怎么改，不管剧本格式；不适用于没有剧情冲突的非叙事片（宣传、广告、知识）。
+Tài liệu này chỉ giải quyết vấn đề viết gì và sửa thế nào, không bàn về định dạng kịch bản; không áp dụng cho các video phi tự sự không có xung đột kịch tính (quảng bá, quảng cáo, kiến thức).
 
-| 手上是什么 | 读哪几节 |
+| Đang có gì trong tay | Đọc những mục nào |
 |---|---|
-| 只改一场，信息够 | 五、六、十二 |
-| 一个想法，要写一集 | 一 → 二 → 四 → 五 → 六 → 八 → 十二 |
-| 小说，写一集或几集 | 一 → 三 → 四 → 五 → 六 → 八 → 十二 |
-| 长篇、慢热、想大改、要连载 | 全读 |
-| 要交立项提报或投稿材料包 | 二、四、八、十一、十二 |
+| Chỉ sửa một cảnh, đã đủ thông tin | V, VI, XII |
+| Một ý tưởng, cần viết một tập | I → II → IV → V → VI → VIII → XII |
+| Tiểu thuyết, viết một tập hoặc vài tập | I → III → IV → V → VI → VIII → XII |
+| Dài tập, nhịp chậm, muốn đại tu, làm phim dài kỳ | Đọc toàn bộ |
+| Cần nộp hồ sơ đề xuất dự án hoặc bộ tài liệu chào hàng | II, IV, VIII, XI, XII |
 
-## 一、先分清事实、提案、未知
+## I. Phân biệt rõ Sự thật, Đề xuất và Điều chưa biết
 
-收到材料或准备补一个动机、规则、答案之前，先分三栏：
+Trước khi nhận tư liệu hoặc chuẩn bị bổ sung một động cơ, quy tắc hay câu trả lời nào, hãy chia thành ba cột:
 
-| 栏 | 是什么 | 怎么用 |
+| Cột | Là gì | Cách dùng |
 |---|---|---|
-| 事实 | 材料里实际发生的事件、说过的话、已建立的关系与规则 | 直接继承，记出处 |
-| 提案 | 为了串起剧情新补的动机、对白、桥段 | 标明是提案，让用户能推翻 |
-| 未知 | 作者没揭开的身份、信件内文、机制答案 | 保持未知，不替作者补答案 |
+| Sự thật | Sự kiện thực tế đã xảy ra, lời đã nói, quan hệ và quy tắc đã thiết lập trong tư liệu | Kế thừa trực tiếp, ghi rõ xuất xứ |
+| Đề xuất | Động cơ, lời thoại, tình tiết mới bổ sung để nối liền mạch truyện | Đánh dấu là đề xuất để người dùng có thể bác bỏ |
+| Điều chưa biết | Danh tính tác giả chưa hé lộ, nội dung bức thư, lời giải cho cơ chế | Giữ nguyên trạng thái chưa biết, không tự ý viết thay tác giả |
 
-"人物认为如此"不等于"故事证实如此"：传闻、谎言、不可靠叙述不能登记成真相。只读到摘要或记忆模糊的地方标成推断，别装作读完。
+"Nhân vật cho là như vậy" không đồng nghĩa với "câu chuyện xác nhận là như vậy": tin đồn, lời nói dối, lời kể thiếu tin cậy không thể ghi nhận thành sự thật. Những chỗ chỉ đọc được bản tóm tắt hoặc nhớ mơ hồ phải đánh dấu là suy đoán, đừng tỏ ra như đã đọc hết.
 
-缺口只在影响本次选择时处理；不让用户填问卷。开工前只挑一两个会改开头的问题问，一次一个：这次给谁看、偏什么气质；第一集结束想让人爽、笑、疼、紧张还是追一段关系；哪些人、关系、结局绝不能动。单场改写不用问。用户自带半截存量素材（已有大纲、人设或前几集初稿）时，先核对缺口，缺哪环补哪环，从对应节点切入，不推倒重来，也不跳过缺口直接写正文。
+Chỉ xử lý lỗ hổng khi nó ảnh hưởng đến lựa chọn lần này; không bắt người dùng điền bảng hỏi. Trước khi bắt tay vào làm, chỉ chọn một hai câu hỏi có khả năng làm thay đổi phần mở đầu, hỏi mỗi lần một câu: lần này làm cho ai xem, thiên về sắc thái nào; hết tập 1 muốn khán giả thấy hả hê, bật cười, đau lòng, căng thẳng hay muốn dõi theo một mối quan hệ; những nhân vật, mối quan hệ, kết cục nào tuyệt đối không được đụng tới. Sửa một cảnh đơn lẻ thì không cần hỏi. Khi người dùng mang sẵn tư liệu dang dở (đã có đề cương, hồ sơ nhân vật hoặc bản nháp vài tập đầu), hãy rà soát lỗ hổng trước, thiếu khâu nào bổ khâu đó, đi thẳng vào từ nút thắt tương ứng, không đập đi làm lại từ đầu, cũng không nhảy cóc qua lỗ hổng để viết thẳng vào nội dung chính.
 
-**上下游咬合，不在正文层打补丁**：创意命题 → 人物欲望与缺陷 → 阶段节点 → 分集信息增量与卡点 → 单集场次与台词，下游受上游约束。写单集或拆场时一旦发现集纲不成立、人物动机圆不上，退回上游改人物设定或分集表，不靠临时加巧合、塞解释台词硬圆。
+**Thượng nguồn và hạ nguồn ăn khớp với nhau, không vá víu ở tầng nội dung chính**: Mệnh đề sáng tạo → Dục vọng & khiếm khuyết nhân vật → Nút thắt giai đoạn → Gia tăng thông tin & điểm nghẽn từng tập → Phân cảnh & lời thoại trong một tập, hạ nguồn chịu sự ràng buộc của thượng nguồn. Khi viết một tập hoặc tách cảnh, hễ thấy đề cương tập không đứng vững hoặc động cơ nhân vật không khép kín được, phải quay lại thượng nguồn sửa thiết lập nhân vật hoặc bảng phân tập, tuyệt đối không dựa vào việc thêm trùng hợp ngẫu nhiên hay nhét thoại giải thích để chống chế cho trôi.
 
-## 二、从想法立故事
+## II. Dựng câu chuyện từ một ý tưởng
 
-用户只有情绪、题材或一句设定时，先收成一个**命题句**：什么样的人，必须完成什么，受什么阻碍，失败会失去什么。
+Khi người dùng mới chỉ có một cảm xúc, một đề tài hoặc một câu thiết lập, trước tiên hãy thu gọn thành một **câu mệnh đề**: một người như thế nào, buộc phải hoàn thành việc gì, bị điều gì cản trở, thất bại sẽ mất đi thứ gì.
 
-- 抽象目标落到一次可识别的行动："追求自由"→"在家人回来前搬走自己的工作台"。
-- 命题还有另一半：他因何选择、从什么状态走到什么状态。主题由结果证明，不靠结尾一段道理。
-- **先避套路再发散**：动笔前排查同类题材已被写烂的套路与观众疲劳点，找出差异化切口。
-- 给用户三条彼此有差异的一句话故事，让他挑一条，再往下推；不要一条一条另造竞争故事。构思每条时心里先核齐五样——反差看点（30 字内）、主角开局困境、冲突或规则机制、情绪爽点、跟常见套路不一样在哪；端给用户时融成几句人话（谁被逼到什么绝路、靠什么翻盘、爽在哪），别列成五栏参数表。
-- 没有事件时，从一件日常事务里找"不能照常完成"的环节：谁处理、他为什么迟疑、一次处理会怎样影响别人。删掉设定里的新奇名词后仍有具体冲突，这个方向才站得住。
-- **挑定后先落定调四件套**：收敛出一句话卖点、全剧主线目标、最大阻力来源、贯穿全剧的核心悬念，对齐后再往下立人物和排集。
+- Đưa mục tiêu trừu tượng xuống thành một hành động cụ thể dễ nhận biết: "theo đuổi tự do" → "dọn bàn làm việc của mình đi trước khi người nhà quay về".
+- Mệnh đề còn một nửa nữa: anh ta lựa chọn vì điều gì, đi từ trạng thái nào đến trạng thái nào. Chủ đề được chứng minh bằng kết quả, không dựa vào một đoạn triết lý ở cuối phim.
+- **Tránh lối mòn trước khi phát tán ý tưởng**: trước khi đặt bút, rà soát các mô-típ đã bị khai thác nát và điểm gây ngán của khán giả trong cùng dòng đề tài, tìm ra lát cắt tạo khác biệt.
+- Đưa cho người dùng ba câu chuyện tóm tắt một câu có sự khác biệt lẫn nhau để họ chọn một hướng rồi mới triển khai tiếp; không tự ý dựng thêm các câu chuyện cạnh tranh hết hướng này đến hướng khác. Khi lên ý tưởng cho từng phương án, tự kiểm tra đủ năm yếu tố trong đầu — điểm nhấn tương phản (dưới 30 chữ), tình cảnh khốn cùng mở màn của nhân vật chính, cơ chế xung đột hoặc quy tắc, điểm sướng cảm xúc, điểm khác biệt so với lối mòn phổ thông; khi trình bày cho người dùng thì gộp thành vài câu tự nhiên dễ hiểu (ai bị dồn vào đường cùng nào, dựa vào đâu để lật kèo, sướng ở chỗ nào), đừng liệt kê thành bảng thông số năm cột.
+- Khi chưa có sự kiện, hãy tìm trong một việc thường ngày một khâu "không thể hoàn thành như bình thường": ai xử lý, vì sao anh ta chần chừ, một lần xử lý sẽ ảnh hưởng đến người khác thế nào. Sau khi xóa hết các danh từ mới lạ trong thiết lập mà vẫn còn xung đột cụ thể thì hướng đi đó mới đứng vững.
+- **Sau khi chốt hướng, lập ngay bộ tứ định hình tông điệu**: chốt ra một câu điểm bán hàng (selling point), mục tiêu tuyến chính toàn phim, nguồn cản trở lớn nhất, nút thắt hồi hộp xuyên suốt toàn phim; thống nhất xong rồi mới tiếp tục dựng nhân vật và chia tập.
 
-用户给了参考作品，先说清要借的是哪种**效果**（观众何时看懂任务、注意力怎样被安排），再为本项目设计自己的做法。不搬参考的角色组合、标志设定、对白和段落。
+Nếu người dùng đưa tác phẩm tham khảo, trước tiên hãy nói rõ cần học loại **hiệu ứng** nào (lúc nào khán giả hiểu ra nhiệm vụ, sự chú ý được điều phối ra sao), sau đó tự thiết kế cách làm riêng cho dự án này. Không bê nguyên tổ hợp nhân vật, thiết lập đặc trưng, lời thoại hay phân đoạn của bản tham khảo.
 
-**入口不清时，先写一版探卡点，再定提纲。** 连载要先排分集表的，分集表每集只写一句：目标、阻力、集尾钩；拿第 1 集探卡点，写通了再展开后面的集，不先写满几十集的细纲。入口不清、两种开头都成立时，选一个最能代表这部戏的入口直接写一版：人物眼下的目标、最早的阻力、这部戏独有的局面放在一起。一次只改一个关键判断，才知道该修入口、人物、关系还是信息。写完自读五问：主角想要什么看得懂吗；阻力真实吗；有没有看得见的小结算；结尾的问题是人物自己闯出来的吗；最特别的局面有没有被写成通用套路。
+**Khi lối vào chưa rõ, hãy viết trước một bản thử điểm nghẽn rồi mới chốt đề cương.** Với phim dài kỳ cần lên bảng phân tập trước, mỗi tập trong bảng chỉ viết một câu: mục tiêu, cản trở, móc câu cuối tập; lấy tập 1 ra viết thử điểm nghẽn, thông suốt rồi mới triển khai các tập sau, không viết kín đề cương chi tiết hàng chục tập ngay từ đầu. Khi lối vào chưa rõ và cả hai cách mở đầu đều hợp lý, chọn một lối vào đại diện rõ nhất cho bộ phim để viết thẳng một bản: đặt chung mục tiêu trước mắt của nhân vật, lực cản xuất hiện sớm nhất và cục diện độc nhất vô nhị của bộ phim vào cùng một chỗ. Mỗi lần chỉ sửa một phán đoán then chốt để biết cần sửa lối vào, nhân vật, quan hệ hay thông tin. Viết xong tự hỏi năm câu: khán giả có hiểu nhân vật chính muốn gì không; lực cản có thật không; có một màn kết toán nhỏ nhìn thấy được không; vấn đề ở cuối có phải do chính nhân vật tự gây ra không; cục diện đặc biệt nhất có bị viết thành mô-típ đại trà mất rồi không.
 
-## 三、从小说起步
+## III. Bắt đầu từ tiểu thuyết
 
-**先看五段**：开端、第一次真正转折、关系翻面、危机、最近章节。
+**Đọc năm đoạn trước**: mở đầu, bước ngoặt thực sự đầu tiên, cú lật mặt của mối quan hệ, khủng hoảng, các chương gần nhất.
 
-**按变化单元切，不按章号平均切。** 变化单元＝改变了人物的欲望、知情、关系、风险或行动路径的那一段。一章可能没有变化，几章也可能只是一件事。
+**Cắt theo đơn vị biến đổi, không chia đều theo số chương.** Đơn vị biến đổi = đoạn làm thay đổi dục vọng, mức độ biết tin, mối quan hệ, rủi ro hoặc hướng hành động của nhân vật. Một chương có thể chẳng có biến đổi nào, vài chương cộng lại cũng có thể chỉ là một sự việc.
 
-材料分三种，修法不同：
+Tư liệu chia làm ba loại, cách xử lý khác nhau:
 
-| 材料状态 | 怎么处理 |
+| Trạng thái tư liệu | Cách xử lý |
 |---|---|
-| 已经能拍：有目标、有人拦、他试过、结果变了 | 直接改写成场 |
-| 有效但不能直接拍：内心、说明、设定 | 换成动作、物件、空间、对话或关系压力 |
-| 人物被动、冲突原地、结果靠巧合 | 补目标、补对手筹码、补办法、补代价 |
+| Đã quay được ngay: có mục tiêu, có kẻ cản, nhân vật đã thử, kết quả đã đổi | Chuyển thể trực tiếp thành phân cảnh |
+| Có giá trị nhưng chưa quay trực tiếp được: nội tâm, thuyết minh, thiết lập | Đổi thành hành động, đồ vật, không gian, đối thoại hoặc áp lực quan hệ |
+| Nhân vật bị động, xung đột dậm chân tại chỗ, kết quả nhờ trùng hợp | Bổ sung mục tiêu, con bài mặc cả của đối thủ, cách giải quyết, cái giá phải trả |
 
-常见薄处：主角总被推着走 → 给他有限资源下的办法，不是无端加能力；对手只会羞辱 → 补他的利益、责任、恐惧和反制；关系太平 → 让两个人为同一目标付不起同一种代价；设定空转 → 让规则具体地奖励、限制或反咬一个人。
+Các điểm yếu thường gặp: nhân vật chính cứ bị đẩy đi → trao cho họ cách xoay xở trong giới hạn tài nguyên, không vô cớ tăng sức mạnh; đối thủ chỉ biết sỉ nhục → bổ sung lợi ích, trách nhiệm, nỗi sợ và đòn phản chế của hắn; quan hệ quá nhạt → khiến hai người vì cùng một mục tiêu mà không thể cùng trả nổi một cái giá; thiết lập chạy không tải → khiến quy tắc trực tiếp thưởng, trói buộc hoặc cắn ngược một con người cụ thể.
 
-副线只有挤压主线选择、改变人物关系、或让旧代价回来时才进首批；群像里每个人接力的是对同一问题的不同办法，不是分戏份。
+Tuyến phụ chỉ được đưa vào đợt đầu khi nó ép vào lựa chọn của tuyến chính, làm thay đổi quan hệ nhân vật, hoặc mang cái giá cũ quay trở lại đòi nợ; trong dàn nhân vật quần chúng, mỗi người tiếp sức bằng một cách giải quyết khác nhau cho cùng một vấn đề, không phải chia đều đất diễn.
 
-**定改法**，三档不分高低：
+**Chốt phương án chuyển thể**, ba mức không phân cao thấp:
 
-| 改法 | 用在 | 保住 |
+| Phương án sửa | Dùng khi | Cần giữ lại |
 |---|---|---|
-| 照着改 | 主线、关系、关键事件本身就好卖 | 人物为什么这么选；删重复、压解释、心里话换成可见行动 |
-| 加强 | 卖点清楚，但开头慢、冲突松、对手太好赢 | 人物抓手、世界规则、情感核心；入口、反制、余波写利落 |
-| 重搭 | 情感核值得留，原主线撑不起连续剧 | 人物底线、欲望、主题、不能改坏的关系；事件顺序与冲突机制重排 |
+| Chuyển thể bám sát | Tuyến chính, quan hệ, sự kiện then chốt vốn đã dễ bán | Lý do nhân vật chọn như vậy; cắt lặp lại, nén giải thích, biến suy nghĩ trong lòng thành hành động nhìn thấy được |
+| Gia cố nâng cấp | Điểm bán hàng rõ ràng, nhưng mở đầu chậm, xung đột lỏng, đối thủ thắng quá dễ | Điểm bám của nhân vật, quy tắc thế giới, lõi cảm xúc; viết gọn và sắc lối vào, đòn phản chế, dư chấn |
+| Dựng lại khung | Lõi cảm xúc đáng giữ, nhưng tuyến chính gốc không gánh nổi phim dài tập | Giới hạn cuối cùng của nhân vật, dục vọng, chủ đề, những mối quan hệ không được sửa hỏng; sắp xếp lại thứ tự sự kiện và cơ chế xung đột |
 
-**场景目标可以改，人物欲望和因果不换。** 三条反作弊：胜利和转机不能来自巧合、旁人作证、对手突然变笨；加强是补目标、筹码、办法、代价，不是加吼叫、加恶人、加巧合；合并角色先看各自功能（施压、给资源、制造误会、见证变化、逼底线），合并后功能不能消失。
+**Mục tiêu cảnh có thể đổi, dục vọng nhân vật và nhân quả không được tráo.** Ba quy tắc chống gian lận: chiến thắng và bước ngoặt không được đến từ trùng hợp ngẫu nhiên, người ngoài làm chứng, hay đối thủ đột nhiên hóa ngốc; gia cố là bổ sung mục tiêu, con bài mặc cả, cách làm, cái giá phải trả, không phải thêm gào thét, thêm kẻ ác hay thêm trùng hợp; khi gộp nhân vật phải xét chức năng từng người trước (gây áp lực, cấp tài nguyên, tạo hiểu lầm, chứng kiến thay đổi, ép chạm giới hạn), sau khi gộp các chức năng đó không được biến mất.
 
-动之前想清副作用：前置事件会改信息差；换可视载体会改人物"怎么知道"；重排关系戏会改亲疏与信任的来路。
+Trước khi sửa phải lường hết tác dụng phụ: đẩy sự kiện lên trước sẽ làm thay đổi chênh lệch thông tin; đổi vật mang hình ảnh trực quan sẽ làm đổi cách nhân vật "biết chuyện"; sắp xếp lại cảnh quan hệ sẽ làm đổi nguồn gốc sự thân sơ và lòng tin.
 
-定下改法后，落出**四项改编清单**再动笔：必保的原著名场面与情绪爽点；删减或合并的冗余支线与过场人物；**前 3 集节奏前置方案**（慢热原著怎样把首次强冲突、身份反差或核心钩子提炼前置到开篇抓人，并补齐前置改掉的信息来路）；主要角色的功能强化与对手压迫感补齐。
+Sau khi chốt phương án sửa, lập **bảng kiểm chuyển thể bốn hạng mục** rồi mới đặt bút: các cảnh đắt giá và điểm sướng cảm xúc của nguyên tác bắt buộc phải giữ; các tuyến phụ thừa thãi và nhân vật lướt qua cần cắt hoặc gộp; **phương án đẩy nhịp lên 3 tập đầu** (với nguyên tác chậm nhiệt, chắt lọc và đẩy xung đột mạnh đầu tiên, sự tương phản thân phận hoặc móc câu lõi lên phần mở màn thế nào để giữ chân người xem, đồng thời vá đủ đường dẫn thông tin bị mất do đẩy sớm); tăng cường chức năng cho nhân vật chính và bổ sung áp lực cho đối thủ.
 
-分析必须收口成三种结论之一：原文能直接写；保住情感核心后强化；先和用户聊明白大改方向。一句话说清，然后开写第一场，不要停在分析里。
+Phần phân tích phải chốt lại thành một trong ba kết luận: nguyên văn viết được ngay; giữ lõi cảm xúc rồi gia cố; trao đổi rõ với người dùng về hướng đại tu trước. Nói gọn trong một câu rồi bắt tay vào viết cảnh đầu tiên ngay, đừng dừng lại mãi ở khâu phân tích.
 
-## 四、骨头：承重线、人物、关系
+## IV. Xương sống: Tuyến chịu lực, Nhân vật, Quan hệ
 
-**承重线**至少这五条：主角想要什么、最怕失去什么；关键对手图什么、底线在哪；哪段关系一出事就牵动全局；哪条信息一旦知道就回不去；哪件事一旦发生就收不回来。卖点是这几条线撞在一起时人物必须做的那个选择，不是题材标签。
+**Tuyến chịu lực** tối thiểu có năm sợi: nhân vật chính muốn gì, sợ mất gì nhất; đối thủ chủ chốt mưu cầu gì, giới hạn cuối nằm ở đâu; mối quan hệ nào hễ có biến là kéo theo toàn cục; thông tin nào hễ biết là không quay đầu được nữa; sự việc nào hễ xảy ra là không thu hồi được nữa. Điểm bán hàng nằm ở chính lựa chọn mà nhân vật buộc phải đưa ra khi mấy sợi dây này va vào nhau, không phải ở nhãn thể loại.
 
-**人物三层**：外在目标（要什么）、内在缺口（总在哪绊住）、防御方式（先算账、先讨好、先攻击、先说笑、还是消失）。给主角和关键对手各写一句动作线：想拿什么、靠什么办法、最怕失去什么、哪种代价永远不肯付。防御方式不靠口头禅区分，把人放进同一个目标，他们会自己分开。
+**Ba tầng nhân vật**: mục tiêu bên ngoài (muốn lấy gì), lỗ hổng bên trong (luôn vấp ở đâu), cơ chế phòng vệ (tính toán trước, lấy lòng trước, tấn công trước, cười đùa trước, hay biến mất). Viết cho nhân vật chính và đối thủ then chốt mỗi người một câu đường hành động: muốn giành gì, dựa vào cách nào, sợ mất gì nhất, cái giá nào vĩnh viễn không chịu trả. Cơ chế phòng vệ không phân biệt bằng câu cửa miệng, cứ ném các nhân vật vào cùng một mục tiêu, họ sẽ tự tách lộ rõ bản chất.
 
-**主角深、配角浅**：
+**Nhân vật chính sâu, nhân vật phụ gọn rõ**:
 
-- **主角立反差、底牌与软肋**：开局处境越受压、退路越窄，反击起势越有力；给外在公开身份与内在性格手段（或隐藏底牌）拉出强反差；特殊能力或筹码必须绑定致命弱点或使用代价，杜绝无代价平推，也不写为了推进剧情而突然降智的选择。
-- **配角按功能立人，一人一职**：常见七类功能定位——① 头号对手（终极阻力） ② 阶梯式前哨反派（承接前期交锋与阶段结算） ③ 情感搭档 ④ 关键盟友或补盲军师 ⑤ 信息源与递信人 ⑥ 喜剧或情绪缓冲阀 ⑦ 软肋或道德锚点（牵动主角底线）。两人功能重叠就合并；每个配角出场即亮标签，与主角有利益或情感死扣，并写明**退场或立场反转的节点**，不留任务结束还在场边干站的人。
+- **Nhân vật chính dựng tương phản, con bài tẩy và điểm yếu chí mạng**: hoàn cảnh mở màn càng bị chèn ép, đường lui càng hẹp thì thế bật phản công càng có lực; kéo độ tương phản mạnh giữa thân phận công khai bên ngoài với tính cách, thủ đoạn bên trong (hoặc con bài tẩy giấu kín); năng lực đặc biệt hay con bài mặc cả bắt buộc phải buộc chặt với điểm yếu chí mạng hoặc cái giá khi sử dụng, tuyệt đối cấm đánh đâu thắng đó không mất gì, cũng không viết những lựa chọn tự dưng hạ trí thông minh chỉ để đẩy cốt truyện.
+- **Nhân vật phụ lập theo chức năng, mỗi người một việc**: bảy vị trí chức năng thường gặp — ① Đối thủ số một (lực cản tối hậu) ② Phản diện tiền trạm phân bậc (gánh các màn giao phong đầu và kết toán giai đoạn) ③ Bạn đồng hành cảm xúc ④ Đồng minh then chốt hoặc quân sư bù điểm mù ⑤ Nguồn tin và người đưa tin ⑥ Van giảm áp hài hước hoặc điều tiết cảm xúc ⑦ Điểm yếu mềm hoặc mỏ neo đạo đức (chi phối giới hạn cuối của nhân vật chính). Hai người trùng chức năng thì gộp lại; mỗi nhân vật phụ vừa ra sân phải lộ ngay nhãn nhận diện, có mối buộc chết về lợi ích hoặc cảm xúc với nhân vật chính, đồng thời ghi rõ **nút thắt rút lui hoặc lật lập trường**, không giữ những người hết nhiệm vụ rồi vẫn đứng đực bên lề.
 
-**弧光**是旧办法一次次失效、代价越付越大，最后不得不换办法；不是忽然想通。人物不变也可以，但要看见他为什么守、守住付了什么。
+**Đường cong nhân vật (Arc)** là việc cách cũ hết lần này đến lần khác thất bại, cái giá phải trả ngày càng đắt, cuối cùng buộc phải đổi cách làm; không phải bỗng dưng ngộ ra chân lý. Nhân vật không thay đổi cũng được, nhưng phải cho thấy anh ta giữ gìn điều gì và đã trả giá gì để giữ được nó.
 
-**关系**同时有信任、权力、依赖、欲望和债。关系拐点＝原来能做的事突然不能做，原来不敢开口的突然能开口。翻面别只让人说"我信你"：让他把资源交出去、把门打开、替人撒谎、在关键处不再替人说话。
+**Quan hệ** luôn đồng thời chứa lòng tin, quyền lực, sự phụ thuộc, dục vọng và món nợ. Điểm ngoặt quan hệ = chuyện vốn làm được bỗng không làm được nữa, chuyện vốn không dám mở lời bỗng nói ra được. Khi quan hệ lật mặt, đừng chỉ để nhân vật nói "tôi tin anh": hãy để họ giao tài nguyên ra, mở cửa, nói dối thay người kia, hoặc ở chỗ mấu chốt không còn nói đỡ cho người kia nữa.
 
-**信息差是关系戏的燃料**：观众先知道，看人物撞向危险；角色先知道，看他遮掩布局；双方各缺一块，看误读怎样推动行动。
+**Chênh lệch thông tin là nhiên liệu của cảnh quan hệ**: khán giả biết trước để nhìn nhân vật lao vào nguy hiểm; nhân vật biết trước để nhìn anh ta che giấu bày mưu; hai bên mỗi người thiếu một mảnh để nhìn sự hiểu lầm thúc đẩy hành động ra sao.
 
-两个测法：一句台词换给路人说也不别扭，是关系没写出来；删掉主角事情照样发生，是主角没进场。开写前再过**立人五核**：开局困境够不够痛；第 1 集能否一眼看懂主角要什么；头号对手的压迫感能否撑满全剧；有无功能撞车的配角；遮住名字能否靠说话习惯分清是谁。
+Hai phép thử: một câu thoại đổi cho người qua đường nói cũng không thấy gượng là quan hệ viết chưa tới; xóa nhân vật chính đi mà mọi chuyện vẫn xảy ra y nguyên là nhân vật chính chưa bước vào cuộc. Trước khi viết, rà lại **năm hạt nhân dựng người**: tình cảnh mở màn có đủ đau không; tập 1 nhìn phát có hiểu ngay nhân vật chính muốn gì không; áp lực của đối thủ số một có gánh nổi toàn phim không; có nhân vật phụ nào dẫm chân chức năng của nhau không; che tên nhân vật đi có dựa vào thói quen nói năng mà phân biệt được ai là ai không.
 
-## 五、一场戏
+## V. Một cảnh phim
 
-写单集正文前，先在草稿里排好**单集施工图**：本集在全剧或当前付费卡里的位置、第几秒怎样接住上集钩子、本集唯一主导目标（一集只打透一个核心冲突，不贪多）、最大阻碍、新放出的关键信息、集尾抛给下集的钩子。拆完场次先问一句**能不能合场**——没有空间价值变化的换场直接并进相邻场次（竖屏短剧单集尽量压在 1–3 场内，少建无谓的新景、少冒跨场漂移风险）。
+Trước khi viết nội dung chính của một tập, hãy xếp sẵn **bản vẽ thi công của tập** trong nháp: vị trí của tập này trong toàn phim hoặc trong chặng trả phí hiện tại, giây thứ mấy đón lấy móc câu tập trước thế nào, mục tiêu chủ đạo duy nhất của tập này (một tập chỉ đánh thủng một xung đột cốt lõi, không tham nhiều), cản trở lớn nhất, thông tin then chốt mới tung ra, móc câu cuối tập ném sang tập sau. Tách cảnh xong phải hỏi ngay **có gộp cảnh được không** — những lần chuyển cảnh không tạo ra biến đổi giá trị về không gian thì gộp thẳng vào cảnh liền kề (phim ngắn dọc mỗi tập cố gắng nén trong 1–3 cảnh, hạn chế dựng bối cảnh mới vô ích, tránh rủi ro trôi mạch khi nhảy cảnh).
 
-动笔写每一场之前答五问：谁想拿到什么；谁拦着、凭什么；他准备怎么拿；这一下改掉了什么（关系、信息、位置、筹码至少一样）；赢了之后麻烦落在哪。答不出，别用反转、狠话、特效遮过去。每场戏必须有**进场目的 + 冲突升级 + 退场变化**，禁止纯交代信息的过场戏。
+Trước khi đặt bút viết từng cảnh, trả lời năm câu hỏi: ai muốn lấy cái gì; ai cản và dựa vào đâu; anh ta định lấy bằng cách nào; đòn này đã làm thay đổi thứ gì (ít nhất một trong các yếu tố: quan hệ, thông tin, vị thế, con bài mặc cả); thắng xong rồi thì rắc rối rơi vào đâu. Không trả lời được thì đừng dùng cú lật kèo, lời đanh thép hay kỹ xảo để che lấp. Mỗi cảnh bắt buộc phải có **mục đích vào cảnh + leo thang xung đột + biến đổi lúc rời cảnh**, cấm tuyệt đối các cảnh lướt qua chỉ để thông báo thông tin.
 
-- **场景目标**：有人来拿、来躲、来试、来换、来逼，另一个人不让。结束时至少一样东西的价值变了。
-- **进场**带着上一场没结的事，**离场**留一个看得见的后果（余波）。几场围着同一目标展开，直到一次转折改掉目标、办法或对手优势，形成一个段落。
-- **空间**先看谁占位置：谁坐谁站、谁靠门谁被堵、谁握着决定事情的东西。挪一下位置，优势就可能翻。
-- **物件**只有在被抢、被藏、被交出、被弄坏、被重新解释时才算参与冲突；不是给手找事做。
-- **台词是行动**：试探、躲、换、逼、拖、让、护、遮、求救。潜台词来自他不能说、不敢说、说了就丢位置的东西。熟人不讲彼此早知道的事；动作拍明白的事，台词不再解释。狠话必须有下文，否则不写。
-- **语气**靠称呼、句长、打断方式、绕开什么、拿谁开玩笑、对谁从不解释——这六样听得出是谁在说，不靠金句。下笔前筛三遍台词：哪一两句承担情绪爆破或翻面；哪些信息能删掉台词、改用眼神或动作交出来；各角色口气有没有写成同一种书面腔。
-- **心理写成可拍的选择**：怕＝不肯碰某件东西；怀疑＝先试探；后悔＝把说出去的话往回找补。
-- **群戏克制**：一两个人主争，其余人的站队、回避、交换眼神构成压力；开口的人要改局面，不必每人轮流一句。
+- **Mục tiêu cảnh**: có người tới để giành, để trốn, để thăm dò, để đổi chác, để ép buộc, và người kia không cho. Lúc kết thúc cảnh, giá trị của ít nhất một thứ phải thay đổi.
+- **Vào cảnh** mang theo việc chưa giải quyết xong ở cảnh trước, **rời cảnh** để lại một hậu quả nhìn thấy được (dư chấn). Vài cảnh xoay quanh cùng một mục tiêu cho đến khi một bước ngoặt làm đổi mục tiêu, đổi cách làm hoặc đổi ưu thế của đối thủ, hợp thành một trường đoạn.
+- **Không gian** xét trước ai đang chiếm vị thế: ai ngồi ai đứng, ai gần cửa ai bị chặn đường, ai đang nắm thứ quyết định cục diện. Dịch chuyển vị trí một chút là ưu thế có thể lật ngược.
+- **Đạo cụ** chỉ thực sự tham gia xung đột khi bị cướp, bị giấu, bị giao nộp, bị phá hỏng hoặc bị diễn giải lại; không phải bày ra cho tay nhân vật đỡ trống.
+- **Lời thoại là hành động**: thăm dò, né tránh, đánh tráo, ép uổng, câu giờ, nhượng bộ, che chắn, che giấu, cầu cứu. Ẩn ý (subtext) sinh ra từ những thứ anh ta không thể nói, không dám nói, hoặc nói ra là mất vị thế. Người quen không nói lại những chuyện đôi bên đều đã biết từ lâu; điều gì hành động đã quay rõ rồi thì lời thoại không giải thích lại. Lời hăm dọa bắt buộc phải có hệ quả đi sau, nếu không thì đừng viết.
+- **Giọng điệu** dựa vào cách xưng hô, độ dài câu, cách ngắt lời, né tránh điều gì, đem ai ra đùa cợt, trước ai thì không bao giờ giải thích — sáu thứ này giúp nghe là biết ai đang nói, không dựa vào câu châm ngôn sáo rỗng. Trước khi chốt, rà lại thoại ba lượt: một hai câu nào gánh vụ nổ cảm xúc hoặc cú lật mặt; thông tin nào có thể xóa thoại để chuyển sang ánh mắt hoặc hành động; khẩu khí các nhân vật có bị viết thành cùng một thứ văn viết giống hệt nhau không.
+- **Viết tâm lý thành lựa chọn quay được thành hình**: sợ = không dám chạm vào một món đồ nào đó; nghi ngờ = thử thăm dò trước; hối hận = tìm cách chữa cháy lại lời đã lỡ nói ra.
+- **Cảnh đông người phải tiết chế**: một hai người tranh đấu chính, thái độ đứng phe, né tránh, trao đổi ánh mắt của những người còn lại tạo thành áp lực; người mở miệng nói phải làm thay đổi cục diện, không cần chia đều cho mỗi người một câu theo lượt.
 
-删的标准：删掉后人物的判断和下一步完全不变，就删。
+Tiêu chuẩn cắt bỏ: nếu xóa cảnh đó đi mà phán đoán và bước đi tiếp theo của nhân vật hoàn toàn không đổi, thì xóa.
 
-两个盲测：遮住台词，看动作和位置还看不看得出谁占上风；遮住动作读台词，听不听得出谁想要什么。两边都站不住，这场还没立起来。
+Hai phép thử mù: che hết lời thoại, nhìn hành động và vị trí xem còn nhận ra ai đang chiếm thế thượng phong không; che hết chỉ dẫn hành động để đọc thoại, nghe xem có nhận ra ai đang muốn gì không. Cả hai phía đều không đứng vững thì cảnh này vẫn chưa thành hình.
 
-## 六、场与场之间
+## VI. Giữa các cảnh
 
-时间可以跳，因果不能断。观众接受过夜、换地方、略过赶路，不接受人物忽然知道了什么、忽然爱上谁、忽然改主意。
+Thời gian có thể nhảy cóc, nhân quả không được đứt đoạn. Khán giả chấp nhận qua đêm, đổi địa điểm, lược bỏ đoạn đường di chuyển, nhưng không chấp nhận việc nhân vật tự dưng biết được điều gì đó, tự dưng yêu ai đó, hay tự dưng đổi ý.
 
-下一场开场要能看懂四件事：谁到了这里、他在这里什么位置、为什么偏偏现在来、上一场哪件事把他推来的。
+Mở đầu cảnh kế tiếp phải làm khán giả hiểu ngay bốn điều: ai đã tới đây, anh ta đang ở vị thế nào tại đây, vì sao lại tới đúng lúc này, sự việc nào ở cảnh trước đã đẩy anh ta tới đây.
 
-**知情、相信、行动是三件事。** 人拿到消息可以先否认、试探、利用、隐瞒、误用，然后才改关系；误会、悬疑、多视角都从这里长出来。
+**Biết tin, tin tưởng và hành động là ba việc khác nhau.** Người nhận được tin có thể phủ nhận, thăm dò, lợi dụng, giấu giếm hoặc dùng sai trước rồi mới thay đổi mối quan hệ; hiểu lầm, hồi hộp và đa góc nhìn đều mọc ra từ đây.
 
-两场之间带过去一样东西：一个后果、一条新信息、一件物、一笔人情、一件正在发生的事。余波要在下一场兑现：做了选择先付第一笔代价；拿到证据对手先改规则；说了承诺关系来要账。
+Giữa hai cảnh phải mang theo qua một thứ: một hậu quả, một thông tin mới, một đồ vật, một món nợ ân tình, hoặc một sự việc đang diễn ra. Dư chấn phải được tất toán ở cảnh sau: đã chọn thì phải trả khoản giá đầu tiên trước; đã lấy được bằng chứng thì đối thủ phải đổi luật chơi trước; đã buông lời hứa thì mối quan hệ kéo đến đòi nợ.
 
-**集尾**停在人物下一步不得不做的事，并留下他必须回答的问题；不用假昏迷、无关来电、悬空物件糊过去。五个常用追问：谁拿到了定义局面的权力；哪条信息会推翻谁；为了继续走要舍掉什么；一段关系还能不能信；对手会怎样还手。落成具体集尾画面与台词时，可在**六种钩型**里轮换，避免集集同一种收法：身份或秘密即将败露、致命危机当头降临、意外反转当场翻盘、关键真相揭开一半、核心关系骤然翻面、绝境中底牌亮出。下一集前几秒必须正面接住上集集尾（回应、转向或加价），不能用空镜寒暄或拖延代替回答。
+**Cuối tập** dừng lại ở việc nhân vật bắt buộc phải làm tiếp theo, đồng thời để lại câu hỏi mà anh ta buộc phải trả lời; không dùng trò ngất giả, cuộc gọi vô thưởng vô phạt hay đồ vật lơ lửng để lấp liếm cho qua. Năm câu truy vấn thường dùng: ai đã nắm được quyền định đoạt cục diện; thông tin nào sẽ đánh sập ai; để đi tiếp phải vứt bỏ thứ gì; một mối quan hệ liệu còn đáng tin không; đối thủ sẽ trả đũa thế nào. Khi cụ thể hóa thành khung hình và thoại kết tập, có thể luân phiên trong **sáu kiểu móc câu** để tránh tập nào cũng kết cùng một kiểu: thân phận hoặc bí mật sắp bại lộ, nguy cơ chí mạng ập xuống ngay trước mắt, cú đảo chiều bất ngờ lật kèo tại chỗ, sự thật then chốt hé mở một nửa, mối quan hệ cốt lõi bất ngờ lật mặt, lộ con bài tẩy giữa đường cùng. Vài giây đầu của tập sau bắt buộc phải đón thẳng móc câu cuối tập trước (đáp trả, chuyển hướng hoặc nâng giá), không được dùng cảnh trống rỗng, chào hỏi xã giao hay câu giờ để né câu trả lời.
 
-## 七、悬念
+## VII. Sự hồi hộp
 
-先有一个清楚的问题：谁在撒谎、证据会落到谁手里、这个人会不会背叛。问题越具体，观众越知道自己在等什么。
+Trước tiên phải có một câu hỏi rõ ràng: ai đang nói dối, bằng chứng sẽ rơi vào tay ai, người này có phản bội không. Câu hỏi càng cụ thể, khán giả càng biết mình đang chờ điều gì.
 
-线索通常走三步：第一次只是异常；第二次被验证，人物改策略；后来被推翻或换义，关系与立场跟着变。
+Manh mối thường đi theo ba bước: lần đầu chỉ là một điểm bất thường; lần hai được kiểm chứng khiến nhân vật đổi chiến lược; về sau bị bác bỏ hoặc đổi nghĩa, khiến quan hệ và lập trường biến đổi theo.
 
-延迟回答不是拖：旧问题可以不答，但它的价值要变——从"是谁"到"他为什么这么做"，再到"知道以后谁先付代价"。误导可以有，但真相揭开时观众要能回看出自己哪里读错，而不是作者临时换了答案。
+Trì hoãn câu trả lời không phải là câu giờ: câu hỏi cũ có thể chưa trả lời ngay, nhưng giá trị của nó phải biến đổi — từ "là ai" sang "tại sao hắn làm thế", rồi sang "biết xong thì ai phải trả giá trước". Có thể đánh lạc hướng, nhưng khi sự thật phơi bày, khán giả phải nhìn lại được mình đã đọc sai ở chỗ nào, chứ không phải tác giả phút chót tự tráo đáp án.
 
-悬疑最有力的时刻往往不是揭晓，是人物拿到一半真相还得立刻行动：让他赌错、藏错、信错。
+Khoảnh khắc hồi hộp có lực nhất thường không nằm ở lúc công bố đáp án, mà là lúc nhân vật mới cầm trong tay một nửa sự thật mà đã phải hành động ngay lập tức: để anh ta cược nhầm, giấu nhầm, tin nhầm.
 
-## 八、节奏、篇幅与情绪
+## VIII. Nhịp độ, Độ dài và Cảm xúc
 
-**开头**先放一件收不回来的事：有人要失去什么、必须抢什么，或一段关系回不到原样。观众要很快看懂谁在难处、想怎么脱身、为什么难；不需要立刻知道全部背景。
+**Mở đầu** đặt ngay một việc không thể rút lại: có người sắp mất thứ gì đó, buộc phải cướp thứ gì đó, hoặc một mối quan hệ không thể quay về như cũ. Khán giả phải hiểu thật nhanh ai đang gặp nạn, định thoát thân thế nào, và vì sao lại khó; chưa cần biết ngay toàn bộ bối cảnh.
 
-一集靠两条线一起走：**事件推进**（抢、躲、交易、揭露、失败、反制）和**信息推进**（谁知道了、谁误会了、谁发现被利用）。只有揭露没有行动是讲课，只有动作没有新理解是打闹。张力来自不能两全：期限、资源、秘密、立场、体面、人情债。单集内部通常按**三段比例**铺开：承接起势（约两成，接住上集悬念并亮出本集目标）→ 冲突升级与拉扯（约五成半，试错、受阻、加码）→ 爆发反转与集尾留钩（约两成半，在冲突最高点切断）。快节奏连载里，每 15 秒或每 3–5 句台词就得推进一次信息、攻守或动作，不排冷场寒暄。
+Một tập đi bằng hai đường song song: **tiến triển sự kiện** (giành giật, né tránh, giao dịch, vạch trần, thất bại, phản chế) và **tiến triển thông tin** (ai đã biết, ai hiểu lầm, ai phát hiện bị lợi dụng). Chỉ có vạch trần mà không có hành động là lên lớp giảng đạo, chỉ có hành động mà không có nhận thức mới là đánh lộn vô nghĩa. Độ căng đến từ thế không thể vẹn cả đôi đường: thời hạn, tài nguyên, bí mật, lập trường, thể diện, món nợ ân tình. Bên trong một tập thường trải theo **tỷ lệ ba phần**: tiếp nối tạo thế (khoảng 20%, đón lấy nút thắt tập trước và bật ra mục tiêu tập này) → leo thang xung đột & giằng co (khoảng 55%, thử sai, gặp cản, tăng cược) → bùng nổ đảo chiều & gài móc câu cuối tập (khoảng 25%, cắt ngay tại đỉnh điểm xung đột). Trong phim dài kỳ nhịp nhanh, cứ mỗi 15 giây hoặc mỗi 3–5 câu thoại phải đẩy tiến thêm một bước về thông tin, công thủ hoặc hành động, không xếp các đoạn chào hỏi nhạt nhẽo gây chùng nhịp.
 
-- **高光**是两难里做出符合人物、又改局面的选择，不是众人震惊。
-- **催泪**靠想说不能说、想留必须走、终于拿到却已经晚了；失去要有来路。
-- **爽感**要有看得见的压制、能翻局的筹码、有成本的反击、落地的结算。
-- **笑点**别让故事停：越想端着的人越被自己的办法出卖；精明的人被迫说真话；互相看不顺眼的人不得不联手。笑过以后，信息、关系、筹码、代价至少变一样。不用网络梗，不贬低弱者。
+- **Điểm đắt giá (Highlight)** là giữa thế lưỡng nan, nhân vật đưa ra lựa chọn đúng bản chất con người mình mà lại làm xoay chuyển cục diện, không phải cảnh đám đông há hốc mồm kinh ngạc.
+- **Lấy nước mắt** dựa vào muốn nói mà không thể nói, muốn ở lại mà buộc phải rời đi, cuối cùng cũng chạm tới được thì đã quá muộn; mất mát phải có gốc rễ.
+- **Cảm giác sướng (Cơ chế thỏa mãn)** phải có sự chèn ép nhìn thấy rõ, con bài mặc cả đủ sức lật kèo, đòn phản công có chi phí thật sự, và màn kết toán rơi xuống tận đất.
+- **Điểm gây cười** đừng làm câu chuyện đứng khựng lại: kẻ càng muốn giữ kẽ càng bị chính cách làm của mình bán đứng; kẻ khôn lỏi bị ép phải nói lời thật lòng; hai người ngứa mắt nhau buộc phải bắt tay. Cười xong thì thông tin, quan hệ, con bài mặc cả hoặc cái giá phải trả ít nhất phải đổi một thứ. Không dùng meme mạng rẻ tiền, không hạ thấp kẻ yếu.
 
-**篇幅从"这一版最需要观众经历的那一次改变"推出**：理解它的前提、改变的过程、承受后果的时间。四个症状：
+**Độ dài suy ra từ "lần thay đổi mà phiên bản này cần khán giả trải nghiệm nhất"**: tiền đề để hiểu nó, quá trình thay đổi, và thời gian gánh chịu hậu quả. Bốn triệu chứng cần xử lý:
 
-| 症状 | 处理 |
+| Triệu chứng | Cách xử lý |
 |---|---|
-| 行动容易结束，后文只能不断添事 | 写清完成条件，查环境与人物是否真会阻止；危险要改变可用路线；不用陌生援手解决 |
-| 每次尝试看起来都一样 | 追踪一次补救留下的新问题；策略必须改变，不是加大事故规模 |
-| 结果清楚，人物却像没经历过 | 对比他面对相似处境的做法，把内在变化落到一次不同的选择 |
-| 只等一个解释，中段没事可看 | 等待中的人仍有当前任务；每条新信息让某个判断成立或失效 |
+| Hành động kết thúc quá dễ, về sau cứ phải bày thêm chuyện | Viết rõ điều kiện hoàn thành, kiểm tra xem môi trường và nhân vật có thật sự cản trở không; nguy hiểm phải làm đổi đường đi khả thi; không dùng viện binh từ trên trời rơi xuống để giải quyết |
+| Lần thử nào trông cũng na ná nhau | Truy theo vấn đề mới phát sinh từ một lần chữa cháy trước; chiến lược bắt buộc phải đổi, không phải phóng to quy mô sự cố |
+| Kết quả rõ ràng, nhưng nhân vật cứ như chưa từng trải qua chuyện đó | Đối chiếu cách anh ta ứng xử trước hoàn cảnh tương tự, đặt biến đổi nội tâm xuống thành một lựa chọn khác hẳn |
+| Chỉ chờ mỗi một lời giải thích, khúc giữa chẳng có gì để xem | Người đang chờ vẫn phải có nhiệm vụ hiện tại; mỗi thông tin mới phải làm một phán đoán nào đó thành sự thật hoặc mất hiệu lực |
 
-快慢不是秒表：重复的场景、目标、反应就合并，把选择提前；关系刚翻面、刚付代价、观众刚明白关键信息时，停一下让余波落地。压缩时删重复解释，不删人物做选择的来路。
+Nhanh chậm không tính bằng đồng hồ bấm giây: cảnh, mục tiêu, phản ứng bị trùng lặp thì gộp lại và đẩy lựa chọn lên sớm hơn; khi quan hệ vừa lật mặt, cái giá vừa phải trả, hoặc khán giả vừa ngộ ra thông tin mấu chốt, hãy dừng lại một nhịp cho dư chấn kịp chạm đất. Khi nén gọn thời lượng, hãy cắt bỏ phần giải thích lặp lại, tuyệt đối không cắt mất đường dẫn đưa nhân vật tới lựa chọn.
 
-**长篇骨架与六类承重节点**：几十集的连载先按起承转合划清阶段区间（短剧偏单线强推、每 10–15 集一次阶段爆发；漫剧偏等级、地图或规则层级的阶梯升级），把六类关键节点钉到具体集数——① 激励事件（打破原有平衡） ② 首次反击（前 3 集内立稳追看爽感） ③ 中点大反转（身份暴露或规则改写，彻底重洗力量对比） ④ 至暗时刻（主角失去外力或底牌被克，陷入绝境） ⑤ 终极对决（主线总爆发） ⑥ 结局收束（清算与余韵）。排节点时同步答清弧光三问：主角的性格缺陷怎样在前期让他吃亏；哪一个节点逼得旧办法彻底失效、发生蜕变；终局胜利怎样证明他完成了这趟变化。
+**Khung xương dài tập & sáu loại nút thắt chịu lực**: phim dài kỳ hàng chục tập phải chia rõ các chặng theo Khởi – Thừa – Chuyển – Hợp trước (phim ngắn thiên về một tuyến đẩy mạnh, cứ 10–15 tập lại có một lần bùng nổ giai đoạn; truyện tranh động thiên về thăng cấp theo bậc cấp bậc, bản đồ hoặc tầng quy tắc), đóng đinh sáu nút thắt then chốt vào đúng số tập cụ thể — ① Sự kiện kích phát (phá vỡ thế cân bằng vốn có) ② Phản công đầu tiên (dựng vững cảm giác sướng kéo người xem trong 3 tập đầu) ③ Cú đảo chiều lớn giữa phim (lộ thân phận hoặc viết lại quy tắc, xáo trộn hoàn toàn tương quan lực lượng) ④ Giờ phút đen tối nhất (nhân vật chính mất ngoại lực hoặc bài tẩy bị khắc chế, rơi vào tuyệt cảnh) ⑤ Quyết đấu tối hậu (tổng bùng nổ tuyến chính) ⑥ Thu kết cục (thanh toán toàn bộ nợ nần và dư âm). Khi xếp nút thắt phải đồng thời trả lời rõ ba câu hỏi về đường cong nhân vật: khiếm khuyết tính cách của nhân vật chính đã khiến anh ta nếm trái đắng thế nào ở giai đoạn đầu; nút thắt nào ép cách làm cũ phá sản hoàn toàn để xảy ra lột xác; chiến thắng cuối cùng chứng minh anh ta đã hoàn tất hành trình thay đổi này ra sao.
 
-**付费卡点编排（一卡 / 二卡 / 三卡）**：连载按付费或阶段区间排波浪式螺旋曲线：
+**Sắp xếp điểm thanh toán (Chặng 1 / Chặng 2 / Chặng 3)**: phim dài kỳ xếp theo đường cong xoắn ốc gợn sóng dựa trên các chặng trả phí hoặc phân đoạn:
 
-| 卡序 | 常见区间 | 编排铁律 |
+| Thứ tự chặng | Khoảng tập phổ biến | Thiết luật dàn bài |
 |---|---|---|
-| 一卡 | 第 1–10 / 15 集 | 决定免费引流与首付转化：前 3 集立稳处境、主矛盾与首次小结算；卡内排 1–2 次小高潮蓄力，一卡尾集拉满全剧首个顶级悬念；严禁在一卡掏空底牌、过早和解，或在卡尾把矛盾画上句号 |
-| 二卡 | 一卡后至第 25 / 35 集 | 卡首第 1 集立刻兑现上一卡尾集的悬念（拖延注水必掉留存）；爽点落地紧跟新危机，推入阶梯升级的新对手或更高阻力 |
-| 三卡及后续 | 二卡后至完结 | 每 2–3 集一小钩、卡尾一大钩，推进核心真相与终局清算；全剧绝不连排两集冲突低谷 |
+| Chặng 1 | Tập 1–10 / 15 | Quyết định việc kéo người xem miễn phí và tỷ lệ chuyển đổi trả phí đầu tiên: 3 tập đầu dựng vững tình cảnh, mâu thuẫn chính và màn kết toán nhỏ đầu tiên; trong chặng bố trí 1–2 cao trào nhỏ tích lực, tập cuối Chặng 1 kéo căng nút thắt hồi hộp đỉnh cao đầu tiên của toàn phim; nghiêm cấm dốc sạch bài tẩy trong Chặng 1, giảng hòa quá sớm, hoặc chấm dứt mâu thuẫn ngay cuối chặng |
+| Chặng 2 | Sau Chặng 1 đến tập 25 / 35 | Tập đầu tiên của chặng phải thanh toán ngay nút thắt hồi hộp ở cuối chặng trước (câu giờ đổ nước chắc chắn tụt giữ chân); điểm sướng vừa hạ cánh phải nối ngay bằng khủng hoảng mới, đẩy vào đối thủ mới nâng cấp bậc hoặc lực cản cao hơn |
+| Chặng 3 và các chặng sau | Sau Chặng 2 đến hết phim | Cứ 2–3 tập một móc nhỏ, cuối chặng một móc lớn, đẩy tới sự thật cốt lõi và màn thanh toán cuối cùng; toàn phim tuyệt đối không xếp hai tập trùng xuống về xung đột liền kề nhau |
 
-## 九、大戏
+## IX. Cảnh lớn (Đại hí)
 
-大戏不是那一刻才开始：前面埋的本事、承诺、漏洞、误会、人情债，到这一刻被迫兑现。**铺垫 → 兑现 → 余波。**
+Cảnh lớn không phải tới khoảnh khắc đó mới bắt đầu: năng lực, lời hứa, sơ hở, hiểu lầm và món nợ ân tình gài từ trước đến đúng giây phút này buộc phải đem ra thanh toán. **Gài đặt → Thanh toán → Dư chấn.**
 
-写之前答六问：它从前文哪儿长出来；人物被逼到哪两条路；对手能拿捏什么；两条路各要失去什么；人物最后亲手选了什么；观众看见什么结果、这笔账以后怎么回来。筹码要具体（一份证据、一个名分、一次站队、一笔资源、一条底线），结果也要具体。
+Trước khi viết trả lời sáu câu hỏi: nó mọc ra từ chỗ nào của phần trước; nhân vật bị ép vào hai con đường nào; đối thủ nắm được thóp gì để kìm kẹp; mỗi con đường sẽ khiến nhân vật mất gì; cuối cùng nhân vật đã tự tay chọn gì; khán giả nhìn thấy kết quả gì và món nợ này về sau quay lại đòi ra sao. Con bài mặc cả phải cụ thể (một bằng chứng, một danh phận, một lần chọn phe, một khoản tài nguyên, một giới hạn cuối), kết quả cũng phải cụ thể.
 
-四种常用来路：策略翻盘（把旧规则、旧证据、对手习惯反过来用）；关系站队；底线选择（为守一件事真的失去别的）；真相改写判断。
+Bốn nguồn gốc thường dùng: lật kèo chiến lược (dùng ngược lại quy tắc cũ, bằng chứng cũ, thói quen của đối thủ); chọn phe quan hệ; lựa chọn giới hạn cuối (vì giữ một thứ mà thực sự đánh mất thứ khác); sự thật viết lại phán đoán.
 
-对手不能只负责震惊：高光落地后，他可以改规则、扣证据、撤资源、抢先公开、让人来讨债。胜中有失，下一段才有新问题。结果很大人物却没选择，回去补选择；人物赢了对手却不能还手，回去补反制。
+Đối thủ không thể chỉ làm nhiệm vụ há hốc mồm: sau khi điểm đắt giá hạ xuống, hắn có thể sửa luật chơi, găm bằng chứng, rút tài nguyên, công bố trước một bước, hoặc sai người tới đòi nợ. Trong thắng có mất thì chặng tiếp theo mới có vấn đề mới. Nếu kết quả rất lớn mà nhân vật lại không có lựa chọn nào, hãy quay lại bổ sung lựa chọn; nếu nhân vật thắng mà đối thủ không thể đánh trả, hãy quay lại bổ sung đòn phản chế.
 
-自测：换一群人物，这场还成立吗？成立说明还没写专属。不是每场都写大，只给前面确实埋过线的那一场。
+Tự kiểm tra: thay một nhóm nhân vật khác vào, cảnh này còn đứng vững không? Còn đứng vững nghĩa là viết chưa đủ độ riêng biệt. Không phải cảnh nào cũng viết cho to lên, chỉ viết lớn cho đúng cảnh đã thực sự có dây gài từ trước.
 
-## 十、规则型漫剧
+## X. Truyện tranh động dạng quy tắc
 
-**要不要做成漫剧，在定改法时就判**：故事里有没有一条能反复逼人物做选择的规则（世界规则、身份错位、职业机制、关系机制都算）。没有，就别为奇观硬塞系统、升级、特效，按普通短剧写。
+**Có làm thành truyện tranh động hay không phải phán đoán ngay lúc chốt phương án sửa**: trong câu chuyện có tồn tại một quy tắc có khả năng lặp đi lặp lại để ép nhân vật phải đưa ra lựa chọn không (quy tắc thế giới, sai lệch thân phận, cơ chế nghề nghiệp, cơ chế quan hệ đều tính). Nếu không có, đừng cố nhồi hệ thống, thăng cấp, kỹ xảo để làm màu kỳ quan, hãy viết theo phim ngắn thông thường.
 
-首集让人看见四件事：主角为什么不能按普通方式活；这一集非抢、非守、非拦不可的是什么；规则怎样第一次打乱计划；他赢下一小局后，对手怎样合理还手。先让人看见变化，再补解释。
+Tập đầu tiên phải cho khán giả thấy bốn điều: tại sao nhân vật chính không thể sống theo cách bình thường; thứ gì trong tập này buộc phải cướp, buộc phải giữ hoặc buộc phải chặn; quy tắc làm rối tung kế hoạch lần đầu tiên như thế nào; sau khi anh ta thắng được một ván nhỏ, đối thủ đánh trả hợp lý ra sao. Hãy cho thấy sự thay đổi trước, rồi mới bổ sung giải thích.
 
-规则第一次出现，最好一手给机会、一手添麻烦。它要有能反复看见、又会变化的画面结果：让他进不去、藏不住、站错边、失去资源，或突然拿到不该有的东西。设定名词不做成字幕；拿掉特效和字幕，人物的办法和代价还得成立。
+Lần đầu quy tắc xuất hiện, tốt nhất một tay trao cơ hội, một tay thêm rắc rối. Nó phải tạo ra những kết quả hình ảnh có thể nhìn thấy lặp lại và biết biến đổi: khiến anh ta không vào được, không giấu được, đứng nhầm phe, mất tài nguyên, hoặc đột nhiên cầm được thứ không nên có. Danh từ thiết lập không làm thành phụ đề chạy chữ; tháo hết kỹ xảo và phụ đề đi, cách giải quyết và cái giá của nhân vật vẫn phải đứng vững.
 
-**同一个规则第二次回来，要让人重新理解第一次**：换一个人接住同一条信息；同一证据变硬或被推翻；原来以为是好处的规则开始要债。规则通常从新奇走到验证、误判、代价、发现边界；长线推进要把能力层级、地图或阶段目标做成看得见的升级阶梯，每阶段预埋高燃或高甜的关键画面锚点（一帧能记住的名场面），少排细碎生活过渡，把篇幅让给关键姿态张力、夸张反应反差与规则正面对撞。别把每集写成同一种循环，一集也别同时抛太多新势力、新名词。
+**Cùng một quy tắc quay lại lần thứ hai phải khiến khán giả hiểu lại lần thứ nhất**: đổi một người khác đón lấy cùng một thông tin đó; cùng một bằng chứng trở nên đanh thép hơn hoặc bị lật tẩy; quy tắc vốn tưởng là món hời bắt đầu quay sang đòi nợ. Quy tắc thường đi từ mới lạ đến kiểm chứng, phán đoán sai, trả giá, phát hiện ranh giới; tiến trình dài hơi phải biến tầng năng lực, bản đồ hoặc mục tiêu giai đoạn thành nấc thang thăng cấp nhìn thấy bằng mắt, mỗi giai đoạn gài sẵn mỏ neo khung hình then chốt bùng nổ hoặc cực ngọt (một khung hình đắt giá khiến người xem nhớ mãi), bớt xếp chuyển cảnh sinh hoạt vụn vặt, nhường đất cho độ căng tư thế then chốt, tương phản phản ứng phóng đại và màn va chạm trực diện với quy tắc. Đừng viết tập nào cũng lặp cùng một vòng tuần hoàn, một tập cũng đừng quăng ra cùng lúc quá nhiều thế lực mới, danh từ mới.
 
-## 十一、连续写作的记录
+## XI. Ghi chép khi viết nối tiếp dài tập
 
-按需要建，不预建。单场改写一本不建；单集试写只记方向；多集连写三本齐。
+Lập theo nhu cầu thực tế, không dựng sẵn cho có. Sửa một cảnh đơn lẻ không lập cuốn nào; viết thử một tập chỉ ghi sổ định hướng; viết nối tiếp nhiều tập thì đủ cả ba cuốn.
 
-**方向笔记**（长篇开工前）：最不能丢的人物、关系、主题、结局；可以放心调的；原文看到哪儿、哪儿只是听说；观众为什么继续看；最适合先写哪个局面。原文与新增戏的对照：
+**Sổ định hướng** (trước khi khởi công phim dài): nhân vật, quan hệ, chủ đề, kết cục tuyệt đối không được đánh mất; những chỗ có thể yên tâm điều chỉnh; nguyên tác đã đọc tới đâu, đoạn nào mới chỉ nghe kể; vì sao khán giả sẽ xem tiếp; cục diện nào thích hợp viết trước nhất. Đối chiếu nguyên tác và cảnh viết thêm:
 
-| 原文在哪 | 这件事是什么 | 谁知道、谁误会 | 为什么留、调或补 |
+| Ở đâu trong nguyên tác | Sự việc này là gì | Ai biết, ai hiểu lầm | Tại sao giữ, chỉnh hoặc bổ sung |
 |---|---|---|---|
 
-**分批集纲卡**（首集探路跑通、按卡连载展开时）：每次按一卡或 10–15 集一批往前排，保证精度，让阶段高潮与付费卡点重合或紧邻。每集对齐六项——集数与集名、出场人物、主要场景（竖屏短剧控 1–3 场，漫剧按需放宽）、核心事件（起—承—转与信息增量）、集尾钩子、卡位标记（标明【关键节点 / 一卡尾集 / 付费卡点 / 常规推进】）。
+**Thẻ đề cương theo lô** (khi tập mở đường chạy thông và bắt đầu triển khai dài kỳ theo từng chặng): mỗi lần xếp tiến trước theo từng chặng hoặc từng lô 10–15 tập để đảm bảo độ chính xác, giúp cao trào giai đoạn trùng hoặc sát kề với điểm thanh toán. Mỗi tập căn chỉnh đủ sáu mục — số tập & tên tập, nhân vật xuất hiện, bối cảnh chính (phim ngắn dọc khống chế 1–3 cảnh, truyện tranh động nới lỏng tùy nhu cầu), sự kiện cốt lõi (khởi–thừa–chuyển và gia tăng thông tin), móc câu cuối tập, nhãn vị trí chặng (ghi rõ 【Nút thắt then chốt / Tập cuối Chặng 1 / Điểm thanh toán / Đẩy tiến thường kỳ】).
 
-**分集笔记**（每集写完、下一集开写前）——只记"每集变了什么"：
+**Sổ phân tập** (sau khi viết xong mỗi tập, trước khi bắt tay viết tập kế tiếp) — chỉ ghi "tập này đã thay đổi điều gì":
 
-| 集数 | 这集争什么 | 小结算落在哪 | 情绪从哪翻到哪 | 下一集得接住什么 |
+| Số tập | Tập này tranh đoạt gì | Kết toán nhỏ rơi vào đâu | Cảm xúc lật từ đâu sang đâu | Tập sau phải đón tiếp thứ gì |
 |---|---|---|---|---|
 
-**连续性笔记**（每写完一场）——只记"谁知道、谁误会"：
+**Sổ liên tục** (sau khi viết xong mỗi cảnh) — chỉ ghi "ai biết, ai hiểu lầm":
 
-| 事情 | 谁知道 | 谁误会 | 从哪得来 | 留下什么后果 |
+| Sự việc | Ai biết | Ai hiểu lầm | Biết được từ đâu | Để lại hậu quả gì |
 |---|---|---|---|---|
 
-另给每个主要人物记一句：他眼下想要什么、最怕失去什么、把谁当盟友/工具/威胁。关系变了，记清是信任、权力、依赖还是债变了。两本别打架：知情只记连续性，变化只记分集。
+Ngoài ra ghi cho mỗi nhân vật chính một câu: hiện tại anh ta muốn gì, sợ mất gì nhất, coi ai là đồng minh / công cụ / mối đe dọa. Quan hệ thay đổi thì ghi rõ là lòng tin, quyền lực, sự phụ thuộc hay món nợ đã đổi. Hai cuốn không được đá nhau: việc biết thông tin chỉ ghi vào sổ liên tục, sự biến đổi chỉ ghi vào sổ phân tập.
 
-同一个规则、误会或麻烦回来时，别重播惊愕和逃避；换人看见、证据变硬、被逼行动、代价更重，总得比上次更难。
+Khi cùng một quy tắc, hiểu lầm hoặc rắc rối quay trở lại, đừng phát lại cảnh kinh ngạc và né tránh cũ; đổi người nhìn thấy, làm bằng chứng cứng hơn, ép phải hành động, tăng cái giá nặng nề hơn — lần sau luôn phải khó khăn hơn lần trước.
 
-## 十二、交稿前诊断
+## XII. Chẩn đoán trước khi giao bài
 
-格式查完，再查戏。
+Kiểm định dạng xong rồi mới kiểm chất lượng kịch.
 
-**七种症状，三类根病。** 症状：主角被推着走；人物说话不像一个人；对手太好赢；一场戏结束什么也没变；赢完就没事；原著被写成通用台词；情绪很重却不落人。先修三类根病——**主角不行动、对手没力量、因果断掉**——台词、节奏和情绪往往跟着恢复。一次只修一类。
+**Bảy triệu chứng, ba căn bệnh gốc.** Triệu chứng: nhân vật chính bị đẩy đi; nhân vật nói chuyện không ra cùng một con người; đối thủ thắng quá dễ; hết một cảnh chẳng có gì thay đổi; thắng xong là hết chuyện; nguyên tác bị viết thành lời thoại đại trà; cảm xúc rất nặng nhưng không chạm vào con người. Trị ba căn bệnh gốc trước — **nhân vật chính không hành động, đối thủ thiếu lực, nhân quả bị đứt** — lời thoại, nhịp độ và cảm xúc thường tự khắc hồi phục theo. Mỗi lần chỉ sửa một loại bệnh.
 
-| 症状 | 修法 |
+| Triệu chứng | Cách sửa |
 |---|---|
-| 主角被推着走 | 把转机换成他亲手做的一件事，并让他付代价 |
-| 说话不像一个人 | 回到各自要什么、怕什么、能拿什么、绝不肯做什么 |
-| 对手太好赢 | 给对手资源、程序、信息、立场或感情上的自保 |
-| 一场结束什么也没变 | 合并，或让人作出决定、发现新事、交换条件、误会加深 |
-| 赢完就没事 | 让胜利带来暴露、债、失信、时间压力或更难的问题 |
-| 原著变通用台词 | 回到原著最具体的一件物、一条规矩、一段旧账、一句只有这两人才有的口气 |
-| 情绪重却不落人 | 把情绪落到选择上，而不是加重台词 |
+| Nhân vật chính bị đẩy đi | Đổi bước ngoặt thành một việc do chính tay anh ta làm, và bắt anh ta trả giá |
+| Nói năng không giống một con người | Quay về xem từng người muốn gì, sợ gì, cầm được gì, tuyệt đối không chịu làm gì |
+| Đối thủ thắng quá dễ | Trao cho đối thủ tài nguyên, quy trình, thông tin, lập trường hoặc cơ chế tự bảo vệ về mặt tình cảm |
+| Hết cảnh chẳng có gì đổi | Gộp cảnh, hoặc để nhân vật đưa ra quyết định, phát hiện chuyện mới, trao đổi điều kiện, làm sâu sắc hiểu lầm |
+| Thắng xong là yên ổn | Khiến chiến thắng kéo theo bại lộ, nợ nần, thất tín, áp lực thời gian hoặc vấn đề hóc búa hơn |
+| Nguyên tác biến thành thoại đại trà | Quay về một món đồ cụ thể nhất, một quy tắc, một món nợ cũ, một khẩu khí chỉ riêng hai người này mới có trong nguyên tác |
+| Cảm xúc nặng nhưng không đọng vào người | Đặt cảm xúc xuống thành lựa chọn, chứ không phải nhồi thêm thoại nặng nề |
 
-**四目标测试**：每个调度动作必须改变四样之一——对方的理解、空间距离、手中筹码、下一句策略。说不出的删掉。
+**Bài kiểm bốn mục tiêu**: mỗi hành động điều phối dàn cảnh bắt buộc phải làm thay đổi một trong bốn thứ — cách hiểu của đối phương, khoảng cách không gian, con bài trong tay, chiến lược ở câu tiếp theo. Không chỉ ra được thì xóa.
 
-**收尾七问**：主角现在要什么；谁真能拦住；他在哪一下改变了局面；对方怎样还手；关系变了什么；这一集最记得住的瞬间为什么只能发生在这部戏里；结尾的人还得回答什么。
+**Bảy câu hỏi chốt hạ**: nhân vật chính bây giờ đang muốn gì; ai thực sự có thể cản được; anh ta đã làm thay đổi cục diện ở cú nào; đối phương đánh trả ra sao; mối quan hệ đã biến đổi gì; khoảnh khắc đáng nhớ nhất của tập này vì sao chỉ có thể xảy ra trong bộ phim này; người ở cuối tập còn phải trả lời điều gì.
 
-**连载分集六检**（成批交集纲或整卡剧本前通查）：有没有连续两集无信息增量、无实质冲突推进的"水集"；上集尾钩与下集开头是否严丝合缝；付费卡点集尾的情绪与悬念是否推到顶峰且未提前把矛盾解完；主角智商与选择是否全程受人设约束；对手是否有有效反制而非无脑叫嚣；前期埋下的伏笔与代价在后文有没有回收。
+**Sáu bước kiểm tra dài kỳ theo lô** (rà tổng thể trước khi giao đề cương tập theo lô hoặc kịch bản trọn chặng): có "tập pha loãng" nào mà hai tập liên tiếp không có gia tăng thông tin và không đẩy xung đột thực chất không; móc câu cuối tập trước và mở đầu tập sau có khớp khít từng ly không; cảm xúc và sự hồi hộp ở tập cuối chặng điểm thanh toán có được đẩy lên đỉnh điểm và chưa giải quyết hết mâu thuẫn quá sớm không; trí thông minh và lựa chọn của nhân vật chính có chịu sự ràng buộc của thiết lập nhân vật từ đầu đến cuối không; đối thủ có đòn phản chế hữu hiệu chứ không phải gào thét vô não không; các phục bút và cái giá gài ở phần đầu có được thu hồi ở phần sau không.
 
-**读者四问**（找真人试读）：哪里看懂了；哪里以为你在解释；哪个动作让他改观；接下来最想知道什么。没看懂先找知情、动机、关系、规则哪一处没落在行动上；听到的是卡点，不是判决。
+**Bốn câu hỏi cho độc giả** (nhờ người thật đọc thử): chỗ nào đọc phát hiểu ngay; chỗ nào cảm giác như tác giả đang giải thích; hành động nào khiến họ thay đổi cái nhìn; tiếp theo muốn biết điều gì nhất. Chỗ nào chưa hiểu thì kiểm xem trong bốn yếu tố biết tin, động cơ, quan hệ, quy tắc có chỗ nào chưa rơi xuống thành hành động; phản hồi nhận được là điểm nghẽn để sửa, không phải bản án.
 
-**立项提报与投稿材料包**（需向制片方或甲方提报立项时，全部从已确认成果一致裁剪，不另编设定）：
+**Hồ sơ đề xuất dự án và bộ tài liệu chào hàng** (khi cần trình đề xuất lập dự án cho nhà sản xuất hoặc bên A, toàn bộ phải trích xuất nhất quán từ thành quả đã chốt, không tự bịa thêm thiết lập mới):
 
-1. **基础信息与一句话卖点**：剧名（含 2–3 个备选）、剧种与画风形态、题材标签、集数与单集时长；一句话卖点压在 30 字内，点透核心反差与爽点。
-2. **对标参考与故事简介**：列 1–2 部近期同赛道作品写清"同款情绪抓手 + 本剧差异点"；故事简介控在 200–350 字，交代主角开局困境、核心机制或反转、主线目标，**结尾留悬念，绝不剧透终局底牌**。
-3. **人物小传、阶段脉络与样集**：3–5 名主要角色各 80–150 字，突出身份反差、欲望与关系死扣；分阶段大纲（300–500 字）标明起承转合与卡点设计；附一卡范围（前 10–15 集）简明分集表（每集 2–3 句并标卡点）及前 1–3 集（或首卡）成品剧本。
+1. **Thông tin cơ bản & câu điểm bán hàng (selling point)**: tên phim (kèm 2–3 phương án dự phòng), dòng phim & hình thái phong cách hình ảnh, nhãn thể loại, số tập & thời lượng mỗi tập; câu điểm bán hàng nén dưới 30 chữ, đâm thẳng vào độ tương phản cốt lõi và điểm sướng.
+2. **Tác phẩm tham chiếu đối chuẩn & tóm tắt cốt truyện**: liệt kê 1–2 tác phẩm cùng đường đua gần đây, ghi rõ "điểm níu cảm xúc cùng kiểu + điểm khác biệt của phim này"; tóm tắt cốt truyện gói gọn trong 200–350 chữ, làm rõ tình cảnh khốn cùng mở màn của nhân vật chính, cơ chế cốt lõi hoặc cú đảo chiều, mục tiêu tuyến chính, **kết đoạn giữ lại nút thắt hồi hộp, tuyệt đối không tiết lộ bài tẩy kết cục**.
+3. **Tiểu sử ngắn nhân vật, mạch giai đoạn & tập mẫu**: 3–5 nhân vật chủ chốt, mỗi người 80–150 chữ, làm nổi bật tương phản thân phận, dục vọng và nút buộc chết trong quan hệ; đề cương phân giai đoạn (300–500 chữ) ghi rõ Khởi – Thừa – Chuyển – Hợp và thiết kế điểm nghẽn; đính kèm bảng phân tập ngắn gọn trong phạm vi Chặng 1 (10–15 tập đầu, mỗi tập 2–3 câu kèm đánh dấu điểm nghẽn) và kịch bản hoàn chỉnh của 1–3 tập đầu (hoặc trọn Chặng 1).
 
-交出前核六件事：剧名、人名、身份、设定在全套材料里完全一致；卖点与简介未漏结局底牌；字数压在提报上限内且易扫读；卡点位置与开篇钩子标注清晰；小传未偏离原定人设；样集剧本的格式与篇幅合乎所选轨道。
+Kiểm tra sáu việc trước khi bàn giao: tên phim, tên người, thân phận, thiết lập hoàn toàn thống nhất xuyên suốt toàn bộ hồ sơ; điểm bán hàng và tóm tắt không làm lộ bài tẩy kết cục; số chữ nén trong giới hạn quy định và dễ đọc lướt; vị trí điểm nghẽn và móc câu mở màn được đánh dấu rõ ràng; tiểu sử nhân vật không lệch khỏi thiết lập gốc; định dạng và dung lượng kịch bản tập mẫu khớp với đường đua đã chọn.

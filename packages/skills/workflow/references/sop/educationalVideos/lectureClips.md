@@ -1,127 +1,127 @@
-# 直播讲课剪辑
+# Biên tập cắt ghép bài giảng livestream (Lecture Clips)
 
-把**已经讲完的那堂课**重新切成能独立看的东西：一场直播、一次录屏、一段回放。不重讲，只决定刀落在哪。判据：任意切出来的一段，单独发给没听过的人，他 6 秒内知不知道自己在看什么？不知道，是边界切错了，不是剪辑不够花。
+Cắt lại **buổi giảng đã diễn ra xong xuôi đó** thành những nội dung có thể xem độc lập: một buổi livestream, một lần quay màn hình, một đoạn phát lại (replay). Không giảng lại từ đầu, chỉ quyết định nhát dao cắt rơi vào đâu. Tiêu chuẩn đánh giá: Cắt bất kỳ một đoạn nào gửi riêng cho người chưa từng nghe buổi đó, trong vòng 6 giây họ có biết mình đang xem cái gì không? Nếu không biết, đó là do cắt sai ranh giới, chứ không phải do dựng chưa đủ hoa mỹ.
 
-## 一、适用 / 不适用
+## 1. Phù hợp / Không phù hợp
 
-- 适用：直播回放、录屏课、内训录像、讲座与公开课的二次剪辑；同一份素材要同时出"完整章节版"和若干条切片。
-- 不适用：还没发生的课 → `courseVideo.md` / `skillTutorial.md`；连麦卖货 → `ecommerceAds/livestreamClips.md`；访谈与圆桌 → `interviewPodcast.md`。
-- 主线是剪辑，生成只补示意图与演示动画；用户只要纯剪辑、不需要任何生成时，按 `sopRouting.md` 一说明边界。
+- Phù hợp: Biên tập tái chế từ replay livestream, khóa học quay màn hình, video đào tạo nội bộ, bài thuyết trình và khóa học công khai; cùng một nguồn tư liệu cần xuất ra đồng thời "bản đầy đủ chia chương" và nhiều clip cắt nhỏ.
+- Không phù hợp: Khóa học chưa diễn ra → `courseVideo.md` / `skillTutorial.md`; livestream bán hàng nối mic → `ecommerceAds/livestreamClips.md`; phỏng vấn và tọa đàm bàn tròn → `interviewPodcast.md`.
+- Tuyến chính là dựng phim, tạo sinh AI chỉ dùng để bổ sung sơ đồ minh họa và animation trình diễn; khi người dùng chỉ cần dựng phim thuần túy và không cần tạo sinh gì cả, giải thích ranh giới theo mục 1 của `sopRouting.md`.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，每个给两个具体选项。
+Hỏi từng câu một, mỗi câu đưa ra hai lựa chọn cụ thể.
 
-1. **这次要交什么？** "一份章节化回放、6–10 条切片，还是都要？"
-2. **有课件吗？**——有课件，刀跟着翻页走；没有，只能跟着语音段落走。
-3. **切片偏向哪种：观点金句、问答，还是案例与操作演示？**
+1. **Lần này cần bàn giao những gì?** "Một bản replay chia chương, 6–10 clip cắt nhỏ, hay cả hai?"
+2. **Có slide bài giảng không?** — Có slide bài giảng thì nhát cắt đi theo lúc lật trang; không có thì chỉ có thể đi theo đoạn lời nói.
+3. **Clip cắt nhỏ thiên về loại nào: câu nói đắt giá / quan điểm, hỏi đáp, hay ví dụ thực tế & hướng dẫn thao tác?**
 
-"你看着办"就落：一份章节化回放 + 6 条切片、按课件边界切，说明可推翻。
+Nếu người dùng bảo "tùy bạn sắp xếp" thì chốt: 1 bản replay chia chương + 6 clip cắt nhỏ, cắt theo ranh giới slide bài giảng, ghi chú có thể chỉnh sửa lại sau.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 回放小节 | 8–15 分钟一节，每节 1–2 章 | 每节 2–4 个知识点 |
-| 章节 | 60 分钟切 6–10 章 | 每 6–10 分钟一个边界，边界落在翻页点 |
-| 切片类型 | 观点金句 30–90 秒；问答 2–5 分钟；案例 5–10 分钟；操作演示 3–8 分钟 | 每条必须归入一类 |
-| 字幕 | 横版每行 ≤ 20 字，一屏一行；竖版切片字号重定 | 不用错别字、异体字 |
-| 切点纪律 | 不从半句话处下刀；标题写成问句或结论，不用"震惊""必看" | |
+| Tiểu mục replay | 8–15 phút một mục, mỗi mục 1–2 chương | Mỗi mục 2–4 ý kiến thức |
+| Chương | 60 phút cắt thành 6–10 chương | Mỗi 6–10 phút một ranh giới, ranh giới rơi vào điểm chuyển trang slide |
+| Loại clip cắt nhỏ | Quan điểm đắt giá 30–90 giây; Hỏi đáp 2–5 phút; Tình huống thực tế 5–10 phút; Thao tác mẫu 3–8 phút | Mỗi clip bắt buộc phải xếp vào một loại |
+| Phụ đề | Bản ngang mỗi dòng ≤ 20 chữ, một màn hình một dòng; clip dọc phải đặt lại cỡ chữ | Không dùng sai chính tả, chữ dị thể |
+| Kỷ luật điểm cắt | Không hạ dao cắt ở giữa câu đang nói dở; tiêu đề viết thành câu hỏi hoặc câu kết luận, không dùng "chấn động", "phải xem" | |
 
-## 四、结构
+## 4. Cấu trúc
 
-两种交付两套结构，不混着做。
+Hai hình thức bàn giao dùng hai bộ cấu trúc riêng, không làm lẫn lộn.
 
-**完整回放**（按议程，边界由议程决定）：开场只留 ≤ 30 秒（讲者说"这堂课解决什么"，寒暄剪掉）；每章开头一页章节卡（章号 + 一句话结论，2 秒）；章内保留讲授与板书演示，删设备调试、喝水、找文件；结尾回顾清单 + 作业或下一步，落版 5 秒。
+**Bản replay đầy đủ** (theo chương trình buổi học, ranh giới do chương trình quyết định): Phần mở đầu chỉ giữ ≤ 30 giây (giảng viên nói "buổi học này giải quyết vấn đề gì", phần chào hỏi xã giao cắt bỏ); đầu mỗi chương có một trang thẻ chương (số chương + một câu kết luận, 2 giây); trong chương giữ lại phần giảng và minh họa viết bảng, xóa bỏ đoạn chỉnh thiết bị, uống nước, tìm tệp; kết thúc là danh sách tổng kết + bài tập hoặc bước tiếp theo, end-card 5 giây.
 
-**切片**（60 秒基准）：
+**Clip cắt nhỏ** (mốc chuẩn 60 giây):
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này phải hoàn thành việc gì |
 |---|---|---|---|
-| 钩子 | 0–3 秒 | 0–5% | 结论先出，直接开口 |
-| 引导 | 3–9 秒 | 5–15% | 复用同一条 6 秒引导，交代"第几章、讲什么" |
-| 论证 | 9–45 秒 | 15–75% | 一个理由 + 一个演示或数据 |
-| 落点 | 45–60 秒 | 75–100% | 一句可执行的话，或"完整版在主页" |
+| Móc câu (Hook) | 0–3 giây | 0–5% | Tung kết luận ra trước, vào thẳng lời nói |
+| Dẫn nhập | 3–9 giây | 5–15% | Dùng chung một đoạn dẫn 6 giây, nói rõ "chương mấy, giảng gì" |
+| Lập luận | 9–45 giây | 15–75% | Một lý do + một phần trình diễn hoặc số liệu |
+| Điểm chốt | 45–60 giây | 75–100% | Một câu có thể áp dụng thực hiện ngay, hoặc "bản đầy đủ xem tại trang chủ" |
 
-其他类型按时长伸缩论证段，钩子与落点仍占 5% 与 25%。
+Các loại clip khác co giãn đoạn lập luận theo thời lượng, phần móc câu và điểm chốt vẫn chiếm 5% và 25%.
 
-硬约束：刀跟着翻页走，不跟着语音停顿走（在切换点前 2–3 秒下刀）；切片前后各留 2–3 秒缓冲；每段开头只给一句上下文；标题写成问句或结论；一批切片同一条引导、同一套参数。
+Ràng buộc cứng: nhát cắt đi theo lúc chuyển trang slide, không đi theo khoảng ngừng giọng nói (hạ dao cắt trước điểm chuyển trang 2–3 giây); đầu và cuối mỗi clip cắt nhỏ đều chừa 2–3 giây đệm; đầu mỗi đoạn chỉ đưa đúng một câu ngữ cảnh; tiêu đề viết thành câu hỏi hoặc kết luận; cả lô clip dùng chung một đoạn dẫn nhập, chung một bộ thông số.
 
-## 五、资产清单
+## 5. Danh sách tài nguyên
 
-| 资产 | 要不要 | 做板 | 说明 |
+| Tài nguyên | Có cần không | Làm bảng chuẩn | Giải thích |
 |---|---|---|---|
-| 课件与转写稿 | 必须 | — | 翻页时间点单记一份作切点依据；切点按稿核 |
-| 章节卡 / 关键词卡 | 必须 | 图形规范 | 一张模板全批同版式；一屏不超过 8 字 |
-| 片头与转场 | 必须 | 图形规范 | 统一 3–5 秒，不逐条定制 |
-| 示意图 / 演示动画 | 有难点就要 | 视情况 | 抽象机制才做；能实拍演示就别动画；生成的画面标"示意" |
+| Slide bài giảng & bản chép lời | Bắt buộc | — | Ghi riêng một bản các mốc thời gian lật trang để làm căn cứ đặt điểm cắt; điểm cắt đối chiếu theo bản chép lời |
+| Thẻ chương / Thẻ từ khóa | Bắt buộc | Quy chuẩn đồ họa | Một mẫu dùng chung bố cục cho cả lô; một màn hình không quá 8 chữ |
+| Intro & Chuyển cảnh | Bắt buộc | Quy chuẩn đồ họa | Thống nhất 3–5 giây, không thiết kế riêng cho từng clip |
+| Sơ đồ minh họa / Animation trình diễn | Có điểm khó mới cần | Tùy tình huống | Cơ chế trừu tượng mới làm; quay thực tế minh họa được thì đừng làm animation; hình tạo sinh ghi nhãn "Minh họa" |
 
-## 六、方法论调用
+## 6. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Hạng mục này áp dụng như thế nào |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、四、六 | 产出两张表：章节表（按议程）+ 切片候选表（结论、反常识、数字、故事、争议各挑几条） |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一；[光与色](../../methods/lightingAndColor.md) 六 | 示意图配色一次定死，跨镜不漂 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 七；[提示词写法](../../methods/promptWriting.md) 一 | 只给补拍示意图与演示动画写；示意镜给死视角与距离（"垂直俯视，距桌面 40 厘米"），按"出现 → 标注 → 停留"三拍写 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先章节化，再切片；全批一次导出，参数统一 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 去口癖与长停顿；全批响度统一 |
+| S1 | [Kịch bản & Lời bình](../../methods/scriptsAndNarration.md) mục 1, 4, 6 | Xuất ra hai bảng: Bảng chương (theo chương trình) + Bảng ứng viên clip cắt nhỏ (chọn vài mục ở mỗi nhóm: kết luận, phản trực giác, con số, câu chuyện, tranh luận) |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) mục 1; [Ánh sáng & Màu sắc](../../methods/lightingAndColor.md) mục 6 | Phối màu sơ đồ minh họa chốt chết một lần, xuyên suốt các cảnh không bị lệch màu |
+| S4 | [Thiết kế cú máy](../../methods/shotDesign.md) mục 7; [Cách viết Prompt](../../methods/promptWriting.md) mục 1 | Chỉ viết cho sơ đồ minh họa và animation trình diễn bổ sung; cảnh minh họa chốt cứng góc nhìn và khoảng cách ("nhìn thẳng từ trên xuống, cách mặt bàn 40 cm"), viết theo ba nhịp "Xuất hiện → Chú thích → Dừng giữ" |
+| S5 | [Canvas & Bàn giao](../../methods/canvasAndDelivery.md) mục 3 | Chia chương trước, cắt clip nhỏ sau; cả lô xuất ra một lượt, thông số thống nhất |
+| S6 | [Âm thanh](../../methods/sound.md) mục 9; [Kịch bản & Lời bình](../../methods/scriptsAndNarration.md) mục 6 | Cắt bỏ từ đệm cửa miệng và khoảng lặng dài; cả lô đồng nhất độ lớn âm thanh (loudness) |
 
-本类目用不上：故事与剧作、表演与动作、分段与装配。
+Hạng mục này không dùng tới: câu chuyện & biên kịch, diễn xuất & chuyển động, phân đoạn & lắp ráp.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定交付形态与条数；拿到原片、课件、转写稿 | 规格 |
-| S1 | 章节表 + 切片候选表 | 两张表 |
-| S2 | 原片、课件、转写稿盘点 | 素材表 |
-| S3 | 章节卡、关键词卡、片头统一做一套 | 模板 |
-| S4 | 示意图与演示动画提示词（可空） | 补镜清单 |
-| S5 | 章节化 → 切片 | 回放 + 切片 |
-| S6 | 字幕、响度 | 字幕 + 混音 |
-| S7 | 回放与切片分开验收；附章节清单与已删清单 | 成片 + 附件 |
+| S0 | Chốt hình thức bàn giao và số lượng clip; nhận video gốc, slide bài giảng, bản chép lời | Quy cách |
+| S1 | Bảng chương + Bảng ứng viên clip cắt nhỏ | Hai bảng |
+| S2 | Kiểm kê video gốc, slide bài giảng, bản chép lời | Bảng tư liệu |
+| S3 | Làm thống nhất một bộ thẻ chương, thẻ từ khóa, intro | Template |
+| S4 | Prompt sơ đồ minh họa và animation trình diễn (có thể để trống) | Danh sách cảnh bổ sung |
+| S5 | Chia chương → cắt clip nhỏ | Replay + Clip cắt nhỏ |
+| S6 | Phụ đề, độ lớn âm thanh | Phụ đề + Bản mix |
+| S7 | Nghiệm thu riêng bản replay và clip cắt nhỏ; đính kèm danh sách chương và danh sách đoạn đã xóa | Thành phẩm + Tệp đính kèm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 任意一段单独看，6 秒内知道在讲什么
-- [ ] 没有一段从半句话开始；切片前后各留 2–3 秒
-- [ ] 每条切片归入四类之一，时长落在对应区间
-- [ ] 完整回放可跳章节；60 分钟切 6–10 章
-- [ ] 字幕行宽合适，术语与专名核对过
+- [ ] Xem riêng bất kỳ một đoạn nào, trong 6 giây biết ngay đang giảng nội dung gì
+- [ ] Không có đoạn nào bắt đầu từ giữa câu nói dở; đầu và cuối mỗi clip cắt nhỏ đều chừa 2–3 giây
+- [ ] Mỗi clip cắt nhỏ thuộc về một trong bốn loại, thời lượng rơi vào đúng khoảng tương ứng
+- [ ] Bản replay đầy đủ có thể nhảy theo chương; 60 phút chia làm 6–10 chương
+- [ ] Độ rộng dòng phụ đề phù hợp, thuật ngữ và danh từ riêng đã được đối chiếu kiểm tra
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp & Cách khắc phục
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách khắc phục |
 |---|---|---|
-| 切片点开不知道在讲什么 | 按语音停顿切，切在半句 | 改按翻页切，切换点前 2–3 秒下刀 |
-| 一批切片像八场活动 | 每条单独做片头 | 固定一条 6 秒引导，全批复用 |
-| 前 30 秒没信息 | 寒暄、调试都留着 | 从"这堂课解决什么"那句开始 |
-| 章节卡标题是名词短语 | 照抄 PPT 标题 | 改成问句或结论："预算从哪一项开始算？" |
+| Bấm mở clip cắt nhỏ không hiểu đang nói về cái gì | Cắt theo khoảng ngừng giọng nói, cắt trúng giữa câu dở | Đổi sang cắt theo lúc chuyển trang slide, hạ dao cắt trước điểm chuyển trang 2–3 giây |
+| Một lô clip nhìn như tám sự kiện khác nhau | Mỗi clip làm một intro riêng | Cố định một đoạn dẫn nhập 6 giây, dùng chung cho cả lô |
+| 30 giây đầu không có thông tin | Giữ nguyên cả phần chào hỏi, chỉnh thiết bị | Bắt đầu từ đúng câu "buổi học này giải quyết vấn đề gì" |
+| Tiêu đề thẻ chương là cụm danh từ | Chép nguyên xi tiêu đề PPT | Sửa thành câu hỏi hoặc câu kết luận: "Ngân sách bắt đầu tính từ khoản nào?" |
 
-## 十、示例
+## 10. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu; nội dung dự án viết theo thực tế.
 
-- 需求："一场 60 分钟的直播课《新手怎么做年度预算》，有 PPT，想剪回放和切片。"
-- 落值：章节化回放 1 份 + 6 条切片；按翻页切。
-- 一句话：任意一段单独发出去，6 秒内知道"这是在讲预算的哪一步"。
+- Yêu cầu: "Một buổi livestream 60 phút 'Người mới lập ngân sách năm như thế nào', có file PPT, muốn dựng bản replay và các clip cắt nhỏ."
+- Chốt thông số: 1 bản replay chia chương + 6 clip cắt nhỏ; cắt theo điểm lật trang slide.
+- Một câu tóm tắt: Bất kỳ đoạn nào gửi riêng ra ngoài, trong 6 giây đều biết ngay "đây đang giảng bước nào trong việc lập ngân sách".
 
-章节表（按翻页点切）：
+Bảng chương (cắt theo điểm chuyển trang):
 
-| 章 | 结论式标题 | 原片时间码 | 翻页点 |
+| Chương | Tiêu đề dạng kết luận | Timecode video gốc | Điểm chuyển trang |
 |---|---|---|---|
-| 开场 | 这堂课帮你做出第一份年度预算 | 00:02:10–00:02:40 | 第 2 页 |
-| 1 | 预算先从固定支出算起 | 00:02:40–00:10:30 | 第 3 页 |
-| 2 | 每月留 10% 当"意外" | 00:10:30–00:18:50 | 第 8 页 |
-| 3 | 年度大项拆到每个月 | 00:18:50–00:27:20 | 第 12 页 |
+| Mở đầu | Buổi học này giúp bạn lập xong bản ngân sách năm đầu tiên | 00:02:10–00:02:40 | Trang 2 |
+| 1 | Ngân sách tính trước từ các khoản chi cố định | 00:02:40–00:10:30 | Trang 3 |
+| 2 | Mỗi tháng để lại 10% làm quỹ "bất ngờ" | 00:10:30–00:18:50 | Trang 8 |
+| 3 | Chia nhỏ các khoản lớn trong năm về từng tháng | 00:18:50–00:27:20 | Trang 12 |
 
-切片候选：
+Ứng viên clip cắt nhỏ:
 
-| 切片 | 类型 | 时长 | 来源 |
+| Clip cắt nhỏ | Loại | Thời lượng | Nguồn |
 |---|---|---|---|
-| "为什么要先算固定支出" | 观点金句 | 50 秒 | 第 1 章 00:04:12 起，翻页前 2 秒下刀 |
-| 学员问"工资不固定怎么办" | 问答 | 3 分钟 | 第 2 章 00:15:30 起 |
+| "Tại sao phải tính chi phí cố định trước" | Quan điểm đắt giá | 50 giây | Từ 00:04:12 Chương 1, hạ dao cắt trước khi chuyển trang 2 giây |
+| Học viên hỏi "Lương không cố định thì làm sao" | Hỏi đáp | 3 phút | Từ 00:15:30 Chương 2 |
 
-最容易错的一处：刀落在讲者停顿处，新片段第一秒是"嗯……"。改在翻页前 2–3 秒下刀，第一秒就有人在说话。
+Chỗ dễ sai nhất: nhát cắt rơi đúng vào chỗ giảng viên ngập ngừng, giây đầu tiên của đoạn mới lại là tiếng "Ừm...". Sửa bằng cách hạ dao cắt trước khi chuyển trang 2–3 giây, ngay giây đầu tiên đã có người đang nói rành mạch.

@@ -1,209 +1,209 @@
-# Seedance 提示词结构
+# Cấu trúc Prompt Seedance
 
-Seedance 视频提示词的格式：块序、标签、参考绑定、镜头标记、锁句、容量、多段拼接。只管格式，不管每镜画面怎么决定。
+Định dạng Prompt video Seedance: thứ tự khối, nhãn, liên kết tham chiếu, đánh dấu cảnh quay, câu khóa, dung lượng, ghép nhiều đoạn. Chỉ quản lý định dạng, không can thiệp vào việc quyết định hình ảnh của từng cảnh quay.
 
-## 一、书写约定
+## I. Quy ước viết
 
-| 部分 | 规则 |
+| Phần | Quy tắc |
 |---|---|
-| 正文语言 | 中文 |
-| 块标签 | 中文包在【】里：`【场景背景】`；全篇一致。项目已有英文模板时可沿用英文标签，但一条片只用一种 |
-| 画风 | 不写。画面风格由参考图带进来（资产图已经按画风出好、固定）；只有这一条完全没有参考图时，才在最前面加一块 `【画风】`，正文是 `AGENTS.md` 的画风文字原样，不计入下面的 13 块 |
-| 台词、歌词、屏幕文字 | 保留原语言原文，不翻译 |
-| 数字、时间、比例 | 原样写：`47°`、`0:00–0:03`、`2.39:1` |
-| 生成参数 | 分辨率、模型在平台设置，不进正文 |
+| Ngôn ngữ nội dung chính | Tiếng Trung |
+| Nhãn khối | Tiếng Trung đặt trong dấu 【】：`【场景背景】` (Bối cảnh cảnh quay); thống nhất toàn bài. Khi dự án đã có mẫu tiếng Anh có thể dùng tiếp nhãn tiếng Anh, nhưng một clip chỉ dùng một loại |
+| Phong cách hình ảnh | Không viết. Phong cách hình ảnh được đưa vào qua ảnh tham chiếu (ảnh tài sản đã được xuất cố định theo đúng phong cách); chỉ khi clip này hoàn toàn không có ảnh tham chiếu mới thêm một khối `【Phong cách hình ảnh】` ở đầu tiên, nội dung chính là nguyên văn đoạn mô tả phong cách trong `AGENTS.md`, không tính vào 13 khối bên dưới |
+| Lời thoại, lời bài hát, chữ trên màn hình | Giữ nguyên ngôn ngữ và nguyên văn gốc, không dịch |
+| Con số, thời gian, tỷ lệ | Viết nguyên dạng: `47°`, `0:00–0:03`, `2.39:1` |
+| Tham số tạo | Độ phân giải, model được thiết lập trên nền tảng, không đưa vào nội dung chính |
 
-## 二、块序（13 块）
+## II. Thứ tự khối (13 khối)
 
-13 块按顺序写，没命中的整块删掉，不留空标题。顺序背后是四层：先立身份（谁、在哪、怎么拍），再写光学与身体（怎么看、怎么动、怎么亮），再写模拟（物理与声音），最后是强制（锁定与约束）。
+13 khối được viết theo thứ tự, khối nào không dùng đến thì xóa toàn bộ khối đó, không để lại tiêu đề trống. Đằng sau thứ tự là bốn tầng: trước tiên xác lập danh tính (ai, ở đâu, quay thế nào), tiếp theo viết quang học và cơ thể (nhìn thế nào, chuyển động thế nào, sáng thế nào), sau đó viết mô phỏng (vật lý và âm thanh), cuối cùng là cưỡng chế (khóa và ràng buộc).
 
-| # | 块 | 写什么 | 何时可省 |
+| # | Khối | Viết gì | Khi nào có thể lược bỏ |
 |---|---|---|---|
-| 1 | 场景背景 | 两句：发生什么 + 这一条要交付什么 | 不省 |
-| 2 | 激活参考 | 参考汇总 + 逐张职责（见四） | 无参考时省 |
-| 3 | 拍摄模式 | 几镜、在哪秒切、总时长；画幅见下 | 不省 |
-| 4 | 空间地理 | 地图九项：机位、朝向、前中后景、地标、人物位置、路径、光向 | 单一封闭空间且无走位时可简写 |
-| 5 | 开场状态 | 每镜一段：每人的位置、朝向（脸、躯干朝画面哪边；车、门这类有方向的物件朝哪边）、手上有什么、重心；就位锁"所有主体已就位，之后不再有人入画" | 不省 |
-| 6 | 光学镜头 | 每镜视角 + 相机距离 + 可见结果 + 镜头锁 | 无镜头语言要求时省 |
-| 7 | 风格 | 本条特有的取值：色比、本场质感；不重述画风，参考图已经带出来的不写 | 参考图已覆盖时省 |
-| 8 | 运镜 | 逐镜运镜（一镜一条主轴），或"机位固定" | 不省 |
-| 9 | 动作时间轴 | 每镜一整段：段首锁机位，段内 2–5 个微事件带秒数，切点单独一行 | 不省 |
-| 10 | 光照 | 八项：主光源、方向、相机在光哪一侧、主体明暗面、背景亮度、曝光优先、允许的高光、明暗比 | 不省 |
-| 11 | 物理 | 逐材质的行为句：湿与干分开写，接触点、重量、后果留到下一镜 | 静物空镜可省 |
-| 12 | 音频 | 底噪 + 带秒数的声事件 + 远近 + 收尾 | 不省（没有声音也写现场声） |
-| 13 | 正向锁定 | 本条的失败预防，10–20 条短句，用 `·` 分隔 | 不省 | 本文六、七 |
+| 1 | Bối cảnh cảnh quay | Hai câu: chuyện gì xảy ra + clip này cần bàn giao điều gì | Không bỏ |
+| 2 | Tham chiếu kích hoạt | Tổng hợp tham chiếu + vai trò từng ảnh/tài nguyên (xem phần IV) | Bỏ khi không có tham chiếu |
+| 3 | Chế độ quay | Bao nhiêu cảnh quay, cắt ở giây nào, tổng thời lượng; khung hình xem bên dưới | Không bỏ |
+| 4 | Địa lý không gian | Chín hạng mục bản đồ: vị trí máy, hướng quay, tiền/trung/hậu cảnh, mốc cảnh quan, vị trí nhân vật, đường di chuyển, hướng sáng | Có thể viết gọn khi là một không gian khép kín duy nhất và không có di chuyển vị trí |
+| 5 | Trạng thái mở đầu | Mỗi cảnh quay một đoạn: vị trí của từng người, hướng quay (mặt, thân hướng về phía nào của khung hình; các vật có hướng như xe, cửa hướng về phía nào), trên tay có gì, trọng tâm; câu khóa vị trí "Tất cả chủ thể đã vào vị trí, sau đó không còn ai bước vào khung hình" | Không bỏ |
+| 6 | Ống kính quang học | Góc nhìn từng cảnh + khoảng cách máy quay + kết quả nhìn thấy được + khóa ống kính | Bỏ khi không có yêu cầu về ngôn ngữ ống kính |
+| 7 | Phong cách | Giá trị riêng của clip này: tỷ lệ màu, chất cảm của cảnh này; không lặp lại phong cách hình ảnh tổng thể, những gì ảnh tham chiếu đã mang vào thì không viết | Bỏ khi ảnh tham chiếu đã bao phủ |
+| 8 | Chuyển động máy | Chuyển động máy từng cảnh (mỗi cảnh một trục chính), hoặc "Máy quay cố định" | Không bỏ |
+| 9 | Dòng thời gian hành động | Mỗi cảnh một đoạn liền: đầu đoạn khóa vị trí máy, trong đoạn gồm 2–5 vi sự kiện kèm số giây, điểm cắt xuống dòng riêng | Không bỏ |
+| 10 | Ánh sáng | Tám hạng mục: nguồn sáng chính, hướng, máy quay ở phía nào của ánh sáng, vùng sáng tối của chủ thể, độ sáng hậu cảnh, ưu tiên phơi sáng, vùng highlight cho phép, tỷ lệ sáng tối | Không bỏ |
+| 11 | Vật lý | Câu hành vi theo từng chất liệu: viết tách bạch ướt và khô, điểm tiếp xúc, trọng lượng, hệ quả để lại cho cảnh tiếp theo | Có thể bỏ đối với cảnh tĩnh vật không có người |
+| 12 | Âm thanh | Tiếng ồn nền + sự kiện âm thanh kèm số giây + xa gần + kết thúc | Không bỏ (không có lời thoại vẫn phải viết âm thanh hiện trường) |
+| 13 | Positive Lock (Khóa tích cực) | Phòng ngừa lỗi cho clip này, 10–20 câu ngắn, phân tách bằng `·` | Không bỏ | Phần VI, VII của tài liệu này |
 
-**画幅写不写**：只有能保证这一行永远与平台输出参数一致时才写进拍摄模式（做成项目常量、和平台设置一起改）；不能保证就删掉，写错比不写更糟。
+**Có viết tỷ lệ khung hình hay không**: Chỉ viết vào chế độ quay khi đảm bảo dòng này luôn khớp với tham số xuất của nền tảng (biến thành hằng số dự án, sửa cùng lúc với cài đặt nền tảng); nếu không đảm bảo thì xóa đi, viết sai còn tệ hơn không viết.
 
-## 三、条件块
+## III. Khối điều kiện
 
-按镜头需要插入，没有就不写：
+Chèn theo nhu cầu của cảnh quay, không có thì không viết:
 
-| 条件块 | 什么时候加 | 插在哪 |
+| Khối điều kiện | Khi nào thêm | Chèn ở đâu |
 |---|---|---|
-| 谁是谁 | 两个角色长得像、容易互换 | 开场状态之前 |
-| 表演任务 | 画面里有活人：目标 / 障碍 / 战术 / 潜台词 | 开场状态之后 |
-| 台词 | 有人说话：谁说、时间窗、原文、音色块、谁闭嘴 | 动作时间轴之后（或把台词落点并进动作时间轴） |
-| 面部细节 | 特写里的眼睛、眨眼、微表情 | 动作时间轴之后 |
-| 构图 | 构图有硬要求（对称、前景遮挡、留白） | 光学镜头之后 |
-| 材质 | 本条有需要强调的材质或胶片质感 | 物理之前 |
-| 连续性 | 承接上一条的服装、伤势、道具状态 | 正向锁定之前 |
-| 一镜到底锁 | 单镜不切 | 运镜之后 |
-| 负向 | 只在同一症状在三镜以上重复时 | 全篇最后 |
+| Ai là ai | Hai nhân vật trông giống nhau, dễ bị hoán đổi | Trước Trạng thái mở đầu |
+| Nhiệm vụ diễn xuất | Trong khung hình có người thật: mục tiêu / trở ngại / chiến thuật / ẩn ý | Sau Trạng thái mở đầu |
+| Lời thoại | Có người nói: ai nói, khung thời gian, nguyên văn, khối âm sắc, ai im lặng | Sau Dòng thời gian hành động (hoặc gộp điểm rơi lời thoại vào Dòng thời gian hành động) |
+| Chi tiết khuôn mặt | Mắt, chớp mắt, vi biểu cảm trong cảnh đặc tả (CU/ECU) | Sau Dòng thời gian hành động |
+| Bố cục | Bố cục có yêu cầu cứng (đối xứng, che chắn tiền cảnh, khoảng trống) | Sau Ống kính quang học |
+| Chất liệu | Clip này có chất liệu hoặc chất phim cần nhấn mạnh | Trước Vật lý |
+| Tính liên tục | Kế thừa trang phục, vết thương, trạng thái đạo cụ từ clip trước | Trước Positive Lock |
+| Khóa một cú máy liên tục (One-take) | Một cảnh quay đơn không cắt | Sau Chuyển động máy |
+| Phủ định (Negative) | Chỉ dùng khi cùng một triệu chứng lặp lại từ ba cảnh quay trở lên | Cuối cùng của toàn bài |
 
-## 四、参考绑定
+## IV. Liên kết tham chiếu
 
-- 每个参考写 `{{ref N}}`；图片、视频、音频**共用一套编号**，按绑定顺序连号，一个号只用一次。编号每条各自从 `{{ref 1}}` 起，不沿用全片资产表的编号。
-- 汇总行：`本段共 {N} 个参考：{{ref 1}} {是什么}、{{ref 2}} {是什么}。`
-- 范围句（紧跟汇总行，只写一次）：`图片与视频参考只控制身份、几何与外观，不控制构图、裁切、机位高度与角度。`
-- 单张职责，一到三句，写它拥有什么、不拥有什么：
-  - 图片：`{{ref N}}——{资产名}参考：只提供 {脸 / 建筑与材质 / 物件结构}；{机位与动作} 由提示词给出。`
-  - 视频：`{{ref N}}——{资产名}参考：只提供 {动作节奏 / 运镜}；其余由提示词给出。`
-  - 音频：`{{ref N}}——{音频类型}：只提供 {音色 / 节拍}；画面动作与它对位，不反过来。`
-- 视频、音频参考注明用法：`复制`（照搬）或 `参考`（只取特征）。
-- 优先级：身份 > 空间与动作 > 光学与光 > 风格。地点参考不覆盖本镜机位，风格参考不覆盖身份与光。
+- Mỗi tham chiếu viết `{{ref N}}`; ảnh, video, âm thanh **dùng chung một bộ đánh số**, đánh số liên tiếp theo thứ tự liên kết, mỗi số chỉ dùng một lần. Mỗi clip tự đánh số lại từ `{{ref 1}}`, không dùng tiếp số thứ tự của bảng tài sản toàn phim.
+- Dòng tổng hợp: `Đoạn này có tổng cộng {N} tham chiếu: {{ref 1}} {là gì}, {{ref 2}} {là gì}.`
+- Câu phạm vi (ngay sau dòng tổng hợp, chỉ viết một lần): `Tham chiếu ảnh và video chỉ kiểm soát danh tính, hình khối và ngoại hình, không kiểm soát bố cục, cắt khung, độ cao và góc đặt máy quay.`
+- Vai trò từng tấm, một đến ba câu, viết rõ nó sở hữu gì và không sở hữu gì:
+  - Ảnh: `{{ref N}}——Tham chiếu {Tên tài sản}: chỉ cung cấp {khuôn mặt / kiến trúc và chất liệu / cấu trúc vật thể}; {vị trí máy quay và hành động} do prompt quy định.`
+  - Video: `{{ref N}}——Tham chiếu {Tên tài sản}: chỉ cung cấp {nhịp điệu hành động / chuyển động máy}; phần còn lại do prompt quy định.`
+  - Âm thanh: `{{ref N}}——{Loại âm thanh}: chỉ cung cấp {âm sắc / nhịp điệu}; hành động hình ảnh đối vị theo nó, không làm ngược lại.`
+- Tham chiếu video, âm thanh cần ghi rõ cách dùng: `Sao chép` (lấy nguyên bản) hoặc `Tham khảo` (chỉ lấy đặc trưng).
+- Thứ tự ưu tiên: Danh tính > Không gian và hành động > Quang học và ánh sáng > Phong cách. Tham chiếu địa điểm không ghi đè vị trí máy quay của cảnh này, tham chiếu phong cách không ghi đè danh tính và ánh sáng.
 
-## 五、镜头标记、切点与镜头锁
+## V. Đánh dấu cảnh quay, điểm cắt và khóa ống kính
 
-| 元素 | 写法 |
+| Thành phần | Cách viết |
 |---|---|
-| 镜头编号 | `镜头 1 —`、`镜头 2 —` |
-| 时长与切点 | 绝对秒数：`0.0 秒 / 3.5 秒 / 6.5 秒处硬切` |
-| 剪切类型 | 只用六种：硬切、冲击切、匹配切、插入切、反打切、甩切 |
-| 收尾声明 | `总时长约 {S} 秒。镜头数 {N}。剪切数 {M}。` |
-| 量的写法 | 位置用画面百分比（`x36% / y64%`）或三分法；距离用米；色温用 K |
+| Số thứ tự cảnh quay | `Cảnh 1 —`, `Cảnh 2 —` |
+| Thời lượng và điểm cắt | Số giây tuyệt đối: `HARD CUT tại 0.0 giây / 3.5 giây / 6.5 giây` |
+| Loại cắt cảnh | Chỉ dùng sáu loại: Cắt cứng (HARD CUT), Cắt xung lực (Impact Cut), Cắt khớp (MATCH CUT), Cắt chèn (Insert Cut), Cắt phản đả (Shot-Reverse-Shot Cut), Cắt vẩy máy (Whip Cut) |
+| Tuyên bố kết thúc | `Tổng thời lượng khoảng {S} giây. Số cảnh quay {N}. Số lần cắt {M}.` |
+| Cách viết đại lượng | Vị trí dùng phần trăm khung hình (`x36% / y64%`) hoặc quy tắc một phần ba; khoảng cách dùng mét; nhiệt độ màu dùng K |
 
-**镜头锁**：每镜开头写 `镜头锁：约 X° 对角视角`，结尾写 `镜头检查：X° 保持，无漂移`，两处 X 同值。换视角只发生在硬切。**镜内不推、不拉、不变焦**：要更宽，只让相机往后退、保持同一焦段；镜头设计里想要的推拉，在这里改成"硬切 + 机位前后移"，或拆成两次生成。
+**Khóa ống kính**: Đầu mỗi cảnh quay viết `Khóa ống kính: góc nhìn chéo khoảng X°`, cuối cảnh viết `Kiểm tra ống kính: duy trì X°, không trôi`, hai chữ X cùng một giá trị. Đổi góc nhìn chỉ xảy ra ở điểm HARD CUT. **Trong một cảnh không DOLLY IN, không DOLLY OUT, không ZOOM**: muốn khung hình rộng hơn, chỉ cho máy quay lùi ra sau, giữ nguyên một tiêu cự; những đoạn đẩy/kéo muốn có trong thiết kế cảnh quay, ở đây đổi thành "HARD CUT + dịch chuyển vị trí máy trước/sau", hoặc tách thành hai lần tạo.
 
-按焦段选一把锁，逐字粘：
+Chọn một khóa theo tiêu cự, dán nguyên văn từng chữ:
 
-| 锁 | 句子 |
+| Khóa | Câu mẫu |
 |---|---|
-| 长焦锁 | 本镜全段锁定长焦，不换镜头、不漂移焦段。要更宽的画面，只把相机往后退，保持同一焦段；背景每一帧都保持压缩与化开。 |
-| 广角锁 | 本镜全段锁定广角，任何部分都不变成长焦人像。环境始终围绕主体可见，相机始终贴近，保持广角的空间扩张与纵深。 |
-| 标准锁 | 自然人眼透视，平实中性，没有广角畸变，也没有长焦压缩。 |
-| 多镜锁 | 全片同一颗镜头，约 X° 对角视角；段内与段间焦段不变。 |
+| Khóa tiêu cự dài (Telephoto) | Toàn bộ đoạn này khóa ống kính tiêu cự dài, không đổi ống kính, không trôi tiêu cự. Muốn khung hình rộng hơn, chỉ lùi máy quay ra sau, giữ nguyên tiêu cự đó; hậu cảnh ở mọi khung hình đều duy trì độ nén và độ xóa phông. |
+| Khóa góc rộng (Wide-angle) | Toàn bộ đoạn này khóa ống kính góc rộng, không có bất kỳ phần nào biến thành chân dung tiêu cự dài. Môi trường xung quanh chủ thể luôn nhìn thấy được, máy quay luôn bám sát, duy trì độ mở rộng không gian và chiều sâu của góc rộng. |
+| Khóa tiêu chuẩn (Standard) | Phối cảnh mắt người tự nhiên, chân thực trung tính, không bị méo góc rộng cũng không bị nén tiêu cự dài. |
+| Khóa đa cảnh | Toàn bộ clip dùng cùng một ống kính, góc nhìn chéo khoảng X°; tiêu cự không đổi trong từng đoạn và giữa các đoạn. |
 
-## 六、身份锁与地点锁
+## VI. Khóa danh tính và khóa địa điểm
 
-身份锁四级，每条只选一级，不叠写：
+Khóa danh tính gồm bốn cấp, mỗi clip chỉ chọn một cấp, không viết chồng lên nhau:
 
-| 级 | 用在 | 句子 |
+| Cấp | Dùng ở | Câu mẫu |
 |---|---|---|
-| 1 | 单镜单参考 | 与参考完全一致。 |
-| 2 | 跨镜，全片同一景别 | 与参考完全一致——这张脸属于参考。 |
-| 3 | 跨镜且换景别（近景、特写来回） | 与参考完全一致——这张脸属于参考，在每一个景别上都属于它。 |
-| 4 | 机位也必须锁死（反打、一镜到底），或参考图构图在抢戏 | 与参考完全一致——参考只拥有这张脸，不拥有机位；机位另写，不从参考继承。 |
+| 1 | Một cảnh một tham chiếu | Hoàn toàn khớp với tham chiếu. |
+| 2 | Xuyên suốt nhiều cảnh, toàn clip cùng một cỡ cảnh | Hoàn toàn khớp với tham chiếu——khuôn mặt này thuộc về tham chiếu. |
+| 3 | Xuyên suốt nhiều cảnh và có đổi cỡ cảnh (qua lại giữa cận và đặc tả) | Hoàn toàn khớp với tham chiếu——khuôn mặt này thuộc về tham chiếu, ở mọi cỡ cảnh đều thuộc về nó. |
+| 4 | Vị trí máy quay cũng phải khóa cứng (cắt phản đả, one-take), hoặc bố cục ảnh tham chiếu đang lấn át khung hình | Hoàn toàn khớp với tham chiếu——tham chiếu chỉ sở hữu khuôn mặt này, không sở hữu vị trí máy quay; vị trí máy quay viết riêng, không kế thừa từ tham chiếu. |
 
-地点参考之后一两句内必须跟一句：`机位角度不继承——场景图只提供"这个地方"，不提供相机。` 不写，每镜都会像从同一张地点照裁出来，人物永远同一个朝向。
+Trong vòng một hai câu sau tham chiếu địa điểm bắt buộc phải nối thêm một câu: `Không kế thừa góc máy quay——ảnh bối cảnh chỉ cung cấp "nơi này", không cung cấp máy quay.` Nếu không viết, mỗi cảnh quay sẽ giống như cắt ra từ cùng một tấm ảnh địa điểm, nhân vật mãi mãi quay về cùng một hướng.
 
-也可以不用锁句，只靠第四节的逐张职责句锁住同一功能；两种选一种，全片一致。
+Cũng có thể không dùng câu khóa, chỉ dựa vào câu vai trò từng ảnh ở phần IV để khóa cùng một chức năng; chọn một trong hai cách, thống nhất toàn clip.
 
-## 七、正向锁定与负向的位置
+## VII. Vị trí của Positive Lock và Phủ định (Negative)
 
-- 正向锁定放在 13 块的最后，10–20 条短句，每条一个可检查的事实：谁在哪一侧、光源在哪、物件几个、画面里几个人。
-- 写成正面状态："机位始终在两人连线南侧"，不写"不越轴"。
-- 负向默认不开块；同一症状在三镜以上重复才开，放在全篇最后，短语用 `·` 分隔，只列本片真实出过的问题。
-- 自检用的禁令表、分析、缺陷记录不粘进正文。
+- Positive Lock đặt ở cuối cùng trong 13 khối, gồm 10–20 câu ngắn, mỗi câu là một sự thật có thể kiểm chứng: ai ở phía nào, nguồn sáng ở đâu, có mấy vật thể, trong khung hình có mấy người.
+- Viết thành trạng thái khẳng định: "Máy quay luôn ở phía nam đường nối hai người", không viết "Không vượt trục".
+- Mặc định không mở khối Phủ định (Negative); chỉ mở khi cùng một triệu chứng lặp lại từ ba cảnh quay trở lên, đặt ở cuối cùng của toàn bài, các cụm từ ngăn cách bằng `·`, chỉ liệt kê những vấn đề thực sự đã xảy ra trong clip này.
+- Bảng điều cấm, phân tích, nhật ký lỗi dùng để tự kiểm tra không dán vào nội dung chính.
 
-## 八、容量（有时效）
+## VIII. Dung lượng (có tính thời điểm)
 
-下表是写作时的出发值，照它算条数；用户或平台界面给了不同的数，按新的算。
+Bảng dưới đây là giá trị khởi điểm tại thời điểm viết, dựa theo nó để tính số đoạn; nếu người dùng hoặc giao diện nền tảng đưa ra con số khác, tính theo con số mới.
 
-| 项 | 出发值 |
+| Hạng mục | Giá trị khởi điểm |
 |---|---|
-| 单次生成时长 | Seedance 2.0 约 4–15 整秒；Seedance 2.5 约 4–30 整秒 |
-| 参考上限 | 以平台界面显示为准；参考视频、音频每段另有时长限制 |
-| 参考数与模式 | 1 张图走图生视频，2 张走首尾帧，3 张以上走参考生视频；部分平台可把 1–2 张当参考而非首尾帧 |
-| 分辨率 | 480p / 720p / 1080p，按项目偏好取最低档起步 |
-| 提示词字数上限 | 以平台界面显示为准；超了按块删减：先删物理细节与可选条件块，开场状态、动作时间轴、光照、正向锁定不删 |
-| 画幅 | 16:9、9:16、1:1、4:3、3:4、21:9、自适应 |
-| 音频 | 模型支持时同遍生成 |
+| Thời lượng tạo một lần | Seedance 2.0 khoảng 4–15 giây chẵn; Seedance 2.5 khoảng 4–30 giây chẵn |
+| Giới hạn tham chiếu | Căn cứ theo hiển thị trên giao diện nền tảng; video và âm thanh tham chiếu mỗi đoạn còn có giới hạn thời lượng riêng |
+| Số lượng tham chiếu và chế độ | 1 ảnh đi theo Image-to-Video, 2 ảnh đi theo First-Last Frame (khung hình đầu-cuối), từ 3 ảnh trở lên đi theo Reference-to-Video; một số nền tảng có thể coi 1–2 ảnh là tham chiếu thay vì khung hình đầu-cuối |
+| Độ phân giải | 480p / 720p / 1080p, bắt đầu từ mức thấp nhất theo tùy chọn dự án |
+| Giới hạn số ký tự Prompt | Căn cứ theo hiển thị trên giao diện nền tảng; nếu vượt quá thì cắt giảm theo khối: xóa chi tiết vật lý và các khối điều kiện tùy chọn trước, không xóa Trạng thái mở đầu, Dòng thời gian hành động, Ánh sáng và Positive Lock |
+| Tỷ lệ khung hình | 16:9, 9:16, 1:1, 4:3, 3:4, 21:9, Tự thích ứng |
+| Âm thanh | Tạo cùng lượt khi model hỗ trợ |
 
-## 九、多段拼接
+## IX. Ghép nhiều đoạn
 
-成片超过单次上限时按段切：条数＝⌈总时长 ÷ 单次上限⌉。
+Khi thành phẩm vượt quá giới hạn một lần tạo thì cắt theo đoạn: Số đoạn = ⌈Tổng thời lượng ÷ Giới hạn một lần⌉.
 
-- **默认每段各写各的**光向、几何与开场状态，靠提示词对齐，不靠接力。
-- 拼接点选在动作停顿或切点上，不选在运动中间。
-- **尾帧接力是条件式，不是默认**：拆条后确实接不上、而且接头是近景时，才取上一段的末帧作下一段的首帧；宽景接头接力收益很小，改为重写光向与几何。要用之前先问用户。
-- 拿资产板或某张图直接当首帧时，图生视频常按原图比例输出，不保证 9:16 或 16:9。要固定画幅，先按目标画幅补画布再生成，或改用首尾帧模式并写明画幅。
+- **Mặc định mỗi đoạn tự viết riêng** hướng sáng, hình học và trạng thái mở đầu, dựa vào prompt để căn chỉnh khớp nhau, không dựa vào nối tiếp (relay).
+- Điểm ghép chọn tại điểm dừng hành động hoặc điểm cắt cảnh, không chọn ở giữa chuyển động.
+- **Nối tiếp khung hình cuối (Last-frame relay) là có điều kiện, không phải mặc định**: chỉ khi tách đoạn xong thực sự không khớp được, đồng thời điểm nối là cảnh cận (MS/CU), mới lấy khung hình cuối của đoạn trước làm khung hình đầu của đoạn sau; điểm nối cảnh rộng (WS) nối tiếp mang lại lợi ích rất nhỏ, đổi sang viết lại hướng sáng và hình học. Trước khi dùng phải hỏi ý kiến người dùng.
+- Khi lấy thẳng bảng tài sản (asset sheet) hoặc một tấm ảnh nào đó làm khung hình đầu, Image-to-Video thường xuất theo tỷ lệ ảnh gốc, không đảm bảo 9:16 hay 16:9. Muốn cố định tỷ lệ khung hình, hãy bù canvas theo tỷ lệ mục tiêu trước rồi mới tạo, hoặc đổi sang dùng chế độ First-Last Frame và ghi rõ tỷ lệ khung hình.
 
-## 十、不进正文
+## X. Không đưa vào nội dung chính
 
-| 内容 | 放哪 |
+| Nội dung | Đặt ở đâu |
 |---|---|
-| 分析、目标、平台说明、缺陷记录、修改意见 | 工作稿 |
-| 分辨率、模型 | 平台设置 |
-| 场号、集数、剧本头 | 工作文档 |
-| 自检清单 | 不粘进成稿 |
+| Phân tích, mục tiêu, thuyết minh nền tảng, nhật ký lỗi, ý kiến chỉnh sửa | Bản nháp làm việc |
+| Độ phân giải, model | Cài đặt nền tảng |
+| Số cảnh, số tập, tiêu đề kịch bản | Tài liệu làm việc |
+| Danh sách tự kiểm tra | Không dán vào bản hoàn chỉnh |
 
-## 十一、项目已有自定块序时
+## XI. Khi dự án đã có thứ tự khối tự định nghĩa
 
-项目里已经有一套自己的块名与块数（比如用户或团队沉淀的模板），按项目块序写：**整段覆盖 13 块，不混用、不互相映射**；块可以删，顺序不变。稿头注明"本项目按自定块序"。通用 13 块只用来查漏。
+Nếu trong dự án đã có sẵn một bộ tên khối và số lượng khối riêng (ví dụ mẫu do người dùng hoặc nhóm đúc kết), hãy viết theo thứ tự khối của dự án: **ghi đè toàn bộ 13 khối, không trộn lẫn, không ánh xạ qua lại**; có thể xóa bớt khối, nhưng không đổi thứ tự. Đầu bản thảo ghi chú "Dự án này viết theo thứ tự khối tự định nghĩa". 13 khối chung chỉ dùng để kiểm tra sót.
 
-## 十二、骨架示例
+## XII. Ví dụ khung sườn
 
-两镜、10 秒、竖屏短剧的一条。示例只演示格式，不是固定模板；方括号是要按项目替换的内容。
+Một clip phim ngắn dọc, 2 cảnh quay, 10 giây. Ví dụ chỉ minh họa định dạng, không phải mẫu cố định; phần trong ngoặc vuông là nội dung cần thay thế theo dự án.
 
 ```text
-【场景背景】深夜单元楼下，老陈把信封交给小周。这一条要交付：小周发现信封里的钱不够。
+【Bối cảnh cảnh quay】Đêm khuya dưới chân tòa nhà chung cư, Lão Trần đưa phong bì cho Tiểu Chu. Clip này cần bàn giao: Tiểu Chu phát hiện tiền trong phong bì không đủ.
 
-【激活参考】本段共 3 个参考：{{ref 1}} 老陈、{{ref 2}} 小周、{{ref 3}} 单元楼下。图片与视频参考只控制身份、几何与外观，不控制构图、裁切、机位高度与角度。
-{{ref 1}}——老陈参考：只提供脸、发型、体型与服装；机位与动作由提示词给出。
-{{ref 2}}——小周参考：只提供脸、发型、体型与服装；机位与动作由提示词给出。
-{{ref 3}}——单元楼下参考：只提供建筑、地面与路灯的位置；机位角度不继承——场景图只提供"这个地方"，不提供相机。
+【Tham chiếu kích hoạt】Đoạn này có tổng cộng 3 tham chiếu: {{ref 1}} Lão Trần, {{ref 2}} Tiểu Chu, {{ref 3}} dưới chân tòa nhà chung cư. Tham chiếu ảnh và video chỉ kiểm soát danh tính, hình khối và ngoại hình, không kiểm soát bố cục, cắt khung, độ cao và góc đặt máy quay.
+{{ref 1}}——Tham chiếu Lão Trần: chỉ cung cấp khuôn mặt, kiểu tóc, vóc dáng và trang phục; vị trí máy quay và hành động do prompt quy định.
+{{ref 2}}——Tham chiếu Tiểu Chu: chỉ cung cấp khuôn mặt, kiểu tóc, vóc dáng và trang phục; vị trí máy quay và hành động do prompt quy định.
+{{ref 3}}——Tham chiếu dưới chân tòa nhà chung cư: chỉ cung cấp kiến trúc, mặt đất và vị trí đèn đường; Không kế thừa góc máy quay——ảnh bối cảnh chỉ cung cấp "nơi này", không cung cấp máy quay.
 
-【拍摄模式】2 镜。0.0 秒开始，5.0 秒处硬切，总长 10 秒。
+【Chế độ quay】2 cảnh quay. Bắt đầu tại 0.0 giây, HARD CUT tại 5.0 giây, tổng thời lượng 10 giây.
 
-【空间地理】方位以画面为准。单元门在画面右侧，门边一盏路灯。老陈背对单元门站在路灯下；小周在他正对面，相距 1 米。相机在两人连线的南侧，始终在这一侧。路灯在老陈身后右上方，影子朝画面左前方。
+【Địa lý không gian】Phương vị lấy theo khung hình. Cửa tòa nhà ở phía bên phải khung hình, cạnh cửa có một cây đèn đường. Lão Trần quay lưng về phía cửa tòa nhà đứng dưới đèn đường; Tiểu Chu đứng đối diện ngay trước mặt ông, cách nhau 1 mét. Máy quay ở phía nam đường nối hai người, luôn giữ ở phía này. Đèn đường ở phía trên bên phải sau lưng Lão Trần, bóng đổ về phía trước bên trái khung hình.
 
-【开场状态】镜头 1：老陈在画面右三分之一，躯干朝向小周，右手捏着信封举在胸前；小周在画面左三分之一，双手插在外套口袋里，眼睛看着信封。镜头 2：小周在画面中央偏左，双手拿着拆开的信封，低头看封口。所有主体已就位，之后不再有人入画。
+【Trạng thái mở đầu】Cảnh 1: Lão Trần ở một phần ba bên phải khung hình, thân hướng về phía Tiểu Chu, tay phải kẹp phong bì giơ trước ngực; Tiểu Chu ở một phần ba bên trái khung hình, hai tay đút trong túi áo khoác, mắt nhìn vào phong bì. Cảnh 2: Tiểu Chu ở chính giữa hơi lệch trái khung hình, hai tay cầm chiếc phong bì đã bóc, cúi đầu nhìn vào miệng phong bì. Tất cả chủ thể đã vào vị trí, sau đó không còn ai bước vào khung hình.
 
-【光学镜头】镜头 1：镜头锁：约 47° 对角视角，相机距两人 4 米，两人全身入画，自然人眼透视。镜头检查：47° 保持，无漂移。镜头 2：镜头锁：约 29° 对角视角，相机距小周 5 米，胸口以上，背景路灯化开。镜头检查：29° 保持，无漂移。
+【Ống kính quang học】Cảnh 1: Khóa ống kính: góc nhìn chéo khoảng 47°, máy quay cách hai người 4 mét, cả hai người vào khung hình toàn thân, phối cảnh mắt người tự nhiên. Kiểm tra ống kính: duy trì 47°, không trôi. Cảnh 2: Khóa ống kính: góc nhìn chéo khoảng 29°, máy quay cách Tiểu Chu 5 mét, từ ngực trở lên, đèn đường hậu cảnh được xóa phông. Kiểm tra ống kính: duy trì 29°, không trôi.
 
-【风格】本条色比：六成钠灯暖橙，三成夜色深蓝，一成信封的白。
+【Phong cách】Tỷ lệ màu của clip này: 60% cam ấm đèn natri, 30% xanh lam thẫm của đêm tối, 10% trắng của phong bì.
 
-【运镜】镜头 1：机位停在原地，画面带一点手持的细微晃动。镜头 2：机位固定。
+【Chuyển động máy】Cảnh 1: Máy quay đứng yên tại chỗ, khung hình có một chút rung lắc nhẹ của quay cầm tay. Cảnh 2: Máy quay cố định.
 
-【动作时间轴】
-镜头 1 —（0.0–5.0 秒）机位与构图锁定。0.5 秒 老陈把信封往前递；1.5 秒 小周抽出右手接住，指尖捏住信封一角；2.8 秒 小周用拇指拨开封口往里看；3.6 秒 老陈把手收回口袋，视线移向单元门；4.5 秒 小周的手停住。
-5.0 秒硬切，切在小周手停住、还没抬头的那一帧。
-镜头 2 —（5.0–10.0 秒）机位与构图锁定。5.5 秒 小周的拇指在钞票边缘数了一下；6.0 秒 小周抬眼看向画外右侧的老陈；7.5 秒 她把信封折回去，手指压着折痕；9.0 秒 她的视线落回信封。
+【Dòng thời gian hành động】
+Cảnh 1 — (0.0–5.0 giây) Khóa vị trí máy và bố cục. 0.5 giây Lão Trần đưa phong bì về phía trước; 1.5 giây Tiểu Chu rút tay phải ra đón lấy, đầu ngón tay kẹp một góc phong bì; 2.8 giây Tiểu Chu dùng ngón cái tách miệng phong bì nhìn vào trong; 3.6 giây Lão Trần rút tay lại vào túi, ánh mắt dời về phía cửa tòa nhà; 4.5 giây Tay Tiểu Chu khựng lại.
+5.0 giây HARD CUT, cắt đúng vào khung hình tay Tiểu Chu vừa khựng lại, chưa kịp ngẩng đầu lên.
+Cảnh 2 — (5.0–10.0 giây) Khóa vị trí máy và bố cục. 5.5 giây Ngón cái của Tiểu Chu gảy đếm qua mép xấp tiền giấy; 6.0 giây Tiểu Chu ngước mắt nhìn về phía Lão Trần ở ngoài khung hình bên phải; 7.5 giây Cô gập phong bì lại, các ngón tay miết lên nếp gấp; 9.0 giây Ánh mắt cô rơi trở lại vào phong bì.
 
-【台词】小周（6.2–7.2 秒，画面中央偏左）："就这些？"老陈在画外，嘴唇闭合、保持安静。
+【Lời thoại】Tiểu Chu (6.2–7.2 giây, chính giữa hơi lệch trái khung hình): "Chỉ thế này thôi sao?" Lão Trần ở ngoài khung hình, môi khép kín, giữ im lặng.
 
-【光照】主光源：老陈身后右上方一盏钠灯路灯，约 2000K。方向：从画面右后上方斜照，影子朝左前方。相机在暗侧。主体明暗面：两人脸的右侧受光，左侧沉进阴影。背景：单元楼墙面压暗到只剩轮廓。曝光优先：按路灯下的亮区曝光，允许脸的暗侧进深阴影。明暗约 4:1。允许的高光：信封边缘、小周眼中一点、电动车把手的金属边。
+【Ánh sáng】Nguồn sáng chính: một cây đèn đường natri ở phía trên bên phải sau lưng Lão Trần, khoảng 2000K. Hướng: chiếu xiên từ phía trên bên phải phía sau khung hình, bóng đổ về phía trước bên trái. Máy quay ở phía tối. Vùng sáng tối chủ thể: bên phải khuôn mặt hai người đón sáng, bên trái chìm vào bóng tối. Hậu cảnh: mặt tường tòa nhà chung cư được dìm tối đến mức chỉ còn đường viền. Ưu tiên phơi sáng: phơi sáng theo vùng sáng dưới đèn đường, cho phép bên tối của khuôn mặt chìm vào bóng sâu. Tỷ lệ sáng tối khoảng 4:1. Vùng highlight cho phép: mép phong bì, một điểm sáng trong mắt Tiểu Chu, viền kim loại trên tay lái xe máy điện.
 
-【物理】信封纸偏软，被捏住的一角微微弯折，松手后慢慢回弹。外套是干的厚棉布，抬手时袖口褶皱堆在肘弯。钞票边缘被拇指拨动时轻轻翻起再落下。
+【Vật lý】Giấy phong bì hơi mềm, góc bị kẹp hơi uốn cong nhẹ, sau khi buông tay từ từ đàn hồi lại. Áo khoác là vải bông dày khô ráo, khi giơ tay lên các nếp nhăn ở cổ tay áo dồn lại ở khuỷu tay. Mép tiền giấy khi bị ngón cái gảy khẽ lật lên rồi rơi xuống lại.
 
-【音频】底噪：远处马路的车流低频，路灯电流轻响。1.2 秒 信封纸摩擦；2.9 秒 封口被拨开的轻响；6.2 秒 台词；8.5 秒 远处一声车喇叭。远近：远处车流，中景衣料，贴身呼吸。除写好的台词外全部为现场同期声，音乐后期添加。
+【Âm thanh】Tiếng ồn nền: tần số thấp tiếng xe cộ trên con đường lớn phía xa, tiếng dòng điện đèn đường kêu khẽ. 1.2 giây Tiếng giấy phong bì cọ xát; 2.9 giây Tiếng sột soạt nhẹ khi miệng phong bì bị tách ra; 6.2 giây Lời thoại; 8.5 giây Một tiếng còi xe từ xa vọng lại. Xa gần: xe cộ từ xa, vải áo ở trung cảnh, hơi thở sát gần. Ngoại trừ lời thoại đã viết sẵn, tất cả đều là âm thanh đồng bộ hiện trường, nhạc nền thêm vào ở khâu hậu kỳ.
 
-【正向锁定】老陈始终在画面右侧，小周始终在左侧 · 机位始终在两人连线南侧 · 路灯始终在老陈身后右上方 · 信封只有一个 · 画面里只有两个人 · 小周说话时老陈嘴唇闭合 · 两镜同一夜晚同一光向。
+【Positive Lock (Khóa tích cực)】Lão Trần luôn ở phía bên phải khung hình, Tiểu Chu luôn ở phía bên trái · Máy quay luôn ở phía nam đường nối hai người · Đèn đường luôn ở phía trên bên phải sau lưng Lão Trần · Chỉ có duy nhất một chiếc phong bì · Trong khung hình chỉ có hai người · Khi Tiểu Chu nói môi Lão Trần khép kín · Hai cảnh quay cùng một đêm và cùng một hướng sáng.
 
-总时长约 10 秒。镜头数 2。剪切数 1。
+Tổng thời lượng khoảng 10 giây. Số cảnh quay 2. Số lần cắt 1.
 ```
 
-## 十三、交稿自查
+## XIII. Tự kiểm tra trước khi bàn giao
 
-每条提示词交出去之前逐项核。结果在回复里交代，一项一行，每项写依据（比如“参考编号：本条 1–3 连号，汇总行与正文一致”），拿不准的写“未核”，不写空泛的“全过”，不合成一段话；不粘进提示词正文。“开场｜第一拍”每镜一行，比如：
+Trước khi bàn giao từng prompt phải đối chiếu từng mục một. Trình bày kết quả trong câu trả lời, mỗi mục một dòng, mỗi mục ghi rõ căn cứ (ví dụ "Đánh số tham chiếu: clip này đánh số liên tiếp 1–3, dòng tổng hợp khớp với nội dung chính"), mục nào chưa chắc chắn thì ghi "Chưa kiểm tra", không viết chung chung "Đạt hết", không gộp thành một đoạn văn; không dán vào nội dung chính của prompt. "Mở đầu | Nhịp đầu tiên" mỗi cảnh quay một dòng, ví dụ:
 
 ```
-镜头 1｜开场：他跨坐车上，脸朝画面左，手机贴在右耳｜第一拍 0.6 秒：手机从耳边放下
-镜头 2｜开场：手机已扣在左腿上｜第一拍 4.5 秒：他抬头看向画面右（手机不再动）
+Cảnh 1 | Mở đầu: anh ta ngồi vắt chân lên xe, mặt quay sang trái khung hình, điện thoại áp bên tai phải | Nhịp đầu tiên 0.6 giây: hạ điện thoại từ bên tai xuống
+Cảnh 2 | Mở đầu: điện thoại đã úp trên đùi trái | Nhịp đầu tiên 4.5 giây: anh ta ngẩng đầu nhìn sang phải khung hình (điện thoại không cử động nữa)
 ```
 
-- [ ] 整条提示词全文已经存下：画布上的镜头卡文本节点，或项目目录的工作稿文件；不是只在对话里
-- [ ] 一个文件里写几条，每条都是能单独拿去用的全文：不写“同上一条”“职责同上”“与上一条同一处”
-- [ ] 没有【画风】块，正文也没重述画风（参考图已经带着风格）；只有这一条完全没有参考图时才加【画风】块，且与 `AGENTS.md` 的 `## 画风` 一字不差（这一轮读过 AGENTS.md 再比）
-- [ ] 正文没有否定式主句；负向块只在同一症状三镜以上重复时才开
-- [ ] 逐镜写一行“开场｜第一拍”对照：开场是动作开始之前的状态，第一拍是从这个状态出发的第一个变化；开场里已经做完的动作（手机已经扣在腿上），时间轴里不再做一遍
-- [ ] 台词与剧本一字不差，这一条该覆盖的台词不多不少；剧本里没有的台词不加
-- [ ] 每句台词的时间窗够念：字数 ÷ 时间窗秒数不超过 5（35 字至少 7 秒）；逐句算出来写进自查，超了就拆句、拆镜或延长
-- [ ] 正向锁定、台词行、动作时间轴里写到的画面位置（左、右、中央）和朝向（脸、躯干、车头朝哪边）彼此一致；锁定里写“始终”的状态，时间轴里不变；“之后不再有人入画”之后没有人或车入画；时间轴里的动作（起身、取下手机），在开场状态或前一拍里有来处
-- [ ] 只演本条分镜范围里的动作：上一条已经做完的不再做，下一条的动作不提前
-- [ ] 按相机在哪一侧核一遍：背对相机的人看不到脸，不写脸上的光和表情；上一条在场的人和动物，这一条要么在画里，要么写清去向；同一个物件不能既“没碰到”又被压到、推到；一只手同时只拿一样东西
-- [ ] 【开场状态】每镜一段，段数和动作时间轴的镜数一样
-- [ ] 一镜只有一个人开口；两个人对话就拆镜，或把台词落点按先后写清，没说话的人写嘴唇闭合
-- [ ] 参考编号本条从 1 连号、不跳号，汇总行、职责句、正文里的编号一致；还没出图的参考在汇总行写“{{ref N}} 待补：{资产名}”，不当成已经绑定
-- [ ] 各镜秒数加起来等于本条时长；本条时长是整秒，落在所选模型单次范围内
+- [ ] Toàn văn prompt đã được lưu lại: node văn bản thẻ cảnh quay trên canvas, hoặc tệp bản nháp làm việc trong thư mục dự án; không chỉ nằm trong hội thoại
+- [ ] Một tệp viết nhiều clip thì mỗi clip đều là toàn văn có thể lấy ra dùng độc lập: không viết "giống clip trước", "vai trò như trên", "cùng chỗ với clip trước"
+- [ ] Không có khối 【Phong cách hình ảnh】, nội dung chính cũng không lặp lại phong cách hình ảnh (ảnh tham chiếu đã mang theo phong cách); chỉ thêm khối 【Phong cách hình ảnh】 khi clip này hoàn toàn không có ảnh tham chiếu, và phải giống từng chữ với mục `## 画风` trong `AGENTS.md` (lượt này phải đọc lại `AGENTS.md` rồi mới đối chiếu)
+- [ ] Nội dung chính không có câu chủ ngữ dạng phủ định; khối Phủ định (Negative) chỉ mở khi cùng một triệu chứng lặp lại từ ba cảnh quay trở lên
+- [ ] Viết từng dòng đối chiếu "Mở đầu | Nhịp đầu tiên" cho mỗi cảnh quay: mở đầu là trạng thái trước khi hành động bắt đầu, nhịp đầu tiên là biến đổi đầu tiên xuất phát từ trạng thái này; hành động đã làm xong ở phần mở đầu (điện thoại đã úp trên đùi) thì không làm lại một lần nữa trong dòng thời gian
+- [ ] Lời thoại khớp từng chữ với kịch bản, số lời thoại mà clip này cần bao phủ không thừa không thiếu; không thêm lời thoại không có trong kịch bản
+- [ ] Khung thời gian của mỗi câu lời thoại đủ để đọc: số chữ ÷ số giây khung thời gian không vượt quá 5 (35 chữ ít nhất 7 giây); tính từng câu ra và ghi vào phần tự kiểm tra, nếu vượt quá thì tách câu, tách cảnh hoặc kéo dài thời lượng
+- [ ] Vị trí khung hình (trái, phải, chính giữa) và hướng quay (mặt, thân, đầu xe hướng về phía nào) được viết trong Positive Lock, dòng lời thoại và dòng thời gian hành động nhất quán với nhau; trạng thái có chữ "luôn" trong khóa thì không thay đổi trong dòng thời gian; sau câu "sau đó không còn ai bước vào khung hình" không có người hay xe bước vào khung hình; hành động trong dòng thời gian (đứng dậy, rút điện thoại) đều có nguồn gốc từ trạng thái mở đầu hoặc nhịp trước đó
+- [ ] Chỉ diễn các hành động thuộc phạm vi bảng phân cảnh của clip này: việc clip trước đã làm xong không làm lại, hành động của clip sau không làm trước
+- [ ] Kiểm tra lại một lượt theo phía đặt máy quay: người quay lưng về phía máy quay không nhìn thấy mặt, không viết ánh sáng và biểu cảm trên mặt; người và động vật có mặt ở clip trước thì ở clip này hoặc ở trong khung hình, hoặc viết rõ đã đi đâu; cùng một vật thể không thể vừa "không chạm vào" lại vừa bị đè lên, đẩy đi; một bàn tay tại cùng một thời điểm chỉ cầm một thứ
+- [ ] 【Trạng thái mở đầu】mỗi cảnh quay một đoạn, số đoạn bằng với số cảnh quay trong dòng thời gian hành động
+- [ ] Một cảnh quay chỉ có một người mở miệng nói; hai người đối thoại thì tách cảnh, hoặc ghi rõ thứ tự trước sau của điểm rơi lời thoại, người không nói viết rõ môi khép kín
+- [ ] Số thứ tự tham chiếu trong clip này đánh liên tiếp từ 1, không nhảy số, số thứ tự trong dòng tổng hợp, câu vai trò và nội dung chính nhất quán với nhau; tham chiếu chưa xuất ảnh thì ghi trong dòng tổng hợp là "{{ref N}} chờ bổ sung: {Tên tài sản}", không coi như đã liên kết
+- [ ] Tổng số giây các cảnh quay cộng lại bằng thời lượng clip này; thời lượng clip này là số giây chẵn và nằm trong phạm vi một lần tạo của model đã chọn

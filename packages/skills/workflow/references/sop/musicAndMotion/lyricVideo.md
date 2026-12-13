@@ -1,134 +1,134 @@
-# 歌词版MV
+# MV Lyric (Phiên bản Lời bài hát)
 
-画面主体是**文字本身**：没有演员、没有场景，字号、字重、出现方式就是景别和运镜。判据：随便暂停一帧，字看得清、词对得上、没有越界。
+Chủ thể khung hình là **chính phần chữ (text)**: không có diễn viên, không có bối cảnh; cỡ chữ, độ đậm (font weight) và cách xuất hiện chính là cỡ cảnh và chuyển động máy quay (camera movement). Tiêu chí đánh giá: tạm dừng ở bất kỳ frame nào cũng phải đọc rõ chữ, khớp đúng lời và không bị tràn lề.
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：歌曲官方歌词版；发片前的副歌切片（15–30 秒）；竖版歌词卡；同一支歌的多比例派生。
-- 不适用：有演员表演与叙事 → `musicVideo.md`；需要口型对位 → `musicVideo.md`；素材踩点 → `beatSyncedMontage.md`；品牌片头 → `titleSequence.md`。
-- **底线：整段主歌一次铺满屏，不叫设计。** 字是主角，动是标点。
+- Phù hợp: bản lyric chính thức của ca khúc; đoạn cắt điệp khúc trước khi phát hành (15–30 giây); lyric card tỷ lệ dọc; các phiên bản đa tỷ lệ cho cùng một ca khúc.
+- Không phù hợp: có diễn xuất của diễn viên và tự sự → `musicVideo.md`; cần khớp khẩu hình (lip-sync) → `musicVideo.md`; dựng cắt theo nhịp bằng footage → `beatSyncedMontage.md`; intro thương hiệu → `titleSequence.md`.
+- **Nguyên tắc cốt lõi: đổ toàn bộ một đoạn phiên khúc (verse) lên kín màn hình cùng lúc không phải là thiết kế.** Chữ là nhân vật chính, chuyển động là dấu câu.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc khi khởi động
 
-一次一个。
+Hỏi từng câu một.
 
-1. 出整首还是一条副歌切片？——决定时长与排版工作量。
-2. 要几种比例？——各自重排，不是缩放。
-3. 要不要双语字幕？
-4. 副歌最想砸出来的那两三个关键词是什么？——决定强调档位。
+1. Làm cả bài hay chỉ một đoạn cắt điệp khúc? — Quyết định thời lượng và khối lượng dàn trang (typography).
+2. Cần mấy tỷ lệ khung hình? — Mỗi tỷ lệ phải dàn trang lại riêng, không phóng to/thu nhỏ (scale).
+3. Có cần phụ đề song ngữ không?
+4. Đâu là 2–3 từ khóa đắt giá nhất trong điệp khúc muốn nhấn mạnh? — Quyết định cấp độ nhấn mạnh (emphasis level).
 
-"你看着办"就落：一条 27 秒副歌切片、竖版、单语、整首另排，说明可推翻。
+Nếu khách hàng nói "tùy bạn quyết định", chốt phương án: 1 đoạn cắt điệp khúc 27 giây, khung dọc, đơn ngữ, bản cả bài sẽ dàn riêng; ghi chú rõ có thể thay đổi.
 
-## 三、规格
+## III. Quy cách kỹ thuật
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 副歌切片 | 15–30 秒；100 BPM 下约 27 秒 | 一条只做一段副歌 |
-| 整首 | 跟随歌曲，通常 3–5 分钟 | |
-| 字高 | 单词模式占画面高 18–28%（竖版）、22–32%（横版）；行模式 6–8% / 7–9% | 同一片内不换档 |
-| 行宽 | 竖版 ≤ 24 字；横版 ≤ 20 字 | |
-| 入场提前量 | 硬切字 1–2 帧；滑入、缩放 3–5 帧 | 晚于演唱出现是业余感头号来源 |
-| 对比度 | 文字与背景 ≥ 4.5:1；压素材时 ≥ 7:1 | 不够就加 20–30% 黑底或投影 |
-| 安全区 | 竖版文字落在横向 8–88%、纵向 15–75%；横版边距 5%；方版 6% | 避免边缘文字被压住 |
-| 歌词与版式 | 歌词一字不改；标点、大小写、重复段完整保留 | |
+| Đoạn cắt điệp khúc | 15–30 giây; ở mức 100 BPM khoảng 27 giây | Mỗi clip chỉ làm một đoạn điệp khúc |
+| Cả bài | Theo độ dài ca khúc, thường 3–5 phút | |
+| Chiều cao chữ | Chế độ từng từ (word-by-word) chiếm 18–28% chiều cao khung hình (dọc), 22–32% (ngang); chế độ từng dòng 6–8% / 7–9% | Không đổi cấp cỡ chữ trong cùng một clip |
+| Độ rộng dòng | Khung dọc ≤ 24 ký tự; khung ngang ≤ 20 ký tự | |
+| Độ trễ/sớm khi vào hình | Chữ hard cut vào sớm 1–2 frame; chữ trượt vào (slide), thu phóng (scale) sớm 3–5 frame | Chữ hiện muộn hơn tiếng hát là nguyên nhân số một gây cảm giác nghiệp dư |
+| Độ tương phản | Chữ với nền ≥ 4.5:1; khi đè lên footage ≥ 7:1 | Nếu chưa đủ thì thêm lớp nền đen 20–30% hoặc đổ bóng (drop shadow) |
+| Vùng an toàn (Safe Zone) | Chữ khung dọc nằm trong khoảng ngang 8–88%, dọc 15–75%; khung ngang chừa lề 5%; khung vuông 6% | Tránh chữ ở rìa bị giao diện nền tảng che mất |
+| Lời bài hát & trình bày | Không sửa một chữ nào trong lời; giữ nguyên dấu câu, viết hoa/viết thường và các đoạn lặp lại | |
 
-## 四、结构
+## IV. Cấu trúc
 
-副歌切片 27 秒基准（100 BPM、11 小节）：
+Chuẩn đoạn cắt điệp khúc 27 giây (100 BPM, 11 ô nhịp):
 
-| 段落 | 时长 | 占比 | 文字要做什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phần chữ cần làm gì |
 |---|---|---|---|
-| 歌名按住 | 0–2.4 秒 | 0–9% | 歌名与演唱者，小字，停住 |
-| 主歌逐句 | 2.4–12 秒 | 9–44.4% | 一句一行，逐句出现；字号稳定 |
-| 副歌逐词 | 12–21.6 秒 | 44.4–80% | 关键词放大到 1.6–2 倍，允许换色、反白、砸下 |
-| 尾句停住 | 21.6–27 秒 | 80–100% | 最后一行停满 1.5 秒，在最后一拍收 |
+| Giữ tên bài hát | 0–2.4 giây | 0–9% | Tên ca khúc và ca sĩ, chữ nhỏ, đứng yên |
+| Phiên khúc (verse) từng câu | 2.4–12 giây | 9–44.4% | Mỗi câu một dòng, hiện lần lượt từng câu; cỡ chữ ổn định |
+| Điệp khúc (chorus) từng từ | 12–21.6 giây | 44.4–80% | Từ khóa phóng to gấp 1.6–2 lần, cho phép đổi màu, đảo màu (invert), đập mạnh xuống |
+| Giữ câu kết | 21.6–27 giây | 80–100% | Dòng cuối cùng giữ đủ 1.5 giây, kết thúc đúng vào phách cuối |
 
-整首按歌曲段落：前奏（歌名小字停住）→ 主歌（逐句）→ 副歌（关键词放大）→ 间奏（留白或只留一个词）→ 副歌二（比第一次更强）→ 尾奏（最后一行至少停 1.5 秒）。
+Với bản cả bài, chia theo cấu trúc ca khúc: Intro (tên bài hát chữ nhỏ đứng yên) → Verse (từng câu) → Chorus (phóng to từ khóa) → Gian tấu (để trống hoặc chỉ giữ lại một từ) → Chorus 2 (mạnh hơn lần đầu) → Outro (dòng cuối giữ tối thiểu 1.5 giây).
 
-三条硬约束：先对词，再设计（逐词时间码核准了才排版）；一屏一到两行；强调只有三档——0.5 倍（低语）、1 倍（正常）、1.6–2 倍（副歌重音）。
+Ba ràng buộc cứng: khớp lời trước, thiết kế sau (chỉ dàn trang khi timecode từng từ đã được duyệt chuẩn); mỗi màn hình chỉ 1 đến 2 dòng; chỉ dùng 3 cấp độ nhấn mạnh — 0.5x (hát thì thầm/nhẹ), 1x (bình thường), 1.6–2x (trọng âm điệp khúc).
 
-## 五、资产清单
+## V. Danh mục tài nguyên
 
-| 资产 | 要不要 | 说明 |
+| Tài nguyên | Bắt buộc không | Ghi chú |
 |---|---|---|
-| 歌词原文 | 必须 | 一字不改；标点、大小写、重复段都保留 |
-| 逐词时间码表 | 必须 | 词、入点、出点、强调级别；按波形核 |
-| 字体 | 必须 | 跨比例用同一字族 |
-| 色板 | 必须 | 底色、字色、强调色三个值，不加第四个 |
-| 背景素材 | 要就统一 | 纹样、粒子、空镜；同一素材不许两套调色 |
-| 封面首帧 | 必须 | 首帧就是封面 |
+| Nguyên văn lời bài hát | Bắt buộc | Không sửa dù chỉ một chữ; giữ nguyên dấu câu, viết hoa/thường và đoạn lặp |
+| Bảng timecode từng từ | Bắt buộc | Từ, điểm vào (in-point), điểm ra (out-point), cấp độ nhấn mạnh; đối chiếu theo waveform |
+| Font chữ | Bắt buộc | Dùng thống nhất một họ font (font family) xuyên suốt các tỷ lệ |
+| Bảng màu | Bắt buộc | Đúng 3 giá trị: màu nền, màu chữ, màu nhấn; không thêm màu thứ 4 |
+| Footage nền | Nếu có phải đồng nhất | Hoa văn, hạt (particle), cảnh trống (empty shot); cùng một footage không được áp hai bộ chỉnh màu khác nhau |
+| Frame đầu làm ảnh bìa | Bắt buộc | Frame đầu tiên chính là ảnh bìa (cover) |
 
-**字不进模型**：歌名、歌词、角标一律后期上版。生成只做背景质感（颗粒、纸纹、光斑、空镜），一条一个元素，循环段单独做。
+**Không đưa chữ vào mô hình tạo sinh**: tên bài hát, lời bài hát, nhãn góc màn hình đều phải ghép ở khâu hậu kỳ. Quá trình generate chỉ tạo chất liệu nền (hạt nhiễu grain, vân giấy, đốm sáng, cảnh trống), mỗi clip một yếu tố, các đoạn lặp (loop) phải làm riêng.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách áp dụng cho thể loại này |
 |---|---|---|
-| S1 | — | 出歌词时间码表 + 段落表 + 强调分级；先对词，后设计 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一；[光与色](../../methods/lightingAndColor.md) 五、六 | 视觉符号只立一个；做主歌版与副歌版两张定版帧，确认字重与对比度 |
-| S4 | [光与色](../../methods/lightingAndColor.md) 四；[提示词写法](../../methods/promptWriting.md) 二、四 | 只给背景素材写提示词；背景只要一层质感，不生成"画面感"；光只做一层，别让高光吃掉字；背景描述做成常量，跨段不漂 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先搭 27 秒切片验证节奏，再铺整首；所有入场挂同一条主时间轴 |
-| S6 | [声音](../../methods/sound.md) 六 | 音频用母带，不再处理；字幕与画面同时间码 |
+| S1 | — | Xuất bảng timecode lời bài hát + bảng phân đoạn + phân cấp nhấn mạnh; khớp lời trước, thiết kế sau |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) I; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) V, VI | Chỉ dựng đúng một biểu tượng thị giác (visual symbol); làm 2 frame chốt thiết kế (style frame) cho bản verse và bản chorus để xác nhận độ dày nét chữ và độ tương phản |
+| S4 | [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) IV; [Cách viết Prompt](../../methods/promptWriting.md) II, IV | Chỉ viết prompt cho footage nền; nền chỉ cần một lớp chất liệu (texture), không tạo "bối cảnh phức tạp"; ánh sáng chỉ làm một lớp, đừng để vùng sáng chói (highlight) nuốt mất chữ; mô tả nền đặt làm hằng số, không trôi lệch giữa các đoạn |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Dựng trước đoạn cắt 27 giây để kiểm tra nhịp độ, sau đó mới triển khai cả bài; toàn bộ điểm vào của chữ gắn trên cùng một timeline chính |
+| S6 | [Âm thanh](../../methods/sound.md) VI | Âm thanh dùng bản master gốc, không xử lý lại; phụ đề dùng chung timecode với hình ảnh |
 
-本类目用不上：故事与剧作、资产设计的角色部分、表演与动作。
+Các phần không dùng cho thể loại này: cốt truyện và biên kịch, phần nhân vật trong thiết kế tài nguyên, diễn xuất và chuyển động.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Công việc của thể loại này | Đầu ra |
 |---|---|---|
-| S0 | 定时长、比例与单双语 | 规格 |
-| S1 | 歌词时间码表 + 段落表 + 强调分级 | 三张表 |
-| S2 | 字体、色板、背景素材、封面盘点 | 素材表 |
-| S3 | 定版帧（主歌、副歌各一张） | 定版帧 |
-| S4 | 背景素材提示词 | 背景提示词 |
-| S5 | 切片验证 → 整首；各比例重排 | 成片 |
-| S6 | 字幕对齐；双语分行不超行宽 | 字幕 |
-| S7 | 各比例分别验收；出封面 | 交付包 |
+| S0 | Chốt thời lượng, tỷ lệ khung hình và đơn/song ngữ | Quy cách |
+| S1 | Bảng timecode lời bài hát + bảng phân đoạn + phân cấp nhấn mạnh | Ba bảng dữ liệu |
+| S2 | Kiểm kê font chữ, bảng màu, footage nền, ảnh bìa | Bảng tài nguyên |
+| S3 | Frame chốt thiết kế (1 bản verse, 1 bản chorus) | Style frame |
+| S4 | Prompt cho footage nền | Prompt nền |
+| S5 | Kiểm chứng đoạn cắt → bản cả bài; dàn trang lại cho từng tỷ lệ | Thành phẩm |
+| S6 | Căn chỉnh phụ đề; song ngữ tách dòng không vượt độ rộng dòng | Phụ đề |
+| S7 | Nghiệm thu riêng từng tỷ lệ; xuất ảnh bìa | Gói bàn giao |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 任意暂停一帧，字看得清、词对得上、没越安全区
-- [ ] 切片 15–30 秒，整首 3–5 分钟
-- [ ] 对比度达标，不够已加底衬
-- [ ] 每个文字入场不晚于演唱起音
-- [ ] 一屏不超过两行，行宽合适
-- [ ] 歌词一字未改
-- [ ] 各比例各自重排，没有缩放
+- [ ] Tạm dừng ở bất kỳ frame nào cũng đọc rõ chữ, khớp đúng lời và không vượt ra ngoài vùng an toàn
+- [ ] Đoạn cắt dài 15–30 giây, bản cả bài 3–5 phút
+- [ ] Độ tương phản đạt chuẩn, chỗ nào thiếu đã thêm lớp lót nền
+- [ ] Mọi chữ xuất hiện không được muộn hơn thời điểm cất giọng hát
+- [ ] Một màn hình không quá 2 dòng, độ rộng dòng hợp lý
+- [ ] Lời bài hát không bị sai sót dù một chữ
+- [ ] Mỗi tỷ lệ được dàn trang riêng, không dùng cách phóng to/thu nhỏ (scale)
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 字比声音慢半拍 | 时间码没校准 | 按波形逐词校，入场提前 1–5 帧 |
-| 一行读不完 | 整句上屏 | 拆两行，断在标点后、连词前 |
-| 快歌满屏单词 | 语速每秒超 3 词还用单词模式 | 改整行卡拉 OK，行内高亮当前词 |
-| 副歌不炸 | 全片同一字号与动效 | 关键词放大，加一次反色或砸下 |
-| 细字压纹样看不清 | 字太细、背景太花 | 换粗字体，加黑底 |
-| 竖版字贴边被压 | 按横版安全区排 | 竖版重排 |
-| 双语字幕挤成四行 | 中英各两行 | 中文一行、英文一行，超宽就拆屏 |
-| 背景素材比字还抢眼 | 生成的背景太花 | 背景只留一层质感，压暗 20–30% |
+| Chữ chậm hơn tiếng hát nửa nhịp | Chưa căn chuẩn timecode | So từng từ theo waveform, cho chữ vào sớm 1–5 frame |
+| Một dòng đọc không kịp | Đưa cả câu dài lên màn hình | Tách thành 2 dòng, ngắt sau dấu câu hoặc trước từ nối |
+| Nhạc nhanh nhưng chữ nháy từng từ kín màn hình | Tốc độ hát trên 3 từ/giây mà vẫn dùng chế độ từng từ | Đổi sang chế độ karaoke cả dòng, tô sáng (highlight) từ đang hát ngay trong dòng |
+| Điệp khúc không bùng nổ | Cả bài dùng chung một cỡ chữ và hiệu ứng động | Phóng to từ khóa, thêm một lần đảo màu hoặc hiệu ứng đập mạnh |
+| Chữ mảnh đè lên nền hoa văn bị mờ | Nét chữ quá mảnh, nền quá rối | Đổi font dày nét hơn, thêm lớp nền tối |
+| Chữ khung dọc bị sát mép hoặc che khuất | Dàn theo vùng an toàn của khung ngang | Dàn trang lại theo chuẩn khung dọc |
+| Phụ đề song ngữ bị dồn thành 4 dòng | Mỗi ngôn ngữ bị rớt thành 2 dòng | Giữ 1 dòng tiếng chính, 1 dòng tiếng phụ; quá dài thì tách sang màn hình tiếp theo |
+| Footage nền lấn át phần chữ | Nền generate quá rườm rà | Chỉ giữ một lớp chất liệu nền, giảm độ sáng (darken) xuống 20–30% |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写；歌词是示意。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu; nội dung dự án viết theo thực tế; lời bài hát dưới đây mang tính minh họa.
 
-- 需求："我的新歌要发了，先做一条副歌的歌词版。"
-- 落值：27 秒副歌切片；竖版；单语。
+- Yêu cầu: "Bài hát mới của tôi sắp phát hành, làm trước một bản lyric video đoạn điệp khúc."
+- Chốt thông số: đoạn cắt điệp khúc 27 giây; khung dọc; đơn ngữ.
 
-逐词时间码表（S1 的产物，副歌段节选）：
+Bảng timecode từng từ (sản phẩm của S1, trích đoạn điệp khúc):
 
-| 词 | 入点 | 出点 | 强调 |
+| Từ | Điểm vào | Điểm ra | Nhấn mạnh |
 |---|---|---|---|
-| 我 | 12.00 | 12.40 | 1 倍 |
-| 不 | 12.40 | 12.75 | 1 倍 |
-| 回 | 12.75 | 13.60 | 1.8 倍，反白 |
-| 头 | 13.60 | 14.20 | 1.8 倍，反白 |
-| 了 | 14.20 | 14.90 | 0.5 倍 |
+| Tôi | 12.00 | 12.40 | 1x |
+| không | 12.40 | 12.75 | 1x |
+| quay | 12.75 | 13.60 | 1.8x, đảo màu trắng |
+| đầu | 13.60 | 14.20 | 1.8x, đảo màu trắng |
+| nữa | 14.20 | 14.90 | 0.5x |
 
-结构落地：0–2.4 秒歌名与演唱者小字停住；2.4–12 秒主歌一句一行；12–21.6 秒副歌逐词，"回头"两字放大砸下；21.6–27 秒最后一行停满 1.5 秒。每个词比演唱起音提前 2 帧出现。
+Triển khai cấu trúc: 0–2.4 giây giữ tên bài hát và ca sĩ bằng chữ nhỏ; 2.4–12 giây phần verse hiện từng câu một dòng; 12–21.6 giây phần điệp khúc hiện từng từ, hai từ "quay đầu" phóng to đập mạnh xuống; 21.6–27 giây giữ dòng cuối đủ 1.5 giây. Mỗi từ xuất hiện sớm hơn điểm cất giọng 2 frame.
 
-背景素材：一层旧纸纹理加缓慢飘动的光斑，生成一条 5 秒循环，压暗 25%。
+Footage nền: một lớp vân giấy cũ kèm các đốm sáng trôi chậm, generate một đoạn loop 5 giây, giảm sáng 25%.
 
-最容易错的一处：时间码用自动转写直接上。自动转写常晚半拍，要按波形逐词校。
+Chỗ dễ sai nhất: dùng thẳng timecode từ công cụ chuyển giọng nói thành văn bản tự động (auto-transcribe). Auto-transcribe thường bị trễ nửa nhịp, bắt buộc phải rà lại từng từ theo waveform.

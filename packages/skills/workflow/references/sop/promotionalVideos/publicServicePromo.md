@@ -1,122 +1,122 @@
-# 公益宣传片
+# Phim tuyên truyền công ích
 
-为**一个具体的行为改变**做片子：不酒驾、戴头盔、别信陌生转账、按时体检。
+Làm phim nhằm thúc đẩy **một sự thay đổi hành vi cụ thể**: không lái xe khi đã uống rượu bia, đội mũ bảo hiểm, không tin các yêu cầu chuyển khoản lạ, khám sức khỏe định kỳ.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：公益短片、公共屏循环片、安全与健康倡导片。
-- 不适用：介绍某单位工作成绩 → `governmentPromo.md`；卖货或抬品牌 → `ecommerceAds/brandAds.md`；记录真实人物或事件 → `documentariesAndEvents/personalDocumentary.md`；只在内部播放的企业社会责任片 → 按企业宣传片做，别占公益的名义。
-- **一句话判据：看完之后，观众要做的那一个动作是什么？** 说不出，这条片还停在"感慨"。
+- Áp dụng: phim ngắn tuyên truyền công ích, video phát lặp lại trên màn hình công cộng, video vận động an toàn và sức khỏe.
+- Không áp dụng: giới thiệu thành tích công tác của một đơn vị → `governmentPromo.md`; bán hàng hoặc nâng tầm thương hiệu → `ecommerceAds/brandAds.md`; ghi lại nhân vật hoặc sự kiện có thật → `documentariesAndEvents/personalDocumentary.md`; phim trách nhiệm xã hội doanh nghiệp chỉ phát nội bộ → làm theo dạng phim giới thiệu doanh nghiệp, không dùng danh nghĩa công ích.
+- **Tiêu chí trong một câu: Sau khi xem xong, một hành động cụ thể mà khán giả cần làm là gì?** Nếu không nói ra được, video này vẫn đang dừng ở mức "cảm khái".
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-一次一个，已知的跳过。
+Mỗi lần hỏi một câu, bỏ qua những câu đã biết.
 
-1. 想让观众看完**做哪一件事**？——只准一件，越具体越好（"骑车戴头盔"，不是"注意安全"）。
-2. 谁最需要被说动：不戴头盔的外卖骑手、图省事的家长，还是嫌麻烦的上班族？——"全体市民"等于没说。
-3. 要不要另出无声循环版（如公共屏播放）？——决定做几个版本与字幕密度。
-4. 时长定多少：15、30、45、60 秒？——先定最需要的那一版，其余从它剪。
+1. Bạn muốn khán giả **làm một việc gì** sau khi xem xong? —— Chỉ được phép có một việc, càng cụ thể càng tốt ("đội mũ bảo hiểm khi đi xe", không phải "chú ý an toàn").
+2. Ai là người cần được thuyết phục nhất: tài xế giao hàng không đội mũ bảo hiểm, phụ huynh ngại phiền, hay nhân viên văn phòng chủ quan? —— Nói "toàn thể người dân" coi như chưa nói gì.
+3. Có cần làm thêm bản phát lặp lại không tiếng (ví dụ phát trên màn hình công cộng) không? —— Quyết định số lượng phiên bản và mật độ phụ đề.
+4. Thời lượng định sẵn là bao nhiêu: 15, 30, 45 hay 60 giây? —— Chốt bản cần thiết nhất trước, các bản còn lại dựng cắt từ bản đó.
 
-问两次还是"都行"，落保守值：30 秒、一个行为、主版 + 手机竖版 + 公共屏无解说版，说明可推翻。
+Hỏi hai lần vẫn trả lời "sao cũng được" thì chốt mức bảo thủ: 30 giây, một hành vi, bản chính + bản dọc trên điện thoại + bản không lời bình cho màn hình công cộng, đồng thời ghi chú có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 15 / 30 / 45 / 60 秒，最长不超过 120 秒 | 30 秒最常用 |
-| 版本 | 主版 + 手机竖版 + 公共屏无解说版 | 竖版重新构图 |
-| 落版 | ≤ 5 秒 | 机构名称、热线或二维码清晰可读 |
+| Thời lượng | 15 / 30 / 45 / 60 giây, tối đa không quá 120 giây | 30 giây là phổ biến nhất |
+| Phiên bản | Bản chính + bản dọc điện thoại + bản không lời bình màn hình công cộng | Bản dọc cần bố cục khung hình lại |
+| Khung kết (end-card) | ≤ 5 giây | Tên cơ quan, đường dây nóng hoặc mã QR rõ ràng, dễ đọc |
 
-## 四、结构
+## IV. Cấu trúc
 
-30 秒版：
+Bản 30 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 一个具体的人做一件具体的事 | 0–3 秒 | 0–10% | 不解释、不打字幕、不起音乐；先让人看见"这是真事" |
-| 让人发现不对 | 3–12 秒 | 10–40% | 一个可验证的细节：头盔挂在车把上、屏幕上的转账界面 |
-| 代价或反转 | 12–24 秒 | 40–80% | 不喊口号，让后果自己发生 |
-| 动作 + 落版 | 24–30 秒 | 80–100% | 一句祈使句（"戴上"）+ 落版（机构名、热线、二维码），落版 ≤ 5 秒 |
+| Một người cụ thể làm một việc cụ thể | 0–3 giây | 0–10% | Không giải thích, không chạy phụ đề, không nổi nhạc; trước hết khiến người xem thấy "đây là chuyện thật" |
+| Khiến người xem phát hiện điều bất ổn | 3–12 giây | 10–40% | Một chi tiết có thể kiểm chứng: mũ bảo hiểm treo trên tay lái, giao diện chuyển khoản trên màn hình |
+| Cái giá phải trả hoặc cú đảo chiều | 12–24 giây | 40–80% | Không hô khẩu hiệu, để hậu quả tự diễn ra |
+| Hành động + khung kết | 24–30 giây | 80–100% | Một câu mệnh lệnh ("Đội vào") + khung kết (tên cơ quan, đường dây nóng, mã QR), khung kết ≤ 5 giây |
 
-15 秒版：细节 0–4、后果 4–9、动作与落版 9–15 秒。60 秒版：在 3–12 秒之后加一段"他本来可以怎么做"，其余按比例伸展。
+Bản 15 giây: chi tiết 0–4, hậu quả 4–9, hành động và khung kết 9–15 giây. Bản 60 giây: sau đoạn 3–12 giây thêm một đoạn "đáng lẽ người đó đã có thể làm thế nào", các phần còn lại kéo giãn theo tỷ lệ.
 
-四条硬约束：一条片只推一个行为；主角是**会被这件事影响的人**，不是宣传者、志愿者、领导；不用悲情音乐代替洞察；数据带出处与年份，没有出处的数字不上屏。
+Bốn ràng buộc cứng: một phim chỉ thúc đẩy một hành vi; nhân vật chính là **người sẽ chịu ảnh hưởng bởi việc này**, không phải người tuyên truyền, tình nguyện viên hay lãnh đạo; không dùng nhạc bi thương để thay thế cho góc nhìn sâu sắc (insight); số liệu phải kèm nguồn và năm, con số không có nguồn không đưa lên màn hình.
 
-## 五、资产清单
+## V. Danh mục tài nguyên (Asset)
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng mẫu | Giải thích |
 |---|---|---|---|
-| 主角（受影响的人） | 1 | 是 | 要演得出"日常状态"和"出事之后"两个状态 |
-| 配角 / 见证者 | 0–2 | 否 | 只出现在一个镜头里的不做板 |
-| 场景 | 2–4 | 是 | 路口、家里、办事大厅；一张板一个地点 |
-| 关键道具 | 1–2 | 是 | 头盔、手机、药盒、检测单——证据靠它落地 |
-| 数据与证明 | 按需 | 否 | 事故统计、检测报告、热线号码：实拍或官方文件翻拍 |
-| 落版素材 | 1 套 | 否 | 机构 logo、热线、二维码；后期叠加，不进生成 |
+| Nhân vật chính (người chịu ảnh hưởng) | 1 | Có | Phải diễn đạt được hai trạng thái "sinh hoạt thường ngày" và "sau khi xảy ra chuyện" |
+| Nhân vật phụ / nhân chứng | 0–2 | Không | Chỉ xuất hiện trong một cảnh quay thì không làm bảng mẫu |
+| Bối cảnh | 2–4 | Có | Ngã tư, ở nhà, sảnh giải quyết thủ tục; một bảng mẫu cho một địa điểm |
+| Đạo cụ then chốt | 1–2 | Có | Mũ bảo hiểm, điện thoại, hộp thuốc, phiếu xét nghiệm —— bằng chứng bám vào đây để đứng vững |
+| Số liệu và chứng cứ | Theo nhu cầu | Không | Thống kê tai nạn, báo cáo xét nghiệm, số đường dây nóng: quay thật hoặc chụp lại văn bản chính thức |
+| Tư liệu khung kết | 1 bộ | Không | logo cơ quan, đường dây nóng, mã QR; ghép ở khâu hậu kỳ, không đưa vào khâu AI tạo sinh |
 
-演绎部分可以生成；观众会拿去核对的读数、报告、通报、证件、热线、二维码**一律实拍或用官方素材**。
+Phần diễn xuất có thể dùng AI tạo sinh; các chỉ số đo đạc, báo cáo, thông báo, giấy tờ, đường dây nóng, mã QR mà khán giả sẽ đối chiếu **toàn bộ phải quay thật hoặc dùng tư liệu chính thức**.
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、三、八；[故事与剧作](../../methods/storyDevelopment.md) 五；[结构规则/剧本](../../methods/formatRules/script.md) | 先写一句主张（"别把头盔挂在车把上"），再写 3 个能证明它的画面，选一个；演绎段按一场戏写，只写看得见的 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一至六 | 主角做两个状态的变体；场景板要有使用痕迹 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二、四；[镜头设计](../../methods/shotDesign.md) 一、二；[表演与动作](../../methods/actingAndMovement.md)；[光与色](../../methods/lightingAndColor.md) 四；[声音](../../methods/sound.md) 二 | 一条装 2–4 镜，一镜只承担一个信息；写清灰尘、雨渍、旧漆、磨损——可信度来自这些；底噪写具体 |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) | 落版单独一条，方便换机构、热线、二维码而不重剪全片 |
-| S6 | [声音](../../methods/sound.md) 六、九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 音乐只写"进、出"两个点；公共屏版做无解说版 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) I, II, III, VIII; [Phát triển câu chuyện và biên kịch](../../methods/storyDevelopment.md) V; [Quy tắc cấu trúc / Kịch bản](../../methods/formatRules/script.md) | Viết một câu chủ trương trước ("Đừng treo mũ bảo hiểm lên tay lái"), sau đó viết 3 hình ảnh có thể chứng minh cho nó, chọn lấy một; đoạn diễn xuất viết theo một cảnh kịch, chỉ viết những gì nhìn thấy được |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) I đến VI | Nhân vật chính làm biến thể cho hai trạng thái; bảng mẫu bối cảnh phải có dấu vết sử dụng |
+| S4 | [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) II, IV; [Thiết kế cảnh quay](../../methods/shotDesign.md) I, II; [Diễn xuất và chuyển động](../../methods/actingAndMovement.md); [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) IV; [Âm thanh](../../methods/sound.md) II | Một đoạn lắp ghép 2–4 cảnh quay (shot), mỗi cảnh chỉ gánh một thông tin; mô tả rõ bụi bẩn, vết nước mưa, sơn cũ, vết trầy xước —— độ tin cậy đến từ những thứ này; tiếng ồn nền viết cụ thể |
+| S5 | [Tạo sinh và chỉnh sửa lại](../../methods/generationAndRevision.md) | Tách riêng khung kết thành một đoạn độc lập, tiện thay đổi cơ quan, đường dây nóng, mã QR mà không phải dựng lại cả phim |
+| S6 | [Âm thanh](../../methods/sound.md) VI, IX; [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) VI | Âm nhạc chỉ ghi hai điểm "vào, ra"; bản màn hình công cộng làm bản không lời bình |
 
-本类目用不上：故事与剧作的连载与漫剧部分。
+Thể loại này không dùng đến: phần phim dài tập nhiều kỳ và truyện tranh chuyển động (comic drama) trong phát triển câu chuyện và biên kịch.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定一个行为 + 一个受众，再定时长与版本 | 一页规格 + 版本矩阵 |
-| S1 | 一句主张 → 三个画面 → 选一个 → 脚本 | 主张 + 脚本 |
-| S2 | 场景与人物盘点；证据类素材列实拍清单 | 资产表 + 实拍清单 |
-| S3 | 主角板与 2–3 个地点板、道具板 | 已采用资产 |
-| S4 | 一镜一个信息；同一场景光向一致 | 分镜提示词 |
-| S5 | 生成演绎段，叠入实拍证据与落版 | 粗剪 |
-| S6 | 音乐进出点、无解说版、两套字幕 | 混音母版 |
-| S7 | 按第八节验收 | 各版本成片 |
+| S0 | Chốt một hành vi + một đối tượng khán giả, rồi chốt thời lượng và phiên bản | Quy cách một trang + ma trận phiên bản |
+| S1 | Một câu chủ trương → ba hình ảnh → chọn một → kịch bản | Chủ trương + kịch bản |
+| S2 | Rà soát bối cảnh và nhân vật; tư liệu dạng bằng chứng lập danh sách quay thật | Bảng tài nguyên + danh sách quay thật |
+| S3 | Bảng mẫu nhân vật chính cùng 2–3 bảng mẫu địa điểm, bảng mẫu đạo cụ | Tài nguyên đã chốt dùng |
+| S4 | Một cảnh một thông tin; cùng một bối cảnh hướng sáng nhất quán | Prompt phân cảnh |
+| S5 | Tạo sinh đoạn diễn xuất, lồng ghép bằng chứng quay thật và khung kết | Bản dựng thô |
+| S6 | Điểm vào ra của nhạc, bản không lời bình, hai bộ phụ đề | Bản master trộn âm |
+| S7 | Nghiệm thu theo mục VIII | Thành phẩm các phiên bản |
 
-## 八、验收清单
+## VIII. Danh sách kiểm tra nghiệm thu
 
-- [ ] 看完能说出一个具体动作
-- [ ] 前 3 秒是一个人做一件事，没有风景、字幕卡、音乐起势
-- [ ] 主角是会被这件事影响的人
-- [ ] 全片只推一个行为，没有第二个行动号召
-- [ ] 所有数字有出处与年份
-- [ ] 证据类画面全部实拍或官方素材，无生成读数
+- [ ] Xem xong có thể nói ra một hành động cụ thể
+- [ ] 3 giây đầu là một người làm một việc, không có cảnh phong cảnh, thẻ tiêu đề hay nhạc dạo nổi lên
+- [ ] Nhân vật chính là người chịu ảnh hưởng từ việc này
+- [ ] Cả phim chỉ thúc đẩy một hành vi, không có lời kêu gọi hành động thứ hai
+- [ ] Mọi con số đều có nguồn trích dẫn và năm
+- [ ] Toàn bộ cảnh bằng chứng đều là quay thật hoặc tư liệu chính thức, không có chỉ số đo do AI tạo sinh
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 看完只觉得"挺感人" | 只给了情绪没给动作 | 结尾换成一句祈使句 + 一个可见动作 |
-| 30 秒讲了三件事 | 想一次说全 | 只留一个行为，其余拆成另一条片 |
-| 主角是志愿者或干部 | 把宣传者当主角 | 换成受影响的人 |
-| 画面太干净，像广告 | 素材缺使用痕迹 | 补灰尘、雨渍、旧漆、磨损，换成现场光 |
-| 落版堆了六七个 logo | 各方都要露出 | 一个主体 + 一个支持单位 |
-| 音乐很满、情绪很假 | 用音乐替代洞察 | 先减音乐，看画面还成不成立 |
-| 后果拍得太血腥 | 想要冲击力 | 用物件和声音暗示后果，不拍伤者 |
-| 落版热线号码错了 | 抄了旧材料 | 热线向主体单位书面确认后再上屏 |
+| Xem xong chỉ thấy "rất cảm động" | Chỉ đưa cảm xúc mà không đưa hành động | Đổi đoạn kết thành một câu mệnh lệnh + một hành động nhìn thấy được |
+| 30 giây nói tới ba chuyện | Muốn nói hết trong một lần | Chỉ giữ lại một hành vi, các hành vi còn lại tách thành phim khác |
+| Nhân vật chính là tình nguyện viên hoặc cán bộ | Lấy người đi tuyên truyền làm nhân vật chính | Đổi sang người chịu ảnh hưởng |
+| Hình ảnh quá sạch sẽ, giống phim quảng cáo | Tư liệu thiếu dấu vết sử dụng | Bổ sung bụi bẩn, vết mưa, sơn cũ, vết mài mòn, đổi sang ánh sáng hiện trường |
+| Khung kết chất đống sáu bảy logo | Bên nào cũng muốn lộ diện | Một đơn vị chủ trì + một đơn vị hỗ trợ |
+| Nhạc quá dày, cảm xúc giả tạo | Dùng âm nhạc thay thế cho góc nhìn sâu sắc (insight) | Giảm nhạc trước, xem hình ảnh còn đứng vững được không |
+| Hậu quả quay quá máu me | Muốn tạo sự chấn động | Dùng đồ vật và âm thanh để ám chỉ hậu quả, không quay người bị thương |
+| Số đường dây nóng ở khung kết bị sai | Chép lại từ tài liệu cũ | Xác nhận bằng văn bản với đơn vị chủ trì rồi mới đưa số đường dây nóng lên màn hình |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định; nội dung dự án viết theo thực tế.
 
-- 需求："交警支队要一条劝骑手戴头盔的公益片。"
-- 落值：30 秒主版 + 15 秒版 + 公共屏无解说版；受众是外卖骑手。
-- 一句主张："头盔挂在车把上，等于没戴。"三个候选画面：头盔在车把上晃 / 头盔扣着却没系带 / 骑手把头盔挂在后视镜上去取餐——选第一个，最常见。
+- Yêu cầu: "Đội cảnh sát giao thông cần một video công ích khuyên người đi xe máy đội mũ bảo hiểm."
+- Giá trị chốt: Bản chính 30 giây + bản 15 giây + bản không lời bình màn hình công cộng; đối tượng khán giả là tài xế giao hàng.
+- Một câu chủ trương: "Treo mũ bảo hiểm trên tay lái cũng bằng không đội." Ba hình ảnh ứng viên: mũ bảo hiểm đung đưa trên tay lái / mũ đã đội nhưng không cài quai / tài xế treo mũ lên gương chiếu hậu để đi lấy đồ ăn —— chọn phương án đầu tiên, phổ biến nhất.
 
-| 时间 | 段落 | 画面与声音 |
+| Thời gian | Phân đoạn | Hình ảnh và âm thanh |
 |---|---|---|
-| 0–3 秒 | 一个人做一件事 | 骑手拎起头盔，随手挂在车把上，拧动电门 |
-| 3–12 秒 | 让人发现不对 | 头盔随颠簸在车把上来回晃，他低头看手机导航 |
-| 12–24 秒 | 代价 | 一声急刹，画面里只有那个头盔从车把上滚落、在马路上转了两圈停住；不拍人 |
-| 24–30 秒 | 动作 + 落版 | 一只手把头盔捡起来扣在头上，咔哒一声；字幕"戴上"；落版：支队名称与热线，4 秒 |
+| 0–3 giây | Một người làm một việc | Tài xế xách mũ bảo hiểm lên, tiện tay treo lên tay lái rồi vặn ga |
+| 3–12 giây | Khiến người xem phát hiện điều bất ổn | Mũ bảo hiểm lắc lư qua lại trên tay lái theo nhịp xóc, anh ta cúi đầu nhìn điện thoại xem định vị |
+| 12–24 giây | Cái giá phải trả | Một tiếng phanh gấp, trong khung hình chỉ có chiếc mũ bảo hiểm đó văng từ tay lái xuống, lăn hai vòng trên mặt đường rồi dừng lại; không quay người |
+| 24–30 giây | Hành động + khung kết | Một bàn tay nhặt mũ bảo hiểm lên đội vào đầu, tiếng khóa cài kêu tách một tiếng; phụ đề "Đội vào"; khung kết: tên đơn vị và đường dây nóng, 4 giây |
 
-最容易错的一处：为了冲击力拍伤者和血。用一个滚落的头盔和一声刹车就够，后果留给观众自己想。
+Điểm dễ sai nhất: cố quay người bị thương và máu để gây sốc. Chỉ cần một chiếc mũ bảo hiểm lăn xuống đường và một tiếng phanh xe là đủ, phần hậu quả để khán giả tự hình dung.

@@ -1,130 +1,130 @@
-# 城市文旅
+# Du lịch và văn hóa đô thị
 
-让人来：给一个非来不可的理由，并把"怎么来、来了做什么"说清。主片 2–4 分钟，另出 3–5 条竖版切片。
+Khiến người xem phải đến: Đưa ra một lý do không thể không đến, đồng thời nói rõ "đến bằng cách nào, đến rồi làm gì". Phim chính 2–4 phút, làm thêm 3–5 clip cắt ngắn dạng dọc.
 
-## 一、适用 / 不适用
+## I. Phạm vi áp dụng / Không áp dụng
 
-- 适用：城市、区县、景区、文旅局的形象片、季节性推广片、节庆片、线路片。
-- 不适用：招商引资、产业园区推介 → `companyPromo.md`（对象是投资人）；单一景区门票、酒店产品 → `productPromo.md`；纯航拍风光合集、无人物无信息的延时 → 观众记不住，先重写脚本。
-- **一句话判据：看完的人知不知道"为什么现在去、去了做什么、怎么去"？** 只记得"风景很美"，不是文旅片。
+- Áp dụng: Phim hình ảnh, phim quảng bá theo mùa, phim lễ hội, phim tuyến điểm du lịch cho thành phố, quận/huyện, khu danh thắng, sở văn hóa du lịch.
+- Không áp dụng: Kêu gọi đầu tư, giới thiệu khu công nghiệp → `companyPromo.md` (đối tượng là nhà đầu tư); bán lẻ vé một khu thắng cảnh hoặc sản phẩm khách sạn → `productPromo.md`; tuyển tập cảnh quay flycam thuần túy, tua nhanh thời gian không có con người và không có thông tin → khán giả không nhớ được gì, viết lại kịch bản trước.
+- **Tiêu chí nhận định trong một câu: Người xem xong có biết "tại sao phải đi ngay bây giờ, đến đó làm gì, đi bằng cách nào" không?** Nếu chỉ nhớ mỗi "phong cảnh rất đẹp" thì chưa phải phim du lịch văn hóa.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-一次一个。
+Mỗi lần hỏi một câu.
 
-1. 给谁看：周边 3 小时高铁圈、全国、入境，还是本地市民？——决定交通信息与语言。
-2. 现在最缺什么：知名度、淡季客流、过夜率，还是二次消费？——决定片子的目标动作。
-3. 哪个东西"只有这里有"（一道菜、一门手艺、一个时辰、一句话）？——决定创意主张。
-4. 有没有线下承接：活动、优惠、装置、预约、演艺？——没有承接，片子只涨播放不涨客流。
+1. Quay cho ai xem: Khách trong vành đai tàu cao tốc bán kính 3 giờ, khách toàn quốc, khách quốc tế nhập cảnh, hay người dân địa phương? — Quyết định thông tin giao thông và ngôn ngữ.
+2. Hiện tại đang thiếu nhất điều gì: Độ nhận diện, lượng khách mùa thấp điểm, tỷ lệ lưu trú qua đêm, hay chi tiêu thứ cấp? — Quyết định hành động mục tiêu của phim.
+3. Thứ gì là "chỉ nơi này mới có" (một món ăn, một nghề thủ công, một khung giờ trong ngày, một câu nói)? — Quyết định thông điệp sáng tạo chủ đạo.
+4. Có điểm tiếp nhận trực tiếp (offline) không: Sự kiện, ưu đãi, cụm tiểu cảnh sắp đặt, đặt lịch trước, biểu diễn nghệ thuật? — Không có điểm tiếp nhận chuyển đổi thì phim chỉ tăng lượt xem chứ không tăng lượng khách.
 
-答不上来落保守值：3 分钟主片 + 3 条竖版切片、周边 3 小时高铁圈、目标动作是"来过一夜"，说明可推翻。
+Nếu không trả lời được thì áp dụng giá trị bảo toàn: Phim chính 3 phút + 3 clip cắt ngắn dạng dọc, tệp khách trong vành đai tàu cao tốc bán kính 3 giờ, hành động mục tiêu là "đến ở lại một đêm", đồng thời nêu rõ có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 主片时长 | 2–4 分钟 | 常见 3 分半左右 |
-| 切片 | 3–5 条、30–60 秒 | 一条只讲一个点：一道菜、一个时辰、一条街 |
-| 可带走的东西 | 1 个 | 一张优惠券、一枚印章、一句能在评论区复述的话 |
-| 字幕 | 地名、店名、价格、时间必须上字幕 | 方言与外语都要标 |
+| Thời lượng phim chính | 2–4 phút | Thường rơi vào khoảng 3 phút rưỡi |
+| Clip cắt ngắn | 3–5 clip, 30–60 giây | Mỗi clip chỉ nói một điểm: một món ăn, một khung giờ, một con phố |
+| Thứ có thể mang về | 1 thứ | Một phiếu ưu đãi, một con dấu kỷ niệm, một câu có thể nhắc lại trong phần bình luận |
+| Phụ đề | Tên địa danh, tên quán, giá cả, thời gian bắt buộc phải lên phụ đề | Tiếng địa phương và ngoại ngữ đều phải chú thích |
 
-## 四、结构
+## IV. Cấu trúc
 
-3 分钟主片：
+Phim chính 3 phút:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 具体的人 | 0:00–0:05 | 0–2.8% | 一个具体的人、一句方言、一个动作；不要航拍开场 |
-| 为什么现在来 | 0:05–0:30 | 2.8–16.7% | 一个情绪理由（累了、想带孩子看真的），不说"历史悠久" |
-| 可体验一：吃 | 0:30–1:00 | 16.7–33.3% | 一道菜，从做到吃，给店名与价格区间 |
-| 可体验二：看 | 1:00–1:30 | 33.3–50% | 一个只有这里能看到的场面或手艺，给时间与地点 |
-| 可体验三：做 | 1:30–2:00 | 50–66.7% | 一件能上手的事（做、穿、坐、走），给预约方式 |
-| 城市性格 | 2:00–2:30 | 66.7–83.3% | 一条街、一个夜晚、一种节奏；让人相信这里值得待两天 |
-| 怎么来 | 2:30–3:00 | 83.3–100% | 交通、最佳季节、优惠、可带走的东西；给一个动作 |
+| Con người cụ thể | 0:00–0:05 | 0–2,8% | Một con người cụ thể, một câu tiếng địa phương, một động tác; không mở đầu bằng flycam |
+| Tại sao đến ngay bây giờ | 0:05–0:30 | 2,8–16,7% | Một lý do cảm xúc (mệt rồi, muốn đưa con đi xem những điều chân thật), không nói kiểu "lịch sử lâu đời" |
+| Trải nghiệm 1: Ăn | 0:30–1:00 | 16,7–33,3% | Một món ăn, từ lúc làm đến lúc ăn, đưa rõ tên quán và khoảng giá |
+| Trải nghiệm 2: Xem | 1:00–1:30 | 33,3–50% | Một khung cảnh hoặc nghề thủ công chỉ nơi này mới thấy được, đưa rõ thời gian và địa điểm |
+| Trải nghiệm 3: Làm | 1:30–2:00 | 50–66,7% | Một việc có thể tự tay trải nghiệm (làm, mặc, ngồi, đi dạo), đưa rõ cách đặt lịch trước |
+| Cá tính đô thị | 2:00–2:30 | 66,7–83,3% | Một con phố, một buổi tối, một nhịp sống; khiến người xem tin nơi này đáng để ở lại hai ngày |
+| Đến bằng cách nào | 2:30–3:00 | 83,3–100% | Giao thông, mùa đẹp nhất, ưu đãi, thứ có thể mang về; đưa ra một hành động kêu gọi |
 
-切片：一条只留一个可体验点 + 一个动作；竖版 0–2 秒必须出现具体的人、食物或手艺。
+Clip cắt ngắn: Mỗi clip chỉ giữ một điểm có thể trải nghiệm + một hành động; bản dọc trong 0–2 giây đầu bắt buộc phải xuất hiện con người cụ thể, món ăn hoặc nghề thủ công.
 
-三条硬约束：5 秒内出现具体的人；至少 3 个可导航地点（地图搜得到、名字与字幕一致）；必须有 1 个可执行动作（扫码、领券、预约）。
+Ba ràng buộc cứng: Trong 5 giây đầu phải xuất hiện con người cụ thể; có ít nhất 3 địa điểm định vị dẫn đường được (tìm được trên bản đồ, tên gọi khớp với phụ đề); bắt buộc có 1 hành động thực hiện được ngay (quét mã, nhận phiếu ưu đãi, đặt lịch).
 
-## 五、资产清单
+## V. Danh mục tài sản
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng tham chiếu | Giải thích |
 |---|---|---|---|
-| 地标 / 街区 | 6–10 | 核心 4–5 个 | 一个地点一张；声明"本段只出现其中这一部分" |
-| 非遗 / 手艺 | 2–4 | 是 | 动作流程要能拍完整，不只拍成品 |
-| 店铺 / 摊主 | 3–5 | 否 | 真实店名、真实人物 |
-| 食物 | 3–6 | 否 | 从做到吃的完整动作 |
-| 交通 / 活动物料 | 按需 | 否 | 高铁站、接驳、印章、优惠券；信息要能核 |
+| Địa danh biểu tượng / Khu phố | 6–10 | 4–5 điểm cốt lõi | Mỗi địa điểm một tấm; khai báo rõ "đoạn này chỉ xuất hiện phần này trong đó" |
+| Di sản phi vật thể / Nghề thủ công | 2–4 | Có | Quy trình động tác phải quay được trọn vẹn, không chỉ quay thành phẩm |
+| Cửa hàng / Người bán hàng rong | 3–5 | Không | Tên quán thật, con người thật |
+| Món ăn | 3–6 | Không | Động tác trọn vẹn từ lúc chế biến đến lúc ăn |
+| Giao thông / Vật phẩm sự kiện | Tùy nhu cầu | Không | Ga tàu cao tốc, xe trung chuyển, con dấu kỷ niệm, phiếu ưu đãi; thông tin phải đối soát được |
 
-真实素材优先。生成只做氛围、转场、示意，**不用生成画面替代真实景点**——游客到现场会对不上。
+Ưu tiên tư liệu quay thật. Tạo sinh AI chỉ dùng làm không khí, chuyển cảnh, minh họa, **không dùng hình ảnh tạo sinh để thay thế thắng cảnh thật** — du khách đến tận nơi sẽ thấy không khớp.
 
-## 六、方法论调用
+## VI. Gọi dùng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一至八 | 那一句话是"你为什么现在该来"；用一个具体的人称、理由、动作代替"千年古城"；证据表里每个地点都能导航 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、二、三（场景）、四（地点板）；[光与色](../../methods/lightingAndColor.md) 七 | 只给要生成的转场与氛围场景做板；定主视觉色 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、二、四；[分段与装配](../../methods/segmentationAndAssembly.md) 二 | 只为转场、氛围、示意写提示词；运镜写清起止，避免随机环绕 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 实拍为主线 |
-| S6 | [声音](../../methods/sound.md) 二、六、九 | 方言、叫卖、锅气、脚步是内容，比配乐更可信；同期声、环境声、音乐三层分开 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) I đến VIII | Câu nói cốt lõi là "tại sao bạn nên đến đây ngay lúc này"; dùng một đại từ nhân xưng, lý do, động tác cụ thể thay cho cụm "cổ thành ngàn năm"; mỗi địa điểm trong bảng bằng chứng đều dẫn đường được trên bản đồ |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) I, II, III (bối cảnh), IV (bảng địa điểm); [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) VII | Chỉ làm bảng tham chiếu cho các cảnh chuyển cảnh và bối cảnh không khí cần tạo sinh; chốt màu chủ đạo (Key Visual) |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) I, II, IV; [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) II | Chỉ viết Prompt cho chuyển cảnh, không khí, minh họa; chuyển động máy quay viết rõ điểm đầu và điểm cuối, tránh quay vòng quanh ngẫu nhiên |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Quay thật làm mạch chính |
+| S6 | [Âm thanh](../../methods/sound.md) II, VI, IX | Tiếng địa phương, tiếng rao hàng, hơi chảo nóng, tiếng bước chân chính là nội dung, đáng tin hơn nhạc nền; tách riêng ba lớp âm thanh hiện trường, âm thanh môi trường và âm nhạc |
 
-本类目用不上：故事与剧作、表演与动作。
+Danh mục này không dùng đến: Câu chuyện và kịch tác, Diễn xuất và động tác.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 先定客源与目标动作，再定时长 | 规格表 + 目标动作 |
-| S1 | 创意主张 + 可带走的东西 → 排点位 → 脚本 | 主张卡 + 脚本 |
-| S2 | 盘点点位与开放时间；标出可拍时段 | 点位表 |
-| S3 | 需生成的场景做板 | 已采用资产 |
-| S4 | 按点位写分镜；转场与氛围写提示词 | 分镜 + 提示词 |
-| S5 | 实拍为主线，生成补转场 | 素材库 + 粗剪 |
-| S6 | 同期声、环境声、音乐、字幕 | 混音母版 |
-| S7 | 主片与切片分别验收；核价格与营业状态 | 主片 + 切片 |
+| S0 | Chốt tệp khách và hành động mục tiêu trước, sau đó mới chốt thời lượng | Bảng quy cách + hành động mục tiêu |
+| S1 | Thông điệp sáng tạo + thứ có thể mang về → sắp xếp điểm quay → kịch bản | Thẻ thông điệp + kịch bản |
+| S2 | Kiểm kê các điểm quay và giờ mở cửa; đánh dấu khung giờ có thể quay | Bảng điểm quay |
+| S3 | Làm bảng tham chiếu cho các bối cảnh cần tạo sinh | Tài sản đã chốt |
+| S4 | Viết storyboard theo từng điểm quay; viết Prompt cho chuyển cảnh và không khí | Storyboard + Prompt |
+| S5 | Quay thật làm mạch chính, tạo sinh AI bù chuyển cảnh | Kho tư liệu + bản dựng thô |
+| S6 | Âm thanh hiện trường, âm thanh môi trường, âm nhạc, phụ đề | Bản master phối âm |
+| S7 | Nghiệm thu riêng phim chính và các clip cắt ngắn; đối soát giá cả và tình trạng hoạt động | Phim chính + clip cắt ngắn |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 5 秒内出现具体的人、食物或手艺，没有航拍开场
-- [ ] 有一个说得清的情绪理由
-- [ ] 至少 3 个可导航地点，字幕名字与地图一致
-- [ ] 有 1 个可执行动作
-- [ ] 价格、营业时间、场次核对准确；方言、店名、地名文字无误
-- [ ] 没有用生成画面替代真实景点
-- [ ] 有线下承接
+- [ ] Trong 5 giây đầu xuất hiện con người cụ thể, món ăn hoặc nghề thủ công, không mở đầu bằng flycam
+- [ ] Có một lý do cảm xúc nói rõ được thành lời
+- [ ] Có ít nhất 3 địa điểm dẫn đường được trên bản đồ, tên trên phụ đề khớp với bản đồ
+- [ ] Có 1 hành động thực hiện được ngay
+- [ ] Giá cả, giờ mở cửa, suất diễn đã được đối soát chính xác; chữ viết tiếng địa phương, tên quán, tên địa danh không sai sót
+- [ ] Không dùng hình ảnh tạo sinh thay thế thắng cảnh thật
+- [ ] Có điểm tiếp nhận chuyển đổi trực tiếp (offline)
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách khắc phục
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách khắc phục |
 |---|---|---|
-| 开场 30 秒航拍 | 按风光片套路 | 换成一个人在做一件事；航拍留到中段当标点 |
-| 宣传语堆砌 | 没有具体主张 | 一个理由一个动作，写成一句人话 |
-| 只有景没有人 | 怕真人不好拍 | 找摊主、手艺人、游客 |
-| 点位已停业 | 没核最新信息 | 逐个核营业状态与交通，标出替代点 |
-| 主片 5 分钟 | 什么都想放 | 砍到 3 分钟，删掉的做成切片 |
-| 非遗当背景板 | 只拍成品 | 拍完整动作流程与人的手 |
-| 切片用了主片没有的新地点 | 切片单独找素材 | 切片从主片的点位里长出来，一条一个点 |
-| 价格写成"实惠" | 没去问 | 写价格区间，并注明核对日期 |
+| Mở đầu bằng 30 giây flycam | Làm theo lối mòn phim phong cảnh | Đổi thành một người đang làm một việc cụ thể; cảnh flycam để dành ở đoạn giữa làm dấu ngắt nhịp |
+| Nhồi nhét khẩu hiệu tuyên truyền | Không có thông điệp cụ thể | Một lý do một hành động, viết thành một câu nói đời thường |
+| Chỉ có cảnh không có người | Ngại quay người thật khó | Tìm người bán hàng rong, nghệ nhân thủ công, du khách |
+| Điểm quay đã ngừng hoạt động | Không kiểm tra thông tin mới nhất | Kiểm tra từng nơi về tình trạng hoạt động và giao thông, đánh dấu điểm thay thế |
+| Phim chính dài 5 phút | Cái gì cũng muốn nhét vào | Cắt gọn xuống 3 phút, phần bị cắt làm thành clip cắt ngắn |
+| Di sản phi vật thể bị biến thành phông nền | Chỉ quay thành phẩm | Quay trọn vẹn quy trình động tác và đôi tay của con người |
+| Clip cắt ngắn dùng địa điểm mới không có trong phim chính | Tìm tư liệu riêng cho clip cắt ngắn | Clip cắt ngắn phải tách ra từ các điểm quay của phim chính, mỗi clip một điểm |
+| Giá cả ghi là "phải chăng" | Không đi hỏi thực tế | Ghi rõ khoảng giá và chú thích ngày đối soát |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写；地名用"某县"代替。
+Ví dụ chỉ dùng để minh họa cách áp dụng, không phải khuôn mẫu; nội dung dự án viết theo thực tế; tên địa danh thay bằng "huyện X".
 
-- 需求："我们县想在 11 月淡季拉一波周边城市的游客。"
-- 落值：3 分钟主片 + 4 条竖版切片；客源是周边 3 小时高铁圈；目标动作是"来过一夜"；线下承接：老街米粉店凭券送一碗早餐。
-- 一句话：看完知道"累了就来这儿吃一碗早上五点的米粉，高铁下来公交 15 分钟"。
+- Yêu cầu: "Huyện chúng tôi muốn kéo một đợt khách từ các thành phố lân cận vào mùa thấp điểm tháng 11."
+- Chốt thông số: Phim chính 3 phút + 4 clip cắt ngắn dạng dọc; tệp khách là vành đai tàu cao tốc bán kính 3 giờ xung quanh; hành động mục tiêu là "đến ở lại một đêm"; tiếp nhận trực tiếp: Quán bún phố cổ tặng một bát ăn sáng khi xuất trình phiếu ưu đãi.
+- Tóm tắt trong một câu: Xem xong biết ngay "mệt rồi thì đến đây ăn một bát bún lúc 5 giờ sáng, xuống tàu cao tốc đi xe buýt 15 phút là tới".
 
-点位表（S2 的产物）：
+Bảng điểm quay (đầu ra của S2):
 
-| 点位 | 地图上搜得到的名字 | 开放时间 | 怎么拍 |
+| Điểm quay | Tên tìm được trên bản đồ | Giờ mở cửa | Cách quay |
 |---|---|---|---|
-| 米粉店 | 某县老街 × 记米粉 | 5:00–13:00 | 实拍：凌晨开灶到第一碗出锅 |
-| 晒腊肉的巷子 | 某县 × 巷 | 冬至前后 | 实拍 |
-| 竹编工坊 | 某县竹编非遗工坊 | 需提前一天预约 | 实拍完整编织流程 |
-| 江边夜景 | 某县滨江步道 | 全天 | 实拍；转场用一条生成的江雾空镜 |
+| Quán bún | Quán bún gia truyền A ở phố cổ huyện X | 5:00–13:00 | Quay thật: từ lúc nhóm bếp rạng sáng đến khi ra bát đầu tiên |
+| Con hẻm phơi thịt lạp | Hẻm A huyện X | Quanh tiết Đông chí | Quay thật |
+| Xưởng đan tre | Xưởng di sản phi vật thể đan tre huyện X | Cần đặt lịch trước một ngày | Quay thật trọn vẹn quy trình đan lát |
+| Cảnh đêm ven sông | Đường dạo bộ ven sông huyện X | Cả ngày | Quay thật; chuyển cảnh dùng một shot trống tạo sinh sương mù trên sông |
 
-0:00–0:05 是米粉店阿婆凌晨揭开锅盖，热汽扑上镜头；2:30–3:00 给高铁站到老街的公交线路和"米粉券"的领取方式。
+0:00–0:05 là cảnh bà cụ chủ quán bún mở nắp nồi vào rạng sáng, hơi nóng bốc thẳng vào ống kính; 2:30–3:00 đưa rõ tuyến xe buýt từ ga tàu cao tốc đến phố cổ và cách nhận "phiếu ăn bún".
 
-最容易错的一处：竹编工坊淡季不开门，就用生成画面补。景点和手艺只能实拍，拍不到就换点位。
+Lỗi dễ mắc nhất: Xưởng đan tre mùa thấp điểm không mở cửa nên dùng hình ảnh tạo sinh để bù vào. Điểm tham quan và nghề thủ công chỉ được quay thật, không quay được thì phải đổi điểm quay khác.

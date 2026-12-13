@@ -1,5 +1,5 @@
 <template>
-  <el-dialog v-model="visible" :title="`编辑技能 · ${skill.displayName}`" width="min(1080px, calc(100vw - 32px))" alignCenter appendToBody :beforeClose="close" @closed="emit('closed')">
+  <el-dialog v-model="visible" :title="`编辑技能 · ${localizedSkillName}`" width="min(1080px, calc(100vw - 32px))" alignCenter appendToBody :beforeClose="close" @closed="emit('closed')">
     <div class="skillEditor" :aria-busy="filesLoading || fileLoading">
       <el-alert v-if="filesError" :title="filesError" type="error" :closable="false" showIcon />
       <template v-else>
@@ -72,6 +72,7 @@ import { ElMessage, ElMessageBox } from "element-plus";
 import { IconChevronRight, IconFile, IconFilePlus, IconFolder, IconFolderOpen } from "@tabler/icons-vue";
 import markdownExtension, { type MarkdownEditorContext } from "@toonflow/ext-md";
 import { writeClipboardText } from "@/lib/clipboard";
+import { localizePluginName } from "@/lib/pluginLocalization";
 import type { Plugin } from "./types";
 
 interface TreeNode {
@@ -117,8 +118,9 @@ const markdownContext: MarkdownEditorContext = reactive({
 
 // 单文件技能只有主文件本身，没有可管理的附属文件目录。
 const isDirectorySkill = computed(() => files.value.length > 1 || files.value[0] !== mainPath.value);
+const localizedSkillName = computed(() => localizePluginName("skill", skill.name, skill.displayName));
 const treeRoot = computed<TreeNode>(() => {
-  const root: TreeNode = { key: "", label: skill.displayName, type: "directory", children: [] };
+  const root: TreeNode = { key: "", label: localizedSkillName.value, type: "directory", children: [] };
   const directories = new Map<string, TreeNode>([["", root]]);
   for (const path of files.value) {
     const parts = path.split("/");

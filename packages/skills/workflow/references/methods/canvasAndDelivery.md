@@ -1,82 +1,82 @@
-# 画布与交付
+# Canvas và Bàn giao
 
-S5–S7 在 Toonflow 画布上执行时容易出错的几件事：画布怎么读、截断怎么处理、确认/授权/采用怎么分开、提示词怎么当版本文件、台账与交付怎么记。
+Một số điểm dễ mắc lỗi khi thực thi S5–S7 trên canvas Toonflow: đọc canvas thế nào, xử lý cắt cụt ra sao, tách bạch xác nhận / cấp quyền / nghiệm thu thế nào, quản lý Prompt như tệp có phiên bản ra sao, và ghi sổ theo dõi cùng bàn giao thế nào.
 
-两条总规矩：**不要轮询**（只在开工、改节点前、报错或怀疑被改、交付前四个时点读；提交生成后默认结束这一轮，不反复查状态，必须等时用一次长等待代替反复读）；**生成前先问**。画布与资产的组织、命名、布局按项目 `AGENTS.md`。
+Hai quy tắc tổng: **không polling liên tục** (chỉ đọc ở bốn thời điểm: khi khởi công, trước khi sửa node, khi báo lỗi hoặc nghi bị sửa, và trước khi bàn giao; sau khi gửi lệnh tạo mặc định kết thúc lượt này, không kiểm tra trạng thái lặp đi lặp lại, khi bắt buộc phải chờ thì dùng một lần chờ dài thay cho đọc lặp lại); **hỏi trước khi tạo**. Tổ chức, đặt tên và bố cục của canvas và tài sản tuân theo `AGENTS.md` của dự án.
 
-## 一、画布怎么读
+## 1. Đọc canvas thế nào
 
-不读整图快照。四级下钻，读到够用为止：
+Không đọc ảnh chụp nhanh toàn đồ thị. Đào sâu bốn cấp, đọc đến mức đủ dùng thì dừng:
 
-1. 只取当前画布的**概览**。
-2. 按名称、类型或选择状态**定位目标节点**。
-3. 已知节点 ID 就**直接读必要字段**；连线只查局部的入边或出边。
-4. 要改节点内容时，再去查节点函数与完整字段结构。
+1. Chỉ lấy **tổng quan** của canvas hiện tại.
+2. **Định vị node mục tiêu** theo tên, loại hoặc trạng thái đang chọn.
+3. Khi đã biết ID của node thì **đọc thẳng các trường cần thiết**; liên kết chỉ tra cứu cạnh vào hoặc cạnh ra cục bộ.
+4. Khi cần sửa nội dung node, mới tra cứu hàm node và cấu trúc trường đầy đủ.
 
-- 节点详情默认只给标签、类型、位置；端口、正文、输出要显式选择，字段筛选只在选了对应分组时生效。节点类型可能带运行时前缀，不写死。
-- 全图任务分批处理，上下文只留当前批次、摘要和游标。
-- 默认复用当前项目与当前画布；有台账时核对绑定。含糊的"继续"遇到多个可能的目标，先问清。新建、切换、重命名成功后，用返回的新 ID，不沿用旧 ID。
-- 文本节点正文通过节点函数保存；文件路径从节点实际返回的字段读，不自己拼。
-- 写完读回节点全文，和来源文本逐字比对。长文本转写容易出错字（“腋下”写成“脑下”）；有出入就重写这个节点，不当成显示问题。
+- Chi tiết node mặc định chỉ trả về nhãn, loại, vị trí; cổng, nội dung chính, đầu ra phải chọn tường minh, lọc trường chỉ có hiệu lực khi đã chọn nhóm tương ứng. Loại node có thể mang tiền tố runtime, không gán cứng.
+- Tác vụ toàn đồ thị chia lô xử lý, ngữ cảnh chỉ giữ lô hiện tại, bản tóm tắt và con trỏ (cursor).
+- Mặc định tái sử dụng dự án hiện tại và canvas hiện tại; khi có sổ theo dõi thì đối chiếu ràng buộc. Lệnh "tiếp tục" mơ hồ gặp nhiều mục tiêu khả dĩ thì hỏi rõ trước. Sau khi tạo mới, chuyển đổi hoặc đổi tên thành công, dùng ID mới được trả về, không dùng tiếp ID cũ.
+- Nội dung chính của text node lưu qua hàm của node; đường dẫn tệp đọc từ trường thực tế mà node trả về, không tự ghép chuỗi.
+- Viết xong phải đọc lại toàn văn node, đối chiếu từng chữ với văn bản nguồn. Chuyển chép văn bản dài dễ sai chữ (ví dụ “腋下” viết nhầm thành “脑下”); có sai lệch thì viết lại node này, không coi đó là lỗi hiển thị.
 
-工具名与上限会随宿主版本变；能沿用的是这个顺序和边界。
+Tên công cụ và giới hạn sẽ thay đổi theo phiên bản host; thứ có thể kế thừa lâu dài là trình tự và ranh giới này.
 
-## 二、截断不是证据
+## 2. Cắt cụt không phải là bằng chứng
 
-截断是正常返回，不是失败；但被截断的内容不能当完整证据，回执被截断也不代表只执行了一半。
+Bị cắt cụt là phản hồi bình thường, không phải thất bại; nhưng nội dung bị cắt cụt không thể coi là bằng chứng đầy đủ, và biên nhận bị cắt cụt cũng không đồng nghĩa với việc mới thực thi một nửa.
 
-- 读取按 `hasMore` / `nextCursor` 继续分页；**空结果但 `hasMore` 为真，仍要继续**。保持原查询参数，只换游标；游标失效就重新查。
-- 总量字段是画布总量，不是命中数；选择状态是现场筛选，不是冻结快照。
-- 节点内字段被截断时，只查这个节点，用该项自己的路径与偏移续读，不带原游标；没有下一偏移就表示到头了。
-- 批量操作先去重，并按宿主当前的每批上限分批（以工具说明为准）。
-- 结构操作的 ID 回执可能被缩略。这只影响返回的列表，不表示只完成了一部分；**不为拿完整回执重复执行写操作**（会执行两次），改用只读工具核对。
+- Đọc phân trang tiếp tục theo `hasMore` / `nextCursor`; **kết quả rỗng nhưng `hasMore` là true thì vẫn phải tiếp tục**. Giữ nguyên tham số truy vấn ban đầu, chỉ đổi cursor; cursor hết hiệu lực thì truy vấn lại từ đầu.
+- Trường tổng số lượng là tổng số trên canvas, không phải số kết quả khớp; trạng thái chọn là bộ lọc tại thời điểm hiện tại, không phải ảnh chụp đóng băng.
+- Khi trường bên trong node bị cắt cụt, chỉ truy vấn riêng node này, dùng đường dẫn và độ lệch của chính mục đó để đọc tiếp, không mang theo cursor cũ; không có độ lệch tiếp theo tức là đã đến cuối.
+- Thao tác hàng loạt phải khử trùng lặp trước, và chia lô theo giới hạn mỗi lô hiện tại của host (lấy mô tả công cụ làm chuẩn).
+- Biên nhận ID của thao tác cấu trúc có thể bị rút gọn. Điều này chỉ ảnh hưởng đến danh sách trả về, không biểu thị chỉ hoàn thành một phần; **không thực thi lặp lại thao tác ghi chỉ để lấy biên nhận đầy đủ** (sẽ thực thi hai lần), hãy đổi sang dùng công cụ chỉ đọc để đối chiếu.
 
-## 三、确认、授权、采用分开记
+## 3. Tách riêng ghi nhận xác nhận, cấp quyền và nghiệm thu
 
-三种决定，任意两种都不能替代第三种：
+Ba loại quyết định, bất kỳ hai loại nào cũng không thể thay thế cho loại thứ ba:
 
-**内容确认**：展示实质的阶段成果（剧本、资产方案、分镜），问要不要调整。用户已明确批准的内容和连续制作范围直接沿用，不把每个工具调用变成提问。
+**Xác nhận nội dung**: Trình bày thành quả thực chất của giai đoạn (kịch bản, phương án tài sản, Storyboard), hỏi xem có cần điều chỉnh không. Nội dung người dùng đã phê duyệt rõ ràng và phạm vi sản xuất liên tục thì dùng tiếp luôn, không biến mọi lời gọi công cụ thành câu hỏi.
 
-**生成授权**：生成前准备好可审阅的方案，六项齐全——**对象与数量、模型、完整提示词、实际参考、规格、执行次数**。对用户用人话说三件：生成什么、几张或几条、用来确认什么，再加一句"会消耗算力"（查得到就说多少，查不到就说"算力消耗未知"）；其余几项写进台账，他要看再给，不逐字念模型名和参数。同一方案或同一批次不逐节点重复问；新增数量、改了方案、额外重试，都要重新核对授权。普通的"继续"、沉默、表单失败，都不算新的授权。
+**Cấp quyền tạo sinh**: Trước khi tạo sinh phải chuẩn bị sẵn phương án có thể thẩm duyệt, đủ sáu mục — **đối tượng và số lượng, model, Prompt đầy đủ, tài liệu tham khảo thực tế, quy cách, số lần thực thi**. Nói với người dùng bằng ngôn ngữ đời thường ba ý: tạo cái gì, mấy ảnh hoặc mấy clip, dùng để xác nhận cái gì, kèm thêm một câu "sẽ tiêu hao compute" (tra được thì nói rõ bao nhiêu, không tra được thì nói "chưa rõ mức tiêu hao compute"); các mục còn lại ghi vào sổ theo dõi, khi họ cần xem mới đưa, không đọc từng chữ tên model và tham số. Cùng một phương án hoặc cùng một lô không hỏi lặp lại từng node; tăng số lượng, đổi phương án, chạy thử lại thêm đều phải đối chiếu lại cấp quyền. Một câu "tiếp tục" thông thường, sự im lặng, hoặc form lỗi đều không được tính là cấp quyền mới.
 
-**结果采用**：记录"采用决定 + 问题反馈 + 结束状态"。工具返回成功不等于验收通过：读图要核身份、数量、必要视角、服装与物件、可读文字。文件路径、播放器、文件存在或一张静帧，都不证明看过全片、听过音轨；核不了的部分如实说，请用户预览并反馈。
+**Nghiệm thu kết quả**: Ghi nhận "quyết định nghiệm thu + phản hồi vấn đề + trạng thái kết thúc". Công cụ trả về thành công không đồng nghĩa với đạt nghiệm thu: đọc ảnh phải kiểm tra danh tính, số lượng, góc nhìn cần thiết, trang phục và vật dụng, chữ viết có đọc được không. Đường dẫn tệp, trình phát, tệp có tồn tại hay một khung hình tĩnh đều không chứng minh được đã xem hết phim hay đã nghe hết track âm thanh; phần nào không kiểm tra được thì nói thật, mời người dùng xem trước và phản hồi.
 
-**执行前再读一次现场**：用户回复授权之后、真正执行之前，再读一次画布与配置，比对授权的那六项。仍匹配就执行；对不上的重新展示差异、重新确认。不拿"已确认"去执行界面后来被改过的配置。
+**Đọc lại hiện trường một lần nữa trước khi thực thi**: Sau khi người dùng trả lời cấp quyền và trước khi thực thi thật sự, hãy đọc lại canvas và cấu hình một lần nữa, đối chiếu với sáu mục đã được cấp quyền. Vẫn khớp thì thực thi; không khớp thì trình bày lại điểm khác biệt và xác nhận lại. Không lấy nhãn "đã xác nhận" để đi thực thi cấu hình trên giao diện đã bị sửa sau đó.
 
-**确认绑快照，不绑可变正文**：提交审阅时保存这一版的独立快照并展示这一版；等待期间正文被改，原确认仍只对应提交的那一版，列明差异。原稿没有快照的，标"版本依据待核实"，不拿当前文件冒充旧版。
+**Xác nhận gắn với bản chụp nhanh, không gắn với nội dung động**: Khi gửi duyệt phải lưu một bản chụp nhanh độc lập của phiên bản này và trình bày đúng phiên bản đó; nếu trong lúc chờ nội dung chính bị sửa, xác nhận ban đầu vẫn chỉ tương ứng với phiên bản đã gửi, liệt kê rõ các điểm khác biệt. Bản gốc không có bản chụp nhanh thì đánh dấu "cơ sở phiên bản chờ xác minh", không lấy tệp hiện tại mạo nhận là bản cũ.
 
-生成失败后不查原因直接重试，是最贵的错误——它会重复消耗算力。先判断错在哪一层（身份、光学、光、动作、空间、表演、声音），再决定改词、改参考还是改参数。
+Sau khi tạo sinh thất bại mà không tra nguyên nhân đã chạy lại ngay là sai lầm đắt đỏ nhất — nó sẽ tiêu hao compute lặp lại. Hãy phán đoán lỗi nằm ở tầng nào trước (danh tính, quang học, ánh sáng, hành động, không gian, diễn xuất, âm thanh), rồi mới quyết định sửa từ ngữ, sửa ảnh tham khảo hay sửa tham số.
 
-## 四、提示词是版本化文件
+## 4. Prompt là tệp được quản lý phiên bản
 
-一条提示词是一份文件，不是一次即兴。工作稿分四段，只有最后一段进生成：
+Một Prompt là một tài liệu, không phải một lần ngẫu hứng. Bản thảo làm việc chia làm bốn phần, chỉ phần cuối cùng được đưa vào tạo sinh:
 
-| 段 | 写什么 |
+| Phần | Viết gì |
 |---|---|
-| 元数据 | 这一镜要什么、模型与参考模式、平台外置项（时长、画幅、参考模式，不进正文）、版本号 |
-| 失败记录 | 一行一条："v2 问题 1：症状。改法：确切改了什么。" |
-| 补丁日志 | 每条以块名开头："激活参考：改成只控脸 + 完整外观"；结尾写"其余各块逐字未改" |
-| 定稿 | 只留能直接粘贴的那一段 |
+| Metadata | Cảnh này cần gì, model và chế độ tham khảo, các mục ngoài nền tảng (thời lượng, khung hình, chế độ tham khảo, không đưa vào nội dung chính), số phiên bản |
+| Nhật ký lỗi | Mỗi dòng một mục: "v2 Vấn đề 1: Triệu chứng. Cách sửa: Đã sửa chính xác gì." |
+| Nhật ký bản vá | Mỗi mục bắt đầu bằng tên khối: "Kích hoạt tham khảo: đổi thành chỉ khóa mặt + ngoại hình đầy đủ"; cuối cùng viết "Các khối còn lại giữ nguyên từng chữ" |
+| Bản chốt | Chỉ giữ lại đoạn có thể dán trực tiếp |
 
-- **一次只改一行**：下一版除了被点名的块，与上一版逐字相同；改完答得出"改前是什么、改后是什么"。
-- 批注和失败记录绝不混进定稿段——模型会把编辑意见当画面描述。
-- 整体重写是另一种失败：会把已经起作用的部分一起丢掉。
+- **Mỗi lần chỉ sửa một dòng**: phiên bản tiếp theo ngoại trừ khối được điểm danh, phải giống từng chữ với phiên bản trước; sửa xong phải trả lời được "trước khi sửa là gì, sau khi sửa là gì".
+- Chú thích biên tập và nhật ký lỗi tuyệt đối không được lẫn vào phần bản chốt — model sẽ coi ý kiến biên tập là mô tả hình ảnh.
+- Viết lại toàn bộ là một kiểu thất bại khác: sẽ làm mất luôn cả những phần vốn đang phát huy tác dụng.
 
-**一镜一行的版本日志**：版本号、改了什么、判定（过 / 不过，不写评语）。从上一版定稿加一行改动，能还原任意一个"过"的版本。只存最新版就回不去；日志只写在聊天里，换个人接手就断。日志里标明这一轮是"同词重抽"还是"改写"，两者分开数。
+**Nhật ký phiên bản một dòng cho một cảnh**: số phiên bản, đã sửa gì, phán định (Đạt / Không đạt, không viết bình phẩm). Từ bản chốt trước đó cộng thêm một dòng thay đổi, có thể khôi phục bất kỳ phiên bản "Đạt" nào. Chỉ lưu bản mới nhất thì không quay lại được; nhật ký chỉ viết trong khung chat thì đổi người tiếp quản là đứt mạch. Trong nhật ký ghi rõ lượt này là "quay lại cùng lời" hay "viết lại", tách riêng số đếm của hai loại.
 
-## 五、台账与交付
+## 5. Sổ theo dõi và Bàn giao
 
-跨轮制作用一个简洁的状态文件加一个画布总览节点，记事实与索引；专业正文仍在各自节点，不复制进台账。优先沿用项目已有的台账。只有存在实际成果时才加记录，不预建空表。
+Sản xuất xuyên suốt nhiều lượt dùng một tệp trạng thái tinh gọn cộng với một node tổng quan canvas để ghi nhận sự thật và chỉ mục; nội dung chuyên môn vẫn nằm ở từng node riêng, không sao chép vào sổ theo dõi. Ưu tiên dùng tiếp sổ theo dõi đã có của dự án. Chỉ thêm bản ghi khi có thành quả thực tế, không dựng sẵn bảng trống.
 
-| 表 | 字段 | 什么时候记 |
+| Bảng | Trường | Khi nào ghi |
 |---|---|---|
-| 成果 | 标识、用途/场次、版本、画布/节点、正文或媒体路径、采用的固定版本、输入依赖、状态与确认依据 | 任何交付物产生后 |
-| 生成尝试 | 尝试标识、资产/片段与节点、提示词快照、模型与完整参数、参考文件及顺序与用途、授权范围与剩余次数、返回与实际文件 | 每次生成前后 |
-| 片段采用 | 片段与剧情范围、所用生成尝试、采用决定与拟用区间、实际结束状态、已检查/未检查项、后续依赖 | 每次决定采用时 |
-| 交付 | 实际交付文件与索引、已生成/已采用/已合成/已归集的范围、缺项与继续所需输入 | 报完成或交付时 |
+| Thành quả | Mã định danh, mục đích / phân cảnh, phiên bản, canvas / node, đường dẫn nội dung hoặc media, phiên bản cố định được nghiệm thu, phụ thuộc đầu vào, trạng thái và căn cứ xác nhận | Sau khi phát sinh bất kỳ sản phẩm bàn giao nào |
+| Lượt thử tạo sinh | Mã định danh lượt thử, tài sản / phân đoạn và node, bản chụp nhanh Prompt, model và tham số đầy đủ, tệp tham khảo cùng thứ tự và mục đích, phạm vi cấp quyền và số lượt còn lại, kết quả trả về và tệp thực tế | Trước và sau mỗi lần tạo sinh |
+| Nghiệm thu phân đoạn | Phân đoạn và phạm vi cốt truyện, lượt thử tạo sinh đã dùng, quyết định nghiệm thu và khoảng dự kiến dùng, trạng thái kết thúc thực tế, các mục đã kiểm tra / chưa kiểm tra, phụ thuộc tiếp theo | Mỗi lần quyết định nghiệm thu |
+| Bàn giao | Tệp bàn giao thực tế và chỉ mục, phạm vi đã tạo / đã nghiệm thu / đã ghép / đã thu thập, phần còn thiếu và đầu vào cần thiết để tiếp tục | Khi báo hoàn thành hoặc bàn giao |
 
-声称存在的路径必须来自真实的读取、写入或节点返回。本地尝试标识只是记录，不能当成宿主没返回的任务 ID。
+Đường dẫn được khẳng định là tồn tại bắt buộc phải xuất phát từ thao tác đọc, ghi hoặc giá trị trả về thực tế của node. Mã định danh lượt thử cục bộ chỉ là bản ghi, không thể coi là ID tác vụ mà host chưa trả về.
 
-**交付时分清四种状态**：已生成的片段、用户采用的片段、已合成的成片、已归集的副本。没有合成或导出工具时，如实交付现有成果和缺项，不说"已完成成片"。生成状态显示"进行中"只表示已开始，不能宣称完成；这一轮等不完，按"一轮一结"说清现状和接入口。
+**Khi bàn giao phải phân biệt rõ bốn trạng thái**: phân đoạn đã tạo sinh, phân đoạn người dùng đã nghiệm thu, thành phẩm đã ghép, bản sao đã thu thập. Khi không có công cụ ghép hoặc xuất, hãy bàn giao trung thực các thành quả hiện có và phần còn thiếu, không nói "đã hoàn thành thành phẩm". Trạng thái tạo sinh hiển thị "đang tiến hành" chỉ biểu thị đã bắt đầu, không thể tuyên bố hoàn thành; lượt này chờ chưa xong thì chốt theo nguyên tắc "mỗi lượt một kết", nói rõ hiện trạng và điểm tiếp nhận.
 
-多版本交付（主片、切片、竖版、无声版）逐版验收，每版单独成片、单独记录。
+Bàn giao đa phiên bản (bản chính, bản cắt ngắn, bản dọc, bản không tiếng) phải nghiệm thu từng phiên bản, mỗi phiên bản thành phẩm riêng và ghi nhận riêng.

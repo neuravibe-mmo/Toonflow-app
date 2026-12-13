@@ -1,227 +1,227 @@
-# MiniMax H3 提示词结构
+# Cấu trúc Prompt cho MiniMax H3
 
-MiniMax H3 视频提示词的格式与用法。H3 把提示词当一条时间轴按顺序读，音画同遍生成。情绪一律写成部位、顺序、程度，不写抽象情绪词。
+Định dạng và cách sử dụng prompt video cho MiniMax H3. H3 đọc prompt theo trình tự như một trục thời gian, tạo hình ảnh và âm thanh trong cùng một lượt (same pass). Cảm xúc phải được viết thành bộ phận cơ thể, trình tự và mức độ, tuyệt đối không viết các từ chỉ cảm xúc trừu tượng.
 
-**本文是"一律中文"的例外**：键名、镜头标记、标签、词表、固定句式是模型的固定语法，必须原样用英文，不翻译、不改大小写、不造新词。键值里的叙述用中文。
+**Tài liệu này là ngoại lệ của nguyên tắc "toàn bộ bằng tiếng Trung"**: tên key, ký hiệu cảnh quay, thẻ (tag), bảng từ vựng, mẫu câu cố định là cú pháp cố định của model, bắt buộc giữ nguyên tiếng Anh, không dịch, không đổi chữ hoa/thường, không tự tạo từ mới. Phần tường thuật bên trong giá trị của key sử dụng tiếng Trung.
 
-## 一、什么时候选 H3
+## 1. Khi nào chọn H3
 
-两套格式的差别在结构载体：H3 是"键 + 一条连续时间线"，Seedance 是"块 + 分层位置"。一条片只用一套。
+Sự khác biệt giữa hai bộ định dạng nằm ở vật chứa cấu trúc: H3 là "key + một trục thời gian liên tục", còn Seedance là "khối (block) + vị trí phân tầng". Một video chỉ dùng một bộ duy nhất.
 
-| 需要 | 选 |
+| Nhu cầu | Chọn |
 |---|---|
-| 音画同遍、口型对准、多语种对白 | H3 |
-| 逐个参考写保留程度（完全保留 / 部分保留 / 只迁移动作） | H3 六键 |
-| 单条时长或参考数超出 H3 上限 | Seedance |
-| 空间地理、照明合同、逐材质物理、成组锁定写得很细 | Seedance |
+| Tạo hình và âm thanh cùng lượt, khớp khẩu hình (lip-sync), lời thoại đa ngôn ngữ | H3 |
+| Ghi rõ mức độ giữ lại cho từng tham chiếu (giữ hoàn toàn / giữ một phần / chỉ chuyển giao chuyển động) | H3 sáu key |
+| Thời lượng đơn lẻ hoặc số lượng tham chiếu vượt quá giới hạn của H3 | Seedance |
+| Địa lý không gian, hợp đồng ánh sáng (lighting contract), vật lý từng chất liệu, khóa theo nhóm viết rất chi tiết | Seedance |
 
-中途换格式必然丢东西，先认损再转：
+Chuyển đổi định dạng giữa chừng chắc chắn sẽ bị mất thông tin, hãy xác nhận phần hao hụt trước khi chuyển:
 
-| 方向 | 丢什么 | 补救 |
+| Chiều chuyển | Phần bị mất | Cách khắc phục |
 |---|---|---|
-| H3 → Seedance | 四级保留词没有等价物 | 在逐张职责句里写"只提供 X，其余由提示词给出" |
-| H3 → Seedance | 说话人绑定、收尾动作、锁嘴句 | 落进 Seedance 的台词条件块 |
-| Seedance → H3 | 正向锁定、逐材质物理、照明合同、空间地理 | 压成散文和少量否定，精度必损 |
-| Seedance → H3 | 六种剪切类型、共用参考编号 | 改成 `[Shot N] At MM:SS.mmm`；改用 Subject / Picture / Video / Audio 四套标签 |
+| H3 → Seedance | Bốn cấp độ từ khóa giữ lại không có từ tương đương | Ghi vào câu trách nhiệm từng ảnh: "chỉ cung cấp X, phần còn lại do prompt chỉ định" |
+| H3 → Seedance | Gắn kết người nói, động tác kết thúc câu, câu khóa miệng | Đưa vào khối điều kiện lời thoại của Seedance |
+| Seedance → H3 | Khóa thuận chiều (Positive Lock), vật lý từng chất liệu, hợp đồng ánh sáng, địa lý không gian | Nén thành văn xuôi và một ít câu phủ định, độ chính xác chắc chắn giảm |
+| Seedance → H3 | Sáu loại chuyển cắt (cut), số thứ tự tham chiếu dùng chung | Đổi thành `[Shot N] At MM:SS.mmm`; đổi sang bốn bộ thẻ Subject / Picture / Video / Audio |
 
-## 二、容量（有时效）
+## 2. Dung lượng (có tính thời điểm)
 
-照这个值做；用户或平台界面给了不同的数，按新的算。
+Thực hiện theo các giá trị này; nếu người dùng hoặc giao diện nền tảng cung cấp số liệu khác, tính theo số liệu mới.
 
-| 项 | 出发值 |
+| Hạng mục | Giá trị xuất phát |
 |---|---|
-| 时长 | 4–15 整数秒 |
-| 分辨率 | 768P 或 2K |
-| 帧率 | 24fps |
-| 音频 | 与画面同遍生成；支持中、英、法、德、意、日、韩、葡、俄、西、阿拉伯语 |
-| 画幅 | adaptive、21:9、16:9、4:3、1:1、3:4、9:16；纯文生必须给具体比例 |
-| 参考上限 | 9 图 / 3 视频 / 3 音频，单次合计不超过 12 个文件；音频不能是唯一参考 |
-| 模式互斥 | 单图锚定与"可复用主体"互斥；首尾双帧锚定只用两张图 |
-| 提示词上限 | 7000 字符 |
-| 参数面 | 没有 seed、negative prompt、guidance；否定写成散文（见九）；节点参数不进正文 |
+| Thời lượng | Số nguyên giây từ 4–15 |
+| Độ phân giải | 768P hoặc 2K |
+| Tốc độ khung hình | 24fps |
+| Âm thanh | Tạo cùng lượt với hình ảnh; hỗ trợ tiếng Trung, Anh, Pháp, Đức, Ý, Nhật, Hàn, Bồ Đào Nha, Nga, Tây Ban Nha, Ả Rập |
+| Khung hình | adaptive, 21:9, 16:9, 4:3, 1:1, 3:4, 9:16; text-to-video thuần bắt buộc phải chỉ định tỷ lệ cụ thể |
+| Giới hạn tham chiếu | 9 ảnh / 3 video / 3 audio, tổng số trong một lần không quá 12 tệp; audio không thể là tham chiếu duy nhất |
+| Loại trừ chế độ | Neo đơn ảnh loại trừ lẫn nhau với "chủ thể tái sử dụng"; neo hai khung hình đầu cuối chỉ dùng đúng hai ảnh |
+| Giới hạn prompt | 7000 ký tự |
+| Mặt tham số | Không có seed, negative prompt, guidance; câu phủ định viết thành văn xuôi (xem mục 9); tham số node không đưa vào nội dung chính |
 
-## 三、键结构
+## 3. Cấu trúc key
 
-键顺序固定。三键和六键的区别不是详略，是**有没有参考关系**。
+Thứ tự key là cố định. Sự khác biệt giữa ba key và sáu key không phải là độ chi tiết, mà là **có quan hệ tham chiếu hay không**.
 
-**三键**（没有跨镜复用的主体）：
+**Ba key** (không có chủ thể tái sử dụng xuyên suốt các cảnh):
 
 ```
-integrated_multimodal_description: {逐镜时间线；说话人 (S1) 与 <d>[语言] 台词</d>；镜头同步声也写在这里}
-overall_soundscape: {环境声、动作声、非语言人声；音频参考关系}
-non_diegetic_music: {乐器、节奏、动态变化；或 N/A}
+integrated_multimodal_description: {timeline từng cảnh; người nói (S1) và <d>[ngôn ngữ] lời thoại</d>; âm thanh đồng bộ theo cảnh cũng viết tại đây}
+overall_soundscape: {âm thanh môi trường, tiếng động tác, giọng người phi ngôn ngữ; quan hệ tham chiếu audio}
+non_diegetic_music: {nhạc cụ, nhịp điệu, biến đổi động; hoặc N/A}
 ```
 
-**六键**（命中下面任一条就升）：同一角色、场景或道具要跨镜复用；需要动作迁移；需要音频复制或参考；需要在 summary 里声明任务类型；需要逐参考写保留程度。
+**Sáu key** (nâng cấp nếu trúng bất kỳ điều kiện nào sau đây): cùng một nhân vật, bối cảnh hoặc đạo cụ cần tái sử dụng qua nhiều cảnh; cần chuyển giao chuyển động (motion transfer); cần sao chép hoặc tham chiếu audio; cần khai báo loại tác vụ trong summary; cần viết mức độ giữ lại cho từng tham chiếu.
 
 ```
 subject_definitions:
-<Subject 1> {内容}，来自 <Picture 1>，保留 {具体特征}。
-<Video 1> 承担 {编辑 / 延续 / 结构角色}（如适用）。
-<Audio 1> 为 <Subject 1> (S1) 提供 copy 或 reference（如适用）。
+<Subject 1> {nội dung}, đến từ <Picture 1>, giữ lại {đặc trưng cụ thể}.
+<Video 1> đảm nhận {chỉnh sửa / tiếp nối / vai trò cấu trúc} (nếu áp dụng).
+<Audio 1> cung cấp copy hoặc reference cho <Subject 1> (S1) (nếu áp dụng).
 
 summary:
-{任务类型标签 + 主要参考关系，一段话}
+{nhãn loại tác vụ + quan hệ tham chiếu chính, một đoạn văn}
 
 retention_analysis:
-{每个参考的保留方式}
+{cách thức giữ lại của từng tham chiếu}
 
 detailed_description:
-{逐镜按播放顺序写，参考标签在生效处内联}
+{viết từng cảnh theo thứ tự phát, chèn thẻ tham chiếu nội tuyến tại vị trí có hiệu lực}
 
 overall_soundscape:
-{环境声、动作声、非语言人声；音频参考关系}
+{âm thanh môi trường, tiếng động tác, giọng người phi ngôn ngữ; quan hệ tham chiếu audio}
 
 non_diegetic_music:
-{配乐与参考音频的关系；或 N/A}
+{quan hệ giữa nhạc nền và audio tham chiếu; hoặc N/A}
 ```
 
-六个键全部保留；用不到的 `<Video N>` / `<Audio N>` 行删掉；无配乐写 `N/A`。summary 和 retention_analysis 不当画面描述写，否则正文变说明书还挤占字数。
+Giữ lại toàn bộ cả sáu key; xóa các dòng `<Video N>` / `<Audio N>` không dùng tới; không có nhạc nền thì viết `N/A`. Không viết summary và retention_analysis như mô tả hình ảnh, nếu không phần nội dung chính sẽ biến thành sách hướng dẫn và chiếm dụng số lượng ký tự.
 
-## 四、镜头标记
+## 4. Ký hiệu cảnh quay (Shot tag)
 
-| 位置 | 写法 |
+| Vị trí | Cách viết |
 |---|---|
-| 第一镜 | `[Shot 1]`，不带时间戳 |
-| 后续每镜 | `[Shot N] At MM:SS.mmm` |
-| 时间戳 | 严格递增，不超过总时长 |
+| Cảnh đầu tiên | `[Shot 1]`, không kèm mốc thời gian |
+| Mỗi cảnh tiếp theo | `[Shot N] At MM:SS.mmm` |
+| Mốc thời gian | Tăng dần nghiêm ngặt, không vượt quá tổng thời lượng |
 
-时间戳缺失或不递增，会切成幻灯片。距离变化优先用运镜表达，不硬切成新镜。
+Thiếu mốc thời gian hoặc không tăng dần sẽ bị cắt thành trình chiếu ảnh (slideshow). Thay đổi khoảng cách ưu tiên diễn đạt bằng chuyển động máy quay, không cắt cứng (hard cut) sang cảnh mới.
 
-## 五、内联标签
+## 5. Thẻ nội tuyến (Inline tag)
 
-| 标签 | 语义 |
+| Thẻ | Ngữ nghĩa |
 |---|---|
-| `<Subject N>` | 从资产提取的可复用内容：人、物、场景、服装、道具、界面、风格、动作、效果 |
-| `<Picture N>` | 图片本身作为首帧、尾帧、关键帧、构图锚点或分镜方案 |
-| `<Video N>` | 源视频被编辑 / 延续，或提供镜头、节奏、计时结构，或承担动作迁移 |
-| `<Audio N>` | 被使用的音频：复制，或参考音色、音乐、节拍 |
+| `<Subject N>` | Nội dung tái sử dụng trích xuất từ asset: người, vật, bối cảnh, trang phục, đạo cụ, giao diện, phong cách, động tác, hiệu ứng |
+| `<Picture N>` | Bản thân bức ảnh đóng vai trò khung hình đầu, khung hình cuối, keyframe, điểm neo bố cục hoặc phương án storyboard |
+| `<Video N>` | Video nguồn được chỉnh sửa / tiếp nối, hoặc cung cấp cảnh quay, nhịp điệu, cấu trúc thời gian, hoặc đảm nhận chuyển giao chuyển động |
+| `<Audio N>` | Audio được sử dụng: sao chép, hoặc tham chiếu âm sắc, âm nhạc, nhịp phách |
 
-- 图片只用来定义角色、产品、场景、服装时，写在 `<Subject N>` 的定义里，不单列 `<Picture N>`；图片本身锚定某帧时才单列。
-- 一个 `<Subject N>` 可同时引用图、视频、音频。
-- 固定句式里写 `Image 1` / `Video 1` 裸名；其余位置写 `<Picture N>` / `<Video N>`。
+- Khi ảnh chỉ dùng để định nghĩa nhân vật, sản phẩm, bối cảnh, trang phục, viết trong định nghĩa của `<Subject N>`, không tách riêng `<Picture N>`; chỉ tách riêng khi bản thân bức ảnh neo một khung hình nào đó.
+- Một `<Subject N>` có thể đồng thời tham chiếu ảnh, video, audio.
+- Trong mẫu câu cố định viết tên trần `Image 1` / `Video 1`; các vị trí còn lại viết `<Picture N>` / `<Video N>`.
 
-## 六、对白与口型
+## 6. Đối thoại và khẩu hình
 
-| 形式 | 写法 |
+| Hình thức | Cách viết |
 |---|---|
-| 单人对白 | `(S1)：<d>[语言] {原文}</d>` |
-| 多人同说 | `(S1,S2)：<d>[语言] {原文}</d>` |
-| 画外音 | 声明 off-screen，画内可见角色嘴唇闭合 |
-| 跨镜续说 | `<scenetrans>` |
-| 中途截断 | `<cutoff>` |
-| 无对白 | 显式写"无台词，嘴唇全程闭合" |
-| 屏幕文字 | 英文双引号引原文：`写着 "{原文}"` |
+| Đối thoại đơn | `(S1)：<d>[ngôn ngữ] {nguyên văn}</d>` |
+| Nhiều người nói cùng lúc | `(S1,S2)：<d>[ngôn ngữ] {nguyên văn}</d>` |
+| Thoại ngoài hình (OS/VO) | Khai báo off-screen, nhân vật nhìn thấy trong hình khép chặt môi |
+| Nói tiếp qua cảnh | `<scenetrans>` |
+| Ngắt quãng giữa chừng | `<cutoff>` |
+| Không có đối thoại | Viết tường minh "không lời thoại, môi khép chặt suốt quá trình" |
+| Chữ trên màn hình | Dùng ngoặc kép tiếng Anh trích nguyên văn: `có ghi "{nguyên văn}"` |
 
-说话人编号按发声顺序 `(S1)`、`(S2)`，同一人后续镜头复用同一编号；身份、语气、动作写在标签外。
+Mã số người nói đánh theo thứ tự phát ra tiếng `(S1)`, `(S2)`, cùng một người ở các cảnh sau tái sử dụng cùng mã số; danh tính, ngữ khí, động tác viết bên ngoài thẻ.
 
-**口型在生成层喂对，不留给后期**：
+**Khẩu hình phải cấp đúng ngay ở tầng tạo sinh, không để lại cho hậu kỳ**:
 
-1. 每镜 `<d>` 里最多一句台词，长句拆镜——长句是口型漂移的第一诱因。
-2. 台词后跟一个收尾动作（转头、放下杯子、垂眼），并写嘴唇闭合；否则说完嘴还在动。
-3. 对白镜景别在中近景以内，主体太小别赌口型。
-4. 声音描述写语气与节奏（低沉地、慢慢地说）；同一角色的音色描述逐镜一字不改。
-5. 用音频参考时，剪到目标片段，起止留一点静默，长度与视频匹配。
-6. 台词必须进 `<d>`；没进引号，声音会变成画外音、嘴不动。
+1. Mỗi cảnh trong `<d>` tối đa một câu thoại, câu dài phải tách cảnh — câu dài là nguyên nhân hàng đầu gây trôi khẩu hình.
+2. Sau câu thoại phải kèm một động tác kết thúc (quay đầu, đặt cốc xuống, cụp mắt) và viết môi khép lại; nếu không nói xong miệng vẫn cử động.
+3. Cỡ cảnh của cảnh đối thoại nằm trong phạm vi trung cận cảnh (MCU) trở vào, chủ thể quá nhỏ thì đừng đánh cược vào khẩu hình.
+4. Mô tả giọng nói viết rõ ngữ khí và nhịp điệu (trầm thấp, nói chậm rãi); mô tả âm sắc của cùng một nhân vật qua từng cảnh không được sửa một chữ.
+5. Khi dùng tham chiếu audio, cắt đúng đoạn mục tiêu, chừa một chút khoảng lặng ở đầu và cuối, độ dài khớp với video.
+6. Lời thoại bắt buộc phải đưa vào `<d>`; nếu không nằm trong thẻ/ngoặc, âm thanh sẽ biến thành thoại ngoài hình và miệng không cử động.
 
-## 七、固定词表
+## 7. Bảng từ vựng cố định
 
-**任务类型**（summary 用，可用 `+` 组合）：`keyframe completion` / `reference generation` / `video editing` / `video continuation` / `audio reuse` / `audio reference`
+**Loại tác vụ** (dùng cho summary, có thể kết hợp bằng `+`): `keyframe completion` / `reference generation` / `video editing` / `video continuation` / `audio reuse` / `audio reference`
 
-**保留词**（retention_analysis 用）：
+**Từ khóa giữ lại** (dùng cho retention_analysis):
 
-- 视觉：`fully_preserved`（列出具体不变的特征）/ `partially_preserved`（写明改了哪部分）/ `attribute_transfer` / `weak_reference`（只类别相似）
-- 音频：`fully_copy` / `partially_copy` / `reference` / `weak_reference`
+- Hình ảnh: `fully_preserved` (liệt kê cụ thể các đặc trưng bất biến) / `partially_preserved` (ghi rõ phần nào bị thay đổi) / `attribute_transfer` / `weak_reference` (chỉ tương đồng về hạng mục)
+- Âm thanh: `fully_copy` / `partially_copy` / `reference` / `weak_reference`
 
-**运镜**：
+**Chuyển động máy quay (Camera movement)**:
 
-| 类型 | 词 |
+| Loại | Từ khóa |
 |---|---|
-| 变焦 | Zoom In / Zoom Out |
-| 纵深 | Push In / Pull Out |
-| 横移 | Truck Left / Truck Right |
-| 升降 | Pedestal Up / Pedestal Down |
-| 摇 | Pan Left / Pan Right / Tilt Up / Tilt Down |
-| 环绕 | Arc Shot |
-| 跟随 | Tracking Shot |
-| 主观 | POV |
-| 旋转 | Roll Clockwise / Roll Counterclockwise |
-| 抖动 | Shake Slightly / Shake Strongly |
-| 静止 | Static Shot |
+| Thu phóng tiêu cự | Zoom In / Zoom Out |
+| Tiến lùi theo chiều sâu | Push In / Pull Out |
+| Trượt ngang | Truck Left / Truck Right |
+| Nâng hạ | Pedestal Up / Pedestal Down |
+| Lia máy | Pan Left / Pan Right / Tilt Up / Tilt Down |
+| Quay vòng quanh | Arc Shot |
+| Bám theo | Tracking Shot |
+| Góc nhìn thứ nhất | POV |
+| Xoay nghiêng | Roll Clockwise / Roll Counterclockwise |
+| Rung lắc | Shake Slightly / Shake Strongly |
+| Tĩnh | Static Shot |
 
-修饰接在运镜词后：幅度 `with small amplitude` / `with large amplitude`，速度 `at slow speed` / `at fast speed`（中等不写）。运镜写成句子，不用括号指令。想锁帧必须写 `Static Shot`。
+Bổ ngữ nối ngay sau từ khóa chuyển động máy: biên độ `with small amplitude` / `with large amplitude`, tốc độ `at slow speed` / `at fast speed` (mức trung bình không cần viết). Chuyển động máy viết thành câu hoàn chỉnh, không dùng chỉ lệnh trong ngoặc đơn. Muốn khóa khung hình bắt buộc phải viết `Static Shot`.
 
-## 八、固定句式
+## 8. Mẫu câu cố định
 
-原样使用，不增删词。对齐句独占一行，写在正文键之前。
+Sử dụng nguyên bản, không thêm bớt từ. Câu căn chỉnh chiếm riêng một dòng, viết trước các key nội dung chính.
 
 ```
-单图锚定（首帧）：
+Neo đơn ảnh (khung hình đầu):
 For the target video, at 0.00 seconds, <Picture 1> from [Shot 1] is fully referenced.
 
-双图锚定（首帧 + 尾帧）：
+Neo song ảnh (khung hình đầu + khung hình cuối):
 Picture 1 from [Shot 1] aligns to 0.00 seconds; Picture 2 from the actual final [Shot N] aligns to the exact S.SS-second end time.
 
-单图锚定（仅尾帧）：
+Neo đơn ảnh (chỉ khung hình cuối):
 <Picture 1> from the actual final [Shot N] aligns to the exact S.SS-second end time.
 
-中途帧锚定：
+Neo khung hình giữa chừng:
 At {MM:SS.mmm}, the composition aligns to <Picture N>.
 
-动作迁移：
+Chuyển giao chuyển động:
 Use Image 1 for the subject's appearance and identity.
 Use Video 1 for the body movement only.
 The subject from Image 1 performs the same movement as Video 1,
 in a plain studio with soft even lighting, full body in frame.
 ```
 
-无图锚定时没有对齐行，正文从 `integrated_multimodal_description:` 开始。动作迁移的保留声明写进 retention_analysis：`Video 1 的身体动作、节奏与走位被 attribute_transfer 到 <Subject 1>，保留表演时序但不复制画面。`
+Khi không có neo ảnh thì không có dòng căn chỉnh, nội dung chính bắt đầu từ `integrated_multimodal_description:`. Khai báo giữ lại của chuyển giao chuyển động viết vào retention_analysis: `Chuyển động cơ thể, nhịp điệu và di chuyển vị trí của Video 1 được attribute_transfer sang <Subject 1>, giữ lại trình tự thời gian diễn xuất nhưng không sao chép khung hình.`
 
-## 九、否定与参考的能力边界
+## 9. Phủ định và ranh giới năng lực tham chiếu
 
-**没有 negative prompt，散文否定是唯一的负向控制**，写在 detailed_description 末尾或独立一行。必锁三类：
+**Không có negative prompt, phủ định dạng văn xuôi là công cụ kiểm soát nghịch hướng duy nhất**, viết ở cuối detailed_description hoặc tách thành một dòng riêng. Bắt buộc phải khóa ba nhóm sau:
 
-- **台词提到的物品不等于画面物品**：台词说"我记得那把枪"，画面就不该出现枪。
-- **不要配乐就显式写"无配乐"**；要配乐就写乐器、节奏、动态，不要同时又写 `N/A`。
-- **不该出现的角色或人群单独一条。**
+- **Vật phẩm nhắc trong lời thoại không đồng nghĩa với vật phẩm trong khung hình**: lời thoại nói "tôi nhớ khẩu súng đó", thì trong khung hình không được xuất hiện khẩu súng.
+- **Không cần nhạc nền thì phải viết tường minh "không có nhạc nền"**; cần nhạc nền thì viết nhạc cụ, nhịp điệu, biến đổi động, không được đồng thời vừa viết nhạc vừa viết `N/A`.
+- **Nhân vật hoặc đám đông không được phép xuất hiện phải viết thành một điều riêng.**
 
-逐条自问：模型最可能多画什么、少画什么、动哪个道具、改哪件衣服。否定写成"不要奇怪的东西"，模型不知道锁什么。
+Tự hỏi theo từng mục: model có khả năng vẽ thừa cái gì, thiếu cái gì, làm động đạo cụ nào, đổi bộ quần áo nào nhất. Phủ định mà viết thành "không có thứ kỳ quặc", model sẽ không biết phải khóa cái gì.
 
-**动作迁移是语义级跟随，不是骨骼级锁定**：迁移句写明 `body movement only`；retention_analysis 用 `attribute_transfer` 并写"不复制画面"；每个动作写谁、做什么、幅度、速度、结束态；旋转或复杂运镜加中途帧锚定；多角色同框每人一句独立动作。只写"参考视频的动作"，外观会一起被搬；保留项写成 `fully_preserved`，整段画面会被复制。
+**Chuyển giao chuyển động là bám theo cấp độ ngữ nghĩa, không phải khóa cấp độ khung xương**: câu chuyển giao phải ghi rõ `body movement only`; retention_analysis dùng `attribute_transfer` và ghi "không sao chép khung hình"; mỗi động tác phải viết rõ ai, làm gì, biên độ, tốc độ, trạng thái kết thúc; xoay vòng hoặc chuyển động máy phức tạp phải thêm neo khung hình giữa chừng; nhiều nhân vật cùng khung hình mỗi người một câu động tác độc lập. Nếu chỉ viết "tham chiếu động tác của video", ngoại hình cũng sẽ bị bê sang theo; nếu mục giữ lại viết thành `fully_preserved`, cả đoạn hình ảnh sẽ bị sao chép nguyên xi.
 
-**机位写成空间关系**：机位在哪、朝哪拍、主体面朝哪、背景是什么，四样至少写两样。背景是验证机位的锚点，换机位背景描述要跟着变；正反打两镜方向相反、机位侧成对（甲在右肩后朝乙拍，乙就在左肩后朝甲拍）。只写"过肩拍"会得到随机高度与朝向。
+**Góc máy (Camera placement) viết thành quan hệ không gian**: máy đặt ở đâu, quay về hướng nào, chủ thể quay mặt hướng nào, hậu cảnh là gì — bốn yếu tố này ít nhất phải viết hai yếu tố. Hậu cảnh là điểm neo để kiểm chứng góc máy, khi đổi góc máy thì mô tả hậu cảnh phải thay đổi theo; hai cảnh đánh đối (shot/reverse shot) có hướng ngược nhau, bên đặt máy đi thành từng cặp (quay Giáp từ sau vai phải hướng về Ất, thì quay Ất từ sau vai trái hướng về Giáp). Chỉ viết "quay qua vai (OTS)" sẽ cho ra chiều cao và hướng quay ngẫu nhiên.
 
-## 十、坏了怎么回查
+## 10. Truy vấn ngược khi bị lỗi
 
-每个失败对到下面一行，只改那一行的根因。
+Mỗi lỗi đối chiếu với một dòng bên dưới, chỉ sửa nguyên nhân gốc của dòng đó.
 
-| 现象 | 根因 | 修法 |
+| Hiện tượng | Nguyên nhân gốc | Cách sửa |
 |---|---|---|
-| 动作不对、顺序乱 | 没按时间写，一镜多个主变化 | 逐镜逐拍写，每镜一个主变化加结束态 |
-| 表情僵硬、像雕像 | 情绪没物理化，非说话角色没给指令 | 补目光、眼睑、嘴角、呼吸、手 |
-| 口型乱动、漂移 | 无对白未锁嘴、未绑说话人、长句未拆、台词后无收尾 | 按六节口型六条 |
-| 声音变画外音、嘴不动 | 台词没进 `<d>` | 台词进 `<d>` |
-| 角色漂移、换装 | 保留项没列具体特征，服装状态未声明 | 补 `<Subject N>` 定义与保留特征；换装就换描述 |
-| 镜头乱切、变幻灯片 | 时间戳缺失或不递增 | 时间戳递增，距离变化用运镜 |
-| 想锁帧结果在动 | 没写 `Static Shot` | 补 `Static Shot` |
-| 音乐不对 | 用抽象词写配乐，或音频键互相矛盾 | 写乐器、节奏、动态，或 `N/A` |
-| 背景翻转 | 旋转运镜只给一张背景参考 | 加中途帧锚定 |
+| Động tác sai, thứ tự lộn xộn | Không viết theo thời gian, một cảnh có nhiều biến đổi chính | Viết từng cảnh từng nhịp (beat), mỗi cảnh một biến đổi chính kèm trạng thái kết thúc |
+| Biểu cảm cứng đờ, như tượng | Cảm xúc chưa được vật lý hóa, nhân vật không nói chưa được giao chỉ lệnh | Bổ sung ánh mắt, mí mắt, khóe miệng, nhịp thở, bàn tay |
+| Khẩu hình mấp máy loạn, trôi | Không có thoại nhưng chưa khóa miệng, chưa gắn người nói, câu dài chưa tách, sau thoại không có động tác kết thúc | Làm theo 6 điều về khẩu hình ở mục 6 |
+| Âm thanh thành thoại ngoài hình, miệng không động | Lời thoại chưa đưa vào `<d>` | Đưa lời thoại vào `<d>` |
+| Nhân vật bị trôi, tự đổi trang phục | Mục giữ lại chưa liệt kê đặc trưng cụ thể, trạng thái trang phục chưa khai báo | Bổ sung định nghĩa `<Subject N>` và đặc trưng giữ lại; đổi trang phục thì đổi mô tả |
+| Cảnh cắt loạn, thành trình chiếu ảnh | Thiếu mốc thời gian hoặc không tăng dần | Mốc thời gian tăng dần, thay đổi khoảng cách dùng chuyển động máy |
+| Muốn khóa khung hình nhưng kết quả lại chuyển động | Chưa viết `Static Shot` | Bổ sung `Static Shot` |
+| Âm nhạc không đúng | Dùng từ trừu tượng viết nhạc nền, hoặc các key âm thanh mâu thuẫn nhau | Viết nhạc cụ, nhịp điệu, biến đổi động, hoặc `N/A` |
+| Hậu cảnh bị lật ngược | Chuyển động máy xoay vòng chỉ cấp một ảnh tham chiếu hậu cảnh | Thêm neo khung hình giữa chừng |
 
-终验一句话：逐镜脑补一遍，每一镜都能看到画面、听到声音、知道镜头怎么动。
+Một câu nghiệm thu cuối cùng: nhẩm dựng lại trong đầu từng cảnh một, mỗi cảnh đều phải nhìn thấy hình ảnh, nghe thấy âm thanh và biết máy quay di chuyển thế nào.
 
-## 十一、交稿自查
+## 11. Tự kiểm tra trước khi bàn giao
 
-每条提示词交出去之前逐项核。结果在回复里交代，一项一行，每项写依据（比如“参考编号：本条 1–3 连号，定义与正文一致”），拿不准的写“未核”，不写空泛的“全过”，不合成一段话；不粘进提示词正文。
+Trước khi bàn giao mỗi prompt hãy rà soát từng hạng mục. Trình bày kết quả trong câu trả lời, mỗi mục một dòng, mỗi mục ghi rõ căn cứ (ví dụ: “Số thứ tự tham chiếu: bản này đánh số liên tiếp 1–3, định nghĩa khớp với nội dung chính”), mục nào chưa chắc chắn thì ghi “Chưa kiểm tra”, không viết chung chung “Đạt hết”, không gộp thành một đoạn văn; không dán bảng tự kiểm tra này vào nội dung chính của prompt.
 
-- [ ] 整条提示词全文已经存下：画布上的镜头卡文本节点，或项目目录的工作稿文件；不是只在对话里
-- [ ] 一个文件里写几条，每条都是能单独拿去用的全文：不写“同上一条”
-- [ ] 描述里没贴画风文字、没重述画风（参考图已经带着风格）；只有这一条完全没有参考图时，才把画风文字放在第一个描述键（三键的 `integrated_multimodal_description`、六键的 `detailed_description`）开头，且与 `AGENTS.md` 的 `## 画风` 一字不差
-- [ ] 键名、标签、固定词表照本文写英文，键的顺序没动
-- [ ] 否定只以散文出现在描述末尾，正文其余部分是正面状态
-- [ ] 逐镜对照开场与第一拍：开场里已经做完的动作，描述里不再做一遍；人物的位置和朝向（脸、躯干、车头）前后一致
-- [ ] 只演本条分镜范围里的动作：上一条做完的不再做，下一条的不提前
-- [ ] 按相机在哪一侧核一遍：背对相机的人看不到脸，不写脸上的光和表情；上一条在场的人和动物，这一条要么在画里，要么写清去向；一只手同时只拿一样东西
-- [ ] 时间戳逐镜递增，各镜加起来等于本条时长；本条时长是整数秒，落在单次范围内
-- [ ] 台词全部进 `<d>`，与剧本一字不差；每镜 `<d>` 最多一句；无对白的镜写了嘴唇闭合
-- [ ] 每句台词的时间窗够念：字数 ÷ 时间窗秒数不超过 5；逐句算出来写进自查，超了就拆镜或延长
-- [ ] `<Subject N>`、`<Picture N>` 从 1 连号，定义与正文一致；还没出图的参考写“待补：{资产名}”，不当成已经绑定
+- [ ] Toàn bộ prompt đã được lưu đầy đủ: node văn bản thẻ cảnh quay (shot card) trên canvas, hoặc tệp bản thảo công việc trong thư mục dự án; không phải chỉ nằm trong hội thoại
+- [ ] Một tệp viết nhiều bản thì mỗi bản đều là toàn văn có thể lấy ra dùng độc lập: không viết “giống bản trên”
+- [ ] Trong mô tả không dán văn bản phong cách hình ảnh, không nhắc lại phong cách hình ảnh (ảnh tham chiếu đã mang sẵn phong cách); chỉ khi bản này hoàn toàn không có ảnh tham chiếu mới đặt văn bản phong cách hình ảnh ở đầu key mô tả đầu tiên (`integrated_multimodal_description` của ba key, `detailed_description` của sáu key), và phải khớp từng chữ một với mục `## Phong cách hình ảnh (## 画风)` trong `AGENTS.md`
+- [ ] Tên key, thẻ (tag), bảng từ vựng cố định viết tiếng Anh theo đúng tài liệu này, thứ tự key không bị thay đổi
+- [ ] Phủ định chỉ xuất hiện dưới dạng văn xuôi ở cuối phần mô tả, toàn bộ phần còn lại của nội dung chính là trạng thái khẳng định
+- [ ] Đối chiếu từng cảnh với khung hình mở đầu và nhịp đầu tiên: động tác đã làm xong ở phần mở đầu thì không diễn lại lần nữa trong mô tả; vị trí và hướng quay của nhân vật (khuôn mặt, thân người, đầu xe) nhất quán trước sau
+- [ ] Chỉ diễn các động tác nằm trong phạm vi phân cảnh của bản này: việc bản trước đã làm xong thì không làm lại, việc của bản sau không làm trước
+- [ ] Rà soát một lượt theo việc camera đang ở phía nào: người quay lưng về phía camera không thể thấy mặt, không viết ánh sáng và biểu cảm trên mặt; người và động vật có mặt ở bản trước thì bản này hoặc ở trong khung hình, hoặc phải viết rõ đi đâu; một bàn tay tại một thời điểm chỉ cầm một món đồ
+- [ ] Mốc thời gian tăng dần qua từng cảnh, tổng các cảnh cộng lại bằng thời lượng của bản này; thời lượng của bản này là số nguyên giây, nằm trong giới hạn một lần tạo
+- [ ] Lời thoại đưa hết vào `<d>`, khớp từng chữ một với kịch bản; mỗi cảnh `<d>` tối đa một câu; cảnh không có đối thoại phải viết môi khép chặt
+- [ ] Cửa sổ thời gian của mỗi câu thoại đủ để đọc: số chữ ÷ số giây cửa sổ thời gian không vượt quá 5; tính ra từng câu một rồi viết vào phần tự kiểm tra, vượt quá thì tách cảnh hoặc kéo dài thời lượng
+- [ ] `<Subject N>`, `<Picture N>` đánh số liên tiếp từ 1, định nghĩa khớp với nội dung chính; tham chiếu chưa xuất ảnh thì viết “Chờ bổ sung: {tên asset}”, không coi như đã gắn kết

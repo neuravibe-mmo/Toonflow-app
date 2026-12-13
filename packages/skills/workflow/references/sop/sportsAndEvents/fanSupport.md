@@ -1,111 +1,111 @@
-# 球迷应援
+# Video cổ vũ người hâm mộ
 
-判据：**一句口号、几个球迷瞬间、一次集体爆发，看完情绪立住。** 没有比赛画面也能做应援：原创插画、手绘看台、球迷自拍、口述回忆、原创口号与合唱、数据可视化。
+Tiêu chuẩn đánh giá: **Một câu khẩu hiệu, vài khoảnh khắc của cổ động viên, một màn bùng nổ tập thể — xem xong cảm xúc đọng lại vững vàng.** Không có tư liệu trận đấu vẫn làm được video cổ vũ: tranh minh họa gốc, khán đài vẽ tay, video cổ động viên tự quay, lời kể hồi ức, khẩu hiệu và đồng ca tự sáng tác, trực quan hóa dữ liệu.
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：赛前应援、赛后致谢、球员生日与告别、看台文化、球迷组织招募、远征记录；短版 30 秒，长版 90–180 秒。
-- 不适用：赛事结果回顾 → `eventHighlights.md`；赛前信息前瞻 → `eventPreview.md`。
-- **一句话判据：主角是看台上的人和那句口号吗？** 是，按本文件；以比赛回合为主，去 `eventHighlights.md`。
+- Áp dụng: Cổ vũ trước trận đấu, tri ân sau trận đấu, sinh nhật và chia tay cầu thủ, văn hóa khán đài, tuyển thành viên hội cổ động viên, ký sự hành trình cổ vũ sân khách; bản ngắn 30 giây, bản dài 90–180 giây.
+- Không áp dụng: Điểm lại kết quả giải đấu → `eventHighlights.md`; nhận định thông tin trước trận đấu → `eventPreview.md`.
+- **Tiêu chuẩn một câu: Nhân vật chính có phải là những con người trên khán đài và câu khẩu hiệu đó không?** Nếu phải, làm theo tệp này; nếu lấy các pha bóng trận đấu làm chính, chuyển sang `eventHighlights.md`.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。
+Hỏi từng câu một.
 
-1. 给谁应援：球队、某个球员，还是球迷组织自己？——决定主视觉与称呼。
-2. 手上有哪些素材：看台自拍、远征记录，还是全靠生成插画或氛围？——决定实拍与生成的配比。
-3. 情绪落点是燃、暖，还是告别？——决定音乐速度与节奏。
-4. 做 30 秒短版，还是 90–180 秒长版？——决定记忆点数量。
+1. Cổ vũ cho ai: cả đội bóng, một cầu thủ cụ thể, hay chính hội cổ động viên? — Quyết định hình ảnh chủ đạo và cách xưng hô.
+2. Trong tay đang có những tư liệu nào: video tự quay trên khán đài, tư liệu đi cổ vũ sân khách, hay phụ thuộc hoàn toàn vào tranh minh họa/bầu không khí tạo sinh bằng AI? — Quyết định tỷ lệ giữa quay thật và tạo sinh.
+3. Điểm rơi cảm xúc là bùng cháy, ấm áp, hay chia tay? — Quyết định tốc độ và tiết tấu âm nhạc.
+4. Làm bản ngắn 30 giây, hay bản dài 90–180 giây? — Quyết định số lượng điểm ghi nhớ.
 
-答不上来落保守值：短版 30 秒、落点是"燃"，说明可推翻。
+Nếu khách hàng không trả lời được thì chốt theo mức bảo thủ: bản ngắn 30 giây, điểm rơi cảm xúc là "bùng cháy", ghi chú rõ là có thể điều chỉnh lại.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 短版 | 长版 |
+| Hạng mục | Bản ngắn | Bản dài |
 |---|---|---|
-| 时长 | 30 秒 | 90 / 120 / 180 秒（120 秒基准） |
-| 口号 | 全片 1 句 | 全片 1 句 |
-| 字幕 | 避开画面底部与右侧边缘，口号不被压住 | 同左 |
+| Thời lượng | 30 giây | 90 / 120 / 180 giây (mốc chuẩn 120 giây) |
+| Khẩu hiệu | Toàn video 1 câu | Toàn video 1 câu |
+| Phụ đề | Tránh sát mép dưới và mép phải khung hình, không để câu khẩu hiệu bị đè lên | Như bên trái |
 
-## 四、结构
+## 4. Cấu trúc
 
-| 段落 | 短版 | 长版 120 秒 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Bản ngắn | Bản dài 120 giây | Tỷ lệ | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|---|
-| 情绪先行 | 0–3 秒 | 0–12 秒 | 0–10% | 一个镜头定调：看台、雨、围巾、空场；不要片头 |
-| 我们是谁 | 3–9 秒 | 12–36 秒 | 10–30% | 哪座城、哪支队、哪群人；一句口号或一个地名 |
-| 记忆点 | 9–21 秒 | 36–84 秒 | 30–70% | 短版 3 个、长版 5 个瞬间：进球后的拥抱、远征、老球迷、孩子 |
-| 集体镜头 | 21–27 秒 | 84–108 秒 | 70–90% | 合唱、鼓点、旗帜同时起来，全片情绪峰值 |
-| 一句话落点 | 27–30 秒 | 108–120 秒 | 90–100% | 口号、日期或"下一场见"；停住，不淡出 |
+| Cảm xúc đi trước | 0–3 giây | 0–12 giây | 0–10% | Một cảnh định hình tông cảm xúc: khán đài, cơn mưa, khăn quàng cổ, sân vận động trống; không làm đoạn intro mở đầu |
+| Chúng tôi là ai | 3–9 giây | 12–36 giây | 10–30% | Thành phố nào, đội bóng nào, nhóm người nào; một câu khẩu hiệu hoặc một địa danh |
+| Điểm ghi nhớ | 9–21 giây | 36–84 giây | 30–70% | Bản ngắn 3 khoảnh khắc, bản dài 5 khoảnh khắc: cái ôm sau bàn thắng, chuyến đi sân khách, cổ động viên lớn tuổi, trẻ em |
+| Cảnh tập thể | 21–27 giây | 84–108 giây | 70–90% | Tiếng đồng ca, tiếng trống, cờ phướn cùng dâng lên, đỉnh cao cảm xúc của toàn bộ video |
+| Chốt bằng một câu | 27–30 giây | 108–120 giây | 90–100% | Khẩu hiệu, ngày tháng hoặc "Hẹn gặp lại ở trận sau"; đứng hình chốt lại, không mờ dần (fade out) |
 
-90 秒与 180 秒按同一占比换算。
+Các bản 90 giây và 180 giây quy đổi theo cùng tỷ lệ phần trăm này.
 
-三条硬约束：一条片子只喊一句口号；峰值给集体镜头，前后各留一拍安静；不攻击对手、不引战。
+Ba ràng buộc cứng: một video chỉ hô duy nhất một câu khẩu hiệu; đẩy cao trào cho cảnh tập thể, chừa một nhịp tĩnh lặng ở cả trước và sau cao trào; không công kích đối thủ, không kích động gây chiến.
 
-## 五、资产清单
+## 5. Danh mục tài nguyên (Asset)
 
-| 资产 | 要不要 | 合格标准 |
+| Tài nguyên | Có cần không | Tiêu chuẩn đạt |
 |---|---|---|
-| 看台与远征素材 | 必须 | 按看台、街头、远征、家庭分类 |
-| 口号与字样 | 必须 | 统一字形字号；后期贴，不交给模型画 |
-| 球迷组织标识 | 有就要 | 矢量图形，后期合成 |
-| 音乐与助威歌 | 必须 | 节拍与合唱段落清楚 |
+| Tư liệu khán đài và đi sân khách | Bắt buộc | Phân loại theo khán đài, đường phố, chuyến đi sân khách, gia đình |
+| Khẩu hiệu và dòng chữ | Bắt buộc | Thống nhất kiểu chữ và cỡ chữ; ghép ở khâu hậu kỳ, không giao cho mô hình AI vẽ |
+| Biểu tượng hội cổ động viên | Có thì cần | Đồ họa vector, ghép ở khâu hậu kỳ |
+| Âm nhạc và bài hát cổ vũ | Bắt buộc | Nhịp phách và đoạn đồng ca rõ ràng |
 
-生成只补氛围镜（空场、灯光、旗帜、原创插画风格的看台），不生成真实球员脸，不插在真人特写中间。
+Tạo sinh AI chỉ dùng để bổ sung các cảnh bầu không khí (sân trống, ánh đèn, cờ phướn, khán đài phong cách tranh minh họa gốc), không tạo sinh gương mặt cầu thủ thật, không chèn vào giữa các cảnh cận mặt người thật.
 
-## 六、方法论调用
+## 6. Vận dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、五 | 不写剧本，写一句口号 + 3–5 个记忆点，每个记忆点标素材来源 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一 | 不建角色板；只做口号字卡、日期落版、字幕模板 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 七；[光与色](../../methods/lightingAndColor.md) 七；[提示词写法](../../methods/promptWriting.md) 二 | 只写氛围补镜，一条一句交付目标；与实拍素材同一调色 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先排记忆点，再看缺哪种氛围补镜 |
-| S6 | [声音](../../methods/sound.md) 二、六 | 现场声优先，音乐让路；合唱段不加字幕盖住 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) Phần 1, 5 | Không viết kịch bản văn học, viết một câu khẩu hiệu + 3–5 điểm ghi nhớ, mỗi điểm ghi nhớ ghi rõ nguồn tư liệu |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) Phần 1 | Không dựng bảng nhân vật; chỉ làm thẻ chữ khẩu hiệu, bảng chốt ngày tháng, mẫu phụ đề |
+| S4 | [Thiết kế cảnh quay](../../methods/shotDesign.md) Phần 7; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) Phần 7; [Cách viết Prompt](../../methods/promptWriting.md) Phần 2 | Chỉ viết Prompt cho cảnh bổ sung bầu không khí, mỗi dòng một mục tiêu bàn giao rõ ràng; chỉnh màu đồng nhất với tư liệu quay thật |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) Phần 3 | Sắp xếp các điểm ghi nhớ trước, sau đó xem còn thiếu loại cảnh bầu không khí nào thì mới bổ sung |
+| S6 | [Âm thanh](../../methods/sound.md) Phần 2, 6 | Ưu tiên âm thanh hiện trường, nhạc nền nhường đường; đoạn đồng ca không thêm phụ đề che mất |
 
-本类目用不上：故事与剧作、表演与动作、分段与装配。
+Thể loại này không dùng đến: Cốt truyện và biên kịch, Diễn xuất và chuyển động, Phân đoạn và lắp ghép.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定时长、情绪落点与一句口号 | 规格表 |
-| S1 | 一句口号 + 记忆点 | 脚本 |
-| S2 | 看台、远征、音乐、标识盘点 | 素材表 |
-| S3 | 口号字卡、日期落版、字幕模板 | 模板 |
-| S4 | 氛围补镜提示词（可空） | 补镜清单 |
-| S5 | 排记忆点 → 补镜 | 粗剪 |
-| S6 | 现场声、音乐、口号字幕 | 混音版 |
-| S7 | 按第八节验收 | 成片 |
+| S0 | Chốt thời lượng, điểm rơi cảm xúc và một câu khẩu hiệu | Bảng quy cách |
+| S1 | Một câu khẩu hiệu + các điểm ghi nhớ | Kịch bản |
+| S2 | Kiểm kê tư liệu khán đài, đi sân khách, âm nhạc, biểu tượng | Bảng tư liệu |
+| S3 | Thẻ chữ khẩu hiệu, bảng chốt ngày tháng, mẫu phụ đề | Bộ mẫu (Template) |
+| S4 | Prompt cảnh bổ sung bầu không khí (có thể để trống) | Danh sách cảnh bổ sung |
+| S5 | Sắp xếp điểm ghi nhớ → bổ sung cảnh | Bản dựng thô (rough cut) |
+| S6 | Âm thanh hiện trường, âm nhạc, phụ đề khẩu hiệu | Bản hòa âm (mix) |
+| S7 | Nghiệm thu theo Mục 8 | Thành phẩm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 没有生成的真实球员脸
-- [ ] 口号与日期逐字校过；全片只有一句口号
-- [ ] 峰值给集体镜头，前后各留一拍安静
-- [ ] 时长与五段占比按表
+- [ ] Không có gương mặt cầu thủ thật được tạo sinh bằng AI
+- [ ] Khẩu hiệu và ngày tháng đã rà soát từng chữ một; toàn video chỉ có một câu khẩu hiệu
+- [ ] Đỉnh cao trào dành cho cảnh tập thể, có chừa một nhịp tĩnh lặng ở trước và sau đó
+- [ ] Thời lượng và tỷ lệ năm phân đoạn đúng theo bảng
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 球员脸"像又不对" | 用生成替代真人 | 删掉，用背影、剪影、远景代替 |
-| 情绪一直顶，看完没感觉 | 没有落点与呼吸 | 峰值给集体镜头，前后留安静 |
-| 合唱被配乐盖住 | 配乐推太满 | 合唱段压低配乐，留现场原声做主轨 |
+| Mặt cầu thủ "na ná nhưng lại không đúng" | Dùng AI tạo sinh thay cho người thật | Xóa bỏ, thay bằng cảnh quay từ phía sau lưng, bóng ngược sáng (silhouette), toàn cảnh xa |
+| Cảm xúc cứ căng đét từ đầu đến cuối, xem xong không đọng lại gì | Không có điểm rơi và khoảng thở | Dành cao trào cho cảnh tập thể, chừa khoảng tĩnh lặng trước và sau đó |
+| Tiếng đồng ca bị nhạc nền lấn át | Đẩy nhạc nền quá to | Hạ nhạc nền ở đoạn đồng ca, giữ âm thanh gốc hiện trường làm đường tiếng chính |
 
-## 十、示例
+## 10. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："我们球迷协会想给主场最后一场做个应援视频。"
-- 落值：短版 30 秒；落点是"燃"；素材是会员拍的看台与远征照片。
+- Yêu cầu: "Hội cổ động viên chúng tôi muốn làm một video cổ vũ cho trận sân nhà cuối cùng."
+- Giá trị chốt: Bản ngắn 30 giây; điểm rơi cảm xúc là "bùng cháy"; tư liệu là ảnh khán đài và ảnh đi sân khách do hội viên chụp.
 
-记忆点清单（S1 的产物）：
-- 记忆点 1：远征大巴上的合唱
-- 记忆点 2：看台上一位白发老球迷
-- 记忆点 3：一个孩子第一次进球场的背影
+Danh sách điểm ghi nhớ (đầu ra của S1):
+- Điểm ghi nhớ 1: Màn đồng ca trên xe buýt đi cổ vũ sân khách
+- Điểm ghi nhớ 2: Một cổ động viên lớn tuổi tóc bạc trên khán đài
+- Điểm ghi nhớ 3: Bóng lưng một em nhỏ lần đầu tiên bước vào sân vận động
 
-结构落地：0–3 秒雨里举着的一条围巾；3–9 秒"北看台，十年"；9–21 秒三个瞬间依次切入；21–27 秒全场围巾同时举起；27–30 秒口号"我们一直在"，停住。
+Triển khai cấu trúc: 0–3 giây một chiếc khăn quàng giơ cao trong mưa; 3–9 giây "Khán đài Bắc, mười năm"; 9–21 giây ba khoảnh khắc lần lượt cắt vào; 21–27 giây cả sân đồng loạt giơ cao khăn quàng; 27–30 giây khẩu hiệu "Chúng tôi luôn ở đây", đứng hình chốt lại.
 
-最容易错的一处：从头到尾音乐顶满。在 21 秒集体合唱起势前留半秒安静，爆发力才出来。
+Chỗ dễ sai nhất: Đẩy nhạc căng hết cỡ từ đầu đến cuối. Phải chừa nửa giây tĩnh lặng trước khi đoạn đồng ca tập thể bùng lên ở giây thứ 21 thì sức bùng nổ mới bật ra được.

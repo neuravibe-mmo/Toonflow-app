@@ -1,188 +1,188 @@
-# 资产设计
+# Thiết kế tài nguyên
 
-视频的一致性上限由资产决定，不由提示词决定。本文管：**哪些东西值得做成资产、怎么从剧情推导设计、板怎么设计、参考怎么分工、怎么测、怎么改**。
+Giới hạn tối đa về tính nhất quán của video do tài nguyên (asset) quyết định, không phải do Prompt quyết định. Tài liệu này quy định: **những gì đáng làm thành tài nguyên, cách suy luận thiết kế từ kịch bản, cách thiết kế bảng tham chiếu (sheet), cách phân chia vai trò ảnh tham chiếu, cách kiểm thử và cách chỉnh sửa**.
 
-资产只管本色与表面：衣服、毛发、墙体、道具的固有颜色与纹理；镜头里的受光与调色不归资产。
+Tài nguyên chỉ phụ trách màu gốc và bề mặt: màu sắc và chất liệu vốn có của trang phục, tóc lông, tường vách, đạo cụ; ánh sáng chiếu vào và chỉnh màu trong từng cảnh quay không thuộc phạm vi tài nguyên.
 
-不用读本文的情况：已有资产够用直接复用；单镜、无参考、不需要跨镜一致；纯文生视频。本方法不要求补人物生平、概念册，也不画用不上的视角。
+Trường hợp không cần đọc tài liệu này: tài nguyên hiện có đã đủ dùng để tái sử dụng trực tiếp; cảnh đơn, không dùng ảnh tham chiếu, không cần nhất quán xuyên suốt các cảnh; thuần tạo video từ văn bản (Text-to-Video). Phương pháp này không yêu cầu bổ sung tiểu sử nhân vật, sách concept, cũng không vẽ những góc nhìn không dùng đến.
 
-## 一、识别：哪些要做成资产
+## 1. Nhận diện: Những gì cần làm thành tài nguyên
 
-**三条同时满足才做**：实际入画、参与可见行动、需要复用或单独引用。
+**Chỉ làm khi đáp ứng đồng thời ba điều kiện**: thực sự xuất hiện trong khung hình, tham gia vào hành động hữu hình, cần tái sử dụng hoặc tham chiếu riêng.
 
-不单独立资产：只在对白里被提到的人或物；偶发装饰、背景路人；纯声音角色（只留声音身份，不做肖像）；瞬时表情、转身、局部特写。
+Không tách riêng thành tài nguyên: người hoặc vật chỉ được nhắc đến trong lời thoại; vật trang trí ngẫu nhiên, người qua đường làm nền; nhân vật chỉ có giọng nói (chỉ giữ danh tính giọng nói, không tạo chân dung); biểu cảm thoáng qua, quay người, cận cảnh cục bộ.
 
-- **关键道具由用途定，不由动作定。** 杯子被拿起来不会自动变成资产；剧情靠它传递信息、触发事件或完成关键交互，且后面还要复用，才做。
-- **变体什么时候建**：换装、持续伤势、明显污损、身体变化、固定物件遗失——会影响后续辨认的才建。沿剧情记成"原状态 → 触发事件 → 新状态 → 持续区间"。瞬时情绪不建变体。
-- **地点什么时候另立**：同一地点多次使用、取景变近、人物跨区域行动，都只需要一张空间母版加子区域；真正发生破损、陈设移动、天气变化时另记状态。不因同属一栋楼就强行合并，也不因换了机位就重做。
-- **群像先分级**：一个无名人物、确定人数的小群体、还是数量较大的群体。剧情人数和设计样本数分开记。
-- **单集人物**：只在一集里出现、有脸有戏的人，不进素材库。跨两条以上片段出镜，做一张单集参考图（命名带集号，如“客户-第1集”），保证这几条是同一张脸；只在一条里出现，不做图，在提示词里用文字写清外观。出镜几条要等分条定了再数：资产表写在分条之前，单集人物先标“待分条后定”，分条后回资产表按实际条数改掉，不留“待定”。后面几集还会出场的，不算单集人物，按常驻角色做。
-- **画面里的号码**：电话、车牌、门牌、楼号、单号这类入画号码，全片在剧本、资产表、提示词里用同一个写法，汉字和阿拉伯数字也算两种写法（“四零三”和“403”），选一种。
-- **声音角色**：只以画外音、旁白出现的角色，保留声音身份、台词出处与声线描述（年龄与口音、音高音色、语速与说话方式、情绪怎么变）。有对白不等于必须有外部音色样本：模型支持原生声音时，用已确认的文字声线即可。
+- **Đạo cụ then chốt được xác định theo công dụng, không phải theo động tác.** Một chiếc cốc được nhấc lên không tự động trở thành tài nguyên; chỉ khi kịch bản dựa vào nó để truyền đạt thông tin, kích hoạt sự kiện hoặc hoàn thành tương tác then chốt, và về sau còn dùng lại, thì mới làm.
+- **Khi nào cần tạo biến thể**: thay trang phục, vết thương kéo dài, hư hỏng/bẩn rõ rệt, biến đổi cơ thể, mất vật dụng cố định — chỉ những thay đổi ảnh hưởng đến việc nhận diện về sau mới tạo biến thể. Ghi lại dọc theo kịch bản theo dạng "Trạng thái ban đầu → Sự kiện kích hoạt → Trạng thái mới → Khoảng duy trì". Cảm xúc nhất thời không tạo biến thể.
+- **Khi nào cần tách riêng địa điểm**: cùng một địa điểm được dùng nhiều lần, góc lấy khung hình lại gần hơn, nhân vật di chuyển qua lại giữa các khu vực thì chỉ cần một bản gốc không gian (spatial master) kèm các tiểu khu vực; chỉ ghi nhận trạng thái riêng khi thực sự xảy ra hư hại, dịch chuyển bài trí hoặc thay đổi thời tiết. Không gộp gượng ép chỉ vì cùng thuộc một tòa nhà, cũng không làm lại từ đầu chỉ vì đổi góc máy.
+- **Nhóm nhân vật phải phân cấp trước**: một nhân vật vô danh, một nhóm nhỏ có số lượng xác định, hay một đám đông số lượng lớn. Số lượng nhân vật trong kịch bản và số lượng mẫu thiết kế phải ghi tách riêng.
+- **Nhân vật xuất hiện trong một tập**: người chỉ xuất hiện trong một tập phim, có lộ mặt và có diễn xuất, không đưa vào thư viện tài nguyên dùng chung. Nếu xuất hiện xuyên suốt từ hai phân đoạn trở lên, làm một ảnh tham chiếu riêng cho tập đó (đặt tên kèm số tập, ví dụ "Khách hàng - Tập 1") để đảm bảo các phân đoạn này giữ cùng một khuôn mặt; nếu chỉ xuất hiện trong đúng một phân đoạn, không tạo ảnh mà mô tả rõ ngoại hình bằng văn bản trong Prompt. Số lượng phân đoạn xuất hiện phải chờ chia phân đoạn xong mới đếm: nếu bảng tài nguyên được lập trước khi chia phân đoạn, nhân vật một tập tạm ghi "Chờ chốt sau khi chia phân đoạn", sau khi chia xong quay lại bảng tài nguyên sửa theo số phân đoạn thực tế, không để lại trạng thái "Chờ chốt". Nhân vật còn tiếp tục xuất hiện ở các tập sau không tính là nhân vật một tập, mà làm theo quy chuẩn nhân vật thường trực.
+- **Các dãy số xuất hiện trong khung hình**: số điện thoại, biển số xe, số nhà, số tòa nhà, mã đơn hàng khi lên hình phải dùng thống nhất một cách viết xuyên suốt toàn phim từ kịch bản, bảng tài nguyên đến Prompt; viết bằng chữ và viết bằng chữ số Ả Rập cũng tính là hai cách viết khác nhau ("bốn không ba" và "403"), phải chọn một.
+- **Nhân vật giọng nói**: nhân vật chỉ xuất hiện dưới dạng lồng tiếng ngoài hình (`OS`) hoặc dẫn chuyện (`VO`), giữ lại danh tính giọng nói, trích dẫn lời thoại và mô tả chất giọng (độ tuổi và giọng vùng miền, cao độ và âm sắc, tốc độ nói và cách nhả chữ, biến chuyển cảm xúc). Có lời thoại không đồng nghĩa bắt buộc phải có mẫu âm sắc bên ngoài: khi model hỗ trợ giọng nói gốc, chỉ cần dùng mô tả chất giọng bằng văn bản đã xác nhận là đủ.
 
-## 二、盘点与资产表
+## 2. Kiểm kê và Bảng tài nguyên
 
-盘点时顺手做四件事：合并同一身份的别名；记下出处（场次、事件、片段）与适用范围；标出哪些是原文已有、哪些是提案；标出哪些已有旧图可用。旧图真实可读且够用的，直接复用，不为统一版式重做。不能只为第一条片段准备完，就说全片齐备。
+Khi kiểm kê, tiện tay làm luôn bốn việc: gộp các tên gọi khác nhau của cùng một danh tính; ghi lại xuất xứ (cảnh, sự kiện, phân đoạn) và phạm vi áp dụng; đánh dấu phần nào đã có trong nguyên tác, phần nào là đề xuất bổ sung; đánh dấu ảnh cũ nào sẵn có dùng được. Ảnh cũ nếu rõ ràng, đọc được đúng đặc điểm và đủ dùng thì tái sử dụng trực tiếp, không vẽ lại chỉ để đồng nhất bố cục. Không thể chỉ chuẩn bị xong cho phân đoạn đầu tiên rồi tuyên bố cả phim đã đầy đủ tài nguyên.
 
-资产表可以并进现有制作文档，每项至少留：
+Bảng tài nguyên có thể gộp vào tài liệu sản xuất hiện có, mỗi mục tối thiểu phải có các trường sau:
 
-| 字段 | 内容 |
+| Trường | Nội dung |
 |---|---|
-| 标识与名称 | 稳定 ID、名称 |
-| 类型与状态 | 角色 / 场景 / 道具；母版或变体 |
-| 出处与范围 | 场次、事件、片段，或指定设计用途 |
-| 锚点与保持项 | 外观或结构锚点；必须保持的、允许变化的 |
-| 已有文件 | 实际位置；缺就写缺 |
-| 本次处理 | 复用 / 补图 / 做变体 |
-| 状态 | 待设计 / 待生成 / 待验收 / 已采用 |
+| Mã định danh và tên | ID ổn định, tên gọi |
+| Loại và trạng thái | Nhân vật / Bối cảnh / Đạo cụ; bản gốc hoặc biến thể |
+| Xuất xứ và phạm vi | Cảnh, sự kiện, phân đoạn hoặc mục đích thiết kế chỉ định |
+| Điểm neo và mục giữ cố định | Điểm neo ngoại hình hoặc cấu trúc; phần bắt buộc giữ nguyên, phần cho phép thay đổi |
+| Tệp hiện có | Đường dẫn thực tế; nếu thiếu ghi là thiếu |
+| Hướng xử lý đợt này | Tái sử dụng / Bổ sung ảnh / Tạo biến thể |
+| Trạng thái | Chờ thiết kế / Chờ tạo ảnh / Chờ nghiệm thu / Đã áp dụng |
 
-每项设计压缩成一句话：**对象身份、识别锚点、结构关系、当前状态、允许变化**。推导过程留在资产条目，不整段塞进生成提示词。
+Mỗi mục thiết kế cô đọng thành một câu: **danh tính đối tượng, điểm neo nhận diện, quan hệ cấu trúc, trạng thái hiện tại, phạm vi cho phép thay đổi**. Quá trình suy luận giữ lại trong mục tài nguyên, không nhồi nguyên đoạn vào Prompt tạo ảnh.
 
-## 三、设计：从剧情事实推导
+## 3. Thiết kế: Suy luận từ dữ kiện kịch bản
 
-入口不是"给每个人填满外貌字段"，是**观众需要认出什么、人物实际要做什么**。按三层走：
+Điểm khởi đầu không phải là "điền kín mọi trường ngoại hình cho từng người", mà là **khán giả cần nhận ra điều gì, nhân vật thực tế phải làm gì**. Triển khai theo ba tầng:
 
-| 层 | 从材料里找 | 怎么用 |
+| Tầng | Tìm từ tài liệu gốc | Cách sử dụng |
 |---|---|---|
-| 事实 | 已写明的年龄、外貌、服装、物件、伤势、空间、事件 | 直接继承，留出处 |
-| 约束 | 时代、地域、媒介、身份关系、行动方式、能力边界 | 排除不相容的方案，不扩写成新经历 |
-| 提案 | 为辨认、行动或制作必须补的轮廓、结构、配色、材质 | 标明是提案和理由，不新增能力、秘密、剧情线索 |
+| Dữ kiện | Độ tuổi, ngoại hình, trang phục, đồ vật, vết thương, không gian, sự kiện đã viết rõ | Kế thừa trực tiếp, ghi rõ xuất xứ |
+| Ràng buộc | Thời đại, vùng miền, chất liệu thể hiện, quan hệ thân phận, phương thức hành động, giới hạn năng lực | Loại trừ các phương án không tương thích, không tự ý bịa thêm tiểu sử mới |
+| Đề xuất | Đường nét khối dáng, cấu trúc, phối màu, chất liệu bắt buộc bổ sung để dễ nhận diện, hành động hoặc sản xuất | Ghi rõ là đề xuất kèm lý do, không thêm năng lực, bí mật hay manh mối kịch bản mới |
 
-每项设计留一句依据（"短衣摆：便于已写明的攀爬，提案"）。
+Mỗi chi tiết thiết kế giữ lại một câu căn cứ ("Vạt áo ngắn: thuận tiện cho cảnh leo trèo đã viết trong kịch bản, đề xuất").
 
-### 角色
+### Nhân vật
 
-先一句话说清他在当前戏里的功能（"负责带路，却不肯交出钥匙"），不用好人坏人决定长相。然后按顺序推，后一步要能解释前一步：
+Trước tiên dùng một câu nói rõ chức năng của nhân vật trong phân cảnh hiện tại ("Chịu trách nhiệm dẫn đường, nhưng lại không chịu giao chìa khóa"), không lấy tiêu chí người tốt hay kẻ xấu để quyết định ngoại hình. Sau đó suy luận theo trình tự, bước sau phải giải thích được cho bước trước:
 
-1. **行为需求**：要跑、爬、躲、久坐还是精细操作；衣摆、袖口、鞋、携带位置撑不撑得住
-2. **远处辨认**：比例、轮廓、发型或头部特征，常用景别下认得出
-3. **近处辨认**：少量稳定的面部、表皮或毛发特征；不靠堆首饰和伤疤造身份
-4. **身份与环境**：服装层次、工艺、使用痕迹符合时代、生活方式、当地环境
-5. **同场关系**：常同框的人并排看，轮廓、体量、明度、色块会不会混
-6. **媒介适配**：二维保轮廓与色块；三维强调体积与材质差异；写实看剪裁与佩戴是否可信
+1. **Nhu cầu hành động**: cần chạy, leo trèo, ẩn nấp, ngồi lâu hay thao tác tinh vi; vạt áo, cổ tay áo, giày dép, vị trí mang đồ có đáp ứng được không
+2. **Nhận diện từ xa**: tỷ lệ, đường nét tổng thể (silhouette), kiểu tóc hoặc đặc điểm vùng đầu, có nhận ra được ở các cỡ cảnh thường dùng không
+3. **Nhận diện từ gần**: một lượng nhỏ đặc điểm ổn định trên gương mặt, bề mặt da hoặc tóc lông; không dùng cách chồng chất trang sức và sẹo để tạo danh tính
+4. **Thân phận và môi trường**: tầng lớp trang phục, kỹ nghệ chế tác, dấu vết sử dụng phải khớp với thời đại, lối sống và môi trường địa phương
+5. **Quan hệ đồng khung hình**: đặt những nhân vật thường đứng chung một khung hình cạnh nhau để xem đường nét khối dáng, tỷ trọng cơ thể, độ sáng tối và mảng màu có bị lẫn vào nhau không
+6. **Thích ứng chất liệu thể hiện**: phong cách 2D giữ độ rõ của khối dáng và mảng màu; 3D nhấn mạnh thể tích và sự khác biệt chất liệu; phong cách tả thực xem xét độ tin cậy của đường cắt may và cách đeo mang phụ kiện
 
-通常先改善最影响识别的一项，不必同时放大轮廓、提高饱和、加饰物。性格约束选择，不等于身体特征：谨慎不必瘦削，强硬不必方脸。当场紧张、怒视、弯腰归镜头表演，不进资产。
+Thông thường hãy cải thiện yếu tố ảnh hưởng mạnh nhất đến khả năng nhận diện trước, không cần đồng thời phóng đại khối dáng, tăng độ bão hòa màu và gắn thêm phụ kiện. Tính cách chỉ ràng buộc sự lựa chọn, không đồng nghĩa với đặc điểm cơ thể: thận trọng không nhất thiết phải gầy gò, cứng rắn không nhất thiết phải mặt vuông. Sự căng thẳng, ánh mắt giận dữ, dáng khom lưng tại thời điểm diễn xuất thuộc về phần diễn xuất của cảnh quay, không đưa vào tài nguyên.
 
-- **出场 3 秒身份可读**：连载短剧与漫剧的主要角色，要在第一次亮相的 3 秒内靠剪影、衣着阶层感、职业痕迹或一件标志配饰让人认出他的处境与身份，不靠字幕条解释。
-- **表里反差按状态分层**：角色有"公开身份 vs 隐藏底牌"或表里反差时，常态板只画公开身份的外观，最多留一处不抢戏的细节伏笔（指节旧茧、袖口压痕、不合阶层的旧物）；底牌揭开后的造型另建变体，不把两层身份叠在同一张常态板上。
-- **漫剧主色错开、特效不进常态板**：非写实漫剧高度靠发色、主次色块和剪影认人，常驻角色主色互不撞色；能力触发时的发光、气场、特效留给具体镜头或变体状态，不画进常态角色板。
+- **Nhận diện thân phận trong 3 giây đầu xuất hiện**: nhân vật chính trong phim ngắn nhiều tập và truyện tranh động (motion comic) phải giúp người xem nhận ra hoàn cảnh và thân phận ngay trong 3 giây đầu tiên lộ diện thông qua dáng bóng (silhouette), cảm giác tầng lớp của trang phục, dấu vết nghề nghiệp hoặc một món phụ kiện đặc trưng, không dựa vào thanh phụ đề giải thích.
+- **Phân tầng tương phản trong - ngoài theo trạng thái**: khi nhân vật có "thân phận công khai vs lá bài ẩn giấu" hoặc sự tương phản trong - ngoài, bảng trạng thái thường nhật chỉ vẽ ngoại hình của thân phận công khai, tối đa giữ một chi tiết gài cắm tinh tế không lấn át tổng thể (vết chai cũ ở đốt ngón tay, nếp hằn ở cổ tay áo, món đồ cũ lệch tầng lớp); tạo hình sau khi lật bài tạo riêng thành biến thể, không gộp hai lớp thân phận lên cùng một bảng thường nhật.
+- **Màu chủ đạo lệch tông trong truyện tranh động, không đưa hiệu ứng vào bảng thường nhật**: truyện tranh động phi tả thực dựa rất nhiều vào màu tóc, mảng màu chính - phụ và dáng bóng để nhận diện nhân vật, màu chủ đạo của các nhân vật thường trực không được trùng nhau; ánh sáng phát ra, khí trường, hiệu ứng khi kích hoạt năng lực để dành cho từng cảnh quay cụ thể hoặc trạng thái biến thể, không vẽ vào bảng nhân vật thường nhật.
 
-**两个人长得像时**，先做"谁是谁"：用体量、衣着、站位这些可见差异把两人分开，并在资产与提示词里都声明不混、不换。这是最容易换脸的地方。
+**Khi hai người có ngoại hình giống nhau**, trước hết phải giải quyết vấn đề "ai là ai": dùng các khác biệt hữu hình như vóc dáng, trang phục, vị trí đứng để tách bạch hai người, đồng thời khai báo rõ trong cả tài nguyên lẫn Prompt là không trộn lẫn, không hoán đổi. Đây là chỗ dễ bị tráo mặt nhất.
 
-**动物**按既定身体结构和自然姿态适配，不因套模板长出额外器官。
+**Động vật** phải thích ứng theo cấu trúc cơ thể và tư thế tự nhiên vốn có, không để việc áp mẫu khiến động vật mọc thêm bộ phận dư thừa.
 
-### 场景
+### Bối cảnh
 
-先有**空间母版**，再谈取景。母版固定地点的完整边界、结构与关系；子区域只从母版里取一部分。
+Phải có **bản gốc không gian (spatial master)** trước rồi mới bàn đến góc lấy khung hình. Bản gốc cố định đầy đủ ranh giới, cấu trúc và mối quan hệ của địa điểm; tiểu khu vực chỉ trích xuất một phần từ trong bản gốc.
 
-1. 列出这场必须发生的进入、停留、交互、离开，找出空间要承担的任务
-2. 用稳定锚点定空间：入口、窗、柜台、楼梯、地形边界；多扇门窗给能区分的名称
-3. 写锚点的相邻、相对、连通、高差，再落普通陈设，保留必要数量与尺度
-4. 检查主行动路径：家具不能堵死必经路线，也不能为方便运镜凭空加门
-5. 母版里的局部命名成子区域，记边界、父级、沿用的陈设
-6. 真正破损、陈设移动、天气影响时另记状态；取景外的物件继续存在
+1. Liệt kê các hành động bắt buộc phải diễn ra trong cảnh như đi vào, dừng lại, tương tác, rời đi để xác định nhiệm vụ mà không gian phải đảm nhiệm
+2. Dùng các điểm neo ổn định để định hình không gian: lối vào, cửa sổ, quầy hàng, cầu thang, ranh giới địa hình; nếu có nhiều cửa ra vào hoặc cửa sổ thì đặt tên phân biệt được
+3. Viết rõ quan hệ liền kề, đối diện, thông nhau, chênh lệch độ cao giữa các điểm neo, sau đó mới đặt đồ bài trí thông thường, giữ đúng số lượng và tỷ lệ kích thước cần thiết
+4. Kiểm tra tuyến hành động chính: đồ đạc không được chắn mất lối đi bắt buộc, cũng không được tự ý thêm cửa mới chỉ để tiện di chuyển máy quay
+5. Đặt tên các khu vực cục bộ trong bản gốc thành tiểu khu vực, ghi rõ ranh giới, cấp cha và các đồ bài trí được kế thừa
+6. Khi thực sự xảy ra hư hại, dịch chuyển bài trí hoặc tác động thời tiết thì ghi nhận thành trạng thái riêng; các vật thể nằm ngoài khung hình vẫn tiếp tục tồn tại
 
-关系用锚点写（"入口正对柜台，侧窗下有长桌，桌与柜台之间够两人错身"），少用没有参照的左右。换个取景，不能把原来的长桌换成更上镜的圆桌。**一张图只允许一个地点**；地点过宽时声明"本段只出现其中这一部分"。
+Mối quan hệ viết theo điểm neo ("Lối vào đối diện thẳng quầy thu ngân, dưới cửa sổ bên có bàn dài, khoảng cách giữa bàn và quầy đủ để hai người lách qua nhau"), hạn chế dùng trái/phải không có vật quy chiếu. Đổi góc lấy khung hình không được phép biến chiếc bàn dài ban đầu thành bàn tròn chỉ vì lên hình đẹp hơn. **Một bức ảnh chỉ được phép chứa một địa điểm**; khi địa điểm quá rộng, phải khai báo rõ "Đoạn này chỉ xuất hiện phần này trong tổng thể".
 
-### 道具
+### Đạo cụ
 
-1. 摘出已定功能：观众要认出什么、人物必须怎么用、哪个状态变化推动事件
-2. 从使用动作倒推结构：抓握位置、开合关系、连接方式、可见信息区、必要尺度
-3. 选与时代、环境、操作相容的材质工艺
-4. 使用痕迹放在有理由的部位：常按的按钮、常握的边缘；不均匀撒满划痕
-5. 写清完整态与必要的变化态，其余保持一致
+1. Trích xuất các công năng đã chốt: khán giả cần nhận ra điều gì, nhân vật bắt buộc sử dụng ra sao, sự thay đổi trạng thái nào thúc đẩy diễn biến sự kiện
+2. Suy ngược cấu trúc từ động tác sử dụng: vị trí cầm nắm, cơ chế đóng mở, cách thức liên kết, vùng hiển thị thông tin nhìn thấy được, kích thước cần thiết
+3. Chọn chất liệu và kỹ nghệ chế tác phù hợp với thời đại, môi trường và thao tác sử dụng
+4. Đặt dấu vết sử dụng ở những vị trí hợp lý: nút hay bấm, mép hay cầm nắm; không rải vết trầy xước đều khắp bề mặt
+5. Ghi rõ trạng thái nguyên vẹn và các trạng thái biến đổi cần thiết, các phần còn lại giữ nhất quán
 
-先查它是否已在角色造型或场景陈设里出现过，沿用同一设计。只在剧情已给出时写密码、铭文、印章；未知信件的内文不能由美术补成答案。物件显眼程度服从揭示时机，不提前暴露本该藏住的证据。
+Kiểm tra trước xem đạo cụ đó đã từng xuất hiện trong tạo hình nhân vật hay bài trí bối cảnh chưa, nếu có phải kế thừa cùng một thiết kế. Chỉ ghi mật mã, chữ khắc, con dấu khi kịch bản đã cung cấp sẵn; nội dung bên trong bức thư chưa hé lộ không được để bộ phận mỹ thuật tự ý điền thành đáp án. Mức độ nổi bật của đồ vật phải tuân theo thời điểm tiết lộ, không làm lộ sớm bằng chứng lẽ ra đang phải giấu kín.
 
-### 群像
+### Quần thể / Nhóm nhân vật
 
-先定共同项：身份、衣着年代、材质工艺、配色范围、与主体的关系；再挑覆盖真实差异的样本（年龄、体量、职责服装）。小群体里每人要持续辨认的，给稳定标识与个人资产；大群体只定义允许出现的外观范围，不让三个样本变成剧情全部人数。
+Trước hết chốt các điểm chung: thân phận, niên đại trang phục, chất liệu chế tác, dải phối màu, mối quan hệ với nhân vật chính; sau đó chọn ra các mẫu đại diện bao phủ được sự khác biệt thực tế (độ tuổi, vóc dáng, trang phục theo nhiệm vụ). Trong nhóm nhỏ, những ai cần được nhận diện xuyên suốt thì cấp dấu hiệu nhận biết ổn định và tài nguyên cá nhân; với đám đông lớn chỉ định nghĩa dải ngoại hình được phép xuất hiện, không để ba mẫu thiết kế biến thành toàn bộ quân số của kịch bản.
 
-## 四、板怎么设计
+## 4. Thiết kế bảng tham chiếu (Sheet)
 
-三类板各管一件事，混在一起会互相污染：**角色板只交身份，地点板只交空间，道具板只交物件。** 资产图是跨镜长期引用的参考，不是某一镜的首帧；一套资产一个固定版本，全片每镜引用同一张。
+Ba loại bảng phụ trách riêng từng việc, trộn lẫn vào nhau sẽ gây nhiễu chéo: **bảng nhân vật chỉ giao nộp danh tính, bảng địa điểm chỉ giao nộp không gian, bảng đạo cụ chỉ giao nộp đồ vật.** Ảnh tài nguyên là tài liệu tham chiếu dài hạn xuyên suốt nhiều cảnh quay, không phải khung hình đầu (`first frame`) của một cảnh quay cụ thể; một bộ tài nguyên chỉ có một phiên bản cố định, mọi cảnh trong toàn phim đều tham chiếu cùng một ảnh đó.
 
-### 角色板
+### Bảng nhân vật
 
-默认版式：一张横排板，头部特写、正面全身、右侧 90° 全身、背面全身。设计上的要点：
+Bố cục mặc định: một bảng xếp ngang gồm cận cảnh đầu, toàn thân chính diện, toàn thân góc nghiêng phải 90°, toàn thân mặt sau. Các điểm trọng yếu khi thiết kế:
 
-- 多面板是同一身份、同一状态，换角度还是同一个人。
-- 特写给两张：一张无表情、一张微笑，**同一副牙齿与下颌**，否则一笑就换人。
-- 写实与三维用中性灰无缝背景、柔和均匀的漫射光；二维用符合画风的平涂背景。不写"影棚"，免得器材和主光被画进画面。
-- **板上不要边缘光。** 那圈光会被带进每一个镜头，人物不再对真实光源作反应。
-- **双手空着。** 在板里出生的道具永远放不下；每件道具都是独立资产。
-- 已经发生换脸时的单例技巧：把全身面板的头去掉，让特写成为脸的唯一来源。默认不这么做，用了要在版式说明里写明例外。
+- Nhiều ô hình trên bảng là cùng một danh tính, cùng một trạng thái, đổi góc nhìn vẫn phải là cùng một người.
+- Cận cảnh cung cấp hai tấm: một tấm không biểu cảm, một tấm mỉm cười, **cùng một hàm răng và xương hàm dưới**, nếu không cứ cười lên là đổi thành người khác.
+- Phong cách tả thực và 3D dùng nền xám trung tính liền mạch, ánh sáng khuếch tán dịu nhẹ và đồng đều; 2D dùng nền tô phẳng phù hợp với nét vẽ. Không viết từ "studio chụp ảnh" để tránh việc đèn đóm, thiết bị và nguồn sáng chính bị vẽ vào khung hình.
+- **Tuyệt đối không dùng ánh sáng viền (rim light) trên bảng tham chiếu.** Vòng sáng đó sẽ bị mang theo vào mọi cảnh quay, khiến nhân vật không còn phản ứng đúng với nguồn sáng thực tế của cảnh nữa.
+- **Hai tay để trống.** Đạo cụ sinh ra ngay trên bảng nhân vật sẽ không bao giờ bỏ xuống được; mỗi món đạo cụ là một tài nguyên độc lập.
+- Mẹo xử lý cá biệt khi đã xảy ra lỗi tráo mặt: bỏ phần đầu ở các ô toàn thân, để ảnh cận cảnh trở thành nguồn tham chiếu khuôn mặt duy nhất. Mặc định không làm cách này, nếu buộc phải dùng phải ghi rõ ngoại lệ trong phần mô tả bố cục.
 
-### 地点板
+### Bảng địa điểm
 
-- 用宽的 3/4 视角，不用正面；正面读不出体积，换机位就换房间。
-- 留一个可抓的锚点（柱子、灯、歪椅子），让走位有地方挂。
-- **一条光逻辑**：一个主光源、一个投影方向。
-- 无人、无武器；真实表面（锈、裂缝、胶带、油渍、水痕）。
+- Dùng góc nhìn rộng 3/4, không dùng góc chính diện; góc chính diện không đọc được khối thể tích, cứ đổi góc máy là thành căn phòng khác.
+- Để lại một điểm neo dễ bám víu (cột trụ, đèn, ghế đặt nghiêng) để có chỗ neo tuyến di chuyển (blocking) của nhân vật.
+- **Một logic ánh sáng duy nhất**: một nguồn sáng chính, một hướng đổ bóng.
+- Không có người, không có vũ khí; bề mặt chân thực (gỉ sét, vết nứt, băng keo, vết dầu, vết nước).
 
-### 道具板
+### Bảng đạo cụ
 
-- 用产品照语言：中性灰背景、柔和均匀光、真实材质。
-- 文字只有两种合法处理：给精确文案加字体、字重、颜色；或写成空白、无品牌。含糊的"加文字"会糊；写到品牌名就会被画上去。
+- Dùng ngôn ngữ ảnh chụp sản phẩm: nền xám trung tính, ánh sáng dịu đều, chất liệu chân thực.
+- Chữ viết chỉ có hai cách xử lý hợp lệ: cung cấp chính xác nội dung chữ kèm phông chữ, độ đậm, màu sắc; hoặc ghi rõ là để trống, không nhãn hiệu. Viết mơ hồ kiểu "thêm chữ" sẽ bị nhòe; hễ nhắc tên thương hiệu là sẽ bị vẽ lên vật thể.
 
-### 板不拥有镜头的光与调色
+### Bảng tham chiếu không quyết định ánh sáng và chỉnh màu của cảnh quay
 
-板交的是身份、结构、材质本色与表面。板上的光型、色偏、景深不该被镜头继承——道具板的产品光不能当场景光。光与调色留给具体镜头。
+Bảng tham chiếu chỉ bàn giao danh tính, cấu trúc, màu gốc chất liệu và bề mặt. Kiểu ánh sáng, độ lệch màu, độ sâu trường ảnh trên bảng không được phép kế thừa sang cảnh quay — ánh sáng chụp sản phẩm của bảng đạo cụ không thể làm ánh sáng của bối cảnh. Ánh sáng và chỉnh màu để dành cho từng cảnh quay cụ thể.
 
-### 图片短，视频长
+### Prompt ảnh ngắn, Prompt video dài
 
-资产图是"一次外科手术"，一个提示只解决一个目标；视频提示才把空间、光、表演全部写进去。用视频的写法写资产图会稀释指令。画幅由"要完整展示什么"决定：角色板装下全身，地点板装下体积，道具板看清结构。模型选择以项目 `AGENTS.md` 为准；需要帧内文字、多张参考编辑、宽画幅时，先核对当前模型支不支持。
+Tài nguyên ảnh là "một ca phẫu thuật", mỗi Prompt chỉ giải quyết một mục tiêu; chỉ có Prompt video mới đưa đầy đủ không gian, ánh sáng và diễn xuất vào. Dùng lối viết Prompt video cho ảnh tài nguyên sẽ làm loãng chỉ dẫn. Tỷ lệ khung hình được quyết định bởi "cần hiển thị trọn vẹn thứ gì": bảng nhân vật phải chứa đủ toàn thân, bảng địa điểm phải chứa đủ thể tích không gian, bảng đạo cụ phải nhìn rõ cấu trúc. Lựa chọn model tuân theo `AGENTS.md` của dự án; khi cần hiển thị chữ trong khung hình, chỉnh sửa theo nhiều ảnh tham chiếu hoặc khung hình rộng, cần kiểm tra trước xem model hiện tại có hỗ trợ hay không.
 
-## 五、参考的职责与优先级
+## 5. Vai trò và thứ tự ưu tiên của ảnh tham chiếu
 
-| 参考 | 拥有 | 不拥有 |
+| Ảnh tham chiếu | Quyền quyết định (Sở hữu) | Không quyết định (Không sở hữu) |
 |---|---|---|
-| 角色 | 脸、身体、年龄、比例、服装、独特锚点 | 机位、构图 |
-| 地点 | 建筑、材质、地理、地标、光向 | 机位角度、取景、裁切 |
-| 道具 | 形状、尺度、材质、状态 | 摆在画面哪里、被谁拿 |
-| 载具 | 型号、涂装、车牌、车门、损伤 | 机位与运镜 |
-| 风格 | 质感、影调、颗粒、调色 | 身份、走位、动作、光学、光 |
+| Nhân vật | Khuôn mặt, cơ thể, độ tuổi, tỷ lệ, trang phục, điểm neo đặc trưng | Góc máy, bố cục khung hình |
+| Địa điểm | Kiến trúc, chất liệu, địa hình, cột mốc, hướng sáng | Góc máy, cỡ khung hình, cắt cúp |
+| Đạo cụ | Hình dáng, kích thước, chất liệu, trạng thái | Vị trí đặt trong khung hình, do ai cầm |
+| Phương tiện | Mẫu mã, lớp sơn, biển số xe, cửa xe, vết hư hại | Góc máy và chuyển động máy quay |
+| Phong cách | Chất cảm bề mặt, sắc độ bóng tối, hạt phim (grain), chỉnh màu | Danh tính, tuyến di chuyển, hành động, quang học, ánh sáng |
 
-优先级写死：**身份 > 空间与动作 > 光学与光 > 风格**。地点参考不覆盖本镜机位；风格参考不覆盖身份、走位与光。
+Thứ tự ưu tiên cố định tuyệt đối: **Danh tính > Không gian và hành động > Quang học và ánh sáng > Phong cách**. Ảnh tham chiếu địa điểm không ghi đè góc máy của cảnh quay; ảnh tham chiếu phong cách không ghi đè danh tính, tuyến di chuyển và ánh sáng.
 
-**参考图是身份的真相，文字只补本镜需要的锚点。** 长段外貌描写会和参考图竞争，最后取平均，越写越不像。一张脸只留一个来源。
+**Ảnh tham chiếu là chân lý về danh tính, văn bản chỉ bổ sung các điểm neo cần thiết cho cảnh quay hiện tại.** Mô tả ngoại hình dài dòng sẽ cạnh tranh với ảnh tham chiếu, kết quả cuối cùng bị lấy trung bình cộng, càng viết nhiều lại càng không giống. Một khuôn mặt chỉ giữ một nguồn tham chiếu duy nhất.
 
-## 六、十次测试、采用与验收
+## 6. Kiểm thử 10 lần, phê duyệt sử dụng và nghiệm thu
 
-一张好看的板什么都证明不了，资产要在运动里活下来才算数。
+Một bảng tham chiếu đẹp mắt không chứng minh được điều gì cả, tài nguyên phải sống sót được trong chuyển động mới tính là đạt.
 
-**十次测试**：不同动作、不同景别、不同地点，生成十次，十次都认得出是同一个。把角色和他的地点放在一起测。角色另加四项压力：**哭、笑、说话、打电话**——平静特写最像，也最会骗人。测试是生成，每一批都要先问用户；可以先测 3 次，通过再补满。
+**Kiểm thử 10 lần**: với các hành động khác nhau, cỡ cảnh khác nhau, địa điểm khác nhau, tạo thử 10 lần, cả 10 lần đều phải nhận ra là cùng một đối tượng. Đặt nhân vật vào chính địa điểm của nhân vật đó để kiểm thử chung. Riêng nhân vật phải thêm bốn bài kiểm tra áp lực: **khóc, cười, nói chuyện, nghe điện thoại** — cảnh cận tĩnh bình lặng trông giống nhất, nhưng cũng dễ đánh lừa nhất. Kiểm thử là thao tác tạo sinh, mỗi đợt đều phải hỏi ý kiến người dùng trước; có thể chạy thử 3 lần trước, đạt rồi mới chạy nốt cho đủ.
 
-崩了先改词；**同一个问题第二次出现才重建资产**。
+Hỏng thì sửa Prompt trước; **cùng một lỗi lặp lại lần thứ hai mới dựng lại tài nguyên**.
 
-验收逐项勾：
+Nghiệm thu tích kiểm từng mục:
 
-- [ ] 身份与结构对
-- [ ] 身体完整：不裁头、不截身、不切脚
-- [ ] 面板或视图的顺序与状态一致
-- [ ] 空间布局走得通
-- [ ] 没有夹带主体（角色板里没有房间，地点板里没有人）
-- [ ] 剧情反查：角色做得了剧本里的动作，场景走得通，道具用得起来
+- [ ] Danh tính và cấu trúc chính xác
+- [ ] Cơ thể trọn vẹn: không cắt đầu, không cụt thân, không xén chân
+- [ ] Thứ tự các ô hình hoặc góc nhìn khớp với trạng thái
+- [ ] Bố cục không gian đi lại thông suốt hợp lý
+- [ ] Không lọt chủ thể lạ (bảng nhân vật không có căn phòng, bảng địa điểm không có người)
+- [ ] Đối chiếu ngược kịch bản: nhân vật làm được động tác trong kịch bản, bối cảnh di chuyển thông suốt, đạo cụ cầm dùng được
 
-测试留记录：动作、景别、地点、通过数；结论三选一：**通过 / 改词 / 重建**。
+Kiểm thử phải lưu nhật ký: hành động, cỡ cảnh, địa điểm, số lần đạt; kết luận chọn một trong ba: **Đạt / Sửa Prompt / Dựng lại**.
 
-**采用以后**：已采用的与候选分开存；视频只引用资产的身份、空间、结构与本色，不复现板的背景、光、网格与视图数量；记录版本与影响范围，改版时知道哪些片段要跟着重做。
+**Sau khi phê duyệt sử dụng**: lưu tách biệt bản đã phê duyệt và các bản ứng viên; video chỉ tham chiếu danh tính, không gian, cấu trúc và màu gốc của tài nguyên, không sao chép lại nền bảng, ánh sáng bảng, lưới chia ô hay số lượng góc nhìn; ghi nhận phiên bản và phạm vi ảnh hưởng, để khi sửa phiên bản biết được những phân đoạn nào cần làm lại theo.
 
-## 七、改资产与变体
+## 7. Chỉnh sửa tài nguyên và biến thể
 
-**只改变化的部分。** 整板重渲会让身份在模型里再过一遍而退化；第二版还像，第五版就换人了。
+**Chỉ sửa phần thay đổi.** Kết xuất (render) lại toàn bộ bảng sẽ khiến danh tính đi qua model thêm một lượt và bị suy thoái dần; bản thứ hai vẫn còn giống, đến bản thứ năm là biến thành người khác.
 
-**变体从上一状态改，不从母版重造。** 母版只作身份对照；换装、伤口、污损从最近一次状态的图改起。退化只累积、不回退：上一场的伤、脏、破损要带过来。
+**Biến thể phải sửa từ trạng thái liền trước, không làm lại từ bản gốc.** Bản gốc chỉ dùng để đối chiếu danh tính; thay trang phục, vết thương, vết bẩn phải sửa tiếp từ ảnh của trạng thái gần nhất. Sự xuống cấp chỉ tích lũy thêm chứ không tự hồi phục: vết thương, vết bẩn, hư hại từ cảnh trước phải mang sang.
 
-**变体相对哪张参考图写**：先确定所引用的参考图处于哪个状态，再写相对它的完整差异——此前仍有效的伤势与损坏要写上，否则模型默认复原。例：第 2 场左袖撕裂、第 4 场徽章掉落、第 6 场更衣。第 4–5 场引用基础图时写"左袖裂口保留，胸前徽章已缺失"；只写"去掉徽章"，袖子会被顺手复原。第 6 场更衣能解除衣物破损，治不好同时存在的手背伤口。同一张图只表示一个状态；相邻状态外观完全相同就合并复用。
+**Viết biến thể đối chiếu theo ảnh tham chiếu nào**: trước hết xác định ảnh tham chiếu được dẫn đang ở trạng thái nào, sau đó viết đầy đủ toàn bộ sự khác biệt so với bức ảnh đó — các vết thương và hư hỏng từ trước vẫn còn hiệu lực bắt buộc phải ghi lại, nếu không model sẽ mặc định phục hồi như mới. Ví dụ: Cảnh 2 rách tay áo trái, Cảnh 4 rơi mất huy hiệu, Cảnh 6 thay quần áo. Khi Cảnh 4–5 tham chiếu ảnh cơ sở thì phải viết "Giữ nguyên vết rách ở tay áo trái, huy hiệu trước ngực đã bị mất"; nếu chỉ viết "Bỏ huy hiệu", tay áo sẽ bị tiện tay sửa lành lại luôn. Sang Cảnh 6 việc thay quần áo giúp hết hư hại trang phục, nhưng không chữa lành vết thương ở mu bàn tay đang tồn tại song song. Một bức ảnh chỉ biểu thị một trạng thái duy nhất; nếu hai trạng thái liền kề có ngoại hình giống hệt nhau thì gộp lại dùng chung.
 
-**改到多大就不叫修图**：只改一处、其余不变 → 修图；要改两处以上，或要动构图、身份、景别 → 回生成重建整板。修图写四行：
+**Sửa đến mức nào thì không còn gọi là chỉnh ảnh (inpaint/edit)**: chỉ sửa một chỗ, các phần còn lại giữ nguyên → chỉnh ảnh; phải sửa từ hai chỗ trở lên, hoặc phải động đến bố cục, danh tính, cỡ cảnh → quay lại bước tạo sinh để dựng lại toàn bộ bảng. Lệnh chỉnh ảnh viết thành bốn dòng:
 
-1. 一句话目标
-2. 只改：这一处，描述精确
-3. 严格保持：脸与身份、头发、痣与饰品位置、姿态、构图、服装道具、背景、光向、调色、颗粒
-4. 再写一遍只改的这一处，收尾"其余完全相同"
+1. Một câu mục tiêu
+2. Chỉ sửa: đúng một chỗ này, mô tả chính xác
+3. Giữ nghiêm ngặt: khuôn mặt và danh tính, mái tóc, vị trí nốt ruồi và phụ kiện, tư thế, bố cục, trang phục đạo cụ, phông nền, hướng sáng, chỉnh màu, hạt ảnh
+4. Viết nhắc lại một lần nữa đúng chỗ cần sửa đó, kết thúc bằng câu "Các phần còn lại hoàn toàn giống hệt"
 
-一次只改一个主题。**脸是不可触碰区**：不重塑、不美化、不磨皮、不瘦脸、不改年龄、不重打光——换一件外套就把脸磨平，是最常见的事故。
+Mỗi lần chỉ sửa một chủ đề duy nhất. **Khuôn mặt là vùng cấm đụng chạm**: không tái tạo khuôn mặt, không làm đẹp, không cà mịn da, không bóp mặt, không đổi tuổi, không đánh lại ánh sáng — chỉ thay một chiếc áo khoác mà làm mặt bị cà mịn đi là tai nạn thường gặp nhất.
 
-**新状态给新名字，不覆盖旧文件**。命名按项目 `AGENTS.md`（默认 `角色-状态-版本`）；同一空间的白天、夜晚、雨各是一份资产。
+**Trạng thái mới phải đặt tên mới, không ghi đè tệp cũ**. Quy tắc đặt tên tuân theo `AGENTS.md` của dự án (mặc định `nhân vật-trạng thái-phiên bản`); ban ngày, ban đêm, trời mưa của cùng một không gian mỗi loại là một tệp tài nguyên riêng.

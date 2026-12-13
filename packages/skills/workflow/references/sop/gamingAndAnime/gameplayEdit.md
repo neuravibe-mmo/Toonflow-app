@@ -1,127 +1,127 @@
-# 实况剪辑
+# Dựng clip thực chiến (Gameplay Edit)
 
-剪的是结果，不是过程。观众只给 1–2 秒，留不留人全看最猛的那一下在不在第 1 帧。素材是**自己玩的过程**——画面里没有"我在玩"的证据，就不是实况。
+Thứ cần dựng là kết quả, không phải quá trình. Khán giả chỉ cho 1–2 giây, có giữ chân được người xem hay không hoàn toàn phụ thuộc vào cú đánh gắt nhất có nằm ngay ở khung hình thứ 1 hay không. Tư liệu gốc phải là **quá trình tự mình chơi** — nếu trong khung hình không có bằng chứng cho thấy "tôi đang chơi", thì đó không phải clip thực chiến.
 
-## 一、适用 / 不适用
+## 1. Phạm vi áp dụng / Không áp dụng
 
-- 适用：录屏、直播回放、主机或手机内录，剪成 15 秒到 8 分钟：高光集锦、解说切片、挑战整活、攻略过程、名场面回顾。
-- 不适用：官方宣传 → `gamePromo.md`；只讲一个角色 → `characterShort.md`；拿别人的作品重剪 → `fanEdit.md`；讲清机制或操作原理 → `educationalVideos/skillTutorial.md`；官方赛事集锦 → `sportsAndEvents/eventHighlights.md`；纯搬运别人的实况 → 不做。
-- 主线是剪辑，生成只补封面与少量转场；用户只要纯剪辑、不需要任何生成时，按 `sopRouting.md` 一说明边界。
+- Áp dụng: quay màn hình, phát lại livestream (VOD), quay nội bộ trên console hoặc điện thoại, dựng thành video từ 15 giây đến 8 phút: tổng hợp pha xử lý đỉnh cao (highlight), cắt đoạn bình luận (clipping), thử thách tấu hài, quá trình đi bài hướng dẫn (walkthrough), hồi tưởng khoảnh khắc kinh điển.
+- Không áp dụng: trailer quảng bá chính thức → `gamePromo.md`; chỉ nói về một nhân vật → `characterShort.md`; lấy tác phẩm của người khác dựng lại → `fanEdit.md`; giải thích rõ cơ chế hoặc nguyên lý thao tác → `educationalVideos/skillTutorial.md`; tổng hợp giải đấu chính thức → `sportsAndEvents/eventHighlights.md`; reup nguyên xi video thực chiến của người khác → không làm.
+- Tuyến chính là dựng cắt ghép, phần tạo sinh AI chỉ bổ sung ảnh bìa (thumbnail) và một ít chuyển cảnh; khi người dùng chỉ cần dựng thuần túy, không cần bất kỳ phần tạo sinh nào, hãy làm rõ ranh giới theo mục 1 của `sopRouting.md`.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi bắt đầu
 
-一次一个。
+Mỗi lần chỉ hỏi một câu.
 
-1. 要做成哪种形态：竖屏短视频（15–30 秒）、横屏高光（30–60 秒），还是完整实况（3–8 分钟）？——决定时长与开头强度。
-2. 这条卖什么：我强、好笑，还是"这游戏真好玩"？——决定选哪几段、字幕写什么。
-3. 有没有人声：现场解说、后期配音，还是纯原声？
-4. 要不要做成系列：固定片头、字幕模板、结尾钩子？
+1. Muốn làm theo định dạng nào: video ngắn màn hình dọc (15–30 giây), highlight màn hình ngang (30–60 giây), hay thực chiến đầy đủ (3–8 phút)? —— Quyết định thời lượng và độ gắt của phần mở đầu.
+2. Điểm bán của clip này là gì: mình đánh hay, hài hước, hay "con game này chơi cuốn thật"? —— Quyết định chọn những đoạn nào và viết phụ đề ra sao.
+3. Có giọng người nói không: bình luận trực tiếp tại trận, thu âm lồng tiếng hậu kỳ, hay thuần âm thanh gốc?
+4. Có muốn làm thành chuỗi series không: phần mở đầu (intro) cố định, mẫu phụ đề, móc câu kết thúc (hook)?
 
-两次都"都行"，落保守值：竖屏 30 秒、高光向、有字幕，说明可推翻。
+Nếu hỏi hai lần mà người dùng đều trả lời "sao cũng được", chốt theo mức an toàn: màn hình dọc 30 giây, hướng highlight, có phụ đề, và nói rõ là có thể thay đổi lại sau.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 竖屏 15–30 秒；横屏高光 30–60 秒；完整实况 3–8 分钟 | 一条只留一件事 |
-| 单片段 | 3–5 秒，峰值镜可 6 秒，从高潮前一刻起 | 铺垫整段剪掉 |
-| 开头 | 1–2 秒内从**结果**开始 | 不展示走路、读条、开背包 |
-| 竖版 | 横屏素材重构图，关键信息（准星、血条、记分板）留在中间六成 | 不靠黑边填充 |
-| 字幕 | 一次 4–7 个词，白字黑描边 | 静音时字幕是第二条声轨 |
+| Thời lượng | Dọc 15–30 giây; ngang highlight 30–60 giây; thực chiến đầy đủ 3–8 phút | Một clip chỉ giữ lại một nội dung chính |
+| Độ dài từng đoạn | 3–5 giây, cảnh cao trào đỉnh điểm có thể 6 giây, bắt đầu ngay trước thời khắc bùng nổ | Cắt bỏ toàn bộ phần chạy đà rào trước |
+| Mở đầu | Bắt đầu từ **kết quả** trong vòng 1–2 giây đầu | Không chiếu cảnh đi bộ, chạy thanh tải (loading), mở ba lô |
+| Bản dọc | Cắt bố cục lại từ tư liệu màn hình ngang, giữ thông tin then chốt (tâm ngắm, thanh máu, bảng điểm) trong vùng 60% ở giữa | Không dùng viền đen lấp chỗ trống |
+| Phụ đề | Mỗi lần hiện 4–7 từ, chữ trắng viền đen | Khi tắt tiếng, phụ đề chính là đường âm thanh thứ hai |
 
-## 四、结构
+## 4. Cấu trúc
 
-30 秒竖屏高光：
+Highlight màn hình dọc 30 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Nhiệm vụ phải hoàn thành của đoạn này |
 |---|---|---|---|
-| 结果 | 0–3 秒 | 0–10% | 最猛的一帧放最前：一枪、一次翻盘、一个大失误 |
-| 处境 | 3–6 秒 | 10–20% | 一句字幕交代条件：1 打 4、残血、只剩 30 秒 |
-| 过程 | 6–21 秒 | 20–70% | 三个递进动作，每个 5 秒，一个动作一个信息 |
-| 峰值 | 21–27 秒 | 70–90% | 慢放 + 原声，音乐让位；不加花字 |
-| 回环 | 27–30 秒 | 90–100% | 给结果，尾帧接首帧，让人不知不觉再看一遍 |
+| Kết quả | 0–3 giây | 0–10% | Đặt khung hình gắt nhất lên đầu tiên: một phát súng kết liễu, một pha lật kèo, một pha xử lý lỗi cực lớn |
+| Hoàn cảnh | 3–6 giây | 10–20% | Một câu phụ đề nêu rõ điều kiện: 1 chấp 4, còn chấm máu, chỉ còn 30 giây |
+| Quá trình | 6–21 giây | 20–70% | Ba động tác tăng tiến, mỗi động tác 5 giây, mỗi động tác một thông tin |
+| Đỉnh điểm | 21–27 giây | 70–90% | Tua chậm (`slow-mo`) + âm thanh gốc, nhạc nền nhường chỗ; không chèn chữ hoa mỹ |
+| Vòng lặp | 27–30 giây | 90–100% | Trả về kết quả, khung hình cuối nối mượt vào khung hình đầu, khiến người xem vô thức xem lại lần nữa |
 
-横屏高光按同一占比折算。完整实况 5 分钟：开场 0–15 秒（这局看什么）→ 完整回合 15–180 秒（按发生顺序，不跳关键因果）→ 复盘与彩蛋 180–300 秒。
+Highlight màn hình ngang quy đổi theo đúng tỷ lệ phần trăm tương tự. Thực chiến đầy đủ 5 phút: mở màn 0–15 giây (trận này xem gì) → diễn biến trọn vẹn ván đấu 15–180 giây (theo trình tự xảy ra, không nhảy cóc nhân quả then chốt) → phân tích lại và chi tiết bất ngờ (easter egg) 180–300 giây.
 
-三条硬约束：一个片段只留一个信息；解说别念画面（不说"我打他"，说"他只剩一丝血还敢反打"）；原声是证据，音乐不盖过枪声、命中声与队友喊话。
+Ba ràng buộc cứng: một đoạn cắt chỉ giữ lại một thông tin; lời bình luận không đọc lại hình ảnh (đừng nói "tôi bắn hắn", hãy nói "hắn chỉ còn một chấm máu mà vẫn dám bắn trả"); âm thanh gốc là bằng chứng, nhạc nền không được át tiếng súng, tiếng trúng đòn và tiếng đồng đội hô hào.
 
-## 五、资产清单
+## 5. Danh sách tài nguyên
 
-| 类型 | 数量 | 说明 |
+| Loại | Số lượng | Giải thích |
 |---|---|---|
-| 高光候选片段 | 成片的 2–3 倍 | 每段 3–6 秒；先攒够再挑 |
-| 解说人声 | 1 条 | 口播稿先写后录 |
-| 配乐与音效 | 1 首 + 6–10 个 | 节拍清晰 |
-| 字幕、花字与封面模板 | 1 套 + 3 版封面 | 封面写结果不写人名 |
+| Đoạn cắt ứng viên highlight | Gấp 2–3 lần thành phẩm | Mỗi đoạn 3–6 giây; gom cho đủ trước rồi mới chọn |
+| Giọng bình luận | 1 đường tiếng | Viết kịch bản lời thoại trước rồi mới thu âm |
+| Nhạc nền và hiệu ứng âm thanh | 1 bài + 6–10 hiệu ứng (`SFX`) | Nhịp điệu rõ ràng |
+| Mẫu phụ đề, chữ trang trí và ảnh bìa | 1 bộ + 3 phiên bản ảnh bìa | Ảnh bìa viết kết quả, không viết tên người |
 
-不做角色板：实况的脸是游戏里的脸。封面要画人物时才做一张角色板。
+Không làm bảng nhân vật: khuôn mặt của thực chiến game là khuôn mặt trong game. Chỉ khi ảnh bìa cần vẽ nhân vật thì mới làm một bảng nhân vật.
 
-## 六、方法论调用
+## 6. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách áp dụng cho hạng mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 三、四 | 不写剧本，写结果清单：先定要哪个结果，再倒推需要哪几段；口播写判断和情绪，不念画面 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 四（仅封面） | 素材按局、角色、情绪分桶，标可用、待修、废片 |
-| S4 | — | 不做逐镜生成；按音乐打点写卡点表：强拍放击杀，弱拍放走位 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 粗剪 → 卡点 → 变速 → 转场 |
-| S6 | [声音](../../methods/sound.md) 二；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 原声优先，配乐压到不抢戏 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) mục 3, 4 | Không viết kịch bản phim, viết danh sách kết quả: chốt muốn lấy kết quả nào trước, rồi suy ngược xem cần mấy đoạn; lời thoại viết phán đoán và cảm xúc, không đọc tả lại hình ảnh |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) mục 4 (chỉ dùng cho ảnh bìa) | Phân nhóm tư liệu theo trận, nhân vật, cảm xúc; đánh dấu dùng được, cần sửa, hay bỏ đi |
+| S4 | — | Không tạo sinh từng cảnh; chấm điểm theo nhịp nhạc để lập bảng khớp nhịp (beat sheet): phách mạnh đặt pha hạ gục, phách nhẹ đặt pha di chuyển |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) mục 3 | Dựng thô → Khớp nhịp → Đổi tốc độ → Chuyển cảnh |
+| S6 | [Âm thanh](../../methods/sound.md) mục 2; [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) mục 6 | Ưu tiên âm thanh gốc, ép nhỏ nhạc nền để không lấn át |
 
-本类目用不上：故事与剧作、分段与装配、表演与动作。
+Hạng mục này không dùng tới: cốt truyện và kịch tác, phân đoạn và lắp ráp cảnh quay, diễn xuất và động tác.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定时长与形态 | 规格表 |
-| S1 | 结果清单 + 节拍表 | 选材表 |
-| S2 | 素材分桶盘点 | 素材表 |
-| S3 | 封面模板（可空） | 封面 |
-| S4 | 卡点表 | 卡点表 |
-| S5 | 粗剪 → 卡点 → 变速 | 粗剪 |
-| S6 | 原声、配乐、字幕 | 混音版 |
-| S7 | 第八节清单 | 成片 |
+| S0 | Chốt thời lượng và định dạng | Bảng quy cách |
+| S1 | Danh sách kết quả + bảng nhịp | Bảng chọn lọc tư liệu |
+| S2 | Phân nhóm và kiểm kê tư liệu | Bảng tư liệu |
+| S3 | Mẫu ảnh bìa (có thể bỏ trống) | Ảnh bìa |
+| S4 | Bảng khớp nhịp | Bảng khớp nhịp |
+| S5 | Dựng thô → Khớp nhịp → Đổi tốc độ | Bản dựng thô |
+| S6 | Âm thanh gốc, nhạc nền, phụ đề | Bản trộn âm (mix) |
+| S7 | Danh sách kiểm tra mục 8 | Thành phẩm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 时长与第三节一致
-- [ ] 第 1 帧就是结果或危机
-- [ ] 全片只讲一件事
-- [ ] 单片段 3–5 秒（峰值 ≤ 6 秒）
-- [ ] 原声清楚，没被配乐盖住
-- [ ] 字幕一次 4–7 个词，静音也能看懂
-- [ ] 竖版关键信息在中间六成
-- [ ] 尾帧接得上首帧，或结尾留了让人重看的问题
+- [ ] Thời lượng khớp với mục 3
+- [ ] Ngay khung hình thứ 1 đã là kết quả hoặc tình huống nguy cấp
+- [ ] Toàn bộ video chỉ kể đúng một chuyện
+- [ ] Mỗi đoạn cắt 3–5 giây (cao trào đỉnh điểm ≤ 6 giây)
+- [ ] Âm thanh gốc rõ ràng, không bị nhạc nền át tiếng
+- [ ] Phụ đề mỗi lần 4–7 từ, tắt tiếng vẫn xem hiểu được
+- [ ] Bản dọc giữ thông tin then chốt nằm trong vùng 60% ở giữa
+- [ ] Khung hình cuối nối mượt được về khung hình đầu, hoặc kết thúc có để lại câu hỏi khiến người xem muốn xem lại
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách khắc phục
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách khắc phục |
 |---|---|---|
-| 开头在走路或读条 | 按完整对局思维剪 | 把结果提到第 1 帧 |
-| 横屏直接加黑边 | 没重构图 | 按竖版重新取景 |
-| 全片一个速度 | 只会硬切 | 强拍切、弱拍推、峰值慢放 |
-| 高光没有因果 | 只放结果 | 补一句字幕说清条件 |
-| 解说在念画面 | 没写口播稿 | 写判断和情绪 |
-| 竖版只截了中间，击杀提示在右上角被切 | 关键信息不在中间 | 竖版把击杀提示单独抠出来放进安全区 |
-| 队友的骂人语音被保留 | 剪辑时没听全 | 粗剪后完整听一遍，脏话消音或删 |
+| Mở đầu là cảnh đi bộ hoặc màn hình chờ tải trận | Dựng theo tư duy cả ván đấu đầy đủ | Đẩy kết quả lên ngay khung hình thứ 1 |
+| Khung hình ngang thêm thẳng viền đen | Không cắt bố cục lại | Lấy khung hình lại theo tỷ lệ dọc |
+| Cả video chạy đều một tốc độ | Chỉ biết cắt thẳng (`hard cut`) | Phách mạnh thì cắt, phách nhẹ thì đẩy nhịp, đỉnh điểm thì tua chậm |
+| Pha highlight không có nhân quả | Chỉ đặt mỗi kết quả | Bổ sung một câu phụ đề nói rõ điều kiện |
+| Lời bình luận chỉ đọc lại hình ảnh | Chưa viết kịch bản lời thoại | Viết ra phán đoán chiến thuật và cảm xúc |
+| Bản dọc chỉ cắt phần giữa nên thông báo hạ gục ở góc trên bên phải bị mất | Thông tin then chốt không nằm ở chính giữa | Ở bản dọc phải tách riêng thông báo hạ gục đưa vào vùng an toàn |
+| Giữ nguyên tiếng đồng đội chửi thề | Khi dựng không nghe hết âm thanh | Sau khi dựng thô phải nghe lại trọn vẹn một lượt, làm mờ tiếng (beep) hoặc cắt bỏ từ tục |
 
-## 十、示例
+## 10. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng chứ không phải khuôn mẫu cứng, nội dung dự án viết theo thực tế.
 
-- 需求："我打了一把 1 打 4 的残局，想剪个短视频。"
-- 落值：竖屏 30 秒；卖"我强"；有现场解说。
-- 一句话：第 1 帧就是最后那一枪。
+- Yêu cầu: "Tôi vừa đánh một ván tàn cuộc 1 chấp 4, muốn dựng một video ngắn."
+- Chốt thông số: màn hình dọc 30 giây; điểm bán là "mình đánh hay"; có bình luận trực tiếp.
+- Một câu tóm tắt: Khung hình thứ 1 chính là phát súng cuối cùng đó.
 
-结果清单（S1 的产物）：先定结果——最后一枪带走第四个人；再倒推需要：残血的血条、换弹的那一秒、两次反打。
+Danh sách kết quả (đầu ra của S1): chốt kết quả trước — phát súng cuối cùng hạ nốt người thứ tư; sau đó suy ngược những mảnh cần có: thanh máu cạn sạch, khoảnh khắc một giây thay đạn, hai pha bắn trả.
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Đặt nội dung gì |
 |---|---|---|
-| 0–3 秒 | 结果 | 最后一枪命中，"团灭"提示弹出 |
-| 3–6 秒 | 处境 | 字幕"1 打 4，残血，只剩半个弹夹" |
-| 6–21 秒 | 过程 | 三个动作各 5 秒：绕后、换弹、反打 |
-| 21–27 秒 | 峰值 | 最后一枪慢放，只留枪声和他的一声"走" |
-| 27–30 秒 | 回环 | 回到"团灭"提示，接回第 1 帧 |
+| 0–3 giây | Kết quả | Phát súng cuối cùng trúng đích, thông báo "Quét sạch" bật lên |
+| 3–6 giây | Hoàn cảnh | Phụ đề "1 chấp 4, máu cạn, chỉ còn nửa băng đạn" |
+| 6–21 giây | Quá trình | Ba động tác mỗi cái 5 giây: vòng ra sau lưng, thay đạn, bắn trả |
+| 21–27 giây | Đỉnh điểm | Phát súng cuối cùng tua chậm, chỉ giữ tiếng súng và một tiếng "Đi" của người chơi |
+| 27–30 giây | Vòng lặp | Quay lại thông báo "Quét sạch", nối mượt về khung hình thứ 1 |
 
-最容易错的一处：从跳伞落地开始剪。观众 2 秒内看不到结果就划走了。
+Chỗ dễ sai nhất: cắt từ lúc nhảy dù tiếp đất. Khán giả không thấy kết quả trong vòng 2 giây là lướt qua ngay.

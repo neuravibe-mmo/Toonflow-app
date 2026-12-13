@@ -1,116 +1,116 @@
-# 视频制作的画布转换
+# Chuyển đổi sản xuất video sang bảng vẽ
 
-把已确定的创作内容变成用户可以编辑、连接和继续生成的画布。适用于剧本、小说和创意技能中的画布制作阶段；创作判断由对应技能负责，本文件只说明如何落实。工具调用约定见 [画布操作手册](../SKILL.md)，不需要访问外部资料。
+Biến nội dung sáng tạo đã chốt thành bảng vẽ để người dùng có thể chỉnh sửa, kết nối và tiếp tục tạo sản phẩm. Áp dụng cho giai đoạn dựng bảng vẽ trong các kỹ năng kịch bản, tiểu thuyết và sáng tạo; các quyết định sáng tạo thuộc trách nhiệm của kỹ năng tương ứng, tài liệu này chỉ hướng dẫn cách triển khai. Quy ước gọi công cụ xem tại [Sổ tay thao tác bảng vẽ](../SKILL.md), không cần truy cập tài liệu bên ngoài.
 
-## 0. 逐阶段协作
+## 0. Phối hợp theo từng giai đoạn
 
-默认采用 Seedance 2.0/2.5 多参生产：先完成并确认本次范围的完整剧本，再根据剧本生成角色、场景、道具资产；从完整剧本拆出多个片段，每片段的全部镜头转成一份视频提示词，资产直接作为视频输入。一个片段可以有多个镜头和动作，对应一个视频节点；不默认生成关键帧。用户明确提出首帧、首尾帧、构图锁定等特殊要求时，再增加对应阶段。
+Mặc định áp dụng quy trình sản xuất đa tham chiếu Seedance 2.0/2.5: trước tiên hoàn thiện và xác nhận kịch bản đầy đủ trong phạm vi đợt này, sau đó từ kịch bản tạo tài nguyên nhân vật, bối cảnh và đạo cụ; tách kịch bản đầy đủ thành nhiều phân đoạn, chuyển toàn bộ cảnh quay của mỗi phân đoạn thành một câu lệnh (prompt) video và đưa trực tiếp tài nguyên làm đầu vào cho video. Một phân đoạn có thể chứa nhiều cảnh quay và hành động, tương ứng với một nút video; mặc định không tạo khung hình chính (keyframe). Chỉ bổ sung giai đoạn tương ứng khi người dùng nêu rõ yêu cầu đặc biệt như khung đầu, khung đầu-cuối hoặc khóa bố cục.
 
-写资产提示词前必须读取 [资产图规范](../../script/references/assetGuide.md)，拆片段和写视频提示词前必须读取 [片段制作指南](../../script/references/productionGuide.md)。本文件负责画布映射，不能用操作说明代替上述具体模板。
+Trước khi viết câu lệnh tạo tài nguyên bắt buộc phải đọc [Quy chuẩn ảnh tài nguyên](../../script/references/assetGuide.md); trước khi tách phân đoạn và viết câu lệnh video bắt buộc phải đọc [Hướng dẫn sản xuất phân đoạn](../../script/references/productionGuide.md). Tài liệu này chỉ phụ trách ánh xạ lên bảng vẽ, không được dùng hướng dẫn thao tác thay cho các mẫu chi tiết nêu trên.
 
-| 阶段 | 给用户看的成果 | 确认后才推进的内容 |
+| Giai đoạn | Thành quả trình người dùng xem | Nội dung chỉ tiến hành sau khi được xác nhận |
 | --- | --- | --- |
-| 需求与简报 | 已知需求、尚缺的受众/时长/画幅/风格/声音/参考用途 | 故事与剧本；每轮只问当前必要的少量问题 |
-| 完整剧本 | 本次范围的逐场正文、完整动作和对白/OS/VO、开头经过与结尾；梗概不能代替正文 | 根据剧本提取角色、场景和道具；不能因题目熟悉就跳过剧本 |
-| 资产设计与准备 | 剧本资产清单、分类型提示词、角色面部特写及正侧背三视图等实际资产成果 | 按确认范围生成并验收素材，已有合格资产复用；通过后供视频使用 |
-| 剧本分片段与视频提示词 | 每片段的剧本范围、内部镜头、预计时长、承接状态及一份完整多参提示词 | 一个明确范围的完整片段小样，不按内部镜头各建生成任务 |
-| 视频小样 | 实际视频、已检查内容及需调整之处 | 用户确认效果后扩展其同意的镜头范围 |
-| 批量制作与交付 | 对应片段的素材、实际规格、剩余问题 | 剪辑/合成或下一批；没有合成能力就交付片段，不宣称成片 |
+| Yêu cầu & Bản tóm tắt (Brief) | Yêu cầu đã biết cùng các thông tin còn thiếu: đối tượng khán giả/thời lượng/tỷ lệ khung hình/phong cách/âm thanh/mục đích tham chiếu | Câu chuyện & kịch bản; mỗi lượt chỉ hỏi số ít câu thật sự cần thiết ở hiện tại |
+| Kịch bản đầy đủ | Nội dung từng cảnh trong phạm vi đợt này, hành động đầy đủ và lời thoại/OS/VO, mở đầu – diễn biến – kết thúc; bản tóm tắt không thể thay thế kịch bản chi tiết | Trích xuất nhân vật, bối cảnh và đạo cụ từ kịch bản; không được bỏ qua kịch bản chỉ vì chủ đề quen thuộc |
+| Thiết kế & Chuẩn bị tài nguyên | Danh sách tài nguyên từ kịch bản, câu lệnh phân theo loại, thành quả thực tế như ảnh cận mặt nhân vật và bản vẽ ba góc nhìn (chính diện/nghiêng/sau) | Tạo và nghiệm thu tài nguyên theo phạm vi đã duyệt, tái sử dụng tài nguyên đạt chuẩn có sẵn; đạt yêu cầu mới đưa vào làm video |
+| Tách phân đoạn & Câu lệnh video | Phạm vi kịch bản của từng phân đoạn, các cảnh quay bên trong, thời lượng dự kiến, trạng thái nối tiếp và một câu lệnh đa tham chiếu hoàn chỉnh | Tạo một phân đoạn mẫu hoàn chỉnh có phạm vi rõ ràng, không tách riêng tác vụ tạo cho từng cảnh quay bên trong |
+| Bản video mẫu | Video thực tế, các hạng mục đã kiểm tra và những điểm cần điều chỉnh | Sau khi người dùng duyệt hiệu quả mới mở rộng sang phạm vi cảnh được đồng ý |
+| Sản xuất hàng loạt & Bàn giao | Tài nguyên từng phân đoạn, thông số thực tế và các vấn đề còn tồn đọng | Dựng/ghép hoàn chỉnh hoặc chuyển sang lô tiếp theo; nếu không có khả năng ghép phim thì bàn giao các phân đoạn, không tuyên bố là phim hoàn chỉnh |
 
-- 每阶段先完成可审阅成果，再用可用的 `askUser` 询问“按当前方案继续 / 调整”；未提供该工具时文字提问并等待答复。等待真实回答后再推进，不在同一轮连做多个未经确认的阶段，也不把每次工具调用变成一次提问。涉及消耗算力生成时，问题明确写出本次生成方案和收费性质。
-- 用户已明确确认或授权连续完成的具体阶段直接沿用。确认简报不代表确认剧本，确认资产生成不代表验收生成结果，允许一个小样不代表允许整片批量生产。
-- `askUser` 的 `title`、`question` 都必填；多问题用 `fields`，字段名用 `visualStyle`、`referenceUse` 这样唯一的小驼峰名称。不要同时传 `fields` 和顶层 `options`。表单失败时修正参数重发，不能当作用户跳过；阶段确认被跳过、取消或未回答时保留成果并暂停，不自动批准，也不循环追问。
-- 用户调整内容后，先同步更新受影响的简报、分镜和节点提示词，再展示更新后的阶段成果。比如改为“无旁白”时，不能让画布保留旧旁白，而另用聊天里的新提示词直接生成。
-- 画布制作沿节点内的实际配置与生成能力执行；不能为了绕过阶段确认或节点参数缺口，转用其他生成工具偷偷换一套方案。
+- Ở mỗi giai đoạn, hoàn thành thành quả có thể rà soát trước rồi dùng `askUser` (khi khả dụng) để hỏi "Tiếp tục theo phương án hiện tại / Điều chỉnh"; nếu không có công cụ đó thì hỏi bằng văn bản và chờ phản hồi. Chỉ bước tiếp sau khi nhận được câu trả lời thực tế; không làm liền nhiều giai đoạn chưa được duyệt trong cùng một lượt và không biến mỗi lệnh gọi công cụ thành một lần đặt câu hỏi. Khi có thao tác tạo tiêu tốn tài nguyên tính toán, câu hỏi phải nêu rõ phương án tạo lần này và tính chất có tính phí.
+- Các giai đoạn cụ thể mà người dùng đã xác nhận rõ hoặc ủy quyền làm liên tiếp thì tiếp tục thực hiện thẳng. Duyệt bản tóm tắt không đồng nghĩa với duyệt kịch bản; duyệt tạo tài nguyên không đồng nghĩa với nghiệm thu ảnh kết quả; cho phép làm một bản mẫu không đồng nghĩa với cho phép sản xuất hàng loạt toàn bộ phim.
+- Trong `askUser`, cả `title` và `question` đều bắt buộc; nhiều câu hỏi thì dùng `fields` với tên trường dạng lowerCamelCase duy nhất như `visualStyle`, `referenceUse`. Không truyền đồng thời `fields` và `options` ở cấp ngoài cùng. Nếu biểu mẫu lỗi thì sửa tham số rồi gửi lại, không được coi như người dùng đã bỏ qua; nếu xác nhận giai đoạn bị bỏ qua, hủy hoặc chưa trả lời thì giữ nguyên thành quả và tạm dừng, không tự động phê duyệt và không hỏi dồn lặp lại.
+- Khi người dùng điều chỉnh nội dung, phải cập nhật đồng bộ bản tóm tắt, phân cảnh và câu lệnh trong các nút bị ảnh hưởng trước rồi mới trình bày lại thành quả giai đoạn. Ví dụ khi đổi sang "không lời bình", không được để bảng vẽ giữ lời bình cũ trong khi lại lấy câu lệnh mới ở khung chat để tạo thẳng.
+- Quá trình dựng bảng vẽ phải tuân theo cấu hình thực tế và khả năng tạo bên trong nút; không được vì muốn vượt qua bước xác nhận giai đoạn hoặc thiếu tham số của nút mà lén chuyển sang công cụ tạo khác để đổi phương án.
 
-## 1. 读取现状，再决定需要哪些节点
+## 1. Đọc hiện trạng trước khi quyết định cần những nút nào
 
-用 `getCanvas` 确认目标画布概览，按需传 `include: ["nodeTypes"]` 查询可用类型。用 `findCanvasNodes` 定位已有节点；已知 ID 时直接用 `getCanvasNodes` 查询必要字段，用 `getCanvasEdges` 查询局部连接，用 `getNodeTools` 查询函数。遵守分页、截断信息和游标，不读取整图详情；全图任务分批完成，仅保留当前批次和摘要。在当前画布制作时沿用当前画布；只有明确需要新画布或切换已有作品时才使用相应工具。
+Dùng `getCanvas` để kiểm tra tổng quan bảng vẽ đích, truyền `include: ["nodeTypes"]` khi cần tra cứu các loại nút khả dụng. Dùng `findCanvasNodes` để định vị nút có sẵn; khi đã biết ID thì gọi trực tiếp `getCanvasNodes` lấy các trường cần thiết, gọi `getCanvasEdges` kiểm tra kết nối cục bộ và `getNodeTools` để tra cứu danh sách hàm. Tuân thủ phân trang, thông báo cắt ngắn và con trỏ (cursor), không đọc chi tiết toàn bộ bảng vẽ cùng lúc; tác vụ toàn bảng vẽ phải chia theo từng lô và chỉ giữ lại lô hiện tại cùng bản tóm tắt. Khi làm việc trên bảng vẽ hiện tại thì tiếp tục dùng nó; chỉ tạo bảng vẽ mới hoặc chuyển sang tác phẩm sẵn có khi thật sự cần thiết.
 
-- 节点类型从 `getCanvas` 的 `availableNodeTypes` 选择，内容修改与生成函数从 `getNodeTools` 返回的 `nodeTools` 清单选择，再通过 `nodeTools` 执行。名称相似不代表能力相同，不把示例名称当作固定类型 ID。
-- 用剧本场号、片段号或用户已有名称定位内容；内部镜号保留在片段计划和提示词中。结合文本、素材及连接区分同名节点，续作时只补当前缺项。
-- 文本、图像、视频是内容职责，不强制每个环节都建节点。已经存在的媒体输出可以直接连接下游，不另建复制结果的节点。
-- 先完成当前已确认阶段的一个制作单元，填内容、核对引用，再展开获准的范围。资产未确认时不批量建立整片视频节点，也不先建一批空节点再补内容。
+- Chọn loại nút từ `availableNodeTypes` do `getCanvas` trả về, chọn hàm sửa nội dung và tạo sản phẩm từ danh sách `nodeTools` do `getNodeTools` trả về, sau đó thực thi qua `nodeTools`. Tên giống nhau không đồng nghĩa với cùng khả năng, không được coi tên ví dụ là ID loại nút cố định.
+- Định vị nội dung bằng số cảnh trong kịch bản, số phân đoạn hoặc tên người dùng đặt sẵn; giữ nguyên số cảnh nội bộ trong kế hoạch phân đoạn và câu lệnh. Phân biệt các nút trùng tên dựa trên văn bản, tài nguyên và đường nối; khi làm tiếp phần sau chỉ bổ sung phần còn thiếu.
+- Văn bản, hình ảnh, video là vai trò của nội dung, không bắt buộc mọi khâu đều phải tạo nút riêng. Đầu ra media đã tồn tại có thể nối thẳng sang nút sau, không tạo thêm nút chỉ để nhân bản kết quả.
+- Hoàn thiện trước một đơn vị sản xuất thuộc giai đoạn đã duyệt: điền đủ nội dung, đối chiếu tham chiếu rồi mới triển khai tiếp phần phạm vi đã được đồng ý. Khi tài nguyên chưa được duyệt thì không tạo hàng loạt nút video cho cả phim, cũng không tạo sẵn một loạt nút trống rồi mới điền sau.
 
-## 2. 内容落在可编辑的位置
+## 2. Đặt nội dung vào đúng vị trí có thể chỉnh sửa
 
-| 内容 | 放在哪里 | 怎样使用 |
+| Nội dung | Đặt ở đâu | Cách sử dụng |
 | --- | --- | --- |
-| 创意简报、完整剧本、片段与镜头表 | 文本节点 | 保存可编辑的正文和规划；不直接连到图片或视频生成节点。 |
-| 角色、场景、道具设计 | 对应资产的图片生成节点 | 按资产图规范填写：角色面部特写加完整三视图，场景/道具按各自类型与画风布局；不把片段动作、对白、运镜当成出图提示词。 |
-| 已确认角色图、场景图、道具图 | 已有媒体输出或素材节点 | 直接复用并连接多参视频节点；已有文件通过实际素材导入函数装入节点。 |
-| 一个片段的全部镜头 | 一个视频生成节点的提示词 | 从本段对应剧本与镜头计划转写一份三段式提示词，包含真实素材定义、顺序镜头及风格约束；不把内部镜头拆成多个节点。 |
-| 特殊要求的关键帧或首尾帧 | 对应图片生成节点 | 仅在该路线已明确确认时准备，不作为多参制作的固定中间步骤。 |
+| Bản tóm tắt ý tưởng, kịch bản đầy đủ, bảng phân đoạn & cảnh quay | Nút văn bản | Lưu nội dung và kế hoạch có thể chỉnh sửa; không nối trực tiếp vào nút tạo ảnh hoặc tạo video. |
+| Thiết kế nhân vật, bối cảnh, đạo cụ | Nút tạo ảnh cho từng tài nguyên tương ứng | Điền đúng quy chuẩn ảnh tài nguyên: ảnh cận mặt nhân vật kèm đủ ba góc nhìn; bối cảnh/đạo cụ bố trí đúng loại và phong cách vẽ; không lấy hành động phân đoạn, lời thoại hay chuyển động máy làm câu lệnh vẽ tài nguyên. |
+| Ảnh nhân vật, bối cảnh, đạo cụ đã duyệt | Đầu ra media có sẵn hoặc nút tài nguyên | Tái sử dụng trực tiếp và nối vào nút video đa tham chiếu; tệp có sẵn thì nạp vào nút bằng hàm nhập tài nguyên thực tế. |
+| Toàn bộ cảnh quay của một phân đoạn | Câu lệnh của một nút tạo video | Chuyển thể từ kịch bản và kế hoạch cảnh quay của đoạn này thành một câu lệnh cấu trúc 3 phần gồm: định nghĩa tài nguyên thực, chuỗi cảnh quay theo thứ tự và ràng buộc phong cách; không tách các cảnh bên trong thành nhiều nút. |
+| Khung hình chính hoặc khung đầu-cuối theo yêu cầu đặc biệt | Nút tạo ảnh tương ứng | Chỉ chuẩn bị khi phương án đó đã được xác nhận rõ, không coi là bước trung gian cố định của quy trình đa tham chiếu. |
 
-操作顺序为：`addNode` → 记录返回的 `node.id` → `getNodeTools` 查询函数 → `renameNodes`（需要时，传 `renames` 数组）→ `nodeTools` 填内容。创建时也可直接设置名称；已有节点从修改内容开始。只创建空节点或把提示词留在聊天里，都不算完成画布搭建。
+Trình tự thao tác: `addNode` → ghi lại `node.id` trả về → `getNodeTools` để tra cứu hàm → `renameNodes` (nếu cần, truyền mảng `renames`) → `nodeTools` để điền nội dung. Cũng có thể đặt tên ngay lúc tạo; với nút có sẵn thì bắt đầu từ bước sửa nội dung. Chỉ tạo nút trống hoặc để câu lệnh trong khung chat đều chưa tính là dựng xong bảng vẽ.
 
-当前内置节点可能提供 `node:setText`、`node:setImage`、`node:setVideo`、`node:setAudio`、`node:setPrompt`、`node:getConfig`、`node:setConfig` 和相应生成函数；只有本次函数清单确实包含它时才使用，参数读取该函数说明，不将这些名称套给其他插件。
+Các nút tích hợp hiện tại có thể cung cấp `node:setText`, `node:setImage`, `node:setVideo`, `node:setAudio`, `node:setPrompt`, `node:getConfig`, `node:setConfig` và các hàm tạo tương ứng; chỉ sử dụng khi danh sách hàm thực tế lần này có khai báo, đọc mô tả tham số từ chính hàm đó và không áp đặt tên hàm này cho plug-in khác.
 
-文本节点写入的是可供下游读取的文本内容，不等同于触发节点内的语言模型。文字已由当前助手完成时直接写入，不需要再次生成。用 `getCanvasNodes` 的 `fields: ["data"], dataKeys: ["textPath"]` 读取正文文件位置，再读取实际文件核对；需要查看当前内存正文时用 `path: ["outputs", "text", "value"]` 分段读取。默认详情未包含正文不代表节点为空，也不要猜路径或直接改文件替代节点函数。
+Ghi nội dung vào nút văn bản là để nút phía sau đọc được, không đồng nghĩa với việc kích hoạt mô hình ngôn ngữ bên trong nút. Khi trợ lý đã viết xong văn bản thì ghi thẳng vào, không cần chạy tạo lại. Dùng `getCanvasNodes` với `fields: ["data"], dataKeys: ["textPath"]` để lấy đường dẫn tệp nội dung rồi đọc tệp thực tế để đối chiếu; khi cần xem nội dung đang ở bộ nhớ thì đọc theo từng đoạn qua `path: ["outputs", "text", "value"]`. Chi tiết mặc định không kèm nội dung không có nghĩa là nút đang trống; không đoán đường dẫn hay tự sửa tệp trực tiếp thay cho hàm của nút.
 
-新节点的文件或模型可能仍在初始化。收到明确的“尚未加载”错误时保留该节点，先处理独立内容，待初始化后再尝试；不要删除重建，也不要把暂未加载和确实未配置模型混为一谈。
+Tệp hoặc mô hình của nút mới tạo có thể vẫn đang khởi tạo. Khi gặp thông báo lỗi rõ ràng kiểu "chưa tải xong", giữ nguyên nút đó, xử lý các phần độc lập trước rồi thử lại sau khi khởi tạo xong; không xóa đi tạo lại và không nhầm lẫn giữa chưa tải xong với việc thật sự chưa cấu hình mô hình.
 
-素材导入必须使用已存在且可读取的文件。图片名称、描述、待生成提示词都不能当作图片文件。已有媒体在画布上时直接复用；缺少导入能力则明确该缺口，不用文本路径冒充媒体输出。
+Nhập tài nguyên bắt buộc phải dùng tệp đang tồn tại và đọc được. Tên ảnh, mô tả hay câu lệnh chờ tạo đều không phải tệp hình ảnh. Nếu media đã có sẵn trên bảng vẽ thì tái sử dụng trực tiếp; nếu thiếu khả năng nhập thì nêu rõ hạn chế đó, không dùng đường dẫn văn bản để giả làm đầu ra media.
 
-## 3. 连接输入依赖，不连接制作步骤
+## 3. Kết nối theo phụ thuộc đầu vào, không nối theo thứ tự quy trình
 
-先读取两端真实端口，再用 `connectNodes` 连接输出与兼容输入。端口 ID 和类型从最新节点信息获取。每条边都应回答“下游要使用上游的什么内容”。
+Đọc cổng thực tế ở cả hai đầu trước rồi mới dùng `connectNodes` nối cổng đầu ra với cổng đầu vào tương thích. Lấy ID và loại cổng từ thông tin nút mới nhất. Mỗi đường nối phải trả lời được câu hỏi: "Nút phía sau sẽ dùng nội dung gì của nút phía trước?"
 
-- 已连接的文字会作为上下文整段加入提示词，所以剧本和片段表不能当装饰线接入生成节点。助手先读完整剧本，再把本段原文和全部内部镜头转写到目标提示词中；剧本仍是内容来源。
-- 图像生成用于资产准备，视频直接接入已确认资产，以多参提示词描述整个片段；不能拿一张风格图代替小蝌蚪、青蛙或池塘资产，也不能把角色三视图变成视频里并排的三个角色。
-- 风格图只用于已确认的配色、笔触或材质；角色图约束身份外观，场景图约束环境空间，道具图约束物件形制。视频、音频参考仅在当前任务需要且目标实际支持时加入，不机械连接全部资产。
-- 每项实际使用的媒体都在提示词中写 `{{ref N}}`、素材名称和具体用途，不能只连边，或写“若附带参考图”。多个角色分别说明谁做什么，不能让模型猜素材对应关系。
-- 普通参考图不天然等于首帧或尾帧。首尾约束需要支持该方式的实际配置和正确顺序，不能仅在提示词里写“作为首帧”便宣称设置完成。
-- 先接线，再用 `getCanvasEdges` 的 `nodeIds: [目标ID], direction: "incoming"` 分页读完整目标入边。用 `getCanvasNodes` 的 `fields: ["data"], dataKeys: ["referenceOrder"]` 读取目标排序，用 `fields: ["ports", "outputs"]` 分批读取源节点并核对引用编号，最后调用目标的 `node:setPrompt`。默认详情不返回这些字段；分页和字段截断都须按[画布读取规则](../SKILL.md#读取画布)补齐。文字和媒体共用编号，不能把第一张图片一律写成参考 1。编号无法确认时不猜、不触发生成；接线、删除或排序改变后重新核对。
-- 两个视频节点的前后排列不要求连边。只有下段实际使用上段视频作为参考、延续等输入且目标支持时才连；剪辑顺序写在名称、位置或说明中。
+- Văn bản được nối vào sẽ bị ghép nguyên đoạn làm ngữ cảnh cho câu lệnh, vì vậy không được nối kịch bản hay bảng phân đoạn vào nút tạo chỉ để trang trí. Trợ lý đọc kịch bản đầy đủ trước, rồi chuyển thể nguyên văn đoạn đó cùng toàn bộ cảnh quay nội bộ vào câu lệnh đích; kịch bản vẫn là nguồn nội dung.
+- Nút tạo ảnh dùng để chuẩn bị tài nguyên; nút video nối trực tiếp các tài nguyên đã duyệt và dùng câu lệnh đa tham chiếu mô tả cả phân đoạn; không lấy một ảnh phong cách thay cho tài nguyên nòng nọc, ếch hay ao nước, và không biến ảnh ba góc nhìn nhân vật thành ba nhân vật đứng cạnh nhau trong video.
+- Ảnh phong cách chỉ dùng cho bảng màu, nét vẽ hoặc chất liệu đã duyệt; ảnh nhân vật cố định nhận diện ngoại hình; ảnh bối cảnh cố định không gian môi trường; ảnh đạo cụ cố định hình dáng đồ vật. Tham chiếu video, âm thanh chỉ thêm vào khi tác vụ thực sự cần và nút đích có hỗ trợ, không nối máy móc toàn bộ tài nguyên.
+- Mọi media thực sự được dùng đều phải ghi rõ `{{ref N}}`, tên tài nguyên và công dụng cụ thể trong câu lệnh; không chỉ nối dây suông hoặc viết kiểu "nếu có ảnh tham chiếu đính kèm". Khi có nhiều nhân vật phải nêu rõ ai làm gì, không để mô hình tự đoán mối tương ứng.
+- Ảnh tham chiếu thông thường không tự động trở thành khung đầu hay khung cuối. Ràng buộc khung đầu/cuối đòi hỏi cấu hình thực tế có hỗ trợ chế độ đó và đúng thứ tự, không thể chỉ viết "làm khung đầu" trong câu lệnh rồi báo đã thiết lập xong.
+- Nối dây trước, sau đó dùng `getCanvasEdges` với `nodeIds: [ID đích], direction: "incoming"` đọc phân trang đủ toàn bộ cạnh đi vào nút đích. Dùng `getCanvasNodes` với `fields: ["data"], dataKeys: ["referenceOrder"]` đọc thứ tự sắp xếp ở nút đích, dùng `fields: ["ports", "outputs"]` đọc theo lô các nút nguồn để đối chiếu đúng số thứ tự tham chiếu, cuối cùng mới gọi `node:setPrompt` cho nút đích. Chi tiết mặc định không trả về các trường này; cả phân trang lẫn dữ liệu bị cắt ngắn đều phải bổ sung theo [quy tắc đọc bảng vẽ](../SKILL.md#đọc-bảng-vẽ). Văn bản và media dùng chung chuỗi đánh số, không được mặc định ảnh đầu tiên luôn là tham chiếu 1. Khi chưa xác định chắc chắn số thứ tự thì không đoán và không chạy tạo; mỗi khi nối lại dây, xóa hoặc đổi thứ tự phải đối chiếu lại.
+- Hai nút video nối tiếp nhau về mặt nội dung không bắt buộc phải nối dây. Chỉ nối khi phân đoạn sau thật sự dùng video của phân đoạn trước làm đầu vào tham chiếu hoặc nối tiếp và nút đích có hỗ trợ; thứ tự dựng phim ghi ở tên nút, vị trí sắp xếp hoặc phần mô tả.
 
-当前内置节点按目标输入端口（通常为 `in`）收集有效入边。存在 `data.referenceOrder[端口ID]` 时，按其中的键排序，键为 `encodeURIComponent(JSON.stringify([source, sourceHandle]))`；未列入的项按入边顺序排在后面，没有排序配置时保持入边顺序。列表中第 N 项就是 `{{ref N}}`。这些是核对依据，不是让助手直接修改节点数据的接口。
+Các nút tích hợp hiện tại thu thập cạnh đầu vào hợp lệ theo cổng vào đích (thường là `in`). Khi có `data.referenceOrder[ID cổng]`, thứ tự lấy theo các khóa trong đó với định dạng `encodeURIComponent(JSON.stringify([source, sourceHandle]))`; các mục chưa liệt kê xếp tiếp theo thứ tự cạnh đi vào; nếu không có cấu hình sắp xếp thì giữ nguyên thứ tự cạnh vào. Mục thứ N trong danh sách chính là `{{ref N}}`. Đây là căn cứ để đối chiếu, không phải giao diện để trợ lý tự sửa trực tiếp dữ liệu nút.
 
-提示词开头用真实 `{{ref N}}` 定义主体、场景、道具及稳定特征；之后按本段原镜号逐镜写动作与空间、单一主运镜、完整台词和声音，最后写已确认风格与必要约束。写法和完整多镜示例见 [制作指南](../../script/references/productionGuide.md)。不能用一句“引用小蝌蚪和池塘，游向青蛙”替代整段剧情与镜头，也不能仅因有标记便宣称模型已准确遵循。
+Phần mở đầu câu lệnh dùng đúng `{{ref N}}` thực tế để định nghĩa chủ thể, bối cảnh, đạo cụ và đặc điểm ổn định; tiếp theo lần lượt theo đúng số cảnh gốc của đoạn viết hành động & không gian, một chuyển động máy quay chính, lời thoại đầy đủ và âm thanh; cuối cùng ghi phong cách đã duyệt và các ràng buộc cần thiết. Cách viết và ví dụ nhiều cảnh hoàn chỉnh xem tại [Hướng dẫn sản xuất](../../script/references/productionGuide.md). Không được dùng một câu chung chung như "tham chiếu nòng nọc và ao, bơi về phía ếch" thay cho cả mạch diễn biến và từng cảnh quay, cũng không chỉ vì đã có thẻ tham chiếu mà khẳng định mô hình đã tuân thủ chính xác.
 
-生成用到的上游内容必须准备好。可先搭好依赖并填写下游提示词，但空输出、尚未生成的图像不能作为已就绪参考启动下游。
+Nội dung đầu vào dùng để tạo phải ở trạng thái sẵn sàng. Có thể dựng sẵn liên kết phụ thuộc và điền câu lệnh ở nút sau trước, nhưng đầu ra rỗng hoặc ảnh chưa tạo xong không được dùng làm tham chiếu sẵn sàng để chạy nút sau.
 
-## 4. 触发生成前核对当前能力
+## 4. Kiểm tra khả năng hiện tại trước khi kích hoạt tạo
 
-读取生成节点的实际提示词、当前配置与已连接素材，先展示本次生成对象与数量、模型、画幅/分辨率/视频时长、完整提示词及参考，并告知会产生费用，再询问是否消耗算力生成，等明确同意后才调用生成函数。费用无可靠报价时说明未知。单张、变体和小样也适用；一个具体批次可确认一次，超出已批准范围的追加、重生成或可能收费的重试重新确认。确认内容设计或让助手继续，不等于批准未经说明、需要消耗算力的生成调用。用户只要求搭建或修改提示词时，不自动生成。
+Đọc câu lệnh thực tế, cấu hình hiện tại và các tài nguyên đã nối của nút tạo; trình bày trước đối tượng & số lượng cần tạo lần này, mô hình, tỷ lệ/độ phân giải/thời lượng video, toàn văn câu lệnh cùng danh sách tham chiếu, đồng thời thông báo sẽ phát sinh chi phí rồi hỏi người dùng có đồng ý tiêu tốn tài nguyên tính toán để tạo hay không; chỉ gọi hàm tạo sau khi được đồng ý rõ ràng. Nếu không có báo giá tin cậy thì ghi rõ chi phí chưa xác định. Quy tắc này áp dụng cả cho ảnh đơn, biến thể và bản mẫu; một lô cụ thể có thể xác nhận một lần, còn phần bổ sung vượt phạm vi đã duyệt, tạo lại hoặc thử lại có thể tính phí phải xác nhận lại. Việc người dùng duyệt thiết kế nội dung hay bảo trợ lý tiếp tục không đồng nghĩa với việc phê duyệt lệnh tạo tốn phí chưa được nêu rõ. Khi người dùng chỉ yêu cầu dựng bảng vẽ hoặc sửa câu lệnh thì không tự động chạy tạo.
 
-模型、比例、分辨率、模式、时长与声音选项必须与用户当前确认一致。需要核对时，通过本节点的 `node:getConfig` 读取当前配置及可用模型能力；沿用用户已确认且满足任务的配置，不为普通编辑重新选模型。未指定供应商时默认按工具返回顺序选择实际可用且支持所需输入、型号与规格的 Toonflow 模型，节点自动填入的默认模型不算用户指定；没有适用的 Toonflow 模型则说明并确认替代供应商或模型。视频尚未确定制作模型时，按已确认路线选择实际提供的 Seedance 2.0/2.5 多参能力，不能只因名称相同就假定支持所需素材、数量和规格。提示词写“9:16”不能让 `16:9` 节点变成竖屏，写“6秒”也不能覆盖实际 `4` 秒。
+Mô hình, tỷ lệ, độ phân giải, chế độ, thời lượng và tùy chọn âm thanh phải khớp với nội dung người dùng đã xác nhận. Khi cần kiểm tra, gọi `node:getConfig` của nút đó để xem cấu hình hiện tại và khả năng mô hình hỗ trợ; giữ nguyên cấu hình người dùng đã duyệt và đáp ứng yêu cầu, không đổi mô hình khi chỉ chỉnh sửa thông thường. Khi không chỉ định nhà cung cấp, mặc định chọn theo thứ tự công cụ trả về mô hình Toonflow thực sự khả dụng và hỗ trợ đủ đầu vào, phiên bản cùng thông số cần thiết (mô hình mặc định nút tự điền không tính là do người dùng chỉ định); nếu không có mô hình Toonflow phù hợp thì giải thích và xác nhận nhà cung cấp hoặc mô hình thay thế. Khi video chưa chốt mô hình sản xuất, chọn khả năng đa tham chiếu Seedance 2.0/2.5 thực sự có sẵn theo lộ trình đã duyệt, không giả định hỗ trợ đủ loại tài nguyên, số lượng và thông số chỉ vì tên giống nhau. Viết "9:16" trong câu lệnh không biến nút `16:9` thành video dọc, viết "6 giây" cũng không ghi đè thời lượng thực tế `4` giây.
 
-需要调整时，通过实际提供的 `node:setConfig` 只修改本次所需选项，参数和支持范围以函数说明及 `node:getConfig` 为准；切换模型时一并提供供应商与模型。配置修改不触发生成，核对生效结果后再按已确认范围调用生成函数。目标确实没有可用配置能力时，才指出具体节点与待调整选项，请用户处理。不得把参数塞进 `node:setPrompt`、直接改画布 JSON，或转用媒体工具绕开冲突。
+Khi cần điều chỉnh, dùng hàm `node:setConfig` thực tế để chỉ thay đổi các tùy chọn cần thiết cho lần này, căn cứ tham số và phạm vi hỗ trợ theo mô tả hàm cùng `node:getConfig`; khi đổi mô hình phải truyền cả nhà cung cấp và mô hình. Việc đổi cấu hình không kích hoạt tạo; đối chiếu kết quả đã có hiệu lực rồi mới gọi hàm tạo theo phạm vi đã duyệt. Chỉ khi nút đích thật sự không hỗ trợ chỉnh cấu hình qua công cụ mới chỉ rõ nút cụ thể và mục cần chỉnh để người dùng tự thao tác. Không nhồi tham số vào `node:setPrompt`, không tự sửa tệp JSON bảng vẽ hay chuyển sang công cụ media khác để né xung đột.
 
-节点只为未设置或不兼容的选项补默认值。图片使用模型支持的最低分辨率，比例默认 `16:9`。视频使用支持的最短时长和对应最低分辨率，在该组合支持的比例中优先选 `9:16`，其次选首个可用比例。声音默认开启并服从模型音频能力。已有有效设置不被默认值覆盖，也不主动把用户已确认的较高规格改成默认最低值。
+Nút chỉ tự điền giá trị mặc định cho các mục chưa thiết lập hoặc không tương thích: ảnh dùng độ phân giải thấp nhất mô hình hỗ trợ và tỷ lệ mặc định `16:9`; video dùng thời lượng ngắn nhất hỗ trợ cùng độ phân giải thấp nhất tương ứng, trong các tỷ lệ tổ hợp đó hỗ trợ ưu tiên `9:16`, sau đó chọn tỷ lệ khả dụng đầu tiên; âm thanh mặc định bật và tuân theo khả năng âm thanh của mô hình. Không để giá trị mặc định ghi đè thiết lập hợp lệ đã có và không tự hạ cấu hình cao hơn mà người dùng đã duyệt xuống mức mặc định thấp nhất.
 
-按已确认依赖推进：完整剧本 → 角色/场景/道具资产 → 剧本分片段与逐段多参提示词 → 片段小样 → 获准的其余片段。规划表记录时长，正式 Seedance 提示词默认按镜号组织而不写绝对秒数时间轴。已有资产直接复用，不逐镜增加关键帧，不对同一节点重复发起生成。
+Triển khai theo đúng chuỗi phụ thuộc đã duyệt: Kịch bản đầy đủ → Tài nguyên nhân vật/bối cảnh/đạo cụ → Tách phân đoạn & câu lệnh đa tham chiếu cho từng đoạn → Bản mẫu phân đoạn → Các phân đoạn còn lại được phê duyệt. Bảng kế hoạch ghi thời lượng, còn câu lệnh Seedance chính thức mặc định sắp theo số cảnh thay vì ghi mốc giây tuyệt đối. Tái sử dụng tài nguyên đã có, không thêm khung hình chính cho từng cảnh và không gửi tạo lặp lại trên cùng một nút.
 
-请求失败时先读取错误并检查当前参数。在已确认规格内可以纠正明确的参数格式问题；不能自行降分辨率、缩时长、换模型/模式、删除参考或改变声音来“跑通”。这些变化要先解释影响并询问用户。同类错误未找到原因时停下，不连续试不同制作路线。
+Khi yêu cầu thất bại, đọc kỹ lỗi và kiểm tra tham số hiện tại trước. Có thể sửa lỗi định dạng tham số rõ ràng trong phạm vi thông số đã duyệt; không được tự ý hạ độ phân giải, rút ngắn thời lượng, đổi mô hình/chế độ, xóa tham chiếu hay đổi cài đặt âm thanh chỉ để "chạy cho qua". Mọi thay đổi như vậy phải giải thích tác động và hỏi ý kiến người dùng trước. Nếu chưa tìm ra nguyên nhân của lỗi lặp lại thì dừng lại, không liên tục thử các phương án sản xuất khác nhau.
 
-## 5. 后台开始与完成分开处理
+## 5. Tách biệt giữa bắt đầu chạy nền và hoàn thành
 
-发起前记录该节点原有输出。生成函数返回“已开始”后，当前步骤仅是已提交；不要立即宣称有新素材，也不要再次调用同一生成函数来等待结果。
+Ghi lại đầu ra hiện có của nút trước khi khởi chạy. Sau khi hàm tạo trả về "đã bắt đầu", bước hiện tại mới chỉ là đã gửi yêu cầu; không vội báo đã có sản phẩm mới và cũng không gọi lại cùng hàm tạo đó để chờ kết quả.
 
-- 优先使用工具实际提供的完成通知、等待或状态能力。当前没有可靠状态查询时，不编造查询函数，也不把节点仍存在或旧输出仍可见当作成功。
-- 可先完成其他不依赖此结果的文字和结构工作，再读取画布检查输出。需要重新生成时，旧输出不能证明本次完成；应有新的结果或明确完成证据，并确认媒体可读。
-- 只有上游结果确实就绪且用户确认本阶段效果后，才启动下游；助手自评不能代替用户验收。没有新结果且无法确认状态时标记待完成，保留已搭好的结构与依赖，不高频空转查询或重复提交。
-- 当前媒体生成由节点持有，卸载可能取消任务。生成期间不为了整理工作而切换画布、删除或重建生成节点；整理可在同一画布移动位置。
-- 本轮只换了提示词时，已有媒体仍是旧版本；报告修改完成和生成状态时分清，不能把旧图当成修改后结果。
-- 生成进行中改提示词不会改变已提交的那次请求；要让修改参与下一次生成，先确认当前任务结束或通过实际停止能力取消。停止对话也不等于停止节点后台任务。
+- Ưu tiên dùng cơ chế thông báo hoàn thành, chờ hoặc truy vấn trạng thái mà công cụ thực sự cung cấp. Nếu hiện chưa có hàm tra cứu trạng thái tin cậy, không bịa hàm truy vấn và không coi việc nút vẫn tồn tại hay đầu ra cũ vẫn hiển thị là đã thành công.
+- Có thể làm trước các phần văn bản và cấu trúc không phụ thuộc kết quả này, rồi đọc lại bảng vẽ để kiểm tra đầu ra. Khi tạo lại, đầu ra cũ không phải bằng chứng lần này đã xong; cần có kết quả mới hoặc bằng chứng hoàn thành rõ ràng và xác nhận tệp media đọc được.
+- Chỉ khởi chạy nút sau khi kết quả đầu vào đã thật sự sẵn sàng và người dùng đã duyệt hiệu quả giai đoạn này; đánh giá tự thân của trợ lý không thay thế được bước nghiệm thu của người dùng. Khi chưa có kết quả mới và chưa xác nhận được trạng thái, đánh dấu là đang chờ hoàn thành, giữ nguyên cấu trúc & liên kết đã dựng, không truy vấn lặp liên tục hay gửi trùng yêu cầu.
+- Tác vụ tạo media hiện do nút nắm giữ nên việc gỡ tải (unload) có thể làm hủy tác vụ. Trong khi đang tạo, không chuyển bảng vẽ, không xóa hoặc tạo lại nút đang chạy chỉ để dọn dẹp; nếu muốn sắp xếp thì chỉ di chuyển vị trí trong cùng bảng vẽ.
+- Nếu lượt này mới chỉ đổi câu lệnh thì media đang hiển thị vẫn là bản cũ; khi báo cáo cần phân biệt rõ trạng thái đã sửa câu lệnh và trạng thái đã tạo mới, không nhận nhầm ảnh cũ là kết quả sau khi sửa.
+- Sửa câu lệnh trong lúc tác vụ tạo đang chạy sẽ không làm thay đổi yêu cầu đã gửi; muốn thay đổi có hiệu lực ở lần tạo tiếp theo, hãy chờ tác vụ hiện tại kết thúc hoặc hủy bằng chức năng dừng thực tế. Dừng cuộc trò chuyện cũng không đồng nghĩa với dừng tác vụ chạy nền của nút.
 
-## 6. 示例：三镜头组成一个视频片段
+## 6. Ví dụ: Ba cảnh quay tạo thành một phân đoạn video
 
-假设已确认的完整短剧本为“林宁推门进屋，发现桌上的信，拆开信封后停住”，无对白。模型实际容量能容纳这段连续事件；节点类型、ID 与端口仍从当前工具获取。
+Giả sử kịch bản ngắn hoàn chỉnh đã được duyệt là: "Lâm Ninh đẩy cửa bước vào phòng, phát hiện lá thư trên bàn, xé phong bì rồi khựng lại", không có lời thoại. Dung lượng mô hình thực tế đáp ứng được chuỗi sự kiện liên tục này; loại nút, ID và cổng vẫn phải lấy từ công cụ hiện tại.
 
-1. 从剧本提取林宁、房间、信件，复用已有合格素材；缺项按资产图规范制作，展示角色参考板、无人物场景图和道具图并等待确认。
-2. 将该连续事件作为“场01·片段01”，内部安排三个镜头：中景跟拍进屋，特写发现信件，中近景固定观察拆信后的反应。三个镜头都保留在该片段的同一份视频提示词中。
-3. 只创建一个“场01·片段01·视频”节点，接入三个真实资产，核对引用顺序，按三段式写素材定义、三个镜头的完整动作/环境音和风格约束。剧本文本不直接连入节点，不额外制作开门、信件、反应三张分镜图。
-4. 核对节点实际模型、模式、时长、画幅与声音，展示片段计划、完整提示词、数量与费用，用户明确批准本次算力消耗方案后再调用一次生成；展示实际片段并询问调整。其他片段仅按已获准的算力消耗范围继续，不按每个内部镜头另发一次请求。
-5. 要展示结果使用 `fitCanvas`；局部排布用 `moveNodes`，只有用户要求整理整幅画布时才用 `arrangeCanvas`。多个片段不因时间先后自动连边，未剪辑时明确交付为视频片段。
+1. Trích xuất Lâm Ninh, căn phòng và lá thư từ kịch bản, tái sử dụng tài nguyên đạt chuẩn đã có; phần còn thiếu tạo theo quy chuẩn ảnh tài nguyên, trình bày bảng tham chiếu nhân vật, ảnh bối cảnh không có người và ảnh đạo cụ rồi chờ xác nhận.
+2. Đặt chuỗi sự kiện liên tục này thành "Cảnh 01 · Phân đoạn 01", bên trong bố trí 3 cảnh quay: trung cảnh bám theo bước vào phòng, cận cảnh phát hiện lá thư, trung cận tĩnh quan sát phản ứng sau khi mở thư. Cả 3 cảnh quay đều nằm chung trong một câu lệnh video của phân đoạn này.
+3. Chỉ tạo một nút "Cảnh 01 · Phân đoạn 01 · Video", nối 3 tài nguyên thực vào, đối chiếu thứ tự tham chiếu, viết câu lệnh 3 phần gồm định nghĩa tài nguyên, hành động/âm thanh môi trường đầy đủ của cả 3 cảnh quay và ràng buộc phong cách. Không nối trực tiếp nút văn bản kịch bản vào nút video, không vẽ thêm 3 ảnh phân cảnh riêng cho mở cửa, lá thư và phản ứng.
+4. Kiểm tra mô hình, chế độ, thời lượng, tỷ lệ khung hình và âm thanh thực tế của nút; trình bày kế hoạch phân đoạn, toàn văn câu lệnh, số lượng và chi phí; chỉ gọi tạo một lần sau khi người dùng phê duyệt rõ phương án tiêu tốn tài nguyên; trình kết quả phân đoạn thực tế và hỏi cần chỉnh gì không. Các phân đoạn khác chỉ làm tiếp trong phạm vi tiêu tốn tài nguyên đã duyệt, không gửi riêng yêu cầu cho từng cảnh quay bên trong.
+5. Dùng `fitCanvas` để trình bày kết quả; sắp xếp cục bộ bằng `moveNodes`; chỉ gọi `arrangeCanvas` khi người dùng yêu cầu sắp xếp lại toàn bộ bảng vẽ. Không tự động nối dây giữa nhiều phân đoạn chỉ vì thứ tự thời gian; khi chưa cắt ghép phải nêu rõ là bàn giao từng phân đoạn video.
 
-## 7. 核对画布交付
+## 7. Đối chiếu bàn giao bảng vẽ
 
-完成后用 `getCanvasNodes` / `getCanvasEdges` 核对受影响节点、文字或提示词、局部连接与输出，按需 `fitCanvas` 展示本次范围。检查截断提示，必要时沿 `path` 分段补齐内容。不要把交付核对变成默认重排整幅画布；若已按用户要求调用 `arrangeCanvas`，它已适配视口，无需额外整理或重复适配。标题或位置不能代替内容验证。
+Sau khi hoàn tất, dùng `getCanvasNodes` / `getCanvasEdges` đối chiếu lại các nút bị ảnh hưởng, văn bản hoặc câu lệnh, các kết nối cục bộ và đầu ra; gọi `fitCanvas` nếu cần để hiển thị phạm vi vừa làm. Kiểm tra cảnh báo cắt ngắn dữ liệu và đọc bổ sung theo từng đoạn `path` khi cần. Không biến bước đối chiếu bàn giao thành thao tác tự sắp xếp lại toàn bộ bảng vẽ; nếu đã gọi `arrangeCanvas` theo yêu cầu người dùng thì góc nhìn đã tự căn chỉnh, không cần sắp xếp lại hay căn khung thêm. Tiêu đề hoặc vị trí nút không thể thay thế cho việc kiểm tra nội dung thực tế.
 
-分别报告已写入内容、已建立引用、已提交生成、已有新产物、已查看验收和已合成的部分。只有文件工具时不能用直接编写画布文件冒充实时操作；缺少画布工具时保留创作成果，并明确需要打开目标画布或启用相应能力。
+Báo cáo tách bạch rõ các phần: đã ghi nội dung, đã thiết lập tham chiếu, đã gửi yêu cầu tạo, đã có sản phẩm mới, đã kiểm tra nghiệm thu và đã ghép hoàn chỉnh. Khi chỉ có công cụ tệp thì không được tự sửa thẳng tệp bảng vẽ để giả làm thao tác trực tiếp; nếu thiếu công cụ bảng vẽ thì giữ lại thành quả sáng tạo và nêu rõ cần mở bảng vẽ đích hoặc bật khả năng tương ứng.
 
-## 参考依据
+## Căn cứ tham khảo
 
-创作方法的公开来源见 [制作来源说明](../../script/references/sources.md)。操作时使用本手册、已安装的本地制作指南和实际工具返回值，无需访问外部资料。
+Nguồn công khai của phương pháp sáng tạo xem tại [Thuyết minh nguồn tham khảo sản xuất](../../script/references/sources.md). Khi thao tác chỉ sử dụng sổ tay này, các hướng dẫn sản xuất cục bộ đã cài đặt và giá trị trả về thực tế từ công cụ, không cần truy cập tài liệu bên ngoài.

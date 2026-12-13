@@ -1,157 +1,157 @@
-# 故事开发：把创意变成有因果的行动
+# Phát triển câu chuyện: Biến ý tưởng thành hành động có nhân quả
 
-用于从零创作、已有故事诊断、需要大纲的复杂故事，以及续作承接。它补充[输入与剧本](../sourceAndScript.md)的写作方法，不新增制作阶段或确认关口。
-已定稿剧本直接提取制作资料；以下方法可用来定位执行疑点，不能成为自动重写人物、情节、对白或结局的理由。
-方法提供判断工具，不规定作品必须正向成长、反转、悬念收尾或采用某个类型。引用的例子均为方法示例，不是当前项目事实。
+Dùng cho việc sáng tác từ đầu, chẩn đoán câu chuyện sẵn có, các câu chuyện phức tạp cần đề cương, và tiếp nối phần hậu truyện. Tài liệu này bổ sung phương pháp viết cho [Đầu vào và Kịch bản](../sourceAndScript.md), không thêm mới giai đoạn sản xuất hay chốt xác nhận.
+Kịch bản đã chốt bản cuối sẽ được trích xuất trực tiếp thành tư liệu sản xuất; các phương pháp dưới đây dùng để định vị điểm nghi vấn khi thực thi, không thể trở thành lý do để tự động viết lại nhân vật, tình tiết, lời thoại hay kết cục.
+Phương pháp cung cấp công cụ phán đoán, không quy định tác phẩm bắt buộc phải có sự trưởng thành tích cực, cú lật (twist), kết thúc bỏ lửng hay theo một thể loại nhất định nào. Các ví dụ được trích dẫn đều là ví dụ minh họa phương pháp, không phải sự thật của dự án hiện tại.
 
-## 1. 先分清事实、提案与未知
+## 1. Phân biệt rõ sự thật, đề xuất và điều chưa biết trước tiên
 
-什么时候用：收到故事、片段或续作资料时，以及写作中准备补一个动机、规则或答案时。
+Khi nào sử dụng: Khi nhận được câu chuyện, phân đoạn hoặc tư liệu hậu truyện, cũng như khi đang viết và chuẩn bị bổ sung một động cơ, quy tắc hoặc lời giải đáp.
 
-1. 从本次范围找出实际发生的事件、人物说过的话、已建立的关系和规则，保留出处。
-2. 区分“人物认为如此”和“故事已经证实如此”；不可靠叙述、传闻和角色谎言不能直接登记为真相。
-3. 将为了串起剧情而新增的动机、对白、因果桥梁单列为提案；作者未揭开的身份、信件内容和机制继续保持未知。
-4. 缺口只在影响本次选择时处理。可合理提出的创意主动补齐，事实性缺项则说明依据不足；不要求用户填写整套问卷。
+1. Tìm ra các sự kiện thực tế đã xảy ra, lời nhân vật đã nói, các mối quan hệ và quy tắc đã được thiết lập trong phạm vi lần này, đồng thời giữ lại xuất xứ.
+2. Phân biệt giữa "nhân vật cho rằng như vậy" và "câu chuyện đã chứng thực như vậy"; lời kể không đáng tin cậy, tin đồn và lời nói dối của nhân vật không được phép ghi nhận trực tiếp là sự thật.
+3. Liệt kê riêng các động cơ, lời thoại, cầu nối nhân quả được thêm mới để xâu chuỗi cốt truyện thành đề xuất; thân phận, nội dung thư từ và cơ chế mà tác giả chưa hé lộ vẫn tiếp tục giữ nguyên trạng thái chưa biết.
+4. Chỉ xử lý các lỗ hổng khi chúng ảnh hưởng đến lựa chọn lần này. Chủ động bổ khuyết các ý tưởng sáng tạo có thể đề xuất hợp lý, còn với các thiếu hụt mang tính sự thật thì nêu rõ là chưa đủ căn cứ; không yêu cầu người dùng điền cả bộ bảng hỏi.
 
-交给下一步：一份能区分已知依据、创作补充和保留悬念的工作底稿，可直接附在当前剧本旁，无须另造报告。
-常见误用：从“她收起信”推断“信中是父亲遗言”，继而把遗言写进高潮；这个答案必须另有来源或属于明确提案。
+Bàn giao cho bước tiếp theo: Một bản nháp làm việc phân biệt được căn cứ đã biết, phần bổ sung sáng tạo và điểm bỏ lửng được giữ lại, có thể đính kèm trực tiếp bên cạnh kịch bản hiện tại mà không cần lập báo cáo riêng.
+Lỗi thường gặp: Suy diễn từ chi tiết "cô ấy cất bức thư" thành "trong thư là di ngôn của cha", sau đó viết di ngôn vào cao trào; lời giải đáp này bắt buộc phải có nguồn khác hoặc thuộc về một đề xuất rõ ràng.
 
-## 2. 用故事命题收束创意
+## 2. Cô đọng ý tưởng bằng mệnh đề câu chuyện
 
-什么时候用：用户只有情绪、题材或一句设定，或现有故事支线很多、难以说清核心时。
+Khi nào sử dụng: Khi người dùng chỉ có cảm xúc, đề tài hoặc một câu thiết lập, hoặc khi câu chuyện hiện có quá nhiều tuyến phụ, khó nói rõ cốt lõi.
 
-先找本次希望观众持续关心的问题，再写一个工作句：什么样的人，必须完成什么，受什么阻碍，失败会失去什么。
-把抽象目标落到一次可识别的行动；“追求自由”可落实为“在家人回来前搬走自己的工作台”，但新行动仍属于创作提案。
-再写命题的另一半：人物因何选择，从什么状态走向什么状态。主题由结果证明，不由结尾一段道理替代。
-若用户尚无方向，给少量彼此有差异的情境供其表达偏好；已有兴趣则发展它，不不断另造竞争故事。
+Trước tiên hãy tìm câu hỏi mà lần này muốn khán giả liên tục quan tâm, sau đó viết một câu làm việc: một người như thế nào, buộc phải hoàn thành điều gì, bị cản trở bởi điều gì, và thất bại sẽ mất đi điều gì.
+Đưa mục tiêu trừu tượng xuống thành một hành động có thể nhận diện được; "theo đuổi tự do" có thể cụ thể hóa thành "chuyển bàn làm việc của mình đi trước khi người nhà quay về", nhưng hành động mới vẫn thuộc về đề xuất sáng tạo.
+Sau đó viết nửa còn lại của mệnh đề: nhân vật lựa chọn vì điều gì, đi từ trạng thái nào đến trạng thái nào. Chủ đề được chứng minh bằng kết quả, không thay thế bằng một đoạn đạo lý ở phần kết.
+Nếu người dùng chưa có định hướng, hãy đưa ra một lượng nhỏ các tình huống có sự khác biệt với nhau để họ bày tỏ sở thích; nếu đã có hướng quan tâm thì phát triển nó, không liên tục tạo ra các câu chuyện cạnh tranh khác.
 
-没有事件时，可以从一件日常事务里找出不能照常完成的环节，再追问由谁处理、他为什么迟疑、一次处理会怎样影响别人。先试写人物的一次决定；若删掉设定中的新奇名词仍有具体冲突，这个方向才有继续发展的基础。
-教学例：食堂新人把两批午餐标签贴反，发餐前想悄悄调换箱子；核对特殊餐时，他发现仅凭外包装无法复原，只得叫停发餐，请班长共同检查。
-接着需要发展的，是他怎样承担耽误发餐的责任、同事怎样回应，而不是继续增加更大的事故。例子仅演示从任务失误引出选择。
+Khi chưa có sự kiện, có thể tìm ra một khâu không thể hoàn thành như bình thường từ một công việc thường ngày, rồi hỏi tiếp do ai xử lý, tại sao người đó do dự, và một lần xử lý sẽ ảnh hưởng đến người khác ra sao. Hãy thử viết trước một quyết định của nhân vật; nếu xóa bỏ các danh từ mới lạ trong thiết lập mà vẫn còn xung đột cụ thể, thì hướng đi này mới có cơ sở để tiếp tục phát triển.
+Ví dụ minh họa: Nhân viên mới ở căng-tin dán ngược nhãn của hai lô cơm trưa, trước giờ phát cơm định lén đổi lại thùng; khi đối chiếu suất ăn đặc biệt, cậu ta phát hiện chỉ dựa vào bao bì bên ngoài thì không thể khôi phục được, đành phải cho dừng phát cơm và nhờ tổ trưởng cùng kiểm tra.
+Điều cần phát triển tiếp theo là cách cậu ta gánh vác trách nhiệm làm chậm trễ việc phát cơm và phản ứng của đồng nghiệp, chứ không phải tiếp tục tăng thêm sự cố lớn hơn. Ví dụ chỉ minh họa cách dẫn dắt từ sai sót nhiệm vụ tới lựa chọn.
 
-### 让观看条件影响具体取舍
+### Để điều kiện xem tác động đến các lựa chọn cắt gọt cụ thể
 
-先沿用已知的发布用途、观看方式和观众对题材的熟悉程度；没有依据时，把判断写成工作假设。平台名称不能直接推出“观众只接受快节奏”，年龄标签也不能代替具体需求。
-从本片希望留下的体验倒推取舍：初次接触人物的观众需要尽早看懂正在发生的事；熟悉前作的观众更需要知道这次哪里变了。移动端观看时检查小字和多人同时说话是否难以辨认；依赖迟疑、尴尬或失落的段落则需要保留反应时间。把这些判断落实为保留哪次互动、简化哪条说明、让哪个结果更清楚，而不是另写一套受众画像。
-故事规模也应与可用篇幅相称：如果主要体验来自两人的一次重新配合，就优先展开这次互动；额外人物或背景只有影响选择时才占时间。
+Trước tiên hãy tiếp tục sử dụng mục đích phát hành, cách thức xem và mức độ quen thuộc của khán giả với đề tài đã biết; khi không có căn cứ, hãy viết phán đoán thành giả định làm việc. Tên nền tảng không thể suy ra trực tiếp là "khán giả chỉ chấp nhận nhịp điệu nhanh", và nhãn độ tuổi cũng không thể thay thế cho nhu cầu cụ thể.
+Suy ngược các lựa chọn cắt gọt từ trải nghiệm mà bộ phim này muốn để lại: khán giả lần đầu tiếp xúc với nhân vật cần sớm hiểu được chuyện gì đang xảy ra; khán giả đã quen với phần trước lại càng cần biết lần này có điểm gì thay đổi. Khi xem trên thiết bị di động, hãy kiểm tra xem chữ nhỏ và cảnh nhiều người nói cùng lúc có khó nhận diện không; các phân đoạn dựa vào sự do dự, ngượng ngùng hoặc hụt hẫng thì cần giữ lại thời gian phản ứng. Cụ thể hóa các phán đoán này thành việc giữ lại tương tác nào, tinh giản lời giải thích nào, làm rõ kết quả nào, chứ không phải viết riêng một bộ chân dung khán giả.
+Quy mô câu chuyện cũng cần tương xứng với thời lượng khả dụng: nếu trải nghiệm chính đến từ một lần phối hợp lại của hai người, hãy ưu tiên triển khai tương tác này; nhân vật phụ hoặc bối cảnh bổ sung chỉ chiếm thời lượng khi chúng ảnh hưởng đến lựa chọn.
 
-### 把参考作品转成可检验的写作选择
+### Chuyển hóa tác phẩm tham khảo thành lựa chọn viết có thể kiểm chứng
 
-用户提供参考作品时，先说清借鉴的具体效果，再根据实际读到或看到的内容解释它如何实现。叙事上可观察观众何时理解任务、何时修正判断；视觉上可观察注意力如何被安排、环境怎样影响动作。未读到的片段不补成分析结论。
-随后回到本项目，为相同的表达目的设计符合现有人物、事件和空间的做法，并检查它是否有效。不要搬用参考的角色关系组合、标志性设定、连续剧情、对白或镜头段落；也不把片名和风格标签当作已经完成的分析。无需参考时直接开发当前故事。
+Khi người dùng cung cấp tác phẩm tham khảo, trước tiên hãy nói rõ hiệu quả cụ thể muốn học hỏi, sau đó giải thích cách nó được hiện thực hóa dựa trên nội dung thực tế đã đọc hoặc đã xem. Về mặt tự sự, có thể quan sát thời điểm khán giả hiểu nhiệm vụ và thời điểm họ điều chỉnh phán đoán; về mặt thị giác, có thể quan sát sự chú ý được sắp đặt ra sao và môi trường tác động đến hành động như thế nào. Không tự suy diễn bổ sung các phân đoạn chưa đọc thành kết luận phân tích.
+Sau đó quay lại dự án hiện tại, thiết kế cách làm phù hợp với nhân vật, sự kiện và không gian sẵn có cho cùng một mục đích biểu đạt, đồng thời kiểm tra xem nó có hiệu quả không. Không bê nguyên tổ hợp quan hệ nhân vật, thiết lập mang tính biểu tượng, mạch truyện liên tục, lời thoại hay phân đoạn góc máy từ tác phẩm tham khảo; cũng không coi tên phim và nhãn phong cách như một bản phân tích đã hoàn tất. Khi không cần tham khảo thì phát triển trực tiếp câu chuyện hiện tại.
 
-交给下一步：一句行动命题、一项主要观众问题，以及结尾拟检验的价值变化，供人物与事件设计共用。
-常见误用：把“勇气、爱、救赎”当作命题，或用更多专有名词让一个没有行动方向的设定显得复杂。
+Bàn giao cho bước tiếp theo: Một câu mệnh đề hành động, một câu hỏi chính dành cho khán giả, cùng sự thay đổi giá trị dự kiến kiểm chứng ở phần kết để dùng chung cho việc thiết kế nhân vật và sự kiện.
+Lỗi thường gặp: Coi "lòng dũng cảm, tình yêu, sự cứu rỗi" là mệnh đề, hoặc dùng thêm nhiều danh từ riêng để làm cho một thiết lập không có phương hướng hành động trở nên có vẻ phức tạp.
 
-## 3. 从读不通或留不住注意的地方诊断
+## 3. Chẩn đoán từ những chỗ đọc không thông hoặc không giữ được sự chú ý
 
-什么时候用：用户要求评估、素材丰富但短片主线不明，或改编时需要判断哪些内容已经具备。
-读完约定范围，先用已有事件复述人物正在处理什么，标出自己开始无法解释下一步、认不出人物差异，或不再关心结果的位置。诊断围绕这些具体位置展开，不给所有故事套同一组评分栏。
+Khi nào sử dụng: Khi người dùng yêu cầu đánh giá, khi tư liệu phong phú nhưng tuyến chính của phim ngắn không rõ ràng, hoặc khi cần phán đoán những nội dung nào đã có sẵn để chuyển thể.
+Sau khi đọc xong phạm vi đã thống nhất, trước tiên hãy dùng các sự kiện sẵn có để thuật lại xem nhân vật đang xử lý việc gì, đánh dấu những vị trí mà bản thân bắt đầu không giải thích được bước tiếp theo, không nhận ra sự khác biệt giữa các nhân vật, hoặc không còn quan tâm đến kết quả. Việc chẩn đoán xoay quanh các vị trí cụ thể này, không áp cùng một bảng chấm điểm cho mọi câu chuyện.
 
-如果不明白人物为何这样做，就回到这次决定之前：他想改变的事情是否明确，他掌握的消息和惯常做法是否足以解释决定，对方是否真的妨碍了它。能从文本找到的依据写出来；没有读到动机不等于已经证明人物没有动机，也不能代替作者补上。
-如果事情很多却没有进展，就选前后相邻的两次重要行动，检查后一次是否依赖前一次的结果。再试想由另一个人物完成同一动作：若原因和结果都不变，可能是人物特点尚未参与剧情；若某段拿掉也不影响任何选择或必要体验，可能是重复展开。由此定位具体的因果断点、游离目标或角色作用，不一律删掉慢段落。
-如果知道发生什么却缺少期待，就从文本已有的未完成行动、矛盾关系或异常结果中找一个仍待发生的变化，说明观众为何会关心。它可以是任务能否完成，也可以是一次交流会怎样结束；原文开篇平缓不代表没有可用的开场材料。
-如果好奇变成混乱，则沿一条重要消息追踪它如何被发现、隐瞒、误读或证实。分别核对人物与观众得到消息的依据，以及得知后会改变什么决定；答案尚未提供时保持未知。公开目标的作品可以没有秘密，不能为了制造信息差破坏已经成立的行动。
+Nếu không hiểu tại sao nhân vật làm như vậy, hãy quay lại trước quyết định lần này: điều nhân vật muốn thay đổi có rõ ràng không, thông tin nhân vật nắm giữ và cách làm quen thuộc có đủ để giải thích cho quyết định đó không, đối phương có thực sự cản trở điều đó không. Viết ra những căn cứ có thể tìm thấy từ văn bản; việc chưa đọc thấy động cơ không đồng nghĩa với việc đã chứng minh nhân vật không có động cơ, cũng không được tự ý bổ sung thay tác giả.
+Nếu có rất nhiều việc xảy ra nhưng không có tiến triển, hãy chọn hai hành động quan trọng liền kề trước sau, kiểm tra xem hành động sau có phụ thuộc vào kết quả của hành động trước không. Sau đó thử hình dung một nhân vật khác thực hiện cùng hành động đó: nếu nguyên nhân và kết quả đều không đổi, có thể đặc điểm nhân vật chưa tham gia vào cốt truyện; nếu bỏ đi một đoạn nào đó mà cũng không ảnh hưởng đến bất kỳ lựa chọn hay trải nghiệm cần thiết nào, có thể đó là sự triển khai lặp lại. Từ đó định vị điểm đứt gãy nhân quả cụ thể, mục tiêu rời rạc hoặc vai trò nhân vật, không xóa đồng loạt các phân đoạn nhịp chậm.
+Nếu biết chuyện gì xảy ra nhưng lại thiếu sự mong đợi, hãy tìm một sự thay đổi vẫn đang chờ xảy ra từ các hành động chưa hoàn thành, mối quan hệ mâu thuẫn hoặc kết quả bất thường sẵn có trong văn bản, rồi giải thích vì sao khán giả sẽ quan tâm. Đó có thể là việc nhiệm vụ có hoàn thành được không, hoặc một cuộc trao đổi sẽ kết thúc ra sao; nguyên tác mở đầu êm ả không có nghĩa là không có chất liệu mở màn khả dụng.
+Nếu sự tò mò biến thành hỗn loạn, hãy lần theo một thông tin quan trọng xem nó được phát hiện, che giấu, hiểu sai hay chứng thực như thế nào. Đối chiếu riêng căn cứ để nhân vật và khán giả nhận được thông tin, cũng như thông tin đó khi biết được sẽ làm thay đổi quyết định nào; khi câu trả lời chưa được cung cấp thì giữ ở trạng thái chưa biết. Tác phẩm có mục tiêu công khai có thể không có bí mật, không được vì tạo ra độ chênh thông tin mà phá vỡ hành động đã được xác lập.
 
-把发现落到受影响事件，区分“已有内容无法支撑”与“本次资料尚未提供”，并指出仍然有效的材料。结论靠文本依据，不靠等级或分数。
-用户只要诊断时，交付发现与依据；用户同时授权开发时，针对具体断点继续修复，并标明新增内容。
-交给下一步：保留哪些有效条件、优先处理哪个问题及其影响范围；不生成“诊断未过不得继续”的门槛。
-常见误用：只给“人物弱、节奏慢”的标签，没有指出哪次决定缺依据；或为了增加悬念给温和关系戏硬加秘密。
+Gắn các phát hiện vào sự kiện bị ảnh hưởng, phân biệt giữa "nội dung sẵn có không đủ nâng đỡ" với "tư liệu lần này chưa cung cấp", đồng thời chỉ ra những chất liệu vẫn còn hiệu lực. Kết luận dựa vào căn cứ văn bản, không dựa vào xếp hạng hay điểm số.
+Khi người dùng chỉ yêu cầu chẩn đoán, hãy bàn giao các phát hiện và căn cứ; khi người dùng đồng thời ủy quyền phát triển, hãy tiếp tục sửa chữa nhắm vào các điểm đứt gãy cụ thể và đánh dấu rõ phần nội dung thêm mới.
+Bàn giao cho bước tiếp theo: Giữ lại những điều kiện hiệu lực nào, ưu tiên xử lý vấn đề nào và phạm vi ảnh hưởng của nó; không tạo ra rào cản kiểu "chẩn đoán chưa đạt thì không được tiếp tục".
+Lỗi thường gặp: Chỉ dán nhãn "nhân vật yếu, nhịp chậm" mà không chỉ ra quyết định nào thiếu căn cứ; hoặc gượng ép thêm bí mật vào cảnh quan hệ ôn hòa chỉ để tăng tính hồi hộp.
 
-## 4. 用目标、缺陷与选择塑造人物
+## 4. Xây dựng nhân vật bằng mục tiêu, khiếm khuyết và lựa chọn
 
-什么时候用：主角只能被动承受事件、人物可以互换，或高潮选择缺乏可信动机时。
+Khi nào sử dụng: Khi nhân vật chính chỉ biết thụ động gánh chịu sự kiện, các nhân vật có thể hoán đổi cho nhau, hoặc lựa chọn ở cao trào thiếu động cơ đáng tin cậy.
 
-1. 写外在目标：本次到底要得到、阻止、证明或保住什么，何时算成功。
-2. 写内在需要：人物可能需要承认、放弃或承担什么；它可以与外在目标冲突，也可以保持一致。
-3. 写旧策略：他惯于怎样解决问题，为什么过去有效，为什么这次会造成损失。
-4. 把缺陷落实为行为与后果，例如“怕失控”表现为替同伴做决定，使同伴不再提供帮助。
-5. 在压力下安排真正的选择，让观众从行为识别人；外貌、标签和身世只能解释行为，不能替代它。
+1. Viết mục tiêu bên ngoài: Rốt cuộc lần này muốn giành được, ngăn chặn, chứng minh hay bảo vệ điều gì, khi nào được tính là thành công.
+2. Viết nhu cầu bên trong: Nhân vật có thể cần thừa nhận, từ bỏ hoặc gánh vác điều gì; nó có thể xung đột với mục tiêu bên ngoài, hoặc cũng có thể nhất quán với nhau.
+3. Viết chiến lược cũ: Nhân vật thường giải quyết vấn đề như thế nào, tại sao trước đây có hiệu quả, và tại sao lần này lại gây ra tổn thất.
+4. Cụ thể hóa khiếm khuyết thành hành vi và hậu quả, ví dụ "sợ mất kiểm soát" được thể hiện thành việc tự ý quyết định thay đồng đội, khiến đồng đội không còn hỗ trợ nữa.
+5. Sắp đặt một lựa chọn thực sự dưới áp lực để khán giả nhận diện con người qua hành vi; ngoại hình, nhãn mác và xuất thân chỉ có thể giải thích cho hành vi, không thể thay thế nó.
 
-不要给每个角色强加创伤、秘密或成长弧。坚定不变的主角也可用选择改变周围人；悲剧可由拒绝改变造成结果。
-关键配角按本次功能建立：谁阻挡目标、提供信息、提出另一种选择、承受结果；同一人可以承担多个功能。
-交给下一步：角色的当前目标、惯用策略、关键关系与选择依据，足够支持场景写作即可，不必先写完整生平。
-常见误用：只写“外冷内热”；应补一个会影响本次剧情的矛盾，如嘴上拒绝合作，却提前替对方保留了工具。
+Không áp đặt tổn thương tâm lý, bí mật hay đường cong trưởng thành cho mọi nhân vật. Một nhân vật chính kiên định không thay đổi cũng có thể dùng lựa chọn để thay đổi những người xung quanh; bi kịch có thể do việc từ chối thay đổi gây ra kết quả.
+Các nhân vật phụ quan trọng được xây dựng theo chức năng lần này: ai cản trở mục tiêu, cung cấp thông tin, đưa ra một lựa chọn khác, gánh chịu kết quả; cùng một người có thể đảm nhận nhiều chức năng.
+Bàn giao cho bước tiếp theo: Mục tiêu hiện tại, chiến lược quen dùng, mối quan hệ then chốt và căn cứ lựa chọn của nhân vật, chỉ cần đủ để hỗ trợ viết cảnh là được, không cần viết đầy đủ tiểu sử trước.
+Lỗi thường gặp: Chỉ viết "ngoài lạnh trong nóng"; nên bổ sung một mâu thuẫn có ảnh hưởng đến cốt truyện lần này, chẳng hạn như ngoài miệng từ chối hợp tác nhưng lại giữ sẵn công cụ cho đối phương từ trước.
 
-## 5. 把事件串成因果，再安排升级
+## 5. Xâu chuỗi sự kiện thành nhân quả, rồi sắp đặt leo thang
 
-什么时候用：梗概像事件清单、连续受挫却没有推进，或主角突然获得解法时。
+Khi nào sử dụng: Khi tóm tắt cốt truyện giống một danh sách sự kiện, liên tục gặp trắc trở nhưng không có tiến triển, hoặc khi nhân vật chính đột ngột có được cách giải quyết.
 
-先写“人物预期 → 采取行动 → 实际后果 → 被迫改用的策略”。实际后果与预期的落差，需要来自对手、既定规则或人物误判。
-把主要事件用“因为、所以、但是”连接；倒叙可以改变讲述顺序，事件的发生原因仍应成立。
-对抗力量不限于反派；环境、时间、制度、关系和主角旧策略都可施压。只选择能互相作用的层次，不强凑三层冲突。
+Trước tiên hãy viết theo mạch "Dự tính của nhân vật → Thực hiện hành động → Hậu quả thực tế → Chiến lược buộc phải chuyển đổi". Độ vênh giữa hậu quả thực tế và dự tính cần xuất phát từ đối thủ, quy tắc đã định hoặc sự phán đoán sai lầm của nhân vật.
+Kết nối các sự kiện chính bằng "vì, nên, nhưng"; kể đảo ngược thời gian (hồi tưởng) có thể thay đổi thứ tự kể, nhưng nguyên nhân xảy ra sự kiện vẫn phải đứng vững.
+Lực lượng đối kháng không giới hạn ở nhân vật phản diện; môi trường, thời gian, thể chế, mối quan hệ và chiến lược cũ của nhân vật chính đều có thể tạo áp lực. Chỉ chọn các tầng có thể tác động qua lại với nhau, không gượng ép ghép đủ ba tầng xung đột.
 
-| 可改变的条件 | 如何形成升级，而不是重复 |
+| Điều kiện có thể thay đổi | Cách tạo ra sự leo thang, thay vì lặp lại |
 |---|---|
-| 时间与空间 | 机会窗口缩短、退路关闭，原先可慢慢解决的问题必须立刻选择 |
-| 资源 | 工具、证据或帮助耗损，迫使人物改用另一种方法 |
-| 信息 | 新事实推翻旧判断，使原计划可能伤害真正目标 |
-| 关系 | 合作附带新条件、盟友开始怀疑，解决外部问题要付关系代价 |
-| 失败代价 | 从可恢复的不便变成具体损失，并由前面的决定累积而来 |
+| Thời gian và không gian | Cửa sổ cơ hội thu hẹp, đường lui khép lại, vấn đề vốn có thể giải quyết từ từ buộc phải lựa chọn ngay lập tức |
+| Tài nguyên | Công cụ, bằng chứng hoặc sự trợ giúp bị hao hụt, buộc nhân vật phải chuyển sang dùng một phương pháp khác |
+| Thông tin | Sự thật mới lật đổ phán đoán cũ, khiến kế hoạch ban đầu có nguy cơ làm tổn thương mục tiêu thực sự |
+| Mối quan hệ | Hợp tác đi kèm điều kiện mới, đồng minh bắt đầu nghi ngờ, giải quyết vấn đề bên ngoài phải trả giá bằng mối quan hệ |
+| Cái giá của thất bại | Biến từ sự bất tiện có thể khắc phục thành tổn thất cụ thể, và được tích lũy từ các quyết định trước đó |
 
-例如：管理员为保住旧钟而隐瞒故障 → 同事照常启动它导致零件破损 → 他必须公开自己隐瞒的检修记录才能阻止再次启动。
-每一步都改变他的可选行动；若只是接连遇到三个陌生人的阻拦，阻碍数量增加未必构成升级。
-交给下一步：一条能追溯原因的事件链，以及各转折改变的目标、资源、关系或认知。
-常见误用：临近结尾才补新能力救场；关键规则和解题资源应提前建立，但不必提前解释全部用途。
+Ví dụ: Người quản lý giấu giếm lỗi hỏng hóc để giữ lại chiếc đồng hồ cũ → đồng nghiệp vẫn khởi động nó như thường lệ dẫn đến gãy vỡ linh kiện → ông ta buộc phải công khai hồ sơ kiểm tra sửa chữa mà mình đã giấu mới có thể ngăn việc khởi động lại.
+Mỗi bước đều làm thay đổi các hành động khả dĩ của ông ta; nếu chỉ là liên tiếp gặp sự cản trở của ba người lạ, việc tăng số lượng trở ngại chưa chắc đã cấu thành sự leo thang.
+Bàn giao cho bước tiếp theo: Một chuỗi sự kiện có thể truy nguyên nguyên nhân, cùng mục tiêu, tài nguyên, mối quan hệ hoặc nhận thức bị thay đổi tại từng bước ngoặt.
+Lỗi thường gặp: Gần đến kết thúc mới bổ sung năng lực mới để cứu nguy; các quy tắc then chốt và tài nguyên giải quyết vấn đề cần được thiết lập từ trước, nhưng không nhất thiết phải giải thích trước toàn bộ công dụng.
 
-## 6. 用代价选择完成高潮与主题
+## 6. Hoàn thiện cao trào và chủ đề bằng lựa chọn đánh đổi
 
-什么时候用：高潮只有大场面，或结尾虽解释了谜底却没有人物结果时。
+Khi nào sử dụng: Khi cao trào chỉ có đại cảnh hoành tráng, hoặc phần kết tuy đã giải thích bí ẩn nhưng lại không có kết quả dành cho nhân vật.
 
-回到命题，找人物最不愿同时失去的两样东西，再检查压力是否确实让二者难以兼得。
-危机提供代价，选择暴露价值排序，高潮展示选择的行动与后果；不要只让人物说“我决定了”就切到结果。
-前面应建立代价为什么私人而具体。一次公开承认错误，可以比没有情感关联的大规模破坏更有分量。
-结尾回应主要等待问题，并用关系、处境、物件或动作与开头形成对照；悲剧、停滞或矛盾结果同样可以成立。
-开放结局可以不回答事情最终怎样，但要让本次人物选择或情绪过程到达有意义的位置；不能仅在高潮前截断。
+Quay lại mệnh đề, tìm ra hai thứ mà nhân vật không muốn mất cùng lúc nhất, rồi kiểm tra xem áp lực có thực sự khiến cả hai khó lòng vẹn toàn cùng lúc hay không.
+Khủng hoảng cung cấp cái giá phải trả, lựa chọn phơi bày thứ tự ưu tiên giá trị, còn cao trào thể hiện hành động và hậu quả của lựa chọn đó; đừng chỉ để nhân vật nói "Tôi quyết định rồi" rồi cắt thẳng sang kết quả.
+Phần trước cần thiết lập vì sao cái giá phải trả lại mang tính cá nhân và cụ thể. Một lần công khai thừa nhận sai lầm có thể mang sức nặng hơn nhiều so với một sự tàn phá quy mô lớn nhưng thiếu gắn kết cảm xúc.
+Phần kết hồi đáp câu hỏi chờ đợi chính, đồng thời tạo sự đối chiếu với phần mở đầu thông qua mối quan hệ, hoàn cảnh, đồ vật hoặc hành động; kết cục bi kịch, bế tắc hay mâu thuẫn vẫn có thể đứng vững như thường.
+Kết mở có thể không trả lời rốt cuộc mọi chuyện sẽ ra sao, nhưng phải đưa lựa chọn của nhân vật hoặc tiến trình cảm xúc lần này đến một vị trí có ý nghĩa; không thể chỉ cắt ngang ngay trước cao trào.
 
-交给下一步：最后选择、可见结果、必要的情绪停留，以及仍有意保留的问题。
-常见误用：两个选项一边毫无代价、一边明显错误，却宣称人物经历了两难；也不要为了制造两难篡改定稿。
+Bàn giao cho bước tiếp theo: Lựa chọn cuối cùng, kết quả nhìn thấy được, khoảng dừng cảm xúc cần thiết, cùng những câu hỏi vẫn cố ý giữ lại.
+Lỗi thường gặp: Hai phương án một bên không mất gì, một bên sai rành rành nhưng lại tuyên bố nhân vật đã trải qua thế tiến thoái lưỡng nan; cũng không được vì tạo ra thế lưỡng nan mà sửa đổi bản đã chốt.
 
-## 7. 为当前难题分配推进与停留的时间
+## 7. Phân bổ thời lượng thúc đẩy và dừng lại cho bài toán nan giải hiện tại
 
-什么时候用：已有事件但重心不清，或不同段落争抢篇幅时。先选当前故事最需要让观众经历的一次改变，再找出理解它所需的前提、改变发生的过程和承受后果的时间。题材名称不能直接决定这些段落怎样展开。
+Khi nào sử dụng: Khi đã có sự kiện nhưng trọng tâm không rõ, hoặc khi các phân đoạn khác nhau tranh giành thời lượng. Trước tiên hãy chọn một sự thay đổi mà câu chuyện hiện tại cần khán giả trải nghiệm nhất, sau đó tìm ra tiền đề cần thiết để hiểu nó, quá trình diễn ra sự thay đổi và thời gian gánh chịu hậu quả. Tên thể loại không thể trực tiếp quyết định các phân đoạn này được triển khai ra sao.
 
-先尝试把这次改变写成完整场景，观察它实际卡在哪里，再处理相应问题：
+Trước tiên hãy thử viết sự thay đổi này thành một cảnh hoàn chỉnh, quan sát xem nó thực tế bị kẹt ở đâu, rồi xử lý vấn đề tương ứng:
 
-- **行动容易结束，后文只能不断添事。** 写清任务完成的条件，检查现有环境与人物是否真的会阻止完成。危险应改变可用路线或应对方法；规则应落实成某次行动受到的限制。处于弱势的人要面对具体的资格、资源或权力差异，并用故事已建立的能力争取空间。给阻碍与应对足够篇幅，不用陌生援手突然解决。
-- **每次尝试看起来都一样。** 顺着一次补救追踪它留下的问题：误判怎样让下一次更难，获得的便利又让谁承担损失。写诱惑时先让好处成立，再让使用它的代价进入下一次决定；写失误连锁时让后果来自人物刚做的事。两种情况都需要策略改变，不能仅加大事故规模。
-- **结果清楚，人物却像没有经历过。** 对比他面对相似处境时的做法，把内在变化落实到一次不同的选择。关系变化要影响合作、拒绝或依赖的方式；身份被隐瞒、公开或使用时，要改变他与周围人的相处条件。给旧习惯、新认识和实际互动留出辨认时间，不把追逐或大反转当成必需品。
-- **读者只等一个解释，中段没有事可看。** 让查证或等待中的人物仍有当前任务。每条新信息应使某个判断成立或失效，并影响随后行动；解释答案之前，先确保观众已经知道什么值得追问。若作品靠情感而非谜题推进，则把时间留给交流和观察，无须制造秘密。
+- **Hành động kết thúc quá dễ dàng, phần sau chỉ còn cách liên tục thêm việc.** Viết rõ điều kiện hoàn thành nhiệm vụ, kiểm tra xem môi trường và nhân vật hiện có có thực sự cản trở việc hoàn thành hay không. Nguy hiểm cần làm thay đổi lộ trình khả dụng hoặc cách thức ứng phó; quy tắc cần được cụ thể hóa thành giới hạn mà một hành động nào đó phải chịu. Người ở thế yếu phải đối mặt với sự chênh lệch cụ thể về tư cách, tài nguyên hoặc quyền lực, và dùng năng lực đã được thiết lập trong câu chuyện để giành lấy không gian. Dành đủ thời lượng cho sự cản trở và ứng phó, không dùng sự trợ giúp từ người lạ xuất hiện đột ngột để giải quyết.
+- **Mỗi lần thử đều trông giống hệt nhau.** Lần theo vấn đề mà một lần cứu vãn để lại: sự phán đoán sai lầm khiến lần sau khó khăn hơn thế nào, và sự thuận lợi giành được lại khiến ai phải gánh chịu tổn thất. Khi viết về cám dỗ, trước tiên hãy để lợi ích được xác lập, rồi để cái giá của việc sử dụng nó bước vào quyết định tiếp theo; khi viết về chuỗi sai lầm, hãy để hậu quả xuất phát từ việc nhân vật vừa làm. Cả hai trường hợp đều cần sự thay đổi chiến lược, không thể chỉ tăng quy mô sự cố.
+- **Kết quả đã rõ, nhưng nhân vật trông như chưa từng trải qua.** Đối chiếu cách làm của nhân vật khi đối mặt với hoàn cảnh tương tự, đưa sự thay đổi bên trong xuống thành một lựa chọn khác đi. Sự thay đổi trong mối quan hệ phải tác động đến cách hợp tác, từ chối hoặc phụ thuộc; khi thân phận bị che giấu, công khai hoặc sử dụng, phải làm thay đổi điều kiện chung sống giữa nhân vật với những người xung quanh. Chừa ra thời gian nhận diện cho thói quen cũ, nhận thức mới và tương tác thực tế, không coi màn rượt đuổi hay cú lật lớn là món bắt buộc phải có.
+- **Người đọc chỉ chờ một lời giải thích, đoạn giữa không có gì để xem.** Hãy để nhân vật đang tra xét hoặc chờ đợi vẫn có nhiệm vụ hiện tại. Mỗi thông tin mới cần làm cho một phán đoán nào đó đứng vững hoặc vô hiệu, và ảnh hưởng đến hành động tiếp theo; trước khi giải thích câu trả lời, hãy đảm bảo khán giả đã biết điều gì đáng để truy vấn. Nếu tác phẩm thúc đẩy bằng cảm xúc chứ không phải câu đố, hãy dành thời gian cho việc giao tiếp và quan sát, không cần tạo ra bí mật.
 
-这些处理可以在同一场景交织使用，也可以完全不需要。回看篇幅时，优先保留一次选择发生前的必要依据及其后果；压缩重复尝试时，不能连同策略改变一起抹去。事件小而清楚的故事可以很快完成，复杂选择则可能需要跨场建立，不能按镜头或台词数量平均分配时间。
-对弱因果、碎片式或观察式作品，改查视角、情绪、重复意象或主题的内部秩序，不能因其不合常规就自动改写。
-交给下一步：主导观众问题、最需要展开的转折和情绪落点，供大纲与估时分配篇幅。
-常见误用：把上述症状当作故事必须经历的阶段，逐个补场；或为了“节奏更强”删掉刚好让选择成立的停留。
+Các cách xử lý này có thể đan xen sử dụng trong cùng một cảnh, hoặc hoàn toàn không cần dùng đến. Khi rà soát lại thời lượng, ưu tiên giữ lại căn cứ cần thiết trước khi một lựa chọn diễn ra cùng hậu quả của nó; khi nén các lần thử lặp lại, không được xóa bỏ luôn cả sự thay đổi chiến lược. Câu chuyện có sự kiện nhỏ và rõ ràng có thể hoàn thành rất nhanh, còn lựa chọn phức tạp có thể cần xây dựng xuyên nhiều cảnh, không thể phân bổ thời gian bình quân theo số lượng góc máy hay lời thoại.
+Đối với các tác phẩm nhân quả yếu, phân mảnh hoặc mang tính quan sát, hãy chuyển sang kiểm tra góc nhìn, cảm xúc, ý tượng lặp lại hoặc trật tự nội tại của chủ đề, không thể tự động viết lại chỉ vì nó không theo lối thông thường.
+Bàn giao cho bước tiếp theo: Câu hỏi chủ đạo của khán giả, bước ngoặt cần triển khai nhất và điểm rơi cảm xúc, dùng để phân bổ thời lượng cho đề cương và ước tính thời gian.
+Lỗi thường gặp: Coi các triệu chứng nêu trên là những giai đoạn câu chuyện bắt buộc phải trải qua rồi bổ sung cảnh cho từng cái; hoặc vì muốn "nhịp điệu mạnh hơn" mà xóa bỏ đúng khoảng dừng giúp lựa chọn có thể đứng vững.
 
-## 8. 需要时写大纲，让结构承担交接
+## 8. Viết đề cương khi cần thiết, để cấu trúc đảm nhận việc bàn giao
 
-什么时候用：故事跨多个阶段、角色关系复杂或用户要求先看结构；短而清楚的故事可直接写剧本，定稿剧本无需逆补大纲。
+Khi nào sử dụng: Khi câu chuyện trải qua nhiều giai đoạn, quan hệ nhân vật phức tạp hoặc người dùng yêu cầu xem cấu trúc trước; câu chuyện ngắn và rõ ràng có thể viết thẳng kịch bản, kịch bản đã chốt bản cuối không cần viết bù ngược lại đề cương.
 
-先把事件按阶段目标分组，不预设组数。每组写清关键事件、人物行动、阻力或代价、结束变化，以及怎样导致下一组。
-再核对角色功能与关系：双方各想要什么、互相掌握什么资源或信息、本次事件之后关系怎样变。
-可用“甲需要乙的许可；乙依赖甲的技术；故障公开后双方失去合作基础”这样的文字表达，无需为画关系图增设文档。
-检查一个段落能否删去：如果关键原因、选择依据、必要体验或后续兑现会丢失，应保留；只重复相同作用的段落可提议合并。
-情绪停留本身可以是必要体验，不以“没有新信息”为由一律删除。
+Trước tiên hãy phân nhóm các sự kiện theo mục tiêu từng giai đoạn, không đặt trước số lượng nhóm. Mỗi nhóm viết rõ sự kiện then chốt, hành động nhân vật, lực cản hoặc cái giá phải trả, sự thay đổi khi kết thúc, cũng như cách nó dẫn đến nhóm tiếp theo.
+Sau đó đối chiếu chức năng và mối quan hệ nhân vật: mỗi bên muốn gì, nắm giữ tài nguyên hoặc thông tin gì của nhau, mối quan hệ thay đổi ra sao sau sự kiện lần này.
+Có thể diễn đạt bằng câu chữ kiểu như "A cần sự cho phép của B; B phụ thuộc vào kỹ thuật của A; sau khi sự cố bị công khai, hai bên mất đi cơ sở hợp tác", không cần lập thêm tài liệu chỉ để vẽ sơ đồ quan hệ.
+Kiểm tra xem một phân đoạn có thể xóa đi được không: nếu nguyên nhân then chốt, căn cứ lựa chọn, trải nghiệm cần thiết hoặc sự ứng nghiệm về sau bị mất đi thì nên giữ lại; những phân đoạn chỉ lặp lại cùng một tác dụng có thể đề xuất gộp lại.
+Bản thân khoảng dừng cảm xúc có thể là một trải nghiệm cần thiết, không xóa đồng loạt với lý do "không có thông tin mới".
 
-交给下一步：连贯梗概、必要角色及功能、关系变化、按实际需要分组的事件结构；沿用已有定位和时长约束。
-常见误用：为了填满五段添事件，或在大纲阶段虚构外貌、生平和未确认答案，迫使后续资产继承这些内容。
+Bàn giao cho bước tiếp theo: Tóm tắt cốt truyện mạch lạc, các nhân vật cần thiết và chức năng của họ, sự thay đổi quan hệ, cấu trúc sự kiện phân nhóm theo nhu cầu thực tế; tiếp tục sử dụng định vị và ràng buộc thời lượng sẵn có.
+Lỗi thường gặp: Thêm sự kiện chỉ để lấp đầy năm hồi, hoặc hư cấu ngoại hình, tiểu sử và các câu trả lời chưa được xác nhận ngay từ giai đoạn đề cương, ép các tài sản (asset) về sau phải kế thừa những nội dung này.
 
-## 9. 续作从已采用状态继续
+## 9. Hậu truyện tiếp tục từ trạng thái đã được thông qua
 
-什么时候用：续集、同一作品后续片段或重用旧角色与场景时；只读取用户指定历史与本次实际相关资料。
+Khi nào sử dụng: Khi làm phần tiếp theo, phân đoạn nối tiếp của cùng một tác phẩm hoặc tái sử dụng nhân vật và bối cảnh cũ; chỉ đọc lịch sử do người dùng chỉ định và các tư liệu thực sự liên quan đến lần này.
 
-1. 从历史提取已发生事件、关系、规则、时间线、道具归属、伤势及空间状态，标明采用版本。
-2. 对照本次内容，分别记为沿用、新增、有原因的变化、冲突、资料缺失；新构思不写成历史。
-3. 变化写出“此前状态 → 本次触发事件 → 后续状态”，既不冻结人物，也不靠重设历史解决矛盾。
-4. 继承稳定的风格和人物基础，重新检查本集目标、开场问题与收束；上集已解决的任务不自动成为本集目标。
-5. 历史剧本与已采用片段有差异时指出具体影响，未确定的部分保持待定；不按文件时间擅自裁决。
+1. Trích xuất từ lịch sử các sự kiện đã xảy ra, mối quan hệ, quy tắc, dòng thời gian, quyền sở hữu đạo cụ, thương tích và trạng thái không gian, ghi rõ phiên bản được áp dụng.
+2. Đối chiếu với nội dung lần này, ghi nhận riêng thành các mục: giữ nguyên, thêm mới, thay đổi có nguyên nhân, xung đột, thiếu tư liệu; không viết ý tưởng mới thành lịch sử.
+3. Phần thay đổi viết theo dạng "Trạng thái trước đó → Sự kiện kích hoạt lần này → Trạng thái về sau", vừa không đóng băng nhân vật, vừa không dựa vào việc thiết lập lại lịch sử để giải quyết mâu thuẫn.
+4. Kế thừa nền tảng phong cách và nhân vật ổn định, kiểm tra lại mục tiêu tập này, câu hỏi mở màn và cách thu gọn kết thúc; nhiệm vụ đã giải quyết ở tập trước không tự động trở thành mục tiêu của tập này.
+5. Khi kịch bản lịch sử và phân đoạn đã thông qua có sự sai khác, hãy chỉ ra ảnh hưởng cụ thể, phần chưa xác định giữ ở trạng thái chờ quyết định; không tự ý phán quyết theo thời gian của tệp.
 
-剧情变化与资产变化分开：信任破裂可能只影响表演；服装破损才可能需要相应外观状态。缺少无关的历史文件不阻止当前创作。
-交给下一步：本次起点、不可改写的历史事实、新事件范围、可复用状态与有因变化，供剧本和资产提取使用。
-常见误用：只读上集最后一句就续写，或为介绍旧角色重新编一份身份、性格和世界规则。
+Tách riêng thay đổi cốt truyện và thay đổi tài sản (asset): sự rạn nứt lòng tin có thể chỉ ảnh hưởng đến diễn xuất; còn trang phục bị rách hỏng mới có thể cần trạng thái ngoại hình tương ứng. Việc thiếu các tệp lịch sử không liên quan không cản trở việc sáng tác hiện tại.
+Bàn giao cho bước tiếp theo: Điểm xuất phát lần này, các sự thật lịch sử không thể viết lại, phạm vi sự kiện mới, trạng thái có thể tái sử dụng và các thay đổi có nguyên nhân, dùng cho việc viết kịch bản và trích xuất tài sản (asset).
+Lỗi thường gặp: Chỉ đọc mỗi câu cuối của tập trước rồi viết tiếp, hoặc bịa lại một bản thân phận, tính cách và quy tắc thế giới mới chỉ để giới thiệu nhân vật cũ.
 
-## 10. 将内部判断变成可用成果
+## 10. Biến phán đoán nội bộ thành thành quả khả dụng
 
-上述方法按问题选用，不要求逐项交报告。一般交付一个当前故事方向：主角行动、关键因果、选择与结果；必要时附大纲和实质提案。
-已有明确授权的改稿范围内直接完成修订；超出范围的实质变化说明影响，使用工作流已有确认方式，不新增逐方法确认。
-准备写成视听文本时进入[剧本改编](screenAdaptation.md)，把事件链落为场景任务、完整行动、对白与声音；后续制作只读取当前有效剧本，不继承未采用的创意分支。若目标是 Seedance，剧本定稿后直接进入主 `SKILL.md` PART A。
+Các phương pháp trên được chọn dùng theo từng vấn đề, không yêu cầu nộp báo cáo theo từng hạng mục. Thông thường sẽ bàn giao một định hướng câu chuyện hiện tại: hành động của nhân vật chính, nhân quả then chốt, lựa chọn và kết quả; khi cần thiết sẽ đính kèm đề cương và đề xuất thực chất.
+Hoàn tất chỉnh sửa trực tiếp trong phạm vi sửa bản thảo đã được ủy quyền rõ ràng; với những thay đổi thực chất vượt quá phạm vi thì nêu rõ ảnh hưởng, sử dụng cách thức xác nhận sẵn có của Workflow, không thêm mới việc xác nhận theo từng phương pháp.
+Khi chuẩn bị viết thành văn bản nghe nhìn thì chuyển sang [Chuyển thể kịch bản](screenAdaptation.md), đưa chuỗi sự kiện xuống thành nhiệm vụ cảnh, hành động hoàn chỉnh, lời thoại và âm thanh; quá trình sản xuất về sau chỉ đọc kịch bản hiện hành có hiệu lực, không kế thừa các nhánh ý tưởng chưa được áp dụng. Nếu mục tiêu là Seedance, sau khi chốt kịch bản bản cuối sẽ đi thẳng vào `SKILL.md` chính PART A.

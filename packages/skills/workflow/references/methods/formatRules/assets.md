@@ -1,117 +1,117 @@
-# 资产图提示词结构
+# Cấu trúc Prompt ảnh tài sản
 
-角色板、场景图、道具板的提示词模板与槽位。只管模板与槽位，不管哪些东西该做成资产。
+Mẫu prompt và các khe (slot) cho bảng nhân vật, ảnh bối cảnh, bảng đạo cụ. Chỉ quản lý mẫu và các khe, không quyết định những thứ nào cần được làm thành tài sản.
 
-## 一、通用约定
+## Một. Quy ước chung
 
-| 项 | 规则 |
+| Hạng mục | Quy tắc |
 |---|---|
-| 首槽 | 句首固定放 `{画风文字}`（`AGENTS.md` 里 `## 画风` 原样全文），再接资产类型与主体；一个文件放几张，每张都从画风全文起，不写“同上” |
-| 占位符 | `{…}` 必填；标"有真实参考才填写"的行，没有参考就整行删掉 |
-| 参考 | `{{ref N}}`，只写真实存在的参考 |
-| 生成参数 | 模型、比例、分辨率在平台设置；参考模式按实际能力选 |
-| 文字与标注 | 除剧情需要保留的实际文字或图案外，不写说明字、水印、尺寸标注 |
-| 画面里的号码 | 电话、车牌、门牌、楼号、单号照剧情写，写法和资产表、剧本一致 |
-| 单集人物 | 只为跨两条以上片段出镜的单集人物出图，命名带集号（如“客户-第1集”），不入素材库 |
-| 篇幅 | 一个资产一个目标，中文约 150–300 字 |
+| Khe đầu tiên | Đầu câu cố định đặt `{nội dung phong cách vẽ}` (nguyên văn toàn bộ mục `## 画风` — Phong cách vẽ trong `AGENTS.md`), sau đó nối tiếp loại tài sản và chủ thể; một tệp đặt nhiều ảnh thì mỗi ảnh đều bắt đầu từ toàn bộ văn bản phong cách vẽ, không viết "như trên" |
+| Placeholder | `{…}` bắt buộc điền; các dòng ghi "chỉ điền khi có ảnh tham chiếu thật" nếu không có tham chiếu thì xóa cả dòng |
+| Tham chiếu | `{{ref N}}`, chỉ viết những tham chiếu thực sự tồn tại |
+| Tham số tạo sinh | Model, tỷ lệ, độ phân giải thiết lập trên nền tảng; chế độ tham chiếu chọn theo năng lực thực tế |
+| Chữ viết & chú thích | Ngoại trừ chữ hoặc họa tiết thực tế cần giữ lại theo kịch bản, không viết chữ giải thích, watermark, chú thích kích thước |
+| Các dãy số trong khung hình | Số điện thoại, biển số xe, số nhà, số tòa nhà, mã đơn hàng viết theo kịch bản, cách viết thống nhất với bảng tài sản và kịch bản |
+| Nhân vật đơn tập | Chỉ xuất ảnh cho nhân vật đơn tập xuất hiện xuyên suốt từ hai phân đoạn trở lên, đặt tên kèm số tập (ví dụ "Khách hàng-Tập 1"), không đưa vào thư viện tư liệu |
+| Độ dài | Một tài sản một mục tiêu, khoảng 150–300 chữ (bản tiếng Trung gốc, dịch ra tương đương súc tích) |
 
-## 二、版式（新建时的默认）
+## Hai. Bố cục (mặc định khi tạo mới)
 
-| 资产 | 版式 |
+| Tài sản | Bố cục |
 |---|---|
-| 角色 | 一张横排参考板：头部特写、正面全身、右侧 90° 全身、背面全身 |
-| 场景 | 一张空间主视图：前、中、后景，宽的 3/4 视角 |
-| 道具 | 一张 2×2 参考板：左上正面、右上右侧 90°、左下背面、右下局部细节 |
+| Nhân vật | Một bảng tham chiếu xếp ngang: đặc tả đầu, toàn thân chính diện, toàn thân góc phải 90°, toàn thân phía sau |
+| Bối cảnh | Một ảnh góc nhìn chính không gian: tiền cảnh, trung cảnh, hậu cảnh, góc nhìn 3/4 rộng |
+| Đạo cụ | Một bảng tham chiếu 2×2: trên-trái chính diện, trên-phải góc phải 90°, dưới-trái mặt sau, dưới-phải chi tiết cục bộ |
 
-用户已确认的版式、够用的旧图优先沿用。多视图始终是同一个主体，各视角的结构、材质、尺寸关系、状态一致。
+Ưu tiên tiếp tục dùng bố cục người dùng đã xác nhận và ảnh cũ vẫn dùng tốt. Đa góc nhìn luôn là cùng một chủ thể; cấu trúc, chất liệu, tương quan kích thước và trạng thái ở các góc nhìn phải nhất quán.
 
-## 三、角色参考板
+## Ba. Bảng tham chiếu nhân vật
 
 ```text
-{画风文字}角色参考板，同一角色为{名称、身份或物种、年龄或生长阶段}。
-外观锚点：{轮廓、体型、头部特征、表皮或毛发、配色、服装及必要识别物}。
-同一画面横向排列：头部特写、正面完整全身、右侧90°完整全身、背面完整全身。
-各视角身份与状态一致，全身尺度一致，完整保留{适用身体结构}，不裁切、不重叠。
-{自然静态姿态}，中性表情，双手空着，{符合画风的简洁背景与均匀柔和的光照或平涂方式}，没有边缘光。
-{有真实参考才填写：使用 {{ref N}} 的某身份与状态，仅改变哪些已确认内容，保留哪些部分。}
-保留已确认服装、徽记等必要文字或图案；无剧情场景、额外角色、手持道具、动作过程、无关说明字、水印或尺寸标注。
+{nội dung phong cách vẽ} Bảng tham chiếu nhân vật, cùng một nhân vật là {tên, thân phận hoặc loài, độ tuổi hoặc giai đoạn phát triển}.
+Điểm neo ngoại hình: {đường nét tổng thể, vóc dáng, đặc điểm vùng đầu, bề mặt da hoặc lông, phối màu, trang phục và vật nhận diện bắt buộc}.
+Xếp ngang trên cùng một khung hình: đặc tả phần đầu, toàn thân chính diện đầy đủ, toàn thân góc phải 90° đầy đủ, toàn thân phía sau đầy đủ.
+Danh tính và trạng thái ở các góc nhìn nhất quán, tỷ lệ toàn thân nhất quán, giữ trọn vẹn {cấu trúc cơ thể áp dụng}, không cắt xén, không chồng lấn.
+{tư thế tĩnh tự nhiên}, biểu cảm trung tính, hai tay trống không, {nền đơn giản phù hợp phong cách vẽ và ánh sáng dịu đều hoặc tô mảng phẳng}, không có ánh sáng viền (rim light).
+{Chỉ điền khi có tham chiếu thật: sử dụng danh tính và trạng thái nào của {{ref N}}, chỉ thay đổi những nội dung đã xác nhận nào, giữ nguyên những phần nào.}
+Giữ lại chữ hoặc họa tiết bắt buộc đã xác nhận trên trang phục, huy hiệu; không có bối cảnh kịch bản, nhân vật phụ thêm, đạo cụ cầm tay, diễn biến hành động, chữ giải thích không liên quan, watermark hay chú thích kích thước.
 ```
 
-| 序 | 槽 | 内容 |
+| STT | Khe | Nội dung |
 |---|---|---|
-| 1 | 画风 + 身份 | 画风文字；名称、身份或物种、年龄或生长阶段 |
-| 2 | 外观锚点 | 轮廓、体型、头部特征、表皮或毛发、配色、服装、必要识别物 |
-| 3 | 版式 | 四视图横向排列 |
-| 4 | 一致性 | 身份与状态一致、全身尺度一致、完整保留身体结构、不裁切不重叠 |
-| 5 | 姿态与背景 | 自然静态姿态、中性表情、双手空着、背景与光照，无边缘光 |
-| 6 | 参考（条件） | `{{ref N}}` 来源、改变的项、保留的项 |
-| 7 | 保留与排除 | 保留服饰徽记；排除剧情场景、额外角色、手持道具、说明字、水印 |
+| 1 | Phong cách vẽ + Danh tính | Nội dung phong cách vẽ; tên, thân phận hoặc loài, độ tuổi hoặc giai đoạn phát triển |
+| 2 | Điểm neo ngoại hình | Đường nét, vóc dáng, đặc điểm đầu, da hoặc lông, phối màu, trang phục, vật nhận diện bắt buộc |
+| 3 | Bố cục | Bốn góc nhìn xếp ngang |
+| 4 | Tính nhất quán | Danh tính và trạng thái nhất quán, tỷ lệ toàn thân nhất quán, giữ trọn cấu trúc cơ thể, không cắt xén không chồng lấn |
+| 5 | Tư thế & Nền | Tư thế tĩnh tự nhiên, biểu cảm trung tính, hai tay trống, nền và ánh sáng, không ánh sáng viền |
+| 6 | Tham chiếu (có điều kiện) | Nguồn `{{ref N}}`, hạng mục thay đổi, hạng mục giữ lại |
+| 7 | Giữ lại & Loại trừ | Giữ trang phục huy hiệu; loại trừ bối cảnh kịch bản, nhân vật thêm, đạo cụ cầm tay, chữ giải thích, watermark |
 
-版式约束：特写保留完整头部到锁骨附近；三个全身视角保留头顶、身体、四肢、脚，不裁头、不截身、不切脚；视图互不遮挡。需要无表情 + 微笑两张特写时，另出一张，写明"同一副牙齿与下颌"。
+Ràng buộc bố cục: ảnh đặc tả giữ trọn phần đầu đến gần xương quai xanh; ba góc nhìn toàn thân giữ trọn đỉnh đầu, thân mình, tứ chi, bàn chân, không cắt đầu, không cắt ngang thân, không mất chân; các góc nhìn không che khuất lẫn nhau. Khi cần hai ảnh đặc tả không biểu cảm + mỉm cười, xuất riêng một ảnh khác và ghi rõ "cùng một hàm răng và xương hàm dưới".
 
-## 四、场景主视图
+## Bốn. Ảnh góc nhìn chính bối cảnh
 
 ```text
-{画风文字}场景主视图：{场景名、室内外、地理或建筑类型、时段与天气}。
-前景{进入空间的元素}；中景{主要活动区与固定物件}；后景{边界及远处结构}。
-空间关系：{出入口、通道、稳定地标及必要的相对位置}，保留{剧情所需活动空间}。
-材质与视觉：{材质、配色、真实表面痕迹，及符合画风的光照或平涂方式}，一个主光源、一个投影方向。
-单画面主视图，宽的 3/4 视角，{观察高度和方向}，结构清楚；无人物、人影、故事动物、剧情动作或标注。
-{有真实参考才填写：使用 {{ref N}} 保持哪些布局和材质，仅改变哪个时段、状态或视角。}
+{nội dung phong cách vẽ} Ảnh góc nhìn chính bối cảnh: {tên bối cảnh, trong nhà hay ngoài trời, loại hình địa lý hoặc kiến trúc, khung giờ và thời tiết}.
+Tiền cảnh {các yếu tố dẫn vào không gian}; trung cảnh {khu vực hoạt động chính và các đồ vật cố định}; hậu cảnh {đường biên và cấu trúc ở xa}.
+Quan hệ không gian: {lối ra vào, lối đi, mốc địa điểm cố định và vị trí tương đối cần thiết}, giữ lại {không gian hoạt động mà kịch bản cần}.
+Chất liệu và thị giác: {chất liệu, phối màu, dấu vết bề mặt chân thực, và kiểu chiếu sáng hoặc tô mảng phẳng phù hợp phong cách vẽ}, một nguồn sáng chính, một hướng đổ bóng.
+Ảnh góc nhìn chính đơn khung hình, góc nhìn 3/4 rộng, {độ cao và hướng quan sát}, cấu trúc rõ ràng; không có người, bóng người, động vật trong truyện, hành động kịch bản hay chú thích.
+{Chỉ điền khi có tham chiếu thật: sử dụng {{ref N}} giữ nguyên bố cục và chất liệu nào, chỉ thay đổi khung giờ, trạng thái hoặc góc nhìn nào.}
 ```
 
-| 序 | 槽 | 内容 |
+| STT | Khe | Nội dung |
 |---|---|---|
-| 1 | 画风 + 场景 | 画风文字；场景名、室内外、建筑类型、时段与天气 |
-| 2 | 前中后景 | 前景进入元素；中景活动区与固定物件；后景边界与远处结构 |
-| 3 | 空间关系 | 出入口、通道、稳定地标、相对位置、活动空间 |
-| 4 | 材质与视觉 | 材质、配色、表面痕迹、光照或平涂方式；一条光逻辑 |
-| 5 | 视图 | 3/4 视角、观察高度和方向；排除人物、人影、故事动物、剧情动作、标注 |
-| 6 | 参考（条件） | `{{ref N}}` 保持的布局与材质；改变的时段、状态或视角 |
+| 1 | Phong cách vẽ + Bối cảnh | Nội dung phong cách vẽ; tên bối cảnh, trong/ngoài nhà, loại kiến trúc, khung giờ và thời tiết |
+| 2 | Tiền trung hậu cảnh | Yếu tố dẫn vào tiền cảnh; khu vực hoạt động & vật cố định trung cảnh; đường biên & cấu trúc xa hậu cảnh |
+| 3 | Quan hệ không gian | Lối ra vào, lối đi, mốc cố định, vị trí tương đối, không gian hoạt động |
+| 4 | Chất liệu & Thị giác | Chất liệu, phối màu, dấu vết bề mặt, chiếu sáng hoặc tô mảng phẳng; một logic ánh sáng duy nhất |
+| 5 | Góc nhìn | Góc nhìn 3/4, độ cao và hướng quan sát; loại trừ người, bóng người, động vật trong truyện, hành động kịch bản, chú thích |
+| 6 | Tham chiếu (có điều kiện) | Bố cục và chất liệu giữ lại từ `{{ref N}}`; khung giờ, trạng thái hoặc góc nhìn thay đổi |
 
-一张图一个地点；地点过宽时写明"本图只出现其中这一部分"。需要环视板时按用户已确认的布局。
+Một ảnh một địa điểm; khi địa điểm quá rộng cần ghi rõ "ảnh này chỉ xuất hiện phần khu vực này trong đó". Khi cần bảng nhìn toàn cảnh xoay vòng (panorama/turnaround) thì làm theo bố cục người dùng đã xác nhận.
 
-## 五、道具资产
+## Năm. Tài sản đạo cụ
 
 ```text
-{画风文字}道具资产，唯一物件为{名称、形制、用途、材质、配色、尺寸关系与状态}。
-关键结构：{功能部件、装饰、影响剧情识别的细节}。
-展示方式：{默认2×2：左上正面、右上右侧90°、左下背面、右下局部细节；用户另有已确认版式时替换本项}。
-各视角同一结构和状态，完整展示、不裁切，{中性背景与柔和均匀的光照，或符合画风的平涂}。
-{有真实参考才填写：使用 {{ref N}} 保持哪些结构，仅改变哪个已确认状态。}
-无人物、手部、额外物件和剧情背景；{需要保留的实际文字：精确文案 + 字体字重颜色，或写明"表面空白、无品牌"}，无无关标注或水印。
+{nội dung phong cách vẽ} Tài sản đạo cụ, vật thể duy nhất là {tên, kiểu dáng/chế tác, công dụng, chất liệu, phối màu, tương quan kích thước và trạng thái}.
+Cấu trúc then chốt: {bộ phận chức năng, trang trí, chi tiết ảnh hưởng đến nhận diện trong kịch bản}.
+Cách thức trưng bày: {mặc định 2×2: trên-trái chính diện, trên-phải góc phải 90°, dưới-trái mặt sau, dưới-phải chi tiết cục bộ; thay thế mục này nếu người dùng có bố cục khác đã xác nhận}.
+Các góc nhìn cùng một cấu trúc và trạng thái, hiển thị trọn vẹn, không cắt xén, {nền trung tính và ánh sáng dịu đều, hoặc tô mảng phẳng phù hợp phong cách vẽ}.
+{Chỉ điền khi có tham chiếu thật: sử dụng {{ref N}} giữ nguyên cấu trúc nào, chỉ thay đổi trạng thái đã xác nhận nào.}
+Không có người, bàn tay, vật thể thừa và bối cảnh kịch bản; {chữ viết thực tế cần giữ lại: nội dung văn bản chính xác + phông chữ độ đậm màu sắc, hoặc ghi rõ "bề mặt trống trơn, không nhãn hiệu"}, không có chú thích không liên quan hay watermark.
 ```
 
-| 序 | 槽 | 内容 |
+| STT | Khe | Nội dung |
 |---|---|---|
-| 1 | 画风 + 物件 | 画风文字；名称、形制、用途、材质、配色、尺寸关系、状态 |
-| 2 | 关键结构 | 功能部件、装饰、影响识别的细节 |
-| 3 | 展示方式 | 默认 2×2；用户确认版式时替换 |
-| 4 | 一致性 | 同一结构状态、完整、不裁切、背景与光照 |
-| 5 | 参考（条件） | `{{ref N}}` 保持的结构；改变的状态 |
-| 6 | 排除与文字 | 无人物、手部、额外物件、剧情背景；文字给精确文案或写空白 |
+| 1 | Phong cách vẽ + Vật thể | Nội dung phong cách vẽ; tên, kiểu dáng, công dụng, chất liệu, phối màu, tương quan kích thước, trạng thái |
+| 2 | Cấu trúc then chốt | Bộ phận chức năng, trang trí, chi tiết ảnh hưởng đến nhận diện |
+| 3 | Cách thức trưng bày | Mặc định 2×2; thay thế khi có bố cục người dùng xác nhận |
+| 4 | Tính nhất quán | Cùng cấu trúc và trạng thái, trọn vẹn, không cắt xén, nền và ánh sáng |
+| 5 | Tham chiếu (có điều kiện) | Cấu trúc giữ lại từ `{{ref N}}`; trạng thái thay đổi |
+| 6 | Loại trừ & Chữ viết | Không có người, bàn tay, vật thể thừa, bối cảnh kịch bản; chữ viết cho nội dung chính xác hoặc ghi trống trơn |
 
-局部特写只放大真实存在的结构；道具独立摆放，不带人物、手臂或握持姿态。
+Đặc tả cục bộ chỉ phóng đại những cấu trúc thực sự tồn tại; đạo cụ đặt độc lập, không kèm theo người, cánh tay hay tư thế cầm nắm.
 
-## 六、变体与修图
+## Sáu. Biến thể và Chỉnh sửa ảnh
 
-**变体**沿用对应资产的模板：以最近一次状态的实际图为 `{{ref N}}`；未变项写进保留项，此前仍有效的伤势与损坏也写进保留项；改变的部位、服装、物件或状态写进改动项。缺基础图时标明"待补参考"，不假装图生图。
+**Biến thể** dùng lại mẫu của loại tài sản tương ứng: lấy ảnh thực tế ở trạng thái gần nhất làm `{{ref N}}`; các hạng mục không đổi đưa vào phần giữ lại, các vết thương và hư hỏng trước đó vẫn còn hiệu lực cũng đưa vào phần giữ lại; bộ phận, trang phục, đồ vật hoặc trạng thái thay đổi đưa vào phần chỉnh sửa. Khi thiếu ảnh gốc thì ghi chú rõ "chờ bổ sung tham chiếu", không giả vờ chạy image-to-image.
 
-**修图**（只改一处）用四行：
+**Chỉnh sửa ảnh** (chỉ sửa một chỗ) dùng bốn dòng:
 
 ```text
-目标：{一句话}。
-只改：{这一处，描述精确}。
-严格保持：脸与身份、头发、痣与饰品位置、姿态、构图、服装道具、背景、光向、调色、颗粒。
-只改{再写一遍这一处}，其余完全相同。
+Mục tiêu: {một câu}.
+Chỉ sửa: {một chỗ này, mô tả chính xác}.
+Giữ nguyên nghiêm ngặt: khuôn mặt và danh tính, mái tóc, vị trí nốt ruồi và phụ kiện, tư thế, bố cục, trang phục đạo cụ, phông nền, hướng sáng, chỉnh màu, hạt nhiễu (grain).
+Chỉ sửa {viết lại một lần nữa đúng chỗ này}, phần còn lại hoàn toàn giống nhau.
 ```
 
-要改两处以上，或动构图、身份、景别，就回到对应模板重建整板。
+Nếu phải sửa từ hai chỗ trở lên, hoặc đụng vào bố cục, danh tính, cỡ cảnh (shot size), thì quay về mẫu tương ứng để dựng lại toàn bộ bảng.
 
-## 七、不进正文
+## Bảy. Không đưa vào nội dung chính
 
-| 内容 | 处理 |
+| Nội dung | Cách xử lý |
 |---|---|
-| 模型、比例、分辨率 | 平台设置 |
-| 表演、运镜、对白 | 归视频提示词，不进资产图 |
-| 设计推导、出处 | 留在资产表 |
+| Model, tỷ lệ, độ phân giải | Thiết lập trên nền tảng |
+| Diễn xuất, chuyển động máy quay, đối thoại | Thuộc về prompt video, không đưa vào ảnh tài sản |
+| Suy luận thiết kế, nguồn gốc | Giữ lại trong bảng tài sản |

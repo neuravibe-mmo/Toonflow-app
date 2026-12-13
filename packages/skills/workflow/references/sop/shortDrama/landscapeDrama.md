@@ -1,135 +1,135 @@
-# 横屏短剧
+# Phim ngắn màn hình ngang
 
-单集 5–20 分钟、集内有完整起承转合的横屏连续剧。和竖屏短剧的区别不在画幅，在一集是不是一个完整的故事单元。
+Phim dài tập màn hình ngang có thời lượng 5–20 phút mỗi tập, trong một tập có đầy đủ mở – thân – chuyển – kết. Sự khác biệt với phim ngắn màn hình dọc không nằm ở tỷ lệ khung hình, mà ở việc một tập có phải là một đơn vị câu chuyện trọn vẹn hay không.
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：横屏、单集 5–20 分钟、成系列（12–24 集中剧，或 30–80 集横屏短剧）；一集有自己的起承转合，不是 90 秒钩子的拼接。
-- 不适用：单集 60–90 秒的钩子连续剧 → `portraitDrama.md`；二次元、国漫、日漫这类非写实画风、单集 60–120 秒 → `aiComicDrama.md`；非写实画风但单集 5 分钟以上，集结构按本文件，资产与画面口径按 `aiComicDrama.md`；企业、城市、产品形象片 → `promotionalVideos/`。
-- **一句话判据：换到电视上连看两集，第二集还需不需要倒回去看？** 需要，是竖屏钩子剧的加长版，回 `portraitDrama.md`；不需要，才是集内完整的横屏短剧。
+- Áp dụng: màn hình ngang, mỗi tập 5–20 phút, làm theo series (phim trung bình 12–24 tập, hoặc phim ngắn màn hình ngang 30–80 tập); một tập có mở – thân – chuyển – kết riêng, không phải ghép nối các đoạn câu khách (hook) 90 giây.
+- Không áp dụng: phim dài tập tạo hook mỗi tập 60–90 giây → `portraitDrama.md`; phong cách phi tả thực kiểu 2D, hoạt hình Trung Quốc, anime Nhật Bản với thời lượng mỗi tập 60–120 giây → `aiComicDrama.md`; phong cách phi tả thực nhưng mỗi tập trên 5 phút thì cấu trúc tập theo tài liệu này, còn quy chuẩn tài nguyên và khung hình theo `aiComicDrama.md`; phim hình ảnh doanh nghiệp, thành phố, sản phẩm → `promotionalVideos/`.
+- **Tiêu chí một câu: chuyển lên TV xem liền hai tập, sang tập hai có cần tua lại tập trước để xem không?** Nếu cần thì đó là bản kéo dài của phim hook màn hình dọc, quay về `portraitDrama.md`; nếu không cần mới đúng là phim ngắn màn hình ngang trọn vẹn trong từng tập.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc khi khởi công
 
-一次一个，已知的跳过。
+Mỗi lần hỏi một câu, câu nào đã biết thì bỏ qua.
 
-1. 一集多长：5–10 分钟，还是 10–20 分钟？——决定结构与成本。
-2. 什么类型：悬疑、年代、古装、现实？——决定叙事节奏与资产路线。
-3. 整季准备做多少集，先做前三集样集还是铺整季？——决定体量与排期。
-4. 配音怎么出：模型原生音频，还是外部配音？——决定对白与混音方式。
+1. Một tập dài bao lâu: 5–10 phút, hay 10–20 phút? —— Quyết định cấu trúc và chi phí.
+2. Thể loại gì: trinh thám/huyền nghi, thời đại, cổ trang, hiện thực? —— Quyết định nhịp độ tự sự và hướng làm tài nguyên.
+3. Dự định làm bao nhiêu tập cho cả mùa, làm trước 3 tập mẫu hay triển khai cả mùa? —— Quyết định khối lượng và lịch trình.
+4. Lồng tiếng xuất bằng cách nào: âm thanh gốc (native audio) của model, hay lồng tiếng bên ngoài? —— Quyết định cách viết thoại và hòa âm.
 
-答不上来落保守值：10 分钟、12 集、先做前三集、原生音频；类型问不出来就给两个具体题材让他挑，说明可推翻。
+Nếu không trả lời được thì chốt giá trị an toàn: 10 phút, 12 tập, làm trước 3 tập đầu, âm thanh gốc; nếu không hỏi ra được thể loại thì đưa ra hai đề tài cụ thể để họ chọn, đồng thời nói rõ có thể bác bỏ.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 单集时长 | 5–20 分钟，5–10 分钟最稳 | 常见单集 ≤ 20 分钟 |
-| 集数 | 12–24 集，或 30–80 集 | 首季常见 12 集起 |
-| 单集场次 | ≤ 6 场，单场说话人 ≤ 5 位 | |
-| 条数 | 单集时长 ÷ 所选模型单次上限，向上取整 | 10 分钟按 30 秒上限约 20 条、按 15 秒上限约 40 条；按场拆条，不按镜拆条 |
+| Thời lượng mỗi tập | 5–20 phút, ổn định nhất là 5–10 phút | Phổ biến mỗi tập ≤ 20 phút |
+| Số tập | 12–24 tập, hoặc 30–80 tập | Mùa đầu phổ biến từ 12 tập trở lên |
+| Số cảnh mỗi tập | ≤ 6 cảnh, số người nói mỗi cảnh ≤ 5 người | |
+| Số phân đoạn | Thời lượng mỗi tập ÷ giới hạn tối đa mỗi lần tạo của model đã chọn, làm tròn lên | Tập 10 phút theo mức tối đa 30 giây khoảng 20 phân đoạn, theo mức 15 giây khoảng 40 phân đoạn; tách phân đoạn theo cảnh, không tách theo góc máy |
 
-## 四、结构
+## 4. Cấu trúc
 
-10 分钟单集：
+Tập 10 phút:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Đoạn | Thời lượng | Tỷ trọng | Đoạn này cần hoàn thành gì |
 |---|---|---|---|
-| 冷开场 | 0:00–0:40 | 0–6.7% | 先给一件已经发生的事的后果，人物在收拾残局；不解释前情 |
-| 建置 | 0:40–2:30 | 6.7–25% | 谁要什么、谁挡着、他准备怎么拿；本集目标落地 |
-| 第一次转折 | 2:30–4:30 | 25–45% | 办法失效或被对手反用；目标被迫改变 |
-| 对抗升级 | 4:30–7:30 | 45–75% | 对手反制、代价加码；关系翻一次面 |
-| 集末 | 7:30–10:00 | 75–100% | 小结算落地（得到或失去一样东西）+ 一个必须回答的问题 |
+| Mở đầu lạnh (Cold Open) | 0:00–0:40 | 0–6.7% | Đưa ngay hậu quả của một sự việc đã xảy ra, nhân vật đang thu dọn tàn cuộc; không giải thích tiền truyện |
+| Thiết lập | 0:40–2:30 | 6.7–25% | Ai muốn gì, ai cản đường, họ định lấy bằng cách nào; chốt mục tiêu của tập này |
+| Bước ngoặt đầu tiên | 2:30–4:30 | 25–45% | Cách làm thất bại hoặc bị đối thủ lợi dụng ngược lại; mục tiêu buộc phải thay đổi |
+| Leo thang đối đầu | 4:30–7:30 | 45–75% | Đối thủ phản đòn, cái giá phải trả tăng nặng; mối quan hệ lật mặt một lần |
+| Kết tập | 7:30–10:00 | 75–100% | Chốt tổng kết nhỏ (nhận được hoặc mất đi một thứ gì đó) + một câu hỏi bắt buộc phải trả lời |
 
-5 分钟版：冷开场 0:00–0:20，建置 0:20–1:10，一次转折 1:10–3:20，集末 3:20–5:00。20 分钟版：冷开场 0:00–1:00，建置 1:00–5:00，第一次转折 5:00–9:00，对抗升级 9:00–17:00（两段各 4 分钟），集末 17:00–20:00。
+Bản 5 phút: Mở đầu lạnh 0:00–0:20, Thiết lập 0:20–1:10, Bước ngoặt thứ nhất 1:10–3:20, Kết tập 3:20–5:00. Bản 20 phút: Mở đầu lạnh 0:00–1:00, Thiết lập 1:00–5:00, Bước ngoặt đầu tiên 5:00–9:00, Leo thang đối đầu 9:00–17:00 (hai đoạn mỗi đoạn 4 phút), Kết tập 17:00–20:00.
 
-整季：1–3 集建置世界与主问题，每集一个独立小案；4–9 集对抗与翻面，每 2–3 集变一次关系或筹码；10–12 集收束主问题，留续订钩，但不新开一群新势力。
+Cả mùa: tập 1–3 thiết lập thế giới và vấn đề chính, mỗi tập một vụ việc nhỏ độc lập; tập 4–9 đối đầu và lật mặt, cứ 2–3 tập đổi một lần quan hệ hoặc quân bài mặc cả; tập 10–12 thu gọn vấn đề chính, để lại hook cho mùa sau, nhưng không mở thêm một nhóm thế lực mới.
 
-三条硬约束：单集 ≤ 6 场、单场说话人 ≤ 5 位；冷开场 40 秒内必须出现人；集末问题由本集的选择产生，不靠"下集预告"。
+Ba ràng buộc cứng: mỗi tập ≤ 6 cảnh, mỗi cảnh số người nói ≤ 5 người; trong vòng 40 giây của mở đầu lạnh bắt buộc phải xuất hiện nhân vật; câu hỏi cuối tập sinh ra từ lựa chọn của tập này, không dựa vào "giới thiệu tập sau".
 
-## 五、资产清单
+## 5. Danh mục tài nguyên
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng tham chiếu | Giải thích |
 |---|---|---|---|
-| 主要角色 | 5–8 | 是 | 双主角 + 关键对手必做；并排看轮廓与明度 |
-| 群像 / 配角 | 按场次 | 分级 | 小群体给稳定标识；大群体只定允许出现的外观范围 |
-| 场景 | 8–12（母版 + 子区域） | 核心 4–5 个 | 一条街、一栋楼先做母版，子区域从母版取 |
-| 关键道具 | 5–8 | 视剧情 | 证据、凶器、信件、工牌；靠它传信息或翻局 |
-| 年代 / 伤势变体 | 按集 | 否 | 换装、持续伤势、时间跳跃才建 |
+| Nhân vật chính | 5–8 | Có | Cặp nhân vật chính + đối thủ then chốt bắt buộc phải làm; đặt cạnh nhau để xem đường nét tổng thể và độ sáng tối |
+| Quần thể / Nhân vật phụ | Theo số cảnh | Phân cấp | Nhóm nhỏ cấp dấu hiệu nhận biết ổn định; đám đông lớn chỉ định nghĩa dải ngoại hình được phép xuất hiện |
+| Bối cảnh | 8–12 (bản gốc + tiểu khu vực) | 4–5 bối cảnh cốt lõi | Một con phố, một tòa nhà làm bản gốc trước, tiểu khu vực lấy từ bản gốc ra |
+| Đạo cụ then chốt | 5–8 | Tùy cốt truyện | Chứng cứ, hung khí, thư từ, thẻ nhân viên; dựa vào nó để truyền thông tin hoặc lật ngược thế cờ |
+| Biến thể niên đại / thương tích | Theo tập | Không | Chỉ tạo khi thay trang phục, có vết thương kéo dài hoặc nhảy thời gian |
 
-载具与动物按道具规则做，给结构板，不给"氛围图"。
+Phương tiện và động vật làm theo quy tắc đạo cụ, làm bảng cấu trúc, không làm "ảnh không khí".
 
-## 六、方法论调用
+## 6. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 一、二或三（想法读二，小说读三）、四至九、十一、十二；[结构规则/剧本](../../methods/formatRules/script.md) | 先写整季三幕，再写前 3 集；每集一个独立小结算；连载要建分集笔记与连续性笔记 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一至六 | 角色按"同框分不分得开"筛，做"谁是谁"；场景先母版后子区域 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二、三、六至九；[镜头设计](../../methods/shotDesign.md) 二至七；[表演与动作](../../methods/actingAndMovement.md) | 按场拆条；每场先定轴线（谁在门侧、谁在窗侧），反打不越轴；群像站位每条重写 |
-| S5 | [分段与装配](../../methods/segmentationAndAssembly.md) 九；[生成与返修](../../methods/generationAndRevision.md) | 先做第 1 集整集，确认节奏后再批量 |
-| S6 | [声音](../../methods/sound.md) | 对白先混，音乐后铺；做有对白与无对白两版声音 |
+| S1 | [Kịch bản và Phát triển câu chuyện](../../methods/storyDevelopment.md) mục 1, 2 hoặc 3 (ý tưởng đọc mục 2, tiểu thuyết đọc mục 3), mục 4 đến 9, 11, 12; [Quy tắc cấu trúc / Kịch bản](../../methods/formatRules/script.md) | Viết ba hồi của cả mùa trước, rồi viết 3 tập đầu; mỗi tập có một tổng kết nhỏ độc lập; phim nhiều tập phải lập ghi chú theo tập và ghi chú tính liên tục |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) mục 1 đến 6 | Nhân vật sàng lọc theo tiêu chí "đứng chung khung hình có tách bạch được không", làm rõ "ai là ai"; bối cảnh làm bản gốc trước rồi mới đến tiểu khu vực |
+| S4 | [Phân đoạn và Lắp ráp](../../methods/segmentationAndAssembly.md) mục 2, 3, 6 đến 9; [Thiết kế góc máy](../../methods/shotDesign.md) mục 2 đến 7; [Diễn xuất và Chuyển động](../../methods/actingAndMovement.md) | Tách phân đoạn theo cảnh; mỗi cảnh định trục máy trước (ai ở phía cửa, ai ở phía cửa sổ), quay đối xứng phản công không vượt trục; vị trí đứng của nhóm nhân vật viết lại ở mỗi phân đoạn |
+| S5 | [Phân đoạn và Lắp ráp](../../methods/segmentationAndAssembly.md) mục 9; [Tạo và Chỉnh sửa](../../methods/generationAndRevision.md) | Làm trọn vẹn tập 1 trước, xác nhận xong nhịp điệu rồi mới sản xuất hàng loạt |
+| S6 | [Âm thanh](../../methods/sound.md) | Hòa âm lời thoại trước, trải nhạc sau; xuất hai bản âm thanh có thoại và không thoại |
 
-本类目用不上：脚本与口播。
+Thể loại này không dùng đến: kịch bản lời bình và đọc thoại trước ống kính.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 先定 5–10 还是 10–20 分钟，再定集数与条数 | 规格表 |
-| S1 | 整季三幕 → 前 3 集完整剧本 | 集纲 + 前三集剧本 |
-| S2 | 角色、场景母版、关键道具盘点 | 资产表 + 场景关系图 |
-| S3 | 核心 4–5 个场景和主要角色先做板并测试 | 已采用资产 |
-| S4 | 按场拆条，长镜头单独标注 | 分场提示词 |
-| S5 | 第 1 集整集跑通再批量 | 已采用片段 |
-| S6 | 对白、音效、配乐、字幕 | 混音母版 |
-| S7 | 按第八节逐集验收 | 成片 |
+| S0 | Chốt 5–10 phút hay 10–20 phút trước, rồi định số tập và số phân đoạn | Bảng quy cách |
+| S1 | Ba hồi cả mùa → kịch bản hoàn chỉnh 3 tập đầu | Đề cương tập + kịch bản 3 tập đầu |
+| S2 | Kiểm kê nhân vật, bản gốc bối cảnh, đạo cụ then chốt | Bảng tài nguyên + sơ đồ quan hệ bối cảnh |
+| S3 | 4–5 bối cảnh cốt lõi và các nhân vật chính làm bảng tham chiếu trước và kiểm thử | Tài nguyên đã duyệt |
+| S4 | Tách phân đoạn theo cảnh, cú máy dài đánh dấu riêng | Prompt theo từng cảnh |
+| S5 | Chạy thông trọn vẹn tập 1 rồi mới làm hàng loạt | Phân đoạn đã duyệt |
+| S6 | Lời thoại, `SFX`, `BGM`, phụ đề | Bản master hòa âm |
+| S7 | Nghiệm thu từng tập theo mục 8 | Phim thành phẩm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 单集 5–20 分钟；集数 12–24 或 30–80
-- [ ] 条数与第三节一致；每条 3–5 镜
-- [ ] 冷开场 40 秒内出现人，而且是一个后果，不是一段交代
-- [ ] 单集有独立小结算：得到或失去一样具体的东西
-- [ ] 单集 ≤ 6 场、单场说话人 ≤ 5 位，每场都有场景目标，没有纯过场
-- [ ] 同框 5 人以上时，至少 3 人靠轮廓、服装、站位能分开
-- [ ] 集末问题由本集的选择产生；下一集开头回应上一集的问题
+- [ ] Mỗi tập 5–20 phút; số tập 12–24 hoặc 30–80
+- [ ] Số phân đoạn khớp với mục 3; mỗi phân đoạn 3–5 cảnh quay
+- [ ] Mở đầu lạnh trong vòng 40 giây có nhân vật xuất hiện, hơn nữa phải là một hậu quả chứ không phải một đoạn kể lể giải thích
+- [ ] Mỗi tập có tổng kết nhỏ độc lập: nhận được hoặc mất đi một thứ cụ thể
+- [ ] Mỗi tập ≤ 6 cảnh, mỗi cảnh số người nói ≤ 5 người, mỗi cảnh đều có mục tiêu cảnh, không có cảnh chuyển tiếp thuần túy
+- [ ] Khi có từ 5 người trở lên chung khung hình, ít nhất 3 người phân biệt được nhờ đường nét tổng thể, trang phục, vị trí đứng
+- [ ] Câu hỏi cuối tập sinh ra từ lựa chọn của tập này; đầu tập sau phản hồi lại câu hỏi của tập trước
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 节奏像加长版竖屏，信息过密 | 用 90 秒思维写 10 分钟 | 每场留一个反应或余波的节拍，允许人物停一下 |
-| 单集 18 分钟，内容只有 6 分钟 | 用空镜和走路凑时长 | 砍到 8–9 分钟，或补一场真正的对抗 |
-| 集末靠"下集预告" | 本集没有结算 | 把结算提前到 90% 处，最后 10% 只留问题 |
-| 20 分钟版第 12 分钟塌 | 中段缺一次转折 | 中点补"办法失效"，集末结算推迟到 90% |
-| 场景越拍越不像同一个地方 | 母版没定，每次重做 | 先做场景母版，子区域只取一部分 |
-| 每场都在开会说话 | 冲突只靠对白 | 给每场一个可争夺的物件或位置：诱饵包裹、钥匙、座位 |
-| 第 2 集开头又从头交代一遍 | 怕新观众看不懂 | 只重复一次起态，前情用一个物件带过 |
-| 群戏站位每条乱跳 | 站位没写成常量 | 每场写一次空间地图与轴线，本场每条逐字粘贴 |
+| Nhịp phim giống bản kéo dài của phim dọc, thông tin quá dày đặc | Dùng tư duy 90 giây để viết kịch bản 10 phút | Mỗi cảnh chừa một nhịp phản ứng hoặc dư chấn, cho phép nhân vật dừng lại một chút |
+| Tập dài 18 phút nhưng nội dung chỉ có 6 phút | Dùng cảnh trống và cảnh đi bộ để câu giờ | Cắt xuống còn 8–9 phút, hoặc bổ sung một cảnh đối đầu thực sự |
+| Cuối tập dựa vào "giới thiệu tập sau" | Tập này không có tổng kết | Đẩy phần tổng kết lên mốc 90%, 10% cuối cùng chỉ để lại câu hỏi |
+| Bản 20 phút bị hụt hơi ở phút thứ 12 | Giữa chừng thiếu một bước ngoặt | Ở điểm giữa bổ sung "cách làm thất bại", đẩy phần tổng kết cuối tập lùi xuống mốc 90% |
+| Bối cảnh càng quay càng không giống cùng một nơi | Chưa chốt bản gốc, mỗi lần lại làm mới | Làm bản gốc bối cảnh trước, tiểu khu vực chỉ trích xuất một phần từ đó |
+| Cảnh nào cũng ngồi họp nói chuyện | Xung đột chỉ dựa vào lời thoại | Giao cho mỗi cảnh một đồ vật hoặc vị trí có thể tranh giành: gói hàng mồi nhử, chìa khóa, chỗ ngồi |
+| Đầu tập 2 lại kể lại từ đầu một lượt | Sợ khán giả mới không hiểu | Chỉ lặp lại trạng thái khởi đầu một lần, tình tiết trước lướt qua bằng một đồ vật |
+| Vị trí đứng cảnh đông người nhảy loạn xạ qua mỗi phân đoạn | Chưa viết vị trí đứng thành hằng số | Mỗi cảnh viết một lần bản đồ không gian và trục máy, mọi phân đoạn trong cảnh đó dán nguyên văn lại |
 
-## 十、示例
+## 10. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："做一个老小区的悬疑剧，退休老刑警查案那种。"
-- 落值：10 分钟、12 集、悬疑；单次上限按 15 秒算 → 一集约 40 条，按场拆。
-- 一句话：第 1 集的小结算是"他拿回了怀表"，集末问题是"谁知道他亡妻的名字？"
+- Yêu cầu: "Làm một bộ phim trinh thám ở khu chung cư cũ, kiểu cảnh sát hình sự nghỉ hưu đi điều tra phá án."
+- Chốt giá trị: 10 phút, 12 tập, trinh thám; giới hạn tối đa mỗi lần tạo tính theo 15 giây → một tập khoảng 40 phân đoạn, tách theo cảnh.
+- Tóm tắt một câu: tổng kết nhỏ của tập 1 là "Ông ấy lấy lại được chiếc đồng hồ quả quýt", câu hỏi cuối tập là "Ai biết tên người vợ quá cố của ông ấy?"
 
-| 时间 | 段落 | 这一集放什么 |
+| Thời gian | Đoạn | Tập này đặt nội dung gì |
 |---|---|---|
-| 0:00–0:40 | 冷开场 | 凌晨，退休刑警老顾蹲在楼道里，把一地被拆开的快递盒翻过来看面单——这已经是第七次 |
-| 0:40–2:30 | 建置 | 他要在周五业委会开会前找出拆快递的人，否则物业要装收费快递柜，楼里老人的代收点就没了；物业经理拦着；他的办法：在三楼放一个装着旧怀表的诱饵包裹 |
-| 2:30–4:30 | 第一次转折 | 包裹没被拆，第二天却出现在他家门口，面单上写着他亡妻的名字——办法被反用 |
-| 4:30–7:30 | 对抗升级 | 物业经理在业委会上说他老糊涂；独居的女邻居小林承认快递是她拆的，她在找一封寄错的信——两人关系翻面 |
-| 7:30–10:00 | 集末 | 他拿回怀表（得到一样东西），怀表背面多了一行刻字；谁知道他亡妻的名字？ |
+| 0:00–0:40 | Mở đầu lạnh | Rạng sáng, cảnh sát hình sự nghỉ hưu Lão Cố ngồi xổm ở hành lang, lật xem phiếu vận đơn trên đống hộp chuyển phát bị rạch mở đầy sàn — đây đã là lần thứ bảy |
+| 0:40–2:30 | Thiết lập | Ông phải tìm ra kẻ rạch đồ chuyển phát trước cuộc họp ban quản trị cư dân thứ Sáu, nếu không ban quản lý sẽ lắp tủ nhận hàng thu phí, điểm nhận hộ của người già trong tòa nhà sẽ mất; quản lý tòa nhà ngăn cản; cách của ông: đặt một gói hàng mồi nhử chứa chiếc đồng hồ quả quýt cũ ở tầng ba |
+| 2:30–4:30 | Bước ngoặt đầu tiên | Gói hàng không bị rạch, nhưng hôm sau lại xuất hiện trước cửa nhà ông, trên phiếu vận đơn ghi tên người vợ quá cố của ông — cách làm bị phản đòn ngược lại |
+| 4:30–7:30 | Leo thang đối đầu | Quản lý tòa nhà nói tại cuộc họp ban quản trị rằng ông già lẩm cẩm; cô hàng xóm sống một mình Tiểu Lâm thừa nhận hàng chuyển phát là do cô rạch, cô đang tìm một lá thư gửi nhầm — quan hệ hai người lật ngược |
+| 7:30–10:00 | Kết tập | Ông lấy lại được chiếc đồng hồ quả quýt (nhận được một thứ), mặt sau đồng hồ có thêm một dòng chữ khắc; ai biết tên người vợ quá cố của ông? |
 
-场次表（≤ 6 场）：1-1 夜·内 楼道 / 1-2 日·内 物业办公室 / 1-3 夜·内 三楼楼道 / 1-4 日·外 老顾家门口 / 1-5 日·内 业委会活动室 / 1-6 夜·内 小林家。
+Bảng phân cảnh (≤ 6 cảnh): 1-1 Đêm · Nội Hành lang / 1-2 Ngày · Nội Văn phòng ban quản lý / 1-3 Đêm · Nội Hành lang tầng ba / 1-4 Ngày · Ngoại Trước cửa nhà Lão Cố / 1-5 Ngày · Nội Phòng sinh hoạt ban quản trị cư dân / 1-6 Đêm · Nội Nhà Tiểu Lâm.
 
-1-5 的空间常量（本场每条逐字粘贴）：
+Hằng số không gian của cảnh 1-5 (dán nguyên văn từng chữ vào mỗi phân đoạn của cảnh này):
 
 ```text
-业委会活动室：长桌东西向摆在房间中央，门在画面右侧墙上，两扇窗在左侧墙。老顾始终坐在长桌靠窗一侧，物业经理坐在靠门一侧，两人隔桌相距 1.5 米。相机始终在长桌南侧。日光从左侧窗户照进来，影子朝画面右方。
+Phòng sinh hoạt ban quản trị cư dân: chiếc bàn dài đặt theo hướng Đông - Tây ở giữa phòng, cửa ra vào nằm trên bức tường bên phải khung hình, hai khung cửa sổ nằm trên bức tường bên trái. Lão Cố luôn ngồi ở phía bàn dài gần cửa sổ, quản lý tòa nhà ngồi ở phía gần cửa ra vào, hai người ngồi cách nhau qua mặt bàn 1.5 mét. Máy quay luôn đặt ở phía Nam của bàn dài. Ánh nắng ban ngày chiếu vào từ cửa sổ bên trái, bóng đổ hướng về phía bên phải khung hình.
 ```
 
-最容易错的一处：冷开场写成"老顾平常的一天"。冷开场要的是一件已经发生的事的后果。
+Chỗ dễ sai nhất: viết Mở đầu lạnh thành "Một ngày bình thường của Lão Cố". Thứ Mở đầu lạnh cần là hậu quả của một sự việc đã xảy ra.

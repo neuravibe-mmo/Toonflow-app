@@ -1,107 +1,107 @@
-# 脚本与口播
+# Kịch bản và lời dẫn
 
-S1 非叙事类内容的方法：宣传片、广告、知识解说、纪实与活动、包装类片子的脚本怎么写。它们没有"人物被逼着做选择"的主线，靠的是**一句主张 + 一条看得见的证据链**。
+Phương pháp cho nội dung phi tự sự ở S1: cách viết kịch bản cho phim tuyên truyền, quảng cáo, giải thích kiến thức, phim tài liệu và sự kiện, cũng như các video đóng gói (packaging). Những thể loại này không có tuyến chính kiểu "nhân vật bị ép phải đưa ra lựa chọn", mà dựa vào **một câu chủ trương + một chuỗi bằng chứng nhìn thấy được**.
 
-本文管所有非叙事类共用的写法；有剧情冲突的段落（品牌微短剧、情景广告）另按剧作方法写，各片型的段落结构与时长占比也不在本文。
+Bài viết này quản lý cách viết chung cho tất cả thể loại phi tự sự; các đoạn có xung đột kịch tính (phim ngắn thương hiệu, quảng cáo tình huống) sẽ viết riêng theo phương pháp biên kịch, còn cấu trúc phân đoạn và tỷ trọng thời lượng của từng loại phim cũng không nằm trong bài này.
 
-## 一、先写一句话
+## I. Viết một câu trước tiên
 
-动笔前写出这一句，写不出不进脚本：
+Trước khi đặt bút phải viết ra được câu này, viết không ra thì chưa vào kịch bản:
 
-| 片型 | 这一句是什么 | 判据 |
+| Loại phim | Câu này là gì | Tiêu chí đánh giá |
 |---|---|---|
-| 宣传 | 我们干成过哪件事 / 你为什么该来 | 看完能说出"这家（这座城、这个岗位）干成过什么" |
-| 广告 | 你为什么现在就该买 / 点 | 看完能说出一个具体的买点，而不是"挺好的" |
-| 知识 | 一条可转述的因果 / 一个能照做的步骤 | 看完能用自己的话讲给第三个人 |
-| 纪实 | 这件事真实发生过，它意味着什么 | 看完记得住一个人、一个瞬间 |
-| 包装 | 让人记住的一个画面或一个节奏 | 关掉之后脑子里还剩一个画面 |
+| Tuyên truyền | Chúng tôi đã làm thành công việc gì / Vì sao bạn nên đến | Xem xong có thể nói ra "đơn vị này (thành phố này, vị trí công việc này) đã làm nên việc gì" |
+| Quảng cáo | Vì sao ngay lúc này bạn nên mua / bấm vào | Xem xong có thể nói ra một điểm mua hàng cụ thể, chứ không phải "cũng ổn đấy" |
+| Kiến thức | Một quan hệ nhân quả có thể thuật lại / một bước có thể làm theo | Xem xong có thể dùng lời của mình để kể lại cho người thứ ba |
+| Tài liệu | Việc này đã thật sự xảy ra, và nó mang ý nghĩa gì | Xem xong nhớ được một con người, một khoảnh khắc |
+| Đóng gói | Một khung hình hoặc một tiết tấu khiến người ta ghi nhớ | Tắt đi rồi trong đầu vẫn đọng lại một khung hình |
 
-**只准一件。** 用户想说三件，先让他挑一件当主张，其余降成证据或切片。一条片说三件事，观众一件都记不住。
+**Chỉ được phép một việc.** Nếu người dùng muốn nói ba việc, hãy để họ chọn một việc làm chủ trương trước, các việc còn lại hạ xuống thành bằng chứng hoặc tách thành clip ngắn. Một video nói ba chuyện thì khán giả không nhớ được chuyện nào cả.
 
-## 二、证据链：每个说法配一个可拍载体
+## II. Chuỗi bằng chứng: mỗi luận điểm ghép một vật mang tin có thể quay được
 
-- **形容词测试**：每个形容词后面必须跟一个能拍到的东西。说"研发强"，拍实验室和工程师的手；说"好吸收"，拍溶解的过程。配不上载体的形容词删掉，删完画面仍成立才算过。
-- **证据优先于美感**：先保证"这个能力被看见"，再谈光比与运镜。一个真实的交付现场，胜过十秒航拍大楼。
-- **数字带出处和年份**，全片口径一致；拿不到出处的数字不写。"研究表明"不带来源，就是空引。
-- **相关不写成因果**："喝了以后好了"不等于"喝了所以好了"。
+- **Kiểm tra tính từ**: sau mỗi tính từ bắt buộc phải đi kèm một thứ có thể quay thành hình. Nói "nghiên cứu phát triển mạnh", thì quay phòng thí nghiệm và đôi tay người kỹ sư; nói "dễ hấp thụ", thì quay quá trình hòa tan. Tính từ nào không ghép được vật mang tin thì xóa đi, xóa xong mà hình ảnh vẫn đứng vững thì mới đạt.
+- **Bằng chứng ưu tiên hơn thẩm mỹ**: bảo đảm "năng lực này được nhìn thấy" trước, rồi mới bàn đến độ tương phản ánh sáng và chuyển động máy. Một hiện trường bàn giao có thật hơn hẳn mười giây quay flycam tòa nhà.
+- **Con số phải kèm nguồn và năm**, thống nhất cách tính xuyên suốt cả phim; con số không lấy được nguồn thì không viết. Nói "nghiên cứu cho thấy" mà không dẫn nguồn tức là trích dẫn rỗng.
+- **Không viết sự tương quan thành quan hệ nhân quả**: "uống xong thấy đỡ" không đồng nghĩa với "vì uống nên mới đỡ".
 
-把证据列成表再写稿，表填不满说明还没想清楚：
+Lập bảng bằng chứng trước rồi mới viết lời, bảng điền không kín chứng tỏ vẫn chưa nghĩ thông suốt:
 
-| 说法 | 载体（拍什么） | 来源 / 真实素材 | 放在第几秒 |
+| Luận điểm | Vật mang tin (quay cái gì) | Nguồn / Tư liệu thật | Đặt ở giây thứ mấy |
 |---|---|---|---|
 
-## 三、开头与结尾
+## III. Mở đầu và kết thúc
 
-**开头三秒给结果、问题或反常**，不铺垫：
+**Ba giây đầu đưa ra kết quả, vấn đề hoặc điều trái thường**, không rào đón:
 
-- 不用 logo 开场、大楼航拍、城市空镜、"大家好今天聊聊"。
-- 给一个具体结果（一条下线产品、一个交付现场），或一个真实问题（"你家的汤其实没多少钙"），或一个反常画面。
-- 背景信息压到后面一句带过；只有自己关心的信息（成立年份、荣誉墙）不进前二十秒。
+- Không mở màn bằng logo, quay flycam tòa nhà, cảnh trống thành phố, hay "Xin chào mọi người hôm nay cùng trò chuyện về".
+- Đưa ra một kết quả cụ thể (một sản phẩm vừa xuất xưởng, một hiện trường bàn giao), hoặc một vấn đề có thật ("Nước canh nhà bạn thật ra không có bao nhiêu canxi đâu"), hoặc một khung hình trái thường.
+- Thông tin bối cảnh nén lại phía sau lướt qua trong một câu; những thông tin chỉ riêng mình quan tâm (năm thành lập, bức tường danh hiệu) không đưa vào hai mươi giây đầu.
 
-**结尾只做一件事**：给一个具体行动（联系、到店、下单、报名、关注），或一句能被转述的结论。不加"谢谢观看"，不把全片再念一遍。
+**Đoạn kết chỉ làm một việc**: đưa ra một hành động cụ thể (liên hệ, đến cửa hàng, đặt đơn, đăng ký, theo dõi), hoặc một kết luận có thể thuật lại được. Không thêm "cảm ơn đã theo dõi", không đọc lại toàn bộ nội dung phim một lần nữa.
 
-## 四、写给耳朵的稿
+## IV. Bản thảo viết cho đôi tai
 
-口播和旁白是听的，不是读的：
+Lời dẫn trực tiếp và lời bình là để nghe, không phải để đọc:
 
-- 一句一个意思，短句；能念出口，不写书面长句。
-- 中文语速按每秒 4–5 字估，留出换气；一句超过 25 字先试读。
-- 术语第一次出现，紧跟一句白话。
-- **旁白说为什么，画面说是什么**，两边不重复。旁白说"我们的工艺更稳"，画面给三次同样的焊点；不要旁白和画面同时念"工艺"。
-- 真人出镜口播：一句台词一条，方便改口型、换句。
-- **采访不写稿**：给受访者三个问题，让他用自己的话说，剪辑时留口音和停顿。背出来的稿子一听就是演的。
+- Mỗi câu một ý, câu ngắn; phải đọc thành tiếng trôi chảy được, không viết câu dài kiểu văn viết.
+- Tốc độ nói tiếng Trung ước tính 4–5 chữ/giây, chừa nhịp lấy hơi; câu nào dài quá 25 chữ phải đọc thử trước.
+- Thuật ngữ chuyên môn xuất hiện lần đầu phải đi kèm ngay một câu diễn giải bằng ngôn ngữ đời thường.
+- **Lời bình nói "tại sao", hình ảnh nói "là gì"**, hai bên không lặp lại nhau. Lời bình nói "quy trình của chúng tôi ổn định hơn", hình ảnh chiếu ba lần cùng một mối hàn; đừng để lời bình và hình ảnh cùng lúc đọc chữ "quy trình".
+- Lời dẫn người thật xuất hiện trên khung hình: mỗi câu thoại quay thành một đoạn riêng, tiện sửa khẩu hình, đổi câu.
+- **Phỏng vấn không viết sẵn kịch bản**: đưa cho người được phỏng vấn ba câu hỏi, để họ nói bằng chính ngôn từ của họ, khi dựng giữ lại giọng vùng miền và khoảng ngừng. Đọc thuộc lòng kịch bản vừa nghe đã thấy diễn.
 
-## 五、画面分工：真实的拍，生成的补
+## V. Phân công hình ảnh: cái thật thì quay, phần bổ trợ mới tạo sinh
 
-非叙事片的可信度来自真实。先分清每个镜头的来源：
+Độ tin cậy của phim phi tự sự đến từ sự chân thực. Hãy phân định rõ nguồn gốc của từng cảnh quay trước:
 
-| 来源 | 用在 | 不用在 |
+| Nguồn | Dùng cho | Không dùng cho |
 |---|---|---|
-| 实拍 / 用户提供的真实素材 | 真实的人、场所、产品、事件、数据现场 | — |
-| 生成 | 空镜、氛围、示意、原理动画、转场、包装 | 冒充真实存在的员工、客户、当事人、现场 |
-| 图形 | 数据图表、字幕卡、流程图、标识 | 代替本该被拍到的证据 |
+| Quay thật / tư liệu thật do người dùng cung cấp | Con người thật, địa điểm, sản phẩm, sự kiện, hiện trường số liệu | — |
+| Tạo sinh (AI) | Cảnh trống, không khí, minh họa, hoạt họa nguyên lý, chuyển cảnh, đóng gói | Giả mạo nhân viên, khách hàng, người trong cuộc, hiện trường có thật |
+| Đồ họa | Biểu đồ số liệu, thẻ phụ đề, sơ đồ quy trình, nhãn nhận diện | Thay thế cho bằng chứng vốn phải được quay thật |
 
-**红线**：不用生成的人脸冒充真实的人；真实素材不够时列补拍清单，交给用户去拍，不虚构场景。
+**Lằn ranh đỏ**: không dùng khuôn mặt do AI tạo sinh để giả mạo người thật; khi tư liệu thật không đủ thì lập danh sách quay bổ sung, giao cho người dùng tự đi quay, không bịa đặt bối cảnh.
 
-节奏：一镜一信息；画面每 7–10 秒至少换一次（换镜、换图表、换演示都算），连续同一画面不超过 10 秒。
+Tiết tấu: một cảnh quay một thông tin; khung hình đổi ít nhất một lần mỗi 7–10 giây (đổi góc máy, đổi biểu đồ, đổi phần trình diễn đều tính), cùng một khung hình liên tục không quá 10 giây.
 
-## 六、字幕与静音可读
+## VI. Phụ đề và khả năng đọc khi tắt tiếng
 
-- 默认全程字幕；多数人静音刷到，静音也要看得懂主张。
-- 展会循环、商场大屏这类无声场合，单出一版无解说版，信息全由字幕和画面承担。
-- 字幕避开画面底部与右侧边缘区域，不遮脸、不压产品。
-- 关键数字和结论单独一屏，停留不少于 2 秒。
+- Mặc định chạy phụ đề toàn bộ; đa số người xem lướt trong trạng thái tắt tiếng, tắt tiếng vẫn phải hiểu được chủ trương.
+- Với những bối cảnh không tiếng như phát lặp lại tại triển lãm, màn hình lớn trung tâm thương mại, xuất riêng một bản không lời bình, toàn bộ thông tin do phụ đề và hình ảnh đảm nhiệm.
+- Phụ đề tránh vùng cạnh dưới và mép phải khung hình, không che mặt, không đè lên sản phẩm.
+- Số liệu then chốt và kết luận đứng riêng một màn hình, dừng lại không dưới 2 giây.
 
-## 七、版本矩阵
+## VII. Ma trận phiên bản
 
-一版通吃所有场合，必然每处都不合适。开工就定版本：
+Dùng một bản cho mọi bối cảnh chắc chắn chỗ nào cũng không vừa vặn. Chốt phiên bản ngay từ lúc khởi công:
 
-| 版本 | 时长 | 讲什么 |
+| Phiên bản | Thời lượng | Nói về cái gì |
 |---|---|---|
-| 主片 | 按片型规格 | 完整主张 + 全部证据 |
-| 切片 | 30–90 秒 | 每条只讲一件事，一条证据 + 行动 |
-| 竖版 | 同切片 | 重新构图，不是把横版裁一刀 |
-| 无声版 | 同主片或切片 | 字幕承担全部信息 |
+| Phim chính | Theo quy cách loại phim | Chủ trương trọn vẹn + toàn bộ bằng chứng |
+| Clip cắt ngắn | 30–90 giây | Mỗi clip chỉ nói một việc, một bằng chứng + hành động |
+| Bản dọc | Như clip cắt ngắn | Bố cục lại khung hình, không phải cắt xén thô bạo từ bản ngang |
+| Bản không tiếng | Như phim chính hoặc clip cắt ngắn | Phụ đề gánh toàn bộ thông tin |
 
-投放素材要做 A/B 时，一组只换一个变量（开头、买点、行动语），换两个就说不清哪个起效。
+Khi làm tư liệu chạy quảng cáo thử nghiệm A/B, mỗi nhóm chỉ đổi một biến số (mở đầu, điểm bán hàng, câu kêu gọi hành động), đổi hai biến số sẽ không phân biệt được cái nào phát huy tác dụng.
 
-## 八、分寸与事实核对
+## VIII. Chừng mực và kiểm chứng sự thật
 
-写稿时逐条核对表述，拿不准的说法改成可当场验证的事实陈述，或删掉：
+Khi viết kịch bản, rà soát từng câu từng chữ; những cách nói chưa chắc chắn phải đổi thành phát biểu sự thật có thể kiểm chứng ngay tại chỗ, hoặc xóa bỏ:
 
-- 不堆空洞极限词（最、第一、唯一），功效、性能、优惠只写有实测或事实依据的。
-- 涉及专业门槛的内容（操作安全、健康、数据），附上生效条件或前提，不夸大承诺。
+- Không chất đống các từ cực đoan sáo rỗng (nhất, số một, duy nhất); công dụng, hiệu năng, ưu đãi chỉ viết những gì có đo kiểm thực tế hoặc căn cứ sự thật.
+- Nội dung liên quan đến ngưỡng chuyên môn (an toàn thao tác, sức khỏe, số liệu) phải đính kèm điều kiện có hiệu lực hoặc tiền đề, không hứa hẹn thổi phồng.
 
-## 九、常见失败
+## IX. Lỗi thường gặp
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 看完说不出讲了啥 | 没有那一句话，或一次说了三件 | 回到一，只留一件当主张 |
-| 全是"专业、创新、领先" | 没有证据链 | 每个形容词配载体，配不上就删 |
-| 画面和旁白说同一件事 | 两边都怕漏信息 | 旁白说为什么，画面说是什么 |
-| 开头二十秒在铺垫 | 按"气势"套路写 | 把结果或问题提到第 0 秒 |
-| 像念说明书 / 念百科 | 名词解释代替过程 | 把定义换成看得见的过程或因果 |
-| 受访者像演员 | 给了稿子让他背 | 给三个问题，用自己的话说 |
-| 数据和实际对不上 | 沿用旧资料 | 每个数字回到最新来源核对 |
-| 一版用在所有地方 | 没做版本矩阵 | 主片、切片、竖版、无声版分开做 |
-| 生成画面被质疑造假 | 用生成冒充真实 | 真实的人和事用实拍；生成只做空镜与示意 |
+| Xem xong không nói được vừa xem cái gì | Thiếu câu chủ trương kia, hoặc một lần nói ba chuyện | Quay lại mục I, chỉ giữ một việc làm chủ trương |
+| Toàn là "chuyên nghiệp, đổi mới, dẫn đầu" | Thiếu chuỗi bằng chứng | Mỗi tính từ ghép một vật mang tin, ghép không được thì xóa |
+| Hình ảnh và lời bình nói cùng một việc | Hai bên đều sợ sót thông tin | Lời bình nói tại sao, hình ảnh nói là gì |
+| Hai mươi giây đầu toàn rào đón | Viết theo lối mòn tạo "khí thế" | Đưa kết quả hoặc vấn đề lên ngay giây thứ 0 |
+| Giống như đang đọc sách hướng dẫn / đọc bách khoa toàn thư | Dùng định nghĩa khái niệm thay cho quá trình | Đổi định nghĩa thành quá trình hoặc quan hệ nhân quả nhìn thấy được |
+| Người được phỏng vấn giống diễn viên | Đưa sẵn kịch bản bắt học thuộc | Đưa ba câu hỏi, để họ nói bằng lời của chính mình |
+| Số liệu không khớp với thực tế | Dùng lại tài liệu cũ | Đưa từng con số quay về nguồn mới nhất để đối chiếu |
+| Một bản dùng ở mọi nơi | Chưa làm ma trận phiên bản | Tách riêng phim chính, clip cắt ngắn, bản dọc, bản không tiếng |
+| Hình ảnh AI tạo sinh bị nghi ngờ làm giả | Dùng AI tạo sinh giả mạo cái thật | Người thật việc thật thì quay thật; AI tạo sinh chỉ làm cảnh trống và minh họa |

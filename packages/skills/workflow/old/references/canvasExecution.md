@@ -1,20 +1,20 @@
-# 画布执行
+# Thực thi Canvas
 
-> **Seedance 使用边界：** 本文件只负责画布与真实模型参数/引用的执行，不参与 Seedance prompt 的创作。只要已有可执行剧本/时间轴且目标进入视频制作/生成/修订，必须先由主 `SKILL.md` 的“Seedance 路由锁存”进入内嵌 PART A；**不得把五个画布读取工具、节点的 `node:getConfig` 或配置询问当作 Seedance 之前的入口步骤。** 正式提示词必须先由 PART A 规划/定稿；本文件不得重新分段、改写 A9.1/A9.2 格式、替换 Timeline、补表演/运镜/连续性规则。用户对画幅、分辨率、模式、音频等配置问题的回答只补充当前 Seedance 任务参数，不解除或重置 Seedance 路由。
+> **Ranh giới sử dụng Seedance:** Tệp này chỉ phụ trách thực thi canvas và tham số/tham chiếu model thực tế, không tham gia sáng tạo Seedance prompt. Chỉ cần đã có kịch bản/timeline khả thi và mục tiêu bước vào sản xuất/tạo/chỉnh sửa video, bắt buộc phải đi từ "Chốt định tuyến Seedance" trong `SKILL.md` chính để vào phần nhúng PART A; **không được dùng năm công cụ đọc canvas, `node:getConfig` của node hay hỏi cấu hình làm bước đầu vào trước Seedance.** Prompt chính thức bắt buộc phải được PART A lập kế hoạch/chốt trước; tệp này không được phân đoạn lại, viết lại định dạng A9.1/A9.2, thay thế Timeline, hay bổ sung quy tắc diễn xuất/chuyển động máy quay/tính liên tục. Câu trả lời của người dùng đối với các câu hỏi cấu hình như khung hình, độ phân giải, chế độ, âm thanh chỉ bổ sung tham số cho tác vụ Seedance hiện tại, không hủy bỏ hoặc đặt lại định tuyến Seedance.
 
-只用本轮实际提供的工具操作当前 Toonflow 画布。下面是当前合约；实时 `parameters` 是调用依据，宿主文档中的旧例不覆盖它。制作流程见入口，版本和结果记录见[状态与交付](stateAndDelivery.md)。
+Chỉ sử dụng các công cụ thực tế được cung cấp trong lượt này để thao tác trên Toonflow canvas hiện tại. Dưới đây là hợp đồng (contract) hiện tại; `parameters` thời gian thực là căn cứ gọi công cụ, các ví dụ cũ trong tài liệu máy chủ không ghi đè lên nó. Quy trình sản xuất xem tại tệp đầu vào, ghi nhận phiên bản và kết quả xem tại [Trạng thái và bàn giao](stateAndDelivery.md).
 
-## 发现与绑定
+## Khám phá và ràng buộc
 
-`getCanvas({})` 只返回激活画布概览；需要类型或画布列表时传 `include: ["nodeTypes"]` 或 `["canvases"]`。用 `findCanvasNodes` 按名称、类型或选择状态定位目标；已知节点 ID 时直接用 `getCanvasNodes` 读取必要字段，`getCanvasEdges` 读取局部连接，`getNodeTools` 发现函数与完整 schema。节点类型可能带运行时前缀，不硬编码。
+`getCanvas({})` chỉ trả về tổng quan canvas đang kích hoạt; khi cần danh sách loại node hoặc danh sách canvas thì truyền `include: ["nodeTypes"]` hoặc `["canvases"]`. Dùng `findCanvasNodes` để định vị mục tiêu theo tên, loại hoặc trạng thái chọn; khi đã biết ID node thì dùng trực tiếp `getCanvasNodes` để đọc các trường cần thiết, `getCanvasEdges` để đọc kết nối cục bộ, `getNodeTools` để khám phá hàm và schema đầy đủ. Loại node có thể mang tiền tố runtime, không hardcode.
 
-五个画布读取工具受条数和 64 KiB 体积限制，按 `hasMore` / `nextCursor` 继续分页；节点和连线每页最多扫描 2000 项，空结果但 `hasMore: true` 仍需继续。`totalNodes/totalEdges` 是画布总量而非命中数；`selectedOnly` 现场筛选，不是冻结快照。保持原查询参数，仅替换游标；游标失效重新查询。全图任务分批处理，上下文仅保留当前批次、摘要和游标。`getCanvasNodes` 默认只读 `label/type/position`，端口、正文和输出须显式选择 `ports/data/outputs`；`dataKeys` 仅在选择 `data` 时筛选字段。详情和函数查询的 `nodeIds` 每批最多 20 个，须先去重；移动、重命名、删除和连接每批最多 64 项。
+Năm công cụ đọc canvas bị giới hạn bởi số lượng mục và dung lượng 64 KiB, cần tiếp tục phân trang theo `hasMore` / `nextCursor`; mỗi trang quét tối đa 2000 node và cạnh kết nối, kết quả rỗng nhưng `hasMore: true` vẫn phải tiếp tục. `totalNodes/totalEdges` là tổng lượng của toàn canvas chứ không phải số lượng khớp điều kiện; `selectedOnly` lọc trực tiếp tại thời điểm gọi, không phải snapshot đóng băng. Giữ nguyên tham số truy vấn ban đầu, chỉ thay đổi con trỏ (cursor); nếu con trỏ hết hiệu lực thì truy vấn lại. Tác vụ toàn đồ thị xử lý theo lô (batch), trong ngữ cảnh chỉ giữ lại lô hiện tại, tóm tắt và con trỏ. `getCanvasNodes` mặc định chỉ đọc `label/type/position`, cổng (port), nội dung văn bản và đầu ra phải chọn tường minh `ports/data/outputs`; `dataKeys` chỉ lọc trường khi có chọn `data`. `nodeIds` khi truy vấn chi tiết và hàm tối đa 20 phần tử mỗi lô, phải loại trùng trước; di chuyển, đổi tên, xóa và kết nối tối đa 64 mục mỗi lô.
 
-顶层 `nextCursor` 仅用于保持原参数继续节点分页。处理节点任一 `truncated` 时，仅查询所属节点，使用该项路径及偏移，不携带原 `cursor`：`text` 用该项 `path` 和 `nextOffset` 作为 `textOffset` 续读；`entries` 改用 `valueOffset`，没有 `nextOffset` 表示该路径已到末尾。`depth/budget` 沿该项 `path` 缩小范围重新查询，不携带旧 `cursor`；对象/数组的 `valueLimit` 最多 100，字符串的 `textLimit` 最多 4000，正偏移必须指定 `path`。路径最多 64 层和 2048 JSON UTF-8 字节，每段最多 256 字符；`pathDepthLimit/pathBytesLimit/circular` 不可靠重复请求补齐，`keyTooLong` 可用返回的 `nextOffset` 作为 `valueOffset` 跳过该键继续，但被跳过的值仍未读取。不把截断内容当完整证据。
+`nextCursor` tầng cao nhất chỉ dùng để giữ nguyên tham số ban đầu nhằm phân trang node tiếp theo. Khi xử lý bất kỳ `truncated` nào của node, chỉ truy vấn riêng node đó, sử dụng đường dẫn và độ lệch (offset) của mục tương ứng, không mang theo `cursor` cũ: `text` dùng `path` và `nextOffset` của mục đó làm `textOffset` để đọc tiếp; `entries` đổi sang dùng `valueOffset`, không có `nextOffset` nghĩa là đường dẫn đó đã đến cuối. `depth/budget` thu hẹp phạm vi theo `path` của mục đó rồi truy vấn lại, không mang theo `cursor` cũ; `valueLimit` của đối tượng/mảng tối đa 100, `textLimit` của chuỗi tối đa 4000, offset dương bắt buộc phải chỉ định `path`. Đường dẫn tối đa 64 tầng và 2048 byte JSON UTF-8, mỗi đoạn tối đa 256 ký tự; `pathDepthLimit/pathBytesLimit/circular` không thể bù đắp bằng cách lặp lại yêu cầu, `keyTooLong` có thể dùng `nextOffset` trả về làm `valueOffset` để bỏ qua khóa đó và đọc tiếp, nhưng giá trị bị bỏ qua vẫn chưa được đọc. Không coi nội dung bị cắt bớt là bằng chứng đầy đủ.
 
-默认复用当前项目和目标画布。有既有台账时核对绑定；用户已明确切换目标则按其授权操作，含糊的“继续”遇到不同绑定先澄清。新建、切换、重命名成功后使用返回的绑定，不沿用旧 ID。
+Mặc định tái sử dụng dự án và canvas mục tiêu hiện tại. Khi đã có sổ theo dõi hiện có thì đối chiếu ràng buộc; nếu người dùng đã chỉ định rõ việc chuyển mục tiêu thì thao tác theo ủy quyền của họ, gặp từ "tiếp tục" mơ hồ nhưng khác ràng buộc thì làm rõ trước. Sau khi tạo mới, chuyển đổi hoặc đổi tên thành công, sử dụng ràng buộc trả về, không dùng tiếp ID cũ.
 
-| 工具 | 当前参数形状 |
+| Công cụ | Hình dạng tham số hiện tại |
 |---|---|
 | `getCanvas` | `{include?:["canvases","nodeTypes"],cursor?,limit?,canvasId?}` |
 | `findCanvasNodes` | `{query?,types?,selectedOnly?,cursor?,limit?,canvasId?}` |
@@ -22,7 +22,7 @@
 | `getCanvasEdges` | `{nodeIds?:[...],direction?:"incoming"/"outgoing"/"both",cursor?,limit?,canvasId?}` |
 | `getNodeTools` | `{nodeIds:[...],names?,cursor?,limit?,canvasId?}` |
 | `addNode` | `{type, position:{x,y}, label?}` |
-| `nodeTools` | `{nodeId, name:"node:函数名", args:{...}}` |
+| `nodeTools` | `{nodeId, name:"node:<tên hàm>", args:{...}}` |
 | `connectNodes` | `{connections:[{source,sourceHandle,target,targetHandle}]}` |
 | `moveNodes` | `{moves:[{nodeId,position:{x,y}}]}` |
 | `renameNodes` | `{renames:[{nodeId,label}]}` |
@@ -31,66 +31,66 @@
 | `renameCanvas` | `{canvasId?,name}` |
 | `fitCanvas` / `arrangeCanvas` | `{nodeIds?}` / `{}` |
 
-批量修改按实际数量限制拆批。`addNode` 不接受任意 `data`、指定 ID 或正文；用返回的 `node.id` 查询 `getNodeTools`，再按完整 schema 用 `nodeTools` 填内容，新增回执不包含函数清单。不要调用旧版单数移动/重命名工具，不直接写画布 JSON。
+Sửa đổi hàng loạt cần chia lô theo giới hạn số lượng thực tế. `addNode` không chấp nhận `data` tùy ý, ID chỉ định hoặc nội dung văn bản; dùng `node.id` trả về để truy vấn `getNodeTools`, sau đó điền nội dung bằng `nodeTools` theo schema đầy đủ, phản hồi tạo mới không chứa danh sách hàm. Không gọi các công cụ di chuyển/đổi tên dạng số ít phiên bản cũ, không ghi trực tiếp JSON của canvas.
 
-结构操作的 ID 回执可能缩略为最多 100 项：`arrangeCanvas` 另给 `arrangedCount`，`fitCanvas` 给 `nodeCount`，`deleteNodes` 给 `removedEdgeCount`。`truncated` 只影响返回 ID 列表，不表示只完成预览部分，不为获取完整回执重复操作；改用只读工具核对。`nodeTools` 返回具体业务函数的结果，不受上述五个读取工具的 64 KiB 上限约束。
+Phản hồi ID của thao tác cấu trúc có thể bị rút gọn xuống tối đa 100 mục: `arrangeCanvas` trả thêm `arrangedCount`, `fitCanvas` trả `nodeCount`, `deleteNodes` trả `removedEdgeCount`. `truncated` chỉ ảnh hưởng đến danh sách ID trả về, không có nghĩa là chỉ hoàn thành phần xem trước, không lặp lại thao tác chỉ để lấy phản hồi đầy đủ; hãy chuyển sang dùng công cụ chỉ đọc để đối chiếu. `nodeTools` trả về kết quả của hàm nghiệp vụ cụ thể, không chịu ràng buộc giới hạn 64 KiB của năm công cụ đọc nêu trên.
 
-按现有布局从左到右放内容、资产、片段，同阶段纵向排列，避免覆盖用户节点。用 `fitCanvas` 展示本轮成果；`arrangeCanvas` 会整理全部顶层节点，只在整幅整理属于用户范围时调用。当前没有分组工具，不伪造分组接口。
+Đặt nội dung, tài sản (asset), phân đoạn từ trái sang phải theo bố cục hiện tại, cùng giai đoạn sắp xếp theo chiều dọc, tránh ghi đè lên node của người dùng. Dùng `fitCanvas` để hiển thị thành quả của lượt này; `arrangeCanvas` sẽ sắp xếp lại toàn bộ các node tầng cao nhất, chỉ gọi khi việc sắp xếp lại toàn bộ khung hình thuộc phạm vi yêu cầu của người dùng. Hiện không có công cụ nhóm (group), không ngụy tạo giao diện nhóm.
 
-## 内容与素材节点
+## Node nội dung và tài nguyên
 
-- 文本使用该节点实际注册的 `node:setText({text})`。成功后用 `getCanvasNodes({ nodeIds: [目标ID], fields: ["data"], dataKeys: ["textPath"] })` 回读路径，读取对应正文核对并登记；`setText` 当前只返回正文，不返回路径。需要查看当前内存正文时用 `getCanvasNodes` 的 `path: ["outputs", "text", "value"]` 分段读取；持久化画布 JSON 不保存这份内联正文，不能据此判断文本为空。
-- 正文由节点编辑与保存，不直接写其 `textPath` 绕过界面。状态文件和版本快照用实际文本文件工具保存；快照不作为第二份可编辑正文。
-- 素材通过发现的 `node:setImage`、`node:setVideo`、`node:setAudio` 挂载，当前通常为 `{path,mimeType}`。`path` 使用工作区相对路径，指向本工作区实际存在、可读取的文件，不能填写预期输出或外部尚未导入的路径。
-- 新图以图片生成节点制作，已采用的图优先用图片素材节点固定。下一版使用新候选生成节点，保留已采用节点和连接；不为重生成替换仍被下游引用的源节点。
-- 当前文本节点没有 Agent 可调用的 `generateText`，文字由助手完成后写入。文件工具不保证支持视频理解或二进制复制，具体边界见[交付](stateAndDelivery.md)。
+- Văn bản sử dụng `node:setText({text})` thực tế đã đăng ký trên node đó. Sau khi thành công, dùng `getCanvasNodes({ nodeIds: [ID mục tiêu], fields: ["data"], dataKeys: ["textPath"] })` để đọc lại đường dẫn, đọc nội dung tương ứng để đối chiếu và ghi nhận; `setText` hiện chỉ trả về nội dung văn bản, không trả về đường dẫn. Khi cần xem nội dung văn bản hiện tại trong bộ nhớ, dùng `path: ["outputs", "text", "value"]` của `getCanvasNodes` để đọc phân đoạn; JSON canvas lưu trữ bền vững không lưu phần nội dung nội tuyến (inline) này, không thể dựa vào đó để phán đoán văn bản bị trống.
+- Nội dung văn bản do node chỉnh sửa và lưu, không ghi trực tiếp vào `textPath` của nó để đi vòng qua giao diện. Tệp trạng thái và ảnh chụp nhanh phiên bản (snapshot) được lưu bằng công cụ tệp văn bản thực tế; ảnh chụp nhanh không dùng làm bản nội dung văn bản thứ hai có thể chỉnh sửa.
+- Tài nguyên (asset) được gắn thông qua `node:setImage`, `node:setVideo`, `node:setAudio` đã khám phá, hiện thường có dạng `{path,mimeType}`. `path` sử dụng đường dẫn tương đối trong không gian làm việc (workspace), trỏ đến tệp thực sự tồn tại và đọc được trong workspace này, không được điền đầu ra dự kiến hoặc đường dẫn bên ngoài chưa được nhập vào.
+- Ảnh mới tạo bằng node tạo ảnh, ảnh đã được thông qua ưu tiên cố định bằng node tài nguyên ảnh. Phiên bản tiếp theo sử dụng node tạo ứng viên mới, giữ lại các node và kết nối đã được thông qua; không thay thế node nguồn vẫn đang được hạ nguồn tham chiếu chỉ để tạo lại.
+- Hiện tại node văn bản không có `generateText` để Agent gọi, phần chữ do trợ lý hoàn thành rồi ghi vào. Công cụ tệp không đảm bảo hỗ trợ hiểu video hoặc sao chép nhị phân, ranh giới cụ thể xem tại [Bàn giao](stateAndDelivery.md).
 
-## 真实引用与提示词
+## Tham chiếu thực tế và Prompt
 
-先用 `getCanvasNodes` 的 `ports` 检查源/目标端口的 ID、方向、类型，用 `getCanvasEdges` 检查已有连接。只把本段采用的媒体接给生成节点，不用连线表示阶段、批准或依赖索引。上游还在生成或未采用的候选不能成为正式参考。
+Trước tiên dùng `ports` của `getCanvasNodes` để kiểm tra ID, hướng, loại của cổng nguồn/đích, dùng `getCanvasEdges` để kiểm tra các kết nối hiện có. Chỉ nối media được sử dụng cho đoạn này vào node tạo, không dùng dây nối để biểu thị giai đoạn, phê duyệt hoặc chỉ mục phụ thuộc. Ứng viên ở thượng nguồn đang trong quá trình tạo hoặc chưa được thông qua không thể trở thành tham chiếu chính thức.
 
-生成节点 `prompt` 是本次唯一执行提示词入口，通过 `node:setPrompt({prompt})` 写入。完整剧本和分镜文本节点保留内容依据，不再用 STRING 连线重复挂到生成节点；当前实现会把相连文本全文追加到 prompt。现有无关 STRING 引用在已授权编辑范围内移除，否则说明影响后暂停该生成。
+Trường `prompt` của node tạo là đầu vào prompt thực thi duy nhất trong lần này, được ghi vào qua `node:setPrompt({prompt})`. Các node văn bản kịch bản đầy đủ và phân cảnh giữ lại làm căn cứ nội dung, không dùng dây nối STRING gắn lặp lại vào node tạo nữa; cách triển khai hiện tại sẽ nối toàn bộ văn bản được kết nối vào cuối prompt. Các tham chiếu STRING không liên quan hiện có sẽ được gỡ bỏ trong phạm vi chỉnh sửa đã được ủy quyền, nếu không thì giải thích ảnh hưởng rồi tạm dừng lượt tạo đó.
 
-当供应商/画布接口实际使用 `{{ref N}}` 作为传输引用时，`{{ref N}}` 只能对应本次真实连接顺序与类型，不能把计划清单顺序当作真实顺序。**这属于执行层映射，不授权把 PART A 已定稿 `Reference binding` 的原始节点/资产句柄改写成另一套用户可见提示词格式。** 当前需分批读取现场数据还原顺序，不存在 `getReferences` 工具：
+Khi giao diện nhà cung cấp/canvas thực tế sử dụng `{{ref N}}` làm tham chiếu truyền tải, `{{ref N}}` chỉ được phép tương ứng với thứ tự và loại kết nối thực tế của lần này, không được lấy thứ tự danh sách kế hoạch làm thứ tự thực tế. **Đây thuộc ánh xạ tầng thực thi, không ủy quyền viết lại handle node/tài sản gốc đã chốt trong `Reference binding` của PART A thành một định dạng prompt hiển thị cho người dùng khác.** Hiện cần đọc dữ liệu tại hiện trường theo lô để khôi phục thứ tự, không tồn tại công cụ `getReferences`:
 
-1. 用 `getCanvasEdges({ nodeIds: [目标ID], direction: "incoming" })` 分页读取全部入边，保持返回顺序，筛选实际输入端口的边。用 `getCanvasNodes` 显式指定 `fields: ["ports", "outputs"]` 分批核对源节点，确认源端口存在且类型兼容，从 `outputs[sourceHandle]` 取实际内容，按截断信息补齐必要字段。
-2. 用 `getCanvasNodes` 的 `fields: ["data"], dataKeys: ["referenceOrder"]` 读取目标排序。以 `encodeURIComponent(JSON.stringify([source,sourceHandle]))` 为键，按 `data.referenceOrder[目标端口]` 中的位置稳定排序；没有列入的排最后并保留原入边顺序。仅在字段完整且确实不存在排序记录时按有效入边顺序。
-3. 排序后第 N 项对应 `{{ref N}}`，不同类型共用编号。输出未就绪的输入仍占位并阻止生成，不能把空项删掉后继续套编号。节点/端口类型兼容性以运行时返回为准。
+1. Dùng `getCanvasEdges({ nodeIds: [ID mục tiêu], direction: "incoming" })` để phân trang đọc toàn bộ cạnh đi vào, giữ nguyên thứ tự trả về, lọc lấy các cạnh của cổng đầu vào thực tế. Dùng `getCanvasNodes` chỉ định tường minh `fields: ["ports", "outputs"]` để đối chiếu từng lô các node nguồn, xác nhận cổng nguồn tồn tại và tương thích loại, lấy nội dung thực tế từ `outputs[sourceHandle]`, bổ sung các trường cần thiết theo thông tin bị cắt bớt.
+2. Dùng `fields: ["data"], dataKeys: ["referenceOrder"]` của `getCanvasNodes` để đọc thứ tự mục tiêu. Lấy `encodeURIComponent(JSON.stringify([source,sourceHandle]))` làm khóa, sắp xếp ổn định theo vị trí trong `data.referenceOrder[cổng mục tiêu]`; các mục không được liệt kê xếp ở cuối và giữ nguyên thứ tự cạnh đi vào ban đầu. Chỉ dùng thứ tự cạnh đi vào hợp lệ khi trường đầy đủ và thực sự không tồn tại bản ghi sắp xếp.
+3. Mục thứ N sau khi sắp xếp tương ứng với `{{ref N}}`, các loại khác nhau dùng chung đánh số. Đầu vào có đầu ra chưa sẵn sàng vẫn giữ chỗ và chặn quá trình tạo, không được xóa mục trống rồi tiếp tục đánh số tiếp. Tính tương thích loại node/cổng lấy theo giá trị trả về tại runtime.
 
-无法取得完整输入或证明顺序时保留提示词草稿并说明待核实项，不猜编号。
+Khi không thể lấy được đầu vào đầy đủ hoặc chứng minh thứ tự, giữ lại bản nháp prompt và nêu rõ các mục chờ xác minh, không đoán số thứ tự.
 
-当前画布统一给引用编号，而部分供应商适配按图片、视频、音频重新组织请求。默认采用真实图片资产加已确认的原生声音方案；确需混合媒体时，必须核实画布顺序与实际模型/适配的对应关系。不能证明一致时停在“待引用映射确认”，说明具体冲突；不得静默丢掉指定音频、改模式或假称编号正确。
+Canvas hiện tại đánh số thống nhất cho các tham chiếu, trong khi một số bộ điều hợp nhà cung cấp lại tổ chức lại yêu cầu theo hình ảnh, video, âm thanh. Mặc định áp dụng phương án tài sản hình ảnh thực tế kết hợp âm thanh gốc đã xác nhận; khi thực sự cần media hỗn hợp, bắt buộc phải xác minh mối quan hệ tương ứng giữa thứ tự trên canvas và model/bộ điều hợp thực tế. Khi không thể chứng minh tính nhất quán thì dừng ở trạng thái "Chờ xác nhận ánh xạ tham chiếu", nêu rõ xung đột cụ thể; không được âm thầm bỏ qua âm thanh đã chỉ định, đổi chế độ hoặc giả vờ đánh số đúng.
 
-首帧、尾帧有明确语义，顺序变化可能交换作用。只有用户选择该路线且真实能力支持时使用，核对具体输入槽位；不强制所有片段抽尾帧。连接或参考来源变化后重新核对引用和提示词，原授权不自动覆盖变化后的执行方案。
+Khung hình đầu (first frame) và khung hình cuối (last frame) có ngữ nghĩa rõ ràng, thay đổi thứ tự có thể làm tráo đổi vai trò. Chỉ sử dụng khi người dùng chọn lộ trình này và năng lực thực tế có hỗ trợ, đối chiếu đúng khe đầu vào cụ thể; không ép buộc trích xuất khung hình cuối cho mọi phân đoạn. Sau khi kết nối hoặc nguồn tham chiếu thay đổi thì phải đối chiếu lại tham chiếu và prompt, ủy quyền cũ không tự động bao phủ phương án thực thi sau khi thay đổi.
 
-## 配置询问不得截断 Seedance
+## Hỏi cấu hình không được ngắt ngang Seedance
 
-- 本文件中的配置核实只允许发生在主 `SKILL.md` 已经锁存 Seedance 路由、并完成 A0 目标模型确认之后；若用户未指定 2.0/2.5，主 PART A 必须先用一次简短提问确认“Seedance 2.0 还是 2.5”。这个模型确认问题由主 PART A 负责，本文件不得自行选择默认模型，也不得重复询问。
-- 若宿主必须向用户确认 `ratio`、`resolution`、`mode`、`generateAudio`、provider 等执行参数，提问和用户回答都属于同一 Seedance 任务的执行参数补充。回答后继续使用 PART A 已规划/定稿的提示词，不重新进入通用工作流。
-- 若用户在配置回答中明确把模型改为 2.0/2.5，这属于 A0 输入更新：回到 PART A 按新目标模型重新路由受影响的正式提示词，然后再回本文件执行；不得仅在节点配置层换模型而继续使用另一模型的提示词外壳。
-- 若实时能力不支持 PART A 目标模型，报告能力冲突；不得静默采用节点默认模型。
+- Việc xác minh cấu hình trong tệp này chỉ được phép diễn ra sau khi `SKILL.md` chính đã chốt định tuyến Seedance và hoàn thành xác nhận model mục tiêu A0; nếu người dùng chưa chỉ định 2.0/2.5, PART A chính phải dùng một câu hỏi ngắn trước để xác nhận "Seedance 2.0 hay 2.5". Câu hỏi xác nhận model này do PART A chính phụ trách, tệp này không được tự ý chọn model mặc định và cũng không được hỏi lặp lại.
+- Nếu máy chủ (host) bắt buộc phải xác nhận với người dùng các tham số thực thi như `ratio`, `resolution`, `mode`, `generateAudio`, provider, thì cả câu hỏi và câu trả lời của người dùng đều thuộc phần bổ sung tham số thực thi cho cùng một tác vụ Seedance. Sau khi trả lời, tiếp tục sử dụng prompt đã lập kế hoạch/chốt của PART A, không quay lại quy trình làm việc (workflow) chung.
+- Nếu người dùng trong câu trả lời cấu hình chỉ định rõ đổi model sang 2.0/2.5, điều này thuộc cập nhật đầu vào A0: quay lại PART A để định tuyến lại các prompt chính thức bị ảnh hưởng theo model mục tiêu mới, sau đó mới quay lại tệp này để thực thi; không được chỉ đổi model ở tầng cấu hình node mà vẫn tiếp tục dùng vỏ prompt của model khác.
+- Nếu năng lực thời gian thực không hỗ trợ model mục tiêu của PART A, báo cáo xung đột năng lực; không được âm thầm sử dụng model mặc định của node.
 
-## 生成前准备
+## Chuẩn bị trước khi tạo
 
-1. 调用当前节点的 `node:getConfig`，核实可用模型、模式、参考类型与数量、画幅、图片尺寸或视频时长/分辨率、原生声音及音频输入能力。图片和视频的规格分开判断，不沿用不相关的默认值。
-2. 先接好实际素材，再读取当前匹配模式。通过 `node:setConfig` 设置配置：图片字段按 schema 使用 `providerId/modelId/size/ratio`；视频使用 `providerId/modelId/duration/resolution/ratio/mode/generateAudio`。只传所需且支持的字段，`providerId` 与 `modelId` 成对提供，mode 使用实际返回值。
-3. 写入完整提示词，再读配置与画布，核对实际 prompt、引用、规格和调用前 output。缺必要参考就停该生成并继续文稿；不能静默将图生图或多参改成无参考模式。
-4. 固定本次方案：对象、数量、完整提示词、参数、参考文件与用途/顺序、执行次数；展示并沿用或取得具体消耗算力授权。算力无法查询时明确未知，不把对话 Token 当媒体消耗。
-5. **临执行复核。** 用户回复后再次读取当前画布与配置，比对授权方案，包含节点、提示词、模式、声音、引用与数量。若发生变化，沿用仍匹配的对象；受影响对象重新展示差异并核对授权。不要以“已确认”执行界面后来被修改的配置。
-6. 前置和授权满足时，经 `nodeTools` 调用实际 `node:generateImage` 或 `node:generateVideo`，当前参数为 `{}`。不绕过画布改走直接媒体工具。
+1. Gọi `node:getConfig` của node hiện tại để xác minh model khả dụng, chế độ, loại và số lượng tham chiếu, khung hình, kích thước ảnh hoặc thời lượng/độ phân giải video, âm thanh gốc và khả năng đầu vào âm thanh. Thông số của ảnh và video đánh giá tách biệt, không kế thừa giá trị mặc định không liên quan.
+2. Nối tài nguyên thực tế trước, rồi mới đọc chế độ khớp hiện tại. Thiết lập cấu hình qua `node:setConfig`: các trường ảnh dùng theo schema `providerId/modelId/size/ratio`; video dùng `providerId/modelId/duration/resolution/ratio/mode/generateAudio`. Chỉ truyền các trường cần thiết và được hỗ trợ, `providerId` và `modelId` cung cấp theo cặp, `mode` dùng giá trị trả về thực tế.
+3. Ghi prompt đầy đủ, sau đó đọc lại cấu hình và canvas để đối chiếu prompt thực tế, tham chiếu, thông số và output trước khi gọi. Thiếu tham chiếu bắt buộc thì dừng lượt tạo đó và tiếp tục phần văn bản; không được âm thầm chuyển image-to-image hoặc đa tham chiếu sang chế độ không tham chiếu.
+4. Chốt phương án lần này: đối tượng, số lượng, prompt đầy đủ, tham số, tệp tham chiếu cùng mục đích/thứ tự, số lần thực thi; hiển thị và tiếp tục dùng hoặc xin ủy quyền tiêu hao năng lực tính toán (compute) cụ thể. Khi không thể truy vấn năng lực tính toán thì nêu rõ là chưa xác định, không coi Token hội thoại là mức tiêu hao media.
+5. **Kiểm tra lại ngay trước khi thực thi.** Sau khi người dùng phản hồi, đọc lại canvas và cấu hình hiện tại một lần nữa, đối chiếu với phương án đã ủy quyền, bao gồm node, prompt, chế độ, âm thanh, tham chiếu và số lượng. Nếu có thay đổi, tiếp tục dùng các đối tượng vẫn khớp; với các đối tượng bị ảnh hưởng thì hiển thị lại phần chênh lệch và đối chiếu ủy quyền. Không được lấy danh nghĩa "đã xác nhận" để thực thi cấu hình đã bị sửa đổi trên giao diện sau đó.
+6. Khi các điều kiện tiên quyết và ủy quyền đã đáp ứng, thông qua `nodeTools` gọi `node:generateImage` hoặc `node:generateVideo` thực tế, tham số hiện tại là `{}`. Không đi vòng qua canvas để chuyển sang dùng công cụ media trực tiếp.
 
-读回与执行不是宿主提供的原子操作。复核后仍发生并发编辑时，本次输出不能仅凭当前 prompt 归因；保留尝试快照，标注依据待核实，不能承诺完全消除并发竞态。
+Đọc lại và thực thi không phải thao tác nguyên tử (atomic) do máy chủ cung cấp. Khi vẫn xảy ra chỉnh sửa đồng thời sau lúc kiểm tra lại, đầu ra lần này không thể chỉ quy kết dựa trên prompt hiện tại; giữ lại ảnh chụp nhanh lần thử, đánh dấu căn cứ chờ xác minh, không thể cam kết loại bỏ hoàn toàn tranh chấp đồng thời (race condition).
 
-## 生成中与结果回读
+## Đang tạo và đọc lại kết quả
 
-当前原生节点启动后立即返回 `{status:"generating"}`；`getConfig` 不提供任务终态。记录每次尝试及旧输出。同一已授权批次中，其他节点若不依赖待生成结果，可继续核对并启动；依赖基础图、变体或前段采用结果的节点必须等待，不把依赖链当作独立批次。
+Node gốc hiện tại sau khi khởi chạy sẽ trả về ngay `{status:"generating"}`; `getConfig` không cung cấp trạng thái kết thúc tác vụ. Ghi nhận mỗi lần thử và đầu ra cũ. Trong cùng một lô đã được ủy quyền, các node khác nếu không phụ thuộc vào kết quả đang chờ tạo thì có thể tiếp tục đối chiếu và khởi chạy; các node phụ thuộc vào ảnh nền, biến thể hoặc kết quả được thông qua ở đoạn trước bắt buộc phải chờ, không coi chuỗi phụ thuộc là lô độc lập.
 
-完成本轮可执行的独立启动和文字工作后，汇总生成中的节点及依赖待办，告诉用户完成后回复，保留当前画布。没有状态/等待能力时结束本轮，不伪造后台跟进、无限轮询或把旧文件当新结果。
+Sau khi hoàn thành các lượt khởi chạy độc lập có thể thực thi và công việc văn bản trong lượt này, tổng hợp các node đang tạo và các việc chờ phụ thuộc, báo người dùng phản hồi lại sau khi hoàn tất, giữ nguyên canvas hiện tại. Khi không có năng lực trạng thái/chờ đợi thì kết thúc lượt này, không ngụy tạo theo dõi ngầm, lặp vô hạn (polling) hoặc coi tệp cũ là kết quả mới.
 
-用户报告完成后用 `getCanvasNodes` 读取相关节点的 `outputs` 和必要 `data`，核对新输出、实际文件以及用户是否期间手动生成或替换过素材。新路径只是证据之一，不能自动证明它属于本次方案；归属不清时询问这次输出对应哪次生成，先不下游采用。
+Sau khi người dùng báo đã hoàn tất, dùng `getCanvasNodes` để đọc `outputs` và `data` cần thiết của các node liên quan, đối chiếu đầu ra mới, tệp thực tế cũng như xem người dùng có tự tạo thủ công hay thay thế tài nguyên trong thời gian đó không. Đường dẫn mới chỉ là một trong các bằng chứng, không thể tự động chứng minh nó thuộc về phương án lần này; khi không rõ nguồn gốc thì hỏi xem đầu ra này tương ứng với lần tạo nào, tạm thời chưa đưa vào dùng ở hạ nguồn.
 
-本轮若实际提供了新的任务查询或等待工具，可按其真实合约读取完成、失败和结果，仍保留采用与质量检查。不得根据这段说明臆造 API、jobId 或自动唤醒。
+Nếu trong lượt này thực tế có cung cấp công cụ truy vấn hoặc chờ tác vụ mới, có thể đọc hoàn thành, thất bại và kết quả theo hợp đồng thực tế của nó, nhưng vẫn giữ lại bước thông qua và kiểm tra chất lượng. Không được dựa vào đoạn mô tả này để bịa ra API, jobId hoặc cơ chế tự động đánh thức.
 
-生成失败、超时或取消先确认结果状态及原因。工具返回不明确时不盲重试，以免重复消耗算力；改变方案和额外尝试核对授权范围。用户切换画布、项目或关闭页面可能卸载节点并中止请求，恢复后重新发现状态，不保证后台继续。
+Khi tạo thất bại, quá thời gian chờ hoặc bị hủy, trước tiên xác nhận trạng thái kết quả và nguyên nhân. Khi công cụ trả về không rõ ràng thì không thử lại mù quáng để tránh tiêu hao năng lực tính toán trùng lặp; khi thay đổi phương án và thử thêm cần đối chiếu phạm vi ủy quyền. Việc người dùng chuyển canvas, dự án hoặc đóng trang có thể gỡ node và ngắt yêu cầu, sau khi khôi phục cần khám phá lại trạng thái, không đảm bảo chạy ngầm tiếp tục.
 
-结果能读取时按实际能力检查；视频采用和下一片段接戏见[状态与交付](stateAndDelivery.md)。只有实际确认采用的文件才固定为素材节点，引用能力不足或用户选择外部制作时，给最少必要导入要求，不强制外部平台。
+Khi có thể đọc kết quả thì kiểm tra theo năng lực thực tế; việc thông qua video và nối tiếp phân đoạn kế tiếp xem tại [Trạng thái và bàn giao](stateAndDelivery.md). Chỉ những tệp thực sự được xác nhận thông qua mới cố định thành node tài nguyên; khi năng lực tham chiếu không đủ hoặc người dùng chọn sản xuất bên ngoài, đưa ra yêu cầu nhập tối thiểu cần thiết, không ép buộc nền tảng bên ngoài.

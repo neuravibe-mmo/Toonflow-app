@@ -98,25 +98,25 @@
           :class="{ viewable: canViewPlugin(plugin) }"
           shadow="never"
           role="group"
-          :aria-label="plugin.displayName"
+          :aria-label="pluginDisplayName(plugin)"
           :aria-haspopup="canViewPlugin(plugin) ? 'dialog' : undefined"
           :tabindex="canViewPlugin(plugin) ? 0 : undefined"
           @click="openPlugin(plugin)"
           @keydown.enter.self.prevent="openPlugin(plugin)"
           @keydown.space.self.prevent="openPlugin(plugin)">
-          <img v-if="plugin.coverUrl" class="pluginCover" :src="plugin.coverUrl" :alt="`${plugin.displayName} 插件封面`" loading="lazy" referrerpolicy="no-referrer" />
+          <img v-if="plugin.coverUrl" class="pluginCover" :src="plugin.coverUrl" :alt="`${pluginDisplayName(plugin)} 插件封面`" loading="lazy" referrerpolicy="no-referrer" />
           <div class="pluginHeader">
             <div class="pluginHeading">
               <h3 class="pluginName">
                 <component :is="pluginTypes[plugin.type].icon" :size="18" aria-hidden="true" />
-                <span class="pluginTitle">{{ plugin.displayName }}</span>
+                <span class="pluginTitle">{{ pluginDisplayName(plugin) }}</span>
                 <a
                   v-if="plugin.github"
                   class="repoLink"
                   :href="plugin.github"
                   target="_blank"
                   rel="noopener noreferrer"
-                  :aria-label="`${plugin.displayName} 的 GitHub`"
+                  :aria-label="`${pluginDisplayName(plugin)} 的 GitHub`"
                   title="GitHub"
                   @click.stop>
                   <icon-external-link :size="14" aria-hidden="true" />
@@ -137,7 +137,7 @@
               <el-tag :type="pluginTypes[plugin.type].tagType" size="small">{{ pluginTypes[plugin.type].label }}</el-tag>
             </div>
           </div>
-          <p v-if="plugin.description" class="pluginDescription">{{ plugin.description }}</p>
+          <p v-if="pluginDescription(plugin)" class="pluginDescription">{{ pluginDescription(plugin) }}</p>
           <div v-if="isMarketTab && selectedType === 'my'" class="reviewStatus" :class="{ rejected: plugin.state === 2 }">
             <el-tag :type="plugin.state === 1 ? 'success' : plugin.state === 2 ? 'danger' : 'warning'" size="small" effect="plain">
               {{ plugin.state === 1 ? '已发布' : plugin.state === 2 ? '审核未通过' : '待审核' }}
@@ -221,7 +221,7 @@
                 size="small"
                 :loading="pendingPlugins.has(plugin.key)"
                 :disabled="!canEditPlugin(plugin) || loading || pendingPlugins.has(plugin.key)"
-                :aria-label="`启用 ${plugin.displayName}`"
+                :aria-label="`启用 ${pluginDisplayName(plugin)}`"
                 @change="updatePlugin(plugin, 'setEnabled', $event === true)" />
             </label>
             <div class="pluginActions">
@@ -230,7 +230,7 @@
                 size="small"
                 :icon="IconCloudUpload"
                 :disabled="loading || pendingPlugins.has(plugin.key) || exportingPlugins.has(plugin.key)"
-                :aria-label="`上传 ${plugin.displayName} 到市场`"
+                :aria-label="`上传 ${pluginDisplayName(plugin)} 到市场`"
                 title="上传到市场"
                 @click="openUpload(plugin)">上传</el-button>
               <el-button
@@ -239,7 +239,7 @@
                 :icon="IconShare"
                 :loading="exportingPlugins.has(plugin.key)"
                 :disabled="loading || pendingPlugins.has(plugin.key) || (plugin.type === 'tool' && !canManageTools) || (plugin.type === 'agent' && !canManageAgents) || (plugin.type === 'ext' && !plugin.canManage)"
-                :aria-label="`导出分享 ${plugin.displayName}`"
+                :aria-label="`导出分享 ${pluginDisplayName(plugin)}`"
                 title="导出分享"
                 @click="exportPlugin(plugin)" />
               <el-button v-if="plugin.type === 'agent' && plugin.kind === 'local'" size="small" :disabled="!canManageAgents || loading || pendingPlugins.has(plugin.key)" @click="selectedAgent = plugin">编辑</el-button>
@@ -248,7 +248,7 @@
                 <el-button
                   size="small"
                   :disabled="!canConfigurePlugin(plugin) || loading || pendingPlugins.has(plugin.key)"
-                  :aria-label="`配置 ${plugin.displayName}${hasMissingConfig(plugin) ? '，有必填配置未填写' : ''}`"
+                  :aria-label="`配置 ${pluginDisplayName(plugin)}${hasMissingConfig(plugin) ? '，有必填配置未填写' : ''}`"
                   @click="
                     selectedConfigPlugin = plugin;
                     configVisible = true;
@@ -258,7 +258,7 @@
               </el-badge>
               <el-popconfirm
                 v-if="plugin.author !== 'Toonflow' || plugin.type === 'skill' || plugin.type === 'agent' || plugin.type === 'ext'"
-                :title="`确定卸载“${plugin.displayName}”${plugin.type === 'skill' ? '及其附属文件' : ''}吗？`"
+                :title="`确定卸载“${pluginDisplayName(plugin)}”${plugin.type === 'skill' ? '及其附属文件' : ''}吗？`"
                 width="280"
                 confirmButtonText="卸载"
                 cancelButtonText="取消"
@@ -270,7 +270,7 @@
                     size="small"
                     :loading="pendingPlugins.has(plugin.key)"
                     :disabled="!canEditPlugin(plugin) || loading || pendingPlugins.has(plugin.key) || exportingPlugins.has(plugin.key)"
-                    :aria-label="`卸载 ${plugin.displayName}`">
+                    :aria-label="`卸载 ${pluginDisplayName(plugin)}`">
                     卸载
                   </el-button>
                 </template>
@@ -313,7 +313,7 @@
       <el-dialog
         v-if="selectedPlugin"
         v-model="detailsVisible"
-        :title="selectedPlugin.displayName"
+        :title="pluginDisplayName(selectedPlugin)"
         width="min(800px, calc(100vw - 32px))"
         alignCenter
         appendToBody
@@ -330,11 +330,11 @@
               :key="selectedPlugin.demoVideoUrl"
               class="demoPlayer"
               :src="selectedPlugin.demoVideoUrl"
-              :label="`${selectedPlugin.displayName} 效果演示`"
+              :label="`${pluginDisplayName(selectedPlugin)} 效果演示`"
               :active="detailsVisible && visible"
               @error="demoVideoFailed = true" />
           </section>
-          <img v-if="selectedPlugin.coverUrl" class="detailCover" :src="selectedPlugin.coverUrl" :alt="`${selectedPlugin.displayName} 插件封面`" referrerpolicy="no-referrer" />
+          <img v-if="selectedPlugin.coverUrl" class="detailCover" :src="selectedPlugin.coverUrl" :alt="`${pluginDisplayName(selectedPlugin)} 插件封面`" referrerpolicy="no-referrer" />
           <div v-if="selectedPlugin.id !== undefined" class="detailMeta">
             <el-tag :type="pluginTypes[selectedPlugin.type].tagType" size="small">{{ pluginTypes[selectedPlugin.type].label }}</el-tag>
             <span>{{ selectedPlugin.name }}</span>
@@ -350,8 +350,8 @@
               effect="plain"
               :style="getPluginTagStyle(tag.color)">{{ tag.text }}</el-tag>
           </div>
-          <p v-if="selectedPlugin.description && selectedPlugin.id !== undefined" class="detailDescription">{{ selectedPlugin.description }}</p>
-          <messageMarkdown v-if="selectedPlugin.readme" :content="selectedPlugin.readme" />
+          <p v-if="pluginDescription(selectedPlugin) && selectedPlugin.id !== undefined" class="detailDescription">{{ pluginDescription(selectedPlugin) }}</p>
+          <messageMarkdown v-if="pluginReadme(selectedPlugin)" :content="pluginReadme(selectedPlugin)" />
         </div>
       </el-dialog>
     </template>
@@ -371,6 +371,7 @@ import videoPlayer from "@/components/videoPlayer.vue";
 import type { Plugin as MarketPlugin } from "@toonflow/server/channel";
 import saveFile from "@/lib/saveFile";
 import { writeClipboardText } from "@/lib/clipboard";
+import { localizePluginDescription, localizePluginName, localizePluginReadme } from "@/lib/pluginLocalization";
 import pluginConfigDialog from "./pluginConfigDialog.vue";
 import uploadPluginDialog from "./uploadPluginDialog.vue";
 import { getPluginExistence } from "./marketUpload";
@@ -515,12 +516,21 @@ const visibleLoadErrors = computed(() =>
     .filter(([type]) => selectedType.value === "all" || type === selectedType.value)
     .map(([, message]) => message)
 );
+function pluginDisplayName(plugin: Plugin) {
+  return plugin.id === undefined ? localizePluginName(plugin.type, plugin.name, plugin.displayName) : plugin.displayName;
+}
+function pluginDescription(plugin: Plugin) {
+  return plugin.id === undefined ? localizePluginDescription(plugin.type, plugin.name, plugin.description) : (plugin.description ?? "");
+}
+function pluginReadme(plugin: Plugin) {
+  return plugin.id === undefined ? localizePluginReadme(plugin.type, plugin.name, plugin.readme) : (plugin.readme ?? "");
+}
 const visiblePlugins = computed(() => {
   if (isMarketTab.value) return marketPlugins.value;
   return filteredInstalledPlugins.value.filter(
     (plugin) =>
       (selectedType.value === "all" || plugin.type === selectedType.value) &&
-      [plugin.name, plugin.displayName, plugin.author, plugin.description].some((value) =>
+      [plugin.name, plugin.displayName, pluginDisplayName(plugin), plugin.author, plugin.description, pluginDescription(plugin)].some((value) =>
         value?.toLowerCase().includes(appliedQuery.value.toLowerCase())
       )
   );

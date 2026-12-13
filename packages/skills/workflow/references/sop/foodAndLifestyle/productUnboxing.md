@@ -1,140 +1,140 @@
-# 好物开箱
+# Mở hộp sản phẩm hay
 
-开箱给的是一个判断，不是一个包裹。两种目的二选一：**决策型要判断，解压型要声音与节奏**。两边都占就是四不像。
+Mở hộp là để đưa ra một đánh giá, chứ không phải chỉ để bóc một kiện hàng. Chọn một trong hai mục đích: **dạng quyết định mua cần đánh giá, dạng xả stress cần âm thanh và nhịp điệu**. Ôm đồm cả hai sẽ thành nửa nạc nửa mỡ.
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：单品开箱、同款对比、包装内含与配件、第一印象与上手。决策型 45–90 秒，解压型 15–45 秒。
-- 不适用：一道菜怎么做 → `cookingVideo.md`；一家店值不值得去 → `venueVisit.md`；只讲外观与规格、不给判断 → `ecommerceAds/productVideo.md`；种草分享 → `ecommerceAds/productRecommendation.md`。
-- **一句话判据**：决策型必须有可验证的判断与一条劝退；解压型不要求判断与参数，只核声音、节奏与收口。
+- Áp dụng: mở hộp sản phẩm đơn lẻ, so sánh cùng mẫu, bên trong hộp và phụ kiện, ấn tượng đầu tiên và trải nghiệm trên tay. Dạng quyết định mua dài 45–90 giây, dạng xả stress dài 15–45 giây.
+- Không áp dụng: cách làm một món ăn → `cookingVideo.md`; một quán có đáng đi hay không → `venueVisit.md`; chỉ nói ngoại hình và thông số mà không đưa ra đánh giá → `ecommerceAds/productVideo.md`; chia sẻ gợi ý mua sắm (seeding) → `ecommerceAds/productRecommendation.md`.
+- **Tiêu chí một câu**: dạng quyết định mua bắt buộc phải có đánh giá kiểm chứng được và một lý do khuyên không nên mua; dạng xả stress không yêu cầu đánh giá hay thông số, chỉ kiểm tra âm thanh, nhịp điệu và câu kết.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。
+Mỗi lần hỏi một câu.
 
-1. **决策型还是解压型？**——决定结构与验收，定了不再改。
-2. 一句话结论是什么，能验证吗？"89 块，我把家里另外两个扔了"。
-3. 给谁用、什么场景？——观众要在描述里认出自己。
-4. 三个可感知的细节是什么、什么人别买？——接缝有没有毛刺、支架是不是金属；参数不算细节。
+1. **Dạng quyết định mua hay dạng xả stress?** —— Quyết định cấu trúc và tiêu chuẩn nghiệm thu, đã chốt là không đổi nữa.
+2. Kết luận một câu là gì, có kiểm chứng được không? Ví dụ: "89 tệ, tôi đã vứt bỏ cả hai cái còn lại ở nhà."
+3. Dùng cho ai, trong bối cảnh nào? —— Người xem phải nhận ra bản thân mình trong phần mô tả.
+4. Ba chi tiết cảm nhận được là gì, và những ai không nên mua? —— Khớp nối có ba via hay không, giá đỡ có phải kim loại không; thông số kỹ thuật không tính là chi tiết.
 
-决策型还是解压型问不出来，各说一句会拍成什么样让他挑；其余答不上来落保守值：60 秒、至少一条劝退，说明可推翻。
+Nếu không hỏi ra được là dạng quyết định mua hay dạng xả stress, hãy mô tả mỗi dạng một câu xem sẽ quay thành như thế nào để khách chọn; các câu còn lại nếu không trả lời được thì lấy giá trị bảo thủ: 60 giây, ít nhất một điểm khuyên không nên mua, và nói rõ là có thể điều chỉnh lại sau.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 时长 | 决策型 45–90 秒（45–60 秒最稳）；解压型 15–45 秒 | |
-| 声音 | 现场声（撕、扣、按、放）+ 口播 | 解压型靠声音吃饭 |
-| 字幕 | 价格、型号、尺寸、结论关键词 | 参数进字幕不进旁白 |
-| 真实性 | 测试读数必须实拍，仪器屏幕入画；不伪造读数与对比，不二次封箱摆拍"第一次打开" | |
+| Thời lượng | Dạng quyết định mua 45–90 giây (45–60 giây ổn định nhất); dạng xả stress 15–45 giây | |
+| Âm thanh | Âm thanh hiện trường (xé, cài, bấm, đặt) + lời bình (voice-over) | Dạng xả stress sống nhờ âm thanh |
+| Phụ đề | Giá tiền, mã hiệu, kích thước, từ khóa kết luận | Thông số đưa vào phụ đề, không đưa vào lời bình |
+| Tính chân thực | Số đo thử nghiệm bắt buộc phải quay thật, màn hình thiết bị phải lọt vào khung hình; không làm giả số đo và so sánh, không đóng hộp lại để diễn cảnh "lần đầu mở hộp" | |
 
-## 四、结构
+## 4. Cấu trúc
 
-决策型 60 秒（45 与 90 秒按同一占比）：
+Dạng quyết định mua 60 giây (45 giây và 90 giây chia theo cùng tỷ lệ):
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 结论前置 | 0–3 秒 | 0–5% | 先给判断或最强画面，不从拆快递开始 |
-| 身份与场景 | 3–9 秒 | 5–15% | 什么品类、多少钱、给谁用 |
-| 拆 + 评 | 9–39 秒 | 15–65% | 每拆出一样，立刻给一句评价；用可感知细节 |
-| 判断 + 劝退 | 39–57 秒 | 65–95% | 适合谁、不适合谁；给一个替代或升级方向 |
-| 收口 | 57–60 秒 | 95–100% | 回全貌或补一句规格；带货版才加行动指令 |
+| Đưa kết luận lên đầu | 0–3 giây | 0–5% | Đưa ra đánh giá hoặc hình ảnh đắt giá nhất trước, không bắt đầu từ cảnh bóc bưu kiện |
+| Danh tính và bối cảnh | 3–9 giây | 5–15% | Thuộc loại sản phẩm gì, giá bao nhiêu, dùng cho ai |
+| Bóc + đánh giá | 9–39 giây | 15–65% | Cứ lấy ra một món là đánh giá ngay một câu; dùng các chi tiết cảm nhận được |
+| Đánh giá + khuyên can | 39–57 giây | 65–95% | Hợp với ai, không hợp với ai; đưa ra một phương án thay thế hoặc nâng cấp |
+| Kết thúc | 57–60 giây | 95–100% | Quay lại toàn cảnh hoặc bổ sung một câu thông số; bản bán hàng mới thêm lời kêu gọi hành động |
 
-解压型 30 秒（15 与 45 秒按同一占比）：
+Dạng xả stress 30 giây (15 giây và 45 giây chia theo cùng tỷ lệ):
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 拆封第一下 | 0–3 秒 | 0–10% | 声音优先，第一下就要清楚 |
-| 逐个拆 | 3–21 秒 | 10–70% | 边拆边给一句；不判断值不值，不上参数 |
-| 摆齐 | 21–27 秒 | 70–90% | 一件件摆齐，给全貌与质感 |
-| 收口 | 27–30 秒 | 90–100% | 一句感受；不总结、不劝买 |
+| Nhát bóc đầu tiên | 0–3 giây | 0–10% | Ưu tiên âm thanh, ngay nhát đầu tiên đã phải rõ ràng |
+| Bóc từng món | 3–21 giây | 10–70% | Vừa bóc vừa nói một câu; không đánh giá đáng tiền hay không, không đưa thông số |
+| Xếp ngay ngắn | 21–27 giây | 70–90% | Xếp từng món ngay ngắn, cho thấy toàn cảnh và chất liệu |
+| Kết thúc | 27–30 giây | 90–100% | Một câu cảm nhận; không tổng kết, không giục mua |
 
-三条硬约束：决策型别从拆开始，边拆边评（"说明书是中文的，上一代全英文"才是信息）；劝退具体到场景；解压型不叠加判断。
+Ba ràng buộc cứng: dạng quyết định mua đừng bắt đầu từ việc bóc hộp, phải vừa bóc vừa nhận xét ("sách hướng dẫn bằng tiếng Trung, đời trước toàn tiếng Anh" mới là thông tin); lời khuyên không nên mua phải cụ thể đến từng bối cảnh; dạng xả stress không lồng ghép đánh giá.
 
-## 五、资产清单
+## 5. Danh mục tài nguyên
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài nguyên | Có cần không | Bắt buộc làm bảng (sheet) | Giải thích |
 |---|---|---|---|
-| 产品本体 | 必须 | 补拍时做（2×2） | 决定全片是不是同一个东西 |
-| 包装与内含 | 必须 | 否 | 与实物清单逐项对齐 |
-| 手 | 必须 | 固定 | 同一双手、同一副指甲 |
-| 参照物 | 有尺寸段就要 | 否 | 手掌、A4 纸；不造假比例 |
-| 使用场景 | 决策型有场景段就要 | 补拍时做 | 真实桌面或厨房 |
-| 价格与型号 | 决策型必须 | — | 出现在画面或字幕 |
+| Bản thể sản phẩm | Bắt buộc | Làm khi quay bù (2×2) | Quyết định cả video có phải cùng một món đồ hay không |
+| Bao bì và phụ kiện đi kèm | Bắt buộc | Không | Đối chiếu từng món khớp với danh sách thực tế |
+| Bàn tay | Bắt buộc | Cố định | Cùng một đôi tay, cùng một bộ móng tay |
+| Vật đối chiếu | Cần nếu có đoạn nói kích thước | Không | Lòng bàn tay, giấy A4; không làm giả tỷ lệ |
+| Bối cảnh sử dụng | Dạng quyết định mua có đoạn bối cảnh thì cần | Làm khi quay bù | Mặt bàn hoặc gian bếp thật |
+| Giá tiền và mã hiệu | Dạng quyết định mua bắt buộc | — | Xuất hiện trong khung hình hoặc phụ đề |
 
-**真实拆封一律实拍**；生成只补内部结构、剖面、示意，并引用同一张产品板。
+**Cảnh bóc hộp thật luôn quay trực tiếp (live-action)**; AI tạo sinh chỉ bổ sung cấu trúc bên trong, mặt cắt, minh họa, và phải tham chiếu cùng một bảng (sheet) sản phẩm.
 
-## 六、方法论调用
+## 6. Tham chiếu phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、四、八 | 决策型产出"一句结论 + 三个细节 + 一条劝退"；解压型产出"拆件顺序 + 三处声音" |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 三（道具）、四；[结构规则/资产](../../methods/formatRules/assets.md) 五 | 补拍时产品板先做先验收；文字给精确文案或写空白 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 七、八；[表演与动作](../../methods/actingAndMovement.md) 十一 | 只写补拍镜；参照物与产品同框写死相对距离；材质写可见响应，不写"高级质感" |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) 一 | 补拍先出 4–5 秒材质测试镜 |
-| S6 | [声音](../../methods/sound.md) 二、三 | 保留拆封声，单独补录撕、扣、按、放；配乐压到垫底 |
+| S1 | [Kịch bản và lời bình](../../methods/scriptsAndNarration.md) phần 1, 2, 4, 8 | Dạng quyết định mua xuất ra "một câu kết luận + ba chi tiết + một lời khuyên không mua"; dạng xả stress xuất ra "thứ tự bóc món + ba điểm âm thanh" |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) phần 3 (Đạo cụ), 4; [Quy tắc cấu trúc / Tài nguyên](../../methods/formatRules/assets.md) phần 5 | Khi quay bù phải làm và nghiệm thu bảng sản phẩm trước; văn bản phải ghi rõ câu chữ chính xác hoặc để trống |
+| S4 | [Thiết kế cảnh quay](../../methods/shotDesign.md) phần 7, 8; [Diễn xuất và chuyển động](../../methods/actingAndMovement.md) phần 11 | Chỉ viết cảnh quay bù; ghi chết khoảng cách tương đối khi vật đối chiếu đứng cùng khung hình với sản phẩm; chất liệu viết phản ứng nhìn thấy được, không viết "chất cảm cao cấp" |
+| S5 | [Tạo sinh và chỉnh sửa](../../methods/generationAndRevision.md) phần 1 | Quay bù trước tiên xuất 4–5 giây cảnh test chất liệu |
+| S6 | [Âm thanh](../../methods/sound.md) phần 2, 3 | Giữ nguyên tiếng bóc hộp, thu âm bổ sung riêng các tiếng xé, cài, bấm, đặt; nhạc nền nén xuống làm lớp lót |
 
-本类目用不上：故事与剧作、表演与动作的表演部分。
+Danh mục này không dùng tới: câu chuyện và kịch tác, phần diễn xuất trong mục diễn xuất và chuyển động.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 先定目的（决策型或解压型）与时长 | 规格表 |
-| S1 | 结论句或拆件表 | 脚本 |
-| S2 | 产品、包装内含、参照物、检测截图、场景；缺件先补 | 资产表 |
-| S3 | 补拍时产品板 | 已采用资产 |
-| S4 | 补拍镜提示词（可空） | 补镜清单 |
-| S5 | 实拍拆封为主线，补拍叠入 | 粗剪 |
-| S6 | 拆封声、价格型号字幕、口播 | 混音版 |
-| S7 | 按目的分别验收 | 成片 |
+| S0 | Chốt mục đích (quyết định mua hoặc xả stress) và thời lượng trước | Bảng quy cách |
+| S1 | Câu kết luận hoặc bảng thứ tự bóc món | Kịch bản |
+| S2 | Sản phẩm, phụ kiện trong hộp, vật đối chiếu, ảnh chụp kiểm tra, bối cảnh; thiếu món nào bổ sung trước | Bảng tài nguyên |
+| S3 | Bảng sản phẩm khi quay bù | Tài nguyên đã chốt |
+| S4 | Prompt cảnh quay bù (có thể để trống) | Danh sách cảnh bổ sung |
+| S5 | Lấy cảnh quay thật bóc hộp làm tuyến chính, chèn đè cảnh quay bù | Bản dựng thô |
+| S6 | Tiếng bóc hộp, phụ đề giá và mã hiệu, lời bình | Bản hòa âm (mix) |
+| S7 | Nghiệm thu riêng theo từng mục đích | Thành phẩm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-决策型：
-- [ ] 时长 45–90 秒；结论一句话，画面能验证
-- [ ] 价格在片中出现，型号版本没说错；三个细节可感知
-- [ ] 至少一条具体劝退
-- [ ] 尺寸段有参照物；产品颜色与实物一致
+Dạng quyết định mua:
+- [ ] Thời lượng 45–90 giây; kết luận gói gọn một câu, hình ảnh kiểm chứng được
+- [ ] Giá tiền xuất hiện trong video, mã hiệu và phiên bản không nói sai; ba chi tiết cảm nhận được
+- [ ] Ít nhất một lời khuyên không nên mua cụ thể
+- [ ] Đoạn nói kích thước có vật đối chiếu; màu sắc sản phẩm khớp với hàng thật
 
-解压型：
-- [ ] 时长 15–45 秒；拆封声清楚
-- [ ] 第一下在 3 秒内；逐个拆，不跳件、不补件
-- [ ] 收口一句感受，不上参数
+Dạng xả stress:
+- [ ] Thời lượng 15–45 giây; tiếng bóc hộp rõ ràng
+- [ ] Nhát đầu tiên nằm trong 3 giây đầu; bóc lần lượt từng món, không nhảy cóc, không ghép món bù
+- [ ] Kết thúc bằng một câu cảm nhận, không đưa thông số
 
-共同：
-- [ ] 数字有出处；读数镜全部实拍；不用别人素材冒充开箱
+Chung:
+- [ ] Con số có nguồn gốc; cảnh quay chỉ số đo đều quay thật; không lấy tư liệu của người khác giả làm mở hộp
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 三十秒还在拆胶带 | 从拆开始 | 结论前置，拆的过程压到 3 秒内 |
-| 全是夸 | 不敢说不足 | 补一条具体劝退场景 |
-| 数据可疑 | 读数没有出处 | 删掉，或换成可核的参数并注明来源 |
-| 解压型没声音 | 拆封声轻、配乐盖住 | 单独补录，配乐压到垫底 |
-| 劝退写成"见仁见智" | 不敢具体 | 写清一个具体场景："想当主灯的别买" |
-| 开箱时间和实际使用时长对不上 | 说"用了一个月"其实刚拆 | 写真实时长："拆开第一天"或"用了 21 天" |
+| 30 giây rồi vẫn đang bóc băng dính | Bắt đầu từ cảnh bóc | Đưa kết luận lên đầu, nén quá trình bóc xuống trong 3 giây |
+| Toàn là khen | Không dám nói nhược điểm | Bổ sung một bối cảnh khuyên không nên mua cụ thể |
+| Số liệu đáng ngờ | Số đo không có nguồn gốc | Xóa bỏ, hoặc đổi sang thông số kiểm chứng được và ghi rõ nguồn |
+| Dạng xả stress không có tiếng | Tiếng bóc hộp nhỏ, bị nhạc nền át mất | Thu âm bổ sung riêng, nén nhạc nền xuống làm lớp lót |
+| Lời khuyên can viết thành "tùy người cảm nhận" | Không dám nói cụ thể | Viết rõ một bối cảnh cụ thể: "Ai định mua làm đèn chính trong phòng thì đừng mua" |
+| Thời gian mở hộp và thời gian sử dụng thực tế không khớp | Nói "dùng một tháng rồi" nhưng thực ra mới bóc | Ghi thời gian thực tế: "Ngày đầu tiên mở hộp" hoặc "Đã dùng 21 ngày" |
 
-## 十、示例
+## 10. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："买了个 89 块的台灯，想做个开箱，告诉大家值不值。"
-- 落值：决策型 60 秒；用了 21 天。
-- 一句话结论："89 块，我把家里另外两个台灯都收起来了。"
+- Yêu cầu: "Tôi mua một chiếc đèn bàn giá 89 tệ, muốn làm video mở hộp để cho mọi người biết có đáng mua không."
+- Chốt thông số: Dạng quyết định mua 60 giây; đã dùng 21 ngày.
+- Kết luận một câu: "89 tệ, tôi đã cất gọn cả hai cái đèn bàn khác ở nhà rồi."
 
-结论 + 三个细节 + 一条劝退（S1 的产物）：
+Kết luận + ba chi tiết + một lời khuyên không mua (đầu ra của S1):
 
-| 项 | 内容 | 画面怎么证明 |
+| Hạng mục | Nội dung | Hình ảnh chứng minh thế nào |
 |---|---|---|
-| 细节 1 | 灯臂是金属的，掰到哪停到哪 | 掰到三个角度各停 1 秒 |
-| 细节 2 | 底座有配重，碰一下不倒 | 用手指推灯臂，底座不动 |
-| 细节 3 | 调光旋钮有段落感 | 旋钮特写 + 咔哒声 |
-| 劝退 | 想当房间主灯的别买，它只照得亮一张桌子 | 关掉顶灯，只开它，房间其余地方是暗的 |
+| Chi tiết 1 | Cần đèn bằng kim loại, bẻ tới đâu đứng yên tới đó | Bẻ sang ba góc độ, mỗi góc dừng 1 giây |
+| Chi tiết 2 | Đế đèn có đối trọng, chạm nhẹ không đổ | Dùng ngón tay đẩy vào cần đèn, đế đèn không nhúc nhích |
+| Chi tiết 3 | Núm xoay chỉnh sáng có khấc rõ ràng | Cận cảnh núm xoay + tiếng tách tách |
+| Khuyên can | Ai định mua làm đèn chính cho cả phòng thì đừng mua, nó chỉ soi sáng nổi một cái bàn | Tắt đèn trần, chỉ bật mình nó, các chỗ còn lại trong phòng đều tối |
 
-结构落地：0–3 秒结论 + 灯亮起；3–9 秒"89 块，书桌台灯，给晚上要加班的人"；9–39 秒边拆边评三个细节；39–57 秒判断与劝退；57–60 秒灯的全貌 + "高 45 厘米"。
+Triển khai cấu trúc: 0–3 giây kết luận + đèn bật sáng; 3–9 giây "89 tệ, đèn bàn học, dành cho người phải làm việc khuya"; 9–39 giây vừa bóc vừa đánh giá ba chi tiết; 39–57 giây đánh giá tổng quan và khuyên can; 57–60 giây toàn cảnh đèn + "cao 45 cm".
 
-最容易错的一处：说"护眼"。没有检测与资质就不说功效，只说你看得见的东西。
+Điểm dễ sai nhất: nói "bảo vệ mắt". Nếu không có kiểm định và chứng nhận thì không nói công dụng, chỉ nói những thứ bạn nhìn thấy được.

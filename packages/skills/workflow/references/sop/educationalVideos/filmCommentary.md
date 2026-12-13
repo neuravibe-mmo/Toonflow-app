@@ -1,128 +1,128 @@
-# 影视解说
+# Bình luận & Phân tích phim
 
-**用别人的作品讲自己的判断。** 成立的前提是增量：观众看完得到的是你的分析，不是一个更省时间的剧情梗概。判据：把原片画面全部换成剧照和示意，这条解说还成立吗？
+**Dùng tác phẩm của người khác để nói lên nhận định của chính mình.** Điều kiện tiên quyết để video có giá trị là phần giá trị gia tăng: thứ khán giả nhận được sau khi xem phải là phân tích của bạn, chứ không phải một bản tóm tắt cốt truyện tiết kiệm thời gian hơn. Tiêu chuẩn kiểm tra: nếu thay toàn bộ hình ảnh phim gốc bằng ảnh tĩnh (still) và đồ họa minh họa, bài bình luận này có còn đứng vững không?
 
-## 一、适用 / 不适用
+## Một. Áp dụng / Không áp dụng
 
-- 适用：电影、剧集、纪录片、综艺的评论、主题分析、人物分析、手法拆解、对照解读；有明确观点、需要论证。
-- 不适用：纯剪辑混剪、名场面合集 → `gamingAndAnime/fanEdit.md`；讲一个知识原理 → `scienceExplainer.md`；原创故事 → `shortDrama/`。
-- **前提**：必须有独立观点（能写出"我认为这部片子在讲 X"），不把整条做成流水账式的剧情速看。
+- Áp dụng: Bình luận, phân tích chủ đề, phân tích nhân vật, mổ xẻ thủ pháp, đối chiếu giải mã cho phim điện ảnh, phim bộ, phim tài liệu, chương trình tạp kỹ; có quan điểm rõ ràng và cần lập luận.
+- Không áp dụng: Cắt ghép thuần túy, tổng hợp cảnh kinh điển → `gamingAndAnime/fanEdit.md`; giảng giải một nguyên lý kiến thức → `scienceExplainer.md`; câu chuyện nguyên tác → `shortDrama/`.
+- **Điều kiện tiên quyết**: Phải có quan điểm độc lập (viết được câu "Tôi cho rằng bộ phim này đang nói về X"), không biến cả video thành kiểu xem nhanh tóm tắt cốt truyện theo trình tự thời gian.
 
-## 二、开工必问
+## Hai. Câu hỏi bắt buộc khi khởi công
 
-一次一个，每个给两个具体选项。
+Hỏi từng câu một, mỗi câu đưa ra hai lựa chọn cụ thể.
 
-1. **你要说的那句判断是什么？** "'这是一部关于体面的失败的电影'，还是'它的剪辑在骗观众'？"——没有判断就只是梗概。
-2. **讲全片还是拆一个段落？**——拆一场戏的深度与说服力往往更好。
-3. **画面用什么？** "只用剧照、关系图和自制示意画面（A 级），还是穿插原片片段举例（B 级）？"
-4. **做多长？** "3 分钟短版，还是 8–10 分钟中长版？"
-5. **要不要出镜？**——决定做不做解说人板。
+1. **Nhận định bạn muốn nói ra là gì?** "'Đây là một bộ phim về sự thất bại của lòng tự trọng', hay 'Cách dựng phim của nó đang đánh lừa khán giả'?" — Không có nhận định thì chỉ là tóm tắt.
+2. **Nói toàn bộ phim hay mổ xẻ một phân đoạn?** — Mổ xẻ một cảnh phim thường có chiều sâu và sức thuyết phục tốt hơn.
+3. **Hình ảnh dùng gì?** "Chỉ dùng ảnh tĩnh phim, sơ đồ quan hệ và hình ảnh minh họa tự làm (cấp A), hay xen kẽ trích đoạn phim gốc để làm ví dụ (cấp B)?"
+4. **Làm dài bao lâu?** "Bản ngắn 3 phút, hay bản trung bình – dài 8–10 phút?"
+5. **Có xuất hiện trước ống kính không?** — Quyết định có làm bảng nhân vật người dẫn (host/narrator) hay không.
 
-"你看着办"就落：拆一场戏、A 级素材（剧照 + 示意图 + 自制重演）、3 分钟、出镜讲，说明可推翻；判断句问不出来，给两个角度让他挑。
+Nếu người dùng bảo "tùy bạn quyết định" thì chốt theo mức: mổ xẻ một cảnh phim, tư liệu cấp A (ảnh tĩnh + sơ đồ minh họa + tái hiện tự làm), 3 phút, người dẫn xuất hiện trước ống kính, đồng thời nêu rõ có thể lật lại để điều chỉnh; nếu không hỏi ra được câu nhận định, hãy đưa ra hai góc nhìn để họ chọn.
 
-## 三、规格
+## Ba. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 时长 | 1–10 分钟 | 短版 1–3 分钟、中长版 5–10 分钟，选一个 |
-| 分析占比 | ≥ 55% | 分析时长必须超过复述时长 |
-| 剧情复述占比 | ≤ 20% | 只留因果节点（谁要什么、被什么挡住、结果如何） |
-| 原片画面 | 只用于举例论证 | 不作连续剧情复述，看完仍想看原片 |
-| 署名 | 片名、年份、导演或主创 | 开头 3 秒内或结尾 |
+| Thời lượng | 1–10 phút | Bản ngắn 1–3 phút, bản trung bình – dài 5–10 phút, chọn một |
+| Tỷ lệ phân tích | ≥ 55% | Thời lượng phân tích phải vượt thời lượng kể lại |
+| Tỷ lệ kể lại cốt truyện | ≤ 20% | Chỉ giữ lại các nút nhân quả (ai muốn gì, bị gì cản trở, kết quả ra sao) |
+| Hình ảnh phim gốc | Chỉ dùng để lấy ví dụ lập luận | Không dùng để kể lại cốt truyện liên tục, xem xong vẫn muốn xem phim gốc |
+| Ghi danh tác phẩm | Tên phim, năm phát hành, đạo diễn hoặc ê-kíp chính | Trong 3 giây đầu hoặc ở phần kết |
 
-## 四、结构
+## Bốn. Cấu trúc
 
-3 分钟基准；长版加分析层，不加剧情层：
+Lấy mốc chuẩn 3 phút; bản dài thì tăng thêm tầng phân tích, không tăng thêm tầng cốt truyện:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này phải hoàn thành gì |
 |---|---|---|---|
-| 判断钩子 | 0–9 秒 | 0–5% | 一句可争论的判断或一个反问；先给观点 |
-| 定位 | 9–18 秒 | 5–10% | 片名、年份、谁拍的，加一句"为什么现在讲它" |
-| 剧情骨架 | 18–54 秒 | 10–30% | 只留因果节点，不逐场讲 |
-| 分析一 | 54–108 秒 | 30–60% | 论点 + 证据（一场戏、一个镜头、一句台词）+ 你的解释 |
-| 分析二 | 108–153 秒 | 60–85% | 第二个角度，与分析一递进不并列 |
-| 反方与边界 | 153–171 秒 | 85–95% | 承认另一种看法，说明你为什么不同意 |
-| 结论 | 171–180 秒 | 95–100% | 回到开头的判断，给"值得看 / 不值得看"和一个理由 |
+| Hook nhận định | 0–9 giây | 0–5% | Một nhận định có tính tranh luận hoặc một câu hỏi tu từ; đưa ra quan điểm trước |
+| Định vị | 9–18 giây | 5–10% | Tên phim, năm, ai đạo diễn, kèm một câu "tại sao bây giờ lại nói về nó" |
+| Khung cốt truyện | 18–54 giây | 10–30% | Chỉ giữ các nút nhân quả, không kể từng cảnh một |
+| Phân tích một | 54–108 giây | 30–60% | Luận điểm + bằng chứng (một cảnh phim, một cú máy, một câu thoại) + lời giải thích của bạn |
+| Phân tích hai | 108–153 giây | 60–85% | Góc nhìn thứ hai, tiến triển tăng cấp so với phân tích một chứ không ngang hàng |
+| Phản biện & ranh giới | 153–171 giây | 85–95% | Thừa nhận một cách hiểu khác, giải thích vì sao bạn không đồng ý |
+| Kết luận | 171–180 giây | 95–100% | Quay lại nhận định mở đầu, đưa ra "đáng xem / không đáng xem" và một lý do |
 
-比例铁律：剧情骨架 ≤ 36 秒；两段分析合计 ≥ 99 秒。做不到，就砍剧情或改成拆一场戏。
+Quy tắc sắt về tỷ lệ: khung cốt truyện ≤ 36 giây; tổng hai đoạn phân tích ≥ 99 giây. Nếu không làm được, hãy cắt bớt cốt truyện hoặc chuyển sang mổ xẻ một cảnh phim.
 
-## 五、资产清单
+## Năm. Danh mục tài sản
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài sản | Có cần không | Bắt buộc làm bảng (sheet) không | Giải thích |
 |---|---|---|---|
-| 解说人 | 出镜就要 | 是（角色板） | 真人实拍；数字解说人做原创形象板 |
-| 原片素材 | B 级才用 | 否 | 只用于举例论证 |
-| 剧照 / 海报 | A 级主力 | 否 | 关键剧照 |
-| 示意图 / 关系图 | 必须 | 图形规范 | 用图讲结构，替代大段原片 |
-| 重演 / 空镜 | 建议 | 视情况 | 自制的关键场面，是 A 级的核心替代物；不复刻原片的角色、服装、标志画面 |
-| 引用文字卡 | 必须 | 图形规范 | 原片台词、影评引文与自己的话样式能区分 |
+| Người bình luận | Cần nếu lên hình | Có (bảng nhân vật) | Người thật quay trực tiếp; người bình luận kỹ thuật số thì làm bảng tạo hình nguyên bản |
+| Tư liệu phim gốc | Chỉ dùng ở cấp B | Không | Chỉ dùng để lấy ví dụ lập luận |
+| Ảnh tĩnh phim / Poster | Chủ lực ở cấp A | Không | Các ảnh tĩnh (still) then chốt |
+| Sơ đồ minh họa / Sơ đồ quan hệ | Bắt buộc | Quy chuẩn đồ họa | Dùng hình vẽ để giảng giải cấu trúc, thay thế các đoạn phim gốc dài |
+| Tái hiện / Cảnh không người (empty shot) | Khuyến nghị | Tùy trường hợp | Cảnh then chốt tự làm, là vật thay thế cốt lõi của cấp A; không sao chép nhân vật, trang phục hay khung hình biểu tượng của phim gốc |
+| Thẻ chữ trích dẫn | Bắt buộc | Quy chuẩn đồ họa | Lời thoại phim gốc, trích dẫn phê bình phim và lời của chính bạn phải phân biệt được về kiểu hiển thị |
 
-## 六、方法论调用
+## Sáu. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、三、四、八 | 产出论点—证据表：每个论点配一个具体场面 + 一句台词或一个镜头；写不出证据的论点删掉 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、三、四 | 先做示意图与关系图，再定出镜与重演；重演角色用原创设计 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 四；[表演与动作](../../methods/actingAndMovement.md) 五、六；[镜头设计](../../methods/shotDesign.md) 一 | 出镜段一个论点一镜，每镜 2–5 个微动作（抬眼、倾身、手势），避免一张脸念稿；锁脸、锁衣着、锁背景 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 出镜段与重演段先出；原片段落最后剪，方便逐段替换或删 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 四、六 | 解说每秒 4–5 字；引用台词与自己的话字幕样式不同 |
+| S1 | [Kịch bản & Lời thoại](../../methods/scriptsAndNarration.md) Mục 1, 2, 3, 4, 8 | Xuất ra bảng luận điểm — bằng chứng: mỗi luận điểm gắn với một cảnh cụ thể + một câu thoại hoặc một cú máy; luận điểm nào không viết ra được bằng chứng thì xóa bỏ |
+| S2–S3 | [Thiết kế Tài sản](../../methods/assetDesign.md) Mục 1, 3, 4 | Làm sơ đồ minh họa và sơ đồ quan hệ trước, sau đó mới chốt cảnh lên hình và cảnh tái hiện; nhân vật tái hiện dùng thiết kế nguyên bản |
+| S4 | [Phân đoạn & Lắp ghép](../../methods/segmentationAndAssembly.md) Mục 4; [Diễn xuất & Chuyển động](../../methods/actingAndMovement.md) Mục 5, 6; [Thiết kế Góc máy](../../methods/shotDesign.md) Mục 1 | Đoạn lên hình giữ một luận điểm một cú máy, mỗi cú máy có 2–5 vi chuyển động (ngước mắt, nghiêng người, cử chỉ tay), tránh một khuôn mặt đọc thoại đơn điệu; khóa mặt, khóa trang phục, khóa bối cảnh |
+| S5 | [Canvas & Bàn giao](../../methods/canvasAndDelivery.md) Mục 3 | Xuất đoạn lên hình và đoạn tái hiện trước; các đoạn trích phim gốc dựng sau cùng để tiện thay thế hoặc xóa từng đoạn |
+| S6 | [Âm thanh](../../methods/sound.md) Mục 9; [Kịch bản & Lời thoại](../../methods/scriptsAndNarration.md) Mục 4, 6 | Tốc độ đọc lời bình 4–5 chữ/giây; phụ đề lời thoại trích dẫn và lời của bản thân dùng kiểu chữ khác nhau |
 
-本类目用不上：故事与剧作。
+Danh mục này không dùng tới: Cốt truyện & Kịch bản.
 
-## 七、制作流程
+## Bảy. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定判断句、时长与素材等级（A 级或 B 级） | 规格 + 素材等级 |
-| S1 | 论点—证据表 → 解说稿 | 证据表 + 解说稿 |
-| S2 | 剧照、原片引用段、示意图、重演需求盘点 | 素材表 |
-| S3 | 示意图、关系图、解说人板 | 已采用资产 |
-| S4 | 出镜段与重演段提示词；原片只挑能证明那一句的几秒 | 分镜提示词 |
-| S5 | 出镜、重演、图形、原片引用拼接 | 粗剪 |
-| S6 | 解说、字幕、混音 | 混音版 |
-| S7 | 第八节清单 + 替代性自测（问一个没看过原片的人：看完还想看原片吗？） | 成片 |
+| S0 | Chốt câu nhận định, thời lượng và cấp độ tư liệu (cấp A hoặc cấp B) | Quy cách + cấp độ tư liệu |
+| S1 | Bảng luận điểm — bằng chứng → kịch bản lời bình | Bảng bằng chứng + kịch bản lời bình |
+| S2 | Kiểm kê nhu cầu ảnh tĩnh, đoạn trích phim gốc, sơ đồ minh họa, cảnh tái hiện | Bảng tư liệu |
+| S3 | Sơ đồ minh họa, sơ đồ quan hệ, bảng nhân vật người bình luận | Tài sản đã chốt dùng |
+| S4 | Prompt cho đoạn lên hình và đoạn tái hiện; phim gốc chỉ chọn vài giây chứng minh được đúng câu nói đó | Prompt phân cảnh (Storyboard) |
+| S5 | Ghép nối đoạn lên hình, tái hiện, đồ họa, trích dẫn phim gốc | Bản dựng thô |
+| S6 | Lời bình, phụ đề, hòa âm (mixing) | Bản đã hòa âm |
+| S7 | Danh sách kiểm tra Mục 8 + tự kiểm tra tính thay thế (hỏi một người chưa xem phim gốc: xem xong có còn muốn xem phim gốc không?) | Thành phẩm |
 
-## 八、验收清单
+## Tám. Danh sách nghiệm thu
 
-- [ ] 前 9 秒给出可争论的判断
-- [ ] 剧情骨架 ≤ 20%，分析 ≥ 55%
-- [ ] 每个论点都有具体证据
-- [ ] 原片只用于举例，不作连续复述
-- [ ] 去掉全部原片画面后仍成立；看完仍想看原片
-- [ ] 片名、年份已标注
-- [ ] 有反方与边界段
-- [ ] 引用台词与自己的话在字幕上能区分
+- [ ] Đưa ra được nhận định có tính tranh luận trong 9 giây đầu
+- [ ] Khung cốt truyện ≤ 20%, phân tích ≥ 55%
+- [ ] Mỗi luận điểm đều có bằng chứng cụ thể
+- [ ] Phim gốc chỉ dùng để lấy ví dụ, không kể lại liên tục
+- [ ] Sau khi bỏ toàn bộ hình ảnh phim gốc vẫn đứng vững; xem xong vẫn muốn xem phim gốc
+- [ ] Đã ghi chú rõ tên phim, năm phát hành
+- [ ] Có đoạn phản biện & ranh giới
+- [ ] Lời thoại trích dẫn và lời của bản thân phân biệt được trên phụ đề
 
-## 九、常见失败与修法
+## Chín. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 做成了流水账速看 | 连续剪辑 + 剧情复述，没有观点增量 | 砍原片到只为例证；砍剧情到 20% 以下；补分析与重演 |
-| 像念百科 | 只有梗概与评价词 | 先写判断句再倒推证据；删掉"很精彩""很震撼" |
-| 中段弃看 | 剧情段太长 | 压到因果节点，分析提前 |
-| 被指带节奏 | 没有反方段 | 补反方：写清另一种合理解释与你的反驳 |
-| A 级方案撑不起来 | 没有重演，示意图太薄 | 补关系图与时间线，加自制关键场面；仍不够就缩成拆一场戏 |
-| 重演镜复刻了原片的角色和布景 | 想做得像 | 重演只取动作与情境，角色与布景原创 |
-| 结论只有"推荐"两个字 | 没给理由 | 结论段给一个理由，并说给谁看 |
+| Làm thành tóm tắt xem nhanh theo trình tự | Dựng nối tiếp + kể lại cốt truyện, không có quan điểm tăng thêm | Cắt phim gốc xuống mức chỉ làm ví dụ; cắt cốt truyện xuống dưới 20%; bổ sung phân tích và tái hiện |
+| Nghe như đọc bách khoa toàn thư | Chỉ có tóm tắt và từ ngữ đánh giá chung chung | Viết câu nhận định trước rồi truy ngược ra bằng chứng; xóa bỏ "rất xuất sắc", "rất chấn động" |
+| Bỏ xem ở đoạn giữa | Đoạn cốt truyện quá dài | Nén lại chỉ còn các nút nhân quả, đẩy phần phân tích lên sớm hơn |
+| Bị chỉ trích là dẫn dắt dư luận một chiều | Không có đoạn phản biện | Bổ sung phản biện: viết rõ một cách giải thích hợp lý khác và lập luận bác bỏ của bạn |
+| Phương án cấp A không gánh nổi nội dung | Không có tái hiện, sơ đồ minh họa quá mỏng | Bổ sung sơ đồ quan hệ và dòng thời gian, thêm cảnh then chốt tự làm; vẫn không đủ thì thu gọn thành mổ xẻ một cảnh |
+| Cảnh tái hiện sao chép y hệt nhân vật và bối cảnh phim gốc | Muốn làm cho giống | Tái hiện chỉ lấy hành động và tình huống, nhân vật và bối cảnh phải nguyên bản |
+| Kết luận chỉ có hai chữ "khuyên xem" | Không đưa ra lý do | Đoạn kết luận đưa ra một lý do và nói rõ dành cho ai xem |
 
-## 十、示例
+## Mười. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写；片名用《某片》代替。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế; tên phim dùng "Phim X" để thay thế.
 
-- 需求："想讲一部家庭片，我觉得它拍得特别狠，但不是那种吵架戏。"
-- 落值：拆全片的一个主题；A 级素材（不引用原片，只用官方剧照、自绘关系图、原创重演）；3 分钟；出镜讲。
-- 判断句："这部片最狠的不是吵架，是每次吵完都有人默默去洗碗。"
+- Yêu cầu: "Muốn nói về một bộ phim gia đình, tôi thấy nó quay cực kỳ thấm và tàn nhẫn, nhưng không phải kiểu cảnh cãi vã ầm ĩ."
+- Giá trị chốt: Mổ xẻ một chủ đề xuyên suốt toàn phim; tư liệu cấp A (không trích dẫn phim gốc, chỉ dùng ảnh tĩnh chính thức, sơ đồ quan hệ tự vẽ, tái hiện nguyên bản); 3 phút; lên hình bình luận.
+- Câu nhận định: "Điểm tàn nhẫn nhất của bộ phim này không phải là cãi nhau, mà là sau mỗi lần cãi vã đều có một người lặng lẽ đi rửa bát."
 
-论点—证据表（S1 的产物）：
+Bảng luận điểm — bằng chứng (đầu ra của S1):
 
-| 论点 | 证据 | 素材怎么做 |
+| Luận điểm | Bằng chứng | Cách làm tư liệu |
 |---|---|---|
-| 洗碗是这家人唯一的和解方式 | 三场吵架后，都是不同的人去洗碗 | 官方剧照三张 + 自绘"谁在什么时候洗碗"时间线 |
-| 最后一次没人洗碗，才是真正的崩塌 | 结尾那场饭后，碗一直摆在桌上 | 原创重演：一张原创厨房里，一叠没洗的碗在灯下放了一夜（生成，不复刻原片角色与布景） |
-| 反方：有人认为这是在美化忍耐 | 片中母亲的一句台词 | 引用文字卡，标明出处 |
+| Rửa bát là cách làm hòa duy nhất của gia đình này | Sau ba trận cãi vã, lần nào cũng là một người khác nhau đi rửa bát | Ba tấm ảnh tĩnh chính thức + dòng thời gian tự vẽ "ai rửa bát vào lúc nào" |
+| Lần cuối cùng không ai rửa bát nữa mới là sự sụp đổ thực sự | Sau bữa cơm ở cảnh kết, bát đũa cứ để nguyên trên bàn | Tái hiện nguyên bản: trong một căn bếp nguyên bản, một chồng bát chưa rửa đặt dưới ánh đèn suốt cả đêm (tạo sinh bằng AI, không sao chép nhân vật và bối cảnh phim gốc) |
+| Phản biện: có người cho rằng đây là sự tô hồng cho nhẫn nhịn | Một câu thoại của người mẹ trong phim | Thẻ chữ trích dẫn, ghi rõ nguồn |
 
-时长控制：剧情骨架 18–54 秒只讲"一家四口、三次吵架、一次没人洗碗"；分析段从 54 秒到 153 秒。
+Kiểm soát thời lượng: Khung cốt truyện 18–54 giây chỉ nói "gia đình bốn người, ba lần cãi vã, một lần không ai rửa bát"; đoạn phân tích từ 54 giây đến 153 giây.
 
-最容易错的一处：剧情骨架讲成逐场复述，超过 36 秒。只留因果节点，细节放进分析里当证据。
+Chỗ dễ sai nhất: kể khung cốt truyện thành tóm tắt từng cảnh một, vượt quá 36 giây. Chỉ giữ lại các nút nhân quả, còn chi tiết đưa vào phần phân tích để làm bằng chứng.

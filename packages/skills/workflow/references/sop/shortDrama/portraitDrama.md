@@ -1,141 +1,141 @@
-# 竖屏短剧
+# Phim ngắn khung hình dọc
 
-一集 60–90 秒、一连几十集的竖屏连续剧，靠集集有钩让人想看下一集。判据只有一条：每一集结尾都留下一个人物自己闯出来、必须回答的问题。
+Phim truyền hình dài tập khung hình dọc mỗi tập 60–90 giây, kéo dài hàng chục tập, dựa vào việc tập nào cũng có điểm móc (hook) để khiến khán giả muốn xem tập tiếp theo. Tiêu chuẩn đánh giá chỉ có một: cuối mỗi tập đều để lại một câu hỏi do chính nhân vật tự gây ra và bắt buộc phải trả lời.
 
-## 一、适用 / 不适用
+## I. Phạm vi áp dụng / Không áp dụng
 
-- 适用：竖屏、单集 60–90 秒、成系列（40–80 集）的真人或 AI 仿真人短剧；手上是小说、剧本或一个"爽点设定"，要拆成一集接一集的连续剧。
-- 不适用：单集 5 分钟以上的横屏连续剧 → `landscapeDrama.md`；二次元、国漫、日漫这类非写实画风 → `aiComicDrama.md`（看画风，不看是不是 AI 生成）；静帧加位移 → `motionComic.md`；只有一条、目的是让人知道或买 → `promotionalVideos/`、`ecommerceAds/`。
-- **一句话判据：相邻两集能不能对调？** 能对调，你写的是单元剧，去 `episodicSitcom.md`；不能对调，才按本文件做连续钩。
+- Áp dụng: phim ngắn người thật hoặc AI mô phỏng người thật khung hình dọc, mỗi tập 60–90 giây, theo chuỗi dài tập (40–80 tập); trong tay đang có tiểu thuyết, kịch bản hoặc một "thiết lập điểm sảng khoái", cần tách thành phim dài tập nối tiếp nhau từng tập.
+- Không áp dụng: phim dài tập khung hình ngang mỗi tập trên 5 phút → `landscapeDrama.md`; phong cách vẽ phi hiện thực như anime/2D, hoạt hình Trung Quốc, anime Nhật → `aiComicDrama.md` (xét theo phong cách vẽ, không xét có phải AI tạo hay không); khung hình tĩnh cộng chuyển động dịch chuyển → `motionComic.md`; chỉ có một video duy nhất, mục đích là để người xem biết đến hoặc mua hàng → `promotionalVideos/`, `ecommerceAds/`.
+- **Tiêu chuẩn đánh giá trong một câu: hai tập liền kề có đổi chỗ cho nhau được không?** Nếu đổi được, thứ bạn đang viết là phim tình huống độc lập theo tập, hãy chuyển sang `episodicSitcom.md`; nếu không đổi được, mới làm theo kiểu hook nối tiếp của tệp này.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，答完再问下一个，已知的跳过。
+Hỏi mỗi lần một câu, trả lời xong mới hỏi câu tiếp theo, những thông tin đã biết thì bỏ qua.
 
-1. 一集多长、总共多少集？——决定条数与制作量。
-2. 主角现在什么处境、最怕失去什么？——决定开场钩子立不立得住。
-3. 对手拿什么压着他、第一集结束想让人爽还是悬着？——决定首集冲突走向。
-4. 配音怎么出：模型原生音频，还是外部 TTS 或真人？——决定口型镜的写法。
+1. Một tập dài bao lâu, tổng cộng bao nhiêu tập? —— Quyết định số đoạn clip và khối lượng sản xuất.
+2. Nhân vật chính hiện đang ở trong tình thế nào, sợ mất thứ gì nhất? —— Quyết định hook mở màn có đứng vững được hay không.
+3. Đối thủ dùng thứ gì để chèn ép nhân vật chính, cuối tập 1 muốn khiến người xem sảng khoái hay treo lơ lửng hồi hộp? —— Quyết định hướng đi xung đột của tập đầu tiên.
+4. Phần lồng tiếng xuất ra bằng cách nào: âm thanh gốc của model, hay TTS bên ngoài hoặc người thật thu âm? —— Quyết định cách viết các cú máy khẩu hình.
 
-问两次还是"都行"，落保守值：90 秒、60 集、原生音频，说明可推翻；主角处境与冲突方向问不出来，给两版具体的让他挑。
+Hỏi hai lần mà vẫn trả lời "sao cũng được", thì chốt theo giá trị bảo thủ: 90 giây, 60 tập, âm thanh gốc, kèm ghi chú có thể lật lại chỉnh sửa; nếu không hỏi ra được tình thế nhân vật chính và hướng xung đột, hãy đưa hai phương án cụ thể để người dùng chọn.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 单集时长 | 60–90 秒 | 90 秒是常用档 |
-| 集数 | 40–80 集 | 前 3 集定留存；先做前 3 集再决定铺满 |
-| 单集场次 | ≤ 3 场、出场 ≤ 3 人 | 观众不用记第四个人 |
-| 条数 | 单集时长 ÷ 所选模型单次上限，向上取整 | 算法见方法论 [分段与装配](../../methods/segmentationAndAssembly.md) 二；先定条数再写剧本 |
+| Thời lượng mỗi tập | 60–90 giây | 90 giây là mức thường dùng |
+| Số tập | 40–80 tập | 3 tập đầu quyết định tỷ lệ giữ chân; làm xong 3 tập đầu trước rồi mới quyết định triển khai toàn bộ |
+| Số phân cảnh mỗi tập | ≤ 3 phân cảnh, xuất hiện ≤ 3 người | Khán giả không cần phải nhớ đến người thứ tư |
+| Số đoạn clip | Thời lượng mỗi tập ÷ giới hạn tối đa một lần tạo của model đã chọn, làm tròn lên | Công thức xem phương pháp luận [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) mục II; định số đoạn clip trước rồi mới viết kịch bản |
 
-## 四、结构
+## IV. Cấu trúc
 
-90 秒单集：
+Tập đơn 90 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này phải hoàn thành điều gì |
 |---|---|---|---|
-| 开门 | 0–3 秒 | 0–3.3% | 一句台词或一个动作把人物推进冲突；不交代背景、不打字幕卡 |
-| 三连钩 | 3–12 秒 | 3.3–13.3% | 三次信息递进：身份翻一次、动机翻一次、关系翻一次 |
-| 升级 | 12–45 秒 | 13.3–50% | 对手加码；主角第一次用错办法，付出可见代价 |
-| 峰值 | 45–75 秒 | 50–83.3% | 被逼到边缘，做出一个会改局面的选择 |
-| 切断 | 75–90 秒 | 83.3–100% | 在冲击点切，不在余韵点切；留一个必须回答的问题 |
+| Mở màn | 0–3 giây | 0–3.3% | Một câu thoại hoặc một hành động đẩy thẳng nhân vật vào xung đột; không giải thích bối cảnh, không chèn thẻ chữ giới thiệu |
+| Chuỗi 3 hook liên tiếp | 3–12 giây | 3.3–13.3% | Ba lần tăng tiến thông tin: thân phận lật một lần, động cơ lật một lần, quan hệ lật một lần |
+| Leo thang | 12–45 giây | 13.3–50% | Đối thủ tăng thêm sức ép; nhân vật chính lần đầu dùng sai cách, phải trả một cái giá nhìn thấy được |
+| Đỉnh điểm | 45–75 giây | 50–83.3% | Bị dồn đến bước đường cùng, đưa ra một lựa chọn sẽ làm thay đổi cục diện |
+| Cắt dứt điểm | 75–90 giây | 83.3–100% | Cắt ngay tại điểm va chạm xung kích, không cắt ở điểm dư âm lắng đọng; để lại một câu hỏi bắt buộc phải trả lời |
 
-60 秒版按同一占比：0–2 / 2–8 / 8–30 / 30–50 / 50–60 秒，段落任务不变。
+Bản 60 giây giữ nguyên tỷ trọng tương ứng: 0–2 / 2–8 / 8–30 / 30–50 / 50–60 giây, nhiệm vụ của các phân đoạn không đổi.
 
-系列层：第 1 集前 30 秒交代处境、规则、代价；每 5–10 集一次中结算（赢一局或失去一样东西）；最后一集回答主问题，不新开谜。集尾钩型轮换：身份逆转、绝境、隐藏身份、倒计时、揭露。
+Tầng toàn bộ chuỗi tập: 30 giây đầu của tập 1 phải giao rõ tình thế, quy tắc, cái giá phải trả; cứ mỗi 5–10 tập có một lần chốt kết quả giữa chặng (thắng một ván hoặc mất đi một thứ); tập cuối cùng trả lời câu hỏi chính, không mở thêm bí ẩn mới. Luân phiên các kiểu hook cuối tập: đảo ngược thân phận, bước đường cùng, thân phận ẩn giấu, đếm ngược thời gian, vạch trần bí mật.
 
-三条硬约束：单集出场 ≤ 3 人；每 15 秒至少一次信息变化（身份、动机、关系、筹码）；集末问题由人物自己闯出来，不靠来电、昏迷、巧合。
+Ba ràng buộc cứng: mỗi tập xuất hiện ≤ 3 người; cứ mỗi 15 giây có ít nhất một lần thay đổi thông tin (thân phận, động cơ, quan hệ, quân bài tẩy); câu hỏi cuối tập do chính nhân vật tự gây ra, không dựa vào cuộc gọi đến, ngất xỉu hay sự trùng hợp ngẫu nhiên.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng thiết kế | Giải thích |
 |---|---|---|---|
-| 主角 | 1 | 是 | 四视图 + 无表情特写 + 微笑特写 |
-| 对手 | 1 | 是 | 与主角并排看轮廓、体量、明度能否分开 |
-| 常驻配角 | ≤ 2 | 否，有旧图就复用 | 只在对白里出现的不做 |
-| 主场景 | 3–5 | 是（母版） | 家、公司或店、街、医院或餐厅；不同时段记状态，不重做 |
-| 关键道具 | 2–3 | 视剧情 | 证据、信物、手机；靠它传信息或触发事件才做 |
-| 服装与伤势变体 | 按集 | 否 | 从上一状态改，新状态独立命名 |
+| Nhân vật chính | 1 | Có | Bản vẽ 4 góc nhìn + đặc tả không biểu cảm + đặc tả mỉm cười |
+| Đối thủ | 1 | Có | Đặt cạnh nhân vật chính để kiểm tra xem đường nét, khối lượng cơ thể và độ sáng tối có tách biệt được không |
+| Nhân vật phụ thường trực | ≤ 2 | Không, có ảnh cũ thì tái sử dụng | Nhân vật chỉ xuất hiện trong lời thoại thì không làm |
+| Bối cảnh chính | 3–5 | Có (bản gốc master) | Nhà, công ty hoặc cửa hàng, đường phố, bệnh viện hoặc nhà hàng; khác khung giờ thì ghi lại trạng thái, không làm lại mới |
+| Đạo cụ then chốt | 2–3 | Tùy cốt truyện | Bằng chứng, tín vật, điện thoại; chỉ khi dựa vào nó để truyền thông tin hoặc kích hoạt sự kiện mới làm |
+| Biến thể trang phục và vết thương | Theo tập | Không | Sửa từ trạng thái trước đó, trạng thái mới đặt tên độc lập |
 
-全部画面由生成完成；事实类画面（证件、通报、检测读数）出现时按真实样式做，不编造可被当真的信息。
+Toàn bộ hình ảnh đều do tạo sinh hoàn thành; khi xuất hiện các hình ảnh mang tính sự thật (giấy tờ tùy thân, thông báo, chỉ số xét nghiệm) thì làm theo kiểu dáng thực tế, không bịa đặt thông tin có thể bị hiểu nhầm là thật.
 
-## 六、方法论调用
+## VI. Gọi dùng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Mục này áp dụng như thế nào |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 一、二或三（想法读二，小说读三）、四、五、六、八、十一、十二；[结构规则/剧本](../../methods/formatRules/script.md) | 按变化单元与付费卡点切集，一集只解决一件事；集尾按 六 的追问与六种钩型轮换；单集 ≤ 3 场 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一至六 | 立资产三条件严格执行，单集新出场的人不进资产；主角、对手、主场景三张板先过十次测试 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二、四、七、八；[镜头设计](../../methods/shotDesign.md) 二、六；[表演与动作](../../methods/actingAndMovement.md)；[声音](../../methods/sound.md) 五 | 一条装 3–5 镜、每镜 4–8 秒；一句台词一镜方便改口型；默认中近景与特写，主体在画面中间六成宽度内 |
-| S5 | [分段与装配](../../methods/segmentationAndAssembly.md) 九；[生成与返修](../../methods/generationAndRevision.md) | 先跑通第 1 集全流程再批量；集末镜单独一条，方便重跑 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 配音先于口型；冲击点给音效；字幕避开画面底部与右侧边缘 |
+| S1 | [Câu chuyện và biên kịch](../../methods/storyDevelopment.md) mục I, II hoặc III (có ý tưởng đọc mục II, có tiểu thuyết đọc mục III), IV, V, VI, VIII, XI, XII; [Quy tắc cấu trúc/Kịch bản](../../methods/formatRules/script.md) | Chia tập theo đơn vị thay đổi và điểm chốt trả phí, một tập chỉ giải quyết một việc; cuối tập làm theo phần truy vấn ở mục VI và luân phiên 6 kiểu hook; mỗi tập ≤ 3 phân cảnh |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) mục I đến VI | Thực thi nghiêm ngặt ba điều kiện lập tài sản, người mới xuất hiện trong một tập đơn không đưa vào tài sản; ba bảng của nhân vật chính, đối thủ, bối cảnh chính phải vượt qua bài kiểm tra mười lần trước |
+| S4 | [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) mục II, IV, VII, VIII; [Thiết kế cú máy](../../methods/shotDesign.md) mục II, VI; [Diễn xuất và hành động](../../methods/actingAndMovement.md); [Âm thanh](../../methods/sound.md) mục V | Một đoạn clip chứa 3–5 cú máy, mỗi cú máy 4–8 giây; một câu thoại một cú máy để tiện sửa khẩu hình; mặc định dùng trung cận cảnh và đặc tả, chủ thể nằm trong phạm vi 60% chiều rộng chính giữa khung hình |
+| S5 | [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) mục IX; [Tạo và chỉnh sửa lại](../../methods/generationAndRevision.md) | Chạy thông suốt toàn bộ quy trình tập 1 trước rồi mới làm hàng loạt; cú máy cuối tập tách riêng thành một đoạn clip để tiện chạy lại |
+| S6 | [Âm thanh](../../methods/sound.md) mục IX; [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) mục VI | Lồng tiếng đi trước khẩu hình; điểm va chạm xung kích phải cấp hiệu ứng âm thanh; phụ đề tránh phần đáy và rìa bên phải khung hình |
 
-本类目用不上：脚本与口播的证据链、版本矩阵。
+Mục này không dùng đến: chuỗi bằng chứng và ma trận phiên bản trong Kịch bản và lời dẫn.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定单集时长、集数；按第三节算条数 | 一页规格表 |
-| S1 | 先写分集表，再写前 3 集剧本；不按章号切 | 分集表 + 前 3 集剧本 |
-| S2 | 只列会复用的；单集新出场的人不进素材库，跨两条以上出镜的做一张单集参考图 | 资产表（含状态与出处） |
-| S3 | 主角、对手、主场景三张板先做，测试通过再开工 | 已采用资产 |
-| S4 | 一集按条数切，集末镜单独一条 | 每集提示词 |
-| S5 | 第 1 集全流程跑通再批量；跨条按方法论重写光向、服装、伤势 | 已采用片段 |
-| S6 | 配音、音效、字幕 | 混音版 |
-| S7 | 按第八节逐集验收 | 成片 |
+| S0 | Chốt thời lượng mỗi tập, số tập; tính số đoạn clip theo mục III | Bảng quy cách một trang |
+| S1 | Viết bảng chia tập trước, rồi mới viết kịch bản 3 tập đầu; không cắt tập theo số chương truyện | Bảng chia tập + kịch bản 3 tập đầu |
+| S2 | Chỉ liệt kê những thứ sẽ tái sử dụng; người mới xuất hiện ở một tập đơn không đưa vào kho tài nguyên, nhân vật xuất hiện xuyên suốt từ hai đoạn clip trở lên làm một ảnh tham chiếu riêng cho tập đó | Bảng tài sản (kèm trạng thái và xuất xứ) |
+| S3 | Làm trước ba bảng của nhân vật chính, đối thủ, bối cảnh chính; kiểm tra đạt mới khởi công | Tài sản đã được thông qua |
+| S4 | Một tập cắt theo số đoạn clip, cú máy cuối tập tách riêng một đoạn clip | Prompt cho từng tập |
+| S5 | Tập 1 chạy thông toàn bộ quy trình rồi mới làm hàng loạt; qua các đoạn clip thì viết lại hướng ánh sáng, trang phục, vết thương theo phương pháp luận | Các đoạn clip đã được thông qua |
+| S6 | Lồng tiếng, hiệu ứng âm thanh, phụ đề | Bản trộn âm hoàn chỉnh |
+| S7 | Nghiệm thu từng tập theo mục VIII | Thành phẩm |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 单集 60–90 秒；条数与第三节算法一致
-- [ ] 前 3 秒有冲突或一句强台词，没有风景、没有字幕卡
-- [ ] 每 15 秒至少一次信息变化
-- [ ] 单集 ≤ 3 场、出场 ≤ 3 人
-- [ ] 集末切在冲击点，问题由人物自己闯出来
-- [ ] 单句台词 ≤ 38 字，配音有换气空间
-- [ ] 每条 3–5 镜、每镜 4–8 秒，切点写绝对秒数
-- [ ] 字幕不遮脸、不压底部与右侧边缘
-- [ ] 跨集连续：服装、伤势、道具状态、光向至少三项核对过
+- [ ] Tập đơn 60–90 giây; số đoạn clip khớp với công thức ở mục III
+- [ ] 3 giây đầu có xung đột hoặc một câu thoại mạnh, không có cảnh phong cảnh, không có thẻ chữ giới thiệu
+- [ ] Cứ mỗi 15 giây có ít nhất một lần thay đổi thông tin
+- [ ] Mỗi tập ≤ 3 phân cảnh, xuất hiện ≤ 3 người
+- [ ] Cuối tập cắt ngay tại điểm va chạm xung kích, câu hỏi do chính nhân vật tự gây ra
+- [ ] Mỗi câu thoại ≤ 38 chữ, phần lồng tiếng có khoảng lấy hơi
+- [ ] Mỗi đoạn clip 3–5 cú máy, mỗi cú máy 4–8 giây, điểm cắt ghi theo số giây tuyệt đối
+- [ ] Phụ đề không che mặt, không đè lên cạnh dưới và rìa bên phải
+- [ ] Liên tục xuyên suốt giữa các tập: trang phục, vết thương, trạng thái đạo cụ, hướng ánh sáng phải kiểm tra đối chiếu ít nhất ba hạng mục
 
-## 九、常见失败与修法
+## IX. Các lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 前 3 秒是城市空镜 | 按宣传片思维开场 | 换成人物正在做的动作，第一句台词就是冲突 |
-| 90 秒里塞了 3 分钟信息 | 把一集写成一场完整戏 | 砍到一件事：一个目标、一个阻力、一次反转 |
-| 反转靠巧合或来电 | 没提前埋筹码 | 补对手的筹码和主角的办法（故事与剧作 三） |
-| 每集钩子长得一样 | 只用一种钩型 | 五种钩型轮换 |
-| 竖屏里全是大远景 | 沿用横屏景别 | 改中近景，用前后景关系代替横向信息 |
-| 集末"满意收尾" | 切晚了 | 在冲击点切断，宁可少 5 秒 |
-| 人物超过 3 个记不住 | 群像没分级 | 合并功能相同的角色，或把一人降成"只被提到" |
-| 开门那句 3 秒说不完 | 台词太长 | 开门台词压到 12 字以内，动作先于台词 |
-| 第 8 集前后大量流失 | 一直加压不结算 | 每 5–10 集让主角赢一局或失去一样东西 |
-| 主角一直被欺负没有反击 | 只写压制不写办法 | 每集给主角一个有限资源下的办法，哪怕这次失败 |
+| 3 giây đầu là cảnh trống thành phố | Mở màn theo tư duy phim quảng bá | Đổi thành hành động nhân vật đang thực hiện, câu thoại đầu tiên chính là xung đột |
+| Nhồi lượng thông tin của 3 phút vào trong 90 giây | Viết một tập thành một cảnh kịch hoàn chỉnh | Cắt gọn xuống còn một việc: một mục tiêu, một lực cản, một lần đảo ngược |
+| Đảo ngược tình thế dựa vào trùng hợp hoặc cuộc gọi đến | Không gài quân bài tẩy từ trước | Bổ sung quân bài tẩy của đối thủ và cách giải quyết của nhân vật chính (Câu chuyện và biên kịch mục III) |
+| Hook của tập nào trông cũng giống nhau | Chỉ dùng một kiểu hook duy nhất | Luân phiên năm kiểu hook |
+| Trong khung hình dọc toàn là đại viễn cảnh | Dùng lại cỡ cảnh của khung hình ngang | Đổi sang trung cận cảnh, dùng quan hệ tiền cảnh – hậu cảnh thay cho thông tin dàn ngang |
+| Cuối tập "khép lại êm đẹp thỏa mãn" | Cắt bị muộn | Cắt đứt ngay tại điểm va chạm xung kích, thà bớt đi 5 giây |
+| Nhân vật vượt quá 3 người khiến không nhớ nổi | Dàn nhân vật phụ chưa phân cấp | Gộp các nhân vật có cùng chức năng, hoặc hạ một người xuống thành "chỉ được nhắc tên" |
+| Câu thoại mở màn mất 3 giây vẫn nói không hết | Lời thoại quá dài | Ép lời thoại mở màn xuống trong vòng 12 chữ, hành động đi trước lời thoại |
+| Khoảng tập 8 trở đi tụt người xem hàng loạt | Cứ tăng áp lực mãi mà không chốt kết quả | Cứ mỗi 5–10 tập để nhân vật chính thắng một ván hoặc mất đi một thứ gì đó |
+| Nhân vật chính bị bắt nạt suốt mà không phản kích | Chỉ viết sự chèn ép mà không viết cách giải quyết | Mỗi tập cho nhân vật chính một cách xử lý trong giới hạn tài nguyên ít ỏi, kể cả lần này thất bại |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："想做个复仇爽剧，女主被赶出家门，后来回来打脸。"
-- 落值：90 秒、60 集；所选模型单次上限按 15 秒算 → 一集 6 条，集末镜单独一条。
-- 一句话：第 1 集的集尾问题是"遗嘱上那个签名是谁签的？"
+- Yêu cầu: "Muốn làm một bộ phim báo thù kịch tính, nữ chính bị đuổi khỏi nhà, sau này quay lại vả mặt."
+- Chốt thông số: 90 giây, 60 tập; giới hạn tối đa một lần tạo của model đã chọn tính theo 15 giây → một tập 6 đoạn clip, cú máy cuối tập tách riêng một đoạn clip.
+- Một câu tóm tắt: Câu hỏi cuối tập 1 là "Chữ ký trên bản di chúc đó là do ai ký?"
 
-| 时间 | 段落 | 画面与声音 |
+| Thời gian | Phân đoạn | Hình ảnh và âm thanh |
 |---|---|---|
-| 0–3 秒 | 开门 | 灵堂门口，继母把女主的行李箱踢出门槛："这个家没你的位置。" |
-| 3–12 秒 | 三连钩 | 身份翻：她亮出律所工牌，她是这桩遗产案的代理律师；动机翻：她不是来闹，是来查父亲的死因；关系翻：继母身边站着的是她前未婚夫 |
-| 12–45 秒 | 升级 | 继母当众宣读遗嘱，全部财产归继子；她当场质疑笔迹（第一次用错办法），被众人推出灵堂，手腕被门框划破 |
-| 45–75 秒 | 峰值 | 她回到灵堂，在父亲遗像前拿出一支旧录音笔——公开，还是私下拿去要挟继母？她按下播放键 |
-| 75–90 秒 | 切断 | 录音里父亲说"遗嘱我还没签"，切在继母脸色变的那一下 |
+| 0–3 giây | Mở màn | Cửa linh đường, mẹ kế đá văng vali của nữ chính ra khỏi ngưỡng cửa: "Cái nhà này không có chỗ cho mày." |
+| 3–12 giây | Chuỗi 3 hook liên tiếp | Lật thân phận: cô giơ thẻ nhân viên văn phòng luật ra, cô chính là luật sư đại diện cho vụ án di sản này; Lật động cơ: cô không đến để làm loạn, mà đến để điều tra nguyên nhân cái chết của cha mình; Lật quan hệ: người đứng bên cạnh mẹ kế chính là vị hôn phu cũ của cô |
+| 12–45 giây | Leo thang | Mẹ kế công khai đọc di chúc trước mặt mọi người, toàn bộ tài sản thuộc về con riêng của chồng; cô chất vấn nét chữ ký ngay tại chỗ (lần đầu dùng sai cách), bị đám đông đẩy ra khỏi linh đường, cổ tay bị khung cửa cứa rách |
+| 45–75 giây | Đỉnh điểm | Cô quay lại linh đường, trước di ảnh của cha lấy ra một chiếc bút ghi âm cũ — công khai ra ngoài, hay giữ lại uy hiếp riêng mẹ kế? Cô bấm nút phát |
+| 75–90 giây | Cắt dứt điểm | Trong đoạn ghi âm cha nói "Di chúc ta vẫn chưa ký", cắt ngay ở khoảnh khắc sắc mặt mẹ kế biến đổi |
 
-第 1 条提示词的开头（Seedance，节选）：
+Phần mở đầu của prompt cho đoạn clip số 1 (Seedance, trích đoạn):
 
 ```text
-【场景背景】傍晚灵堂门口，继母把女主的行李箱踢出门槛。这一条要交付：她被赶出门，却亮出律所工牌。
-【拍摄模式】3 镜。0.0 秒开始，4.0 秒、9.5 秒处硬切，总长 15 秒。
-【开场状态】镜头 1：女主站在门槛外，画面右三分之一，左手握着行李箱拉杆；继母站在门槛内，画面左三分之一，右脚已贴着箱子侧面。所有主体已就位，之后不再有人入画。
-【动作时间轴】镜头 1 —（0.0–4.0 秒）机位与构图锁定。0.5 秒 继母右脚一蹬，箱子滑出门槛；0.8 秒 继母："这个家没你的位置。"；2.6 秒 箱子撞上女主小腿停住，她低头看了一眼，没有后退。4.0 秒硬切，切在她抬眼的那一帧。
+【Bối cảnh cảnh quay】Chiều tối trước cửa linh đường, mẹ kế đá văng vali của nữ chính ra khỏi ngưỡng cửa. Đoạn clip này phải bàn giao được: cô bị đuổi ra khỏi nhà, nhưng lại giơ thẻ nhân viên văn phòng luật ra.
+【Chế độ quay】3 cú máy. Bắt đầu ở 0.0 giây, cắt cứng tại 4.0 giây và 9.5 giây, tổng thời lượng 15 giây.
+【Trạng thái mở màn】Cú máy 1: Nữ chính đứng ngoài ngưỡng cửa, ở phần một phần ba bên phải khung hình, tay trái nắm cần kéo vali; mẹ kế đứng trong ngưỡng cửa, ở phần một phần ba bên trái khung hình, chân phải đã áp sát mặt bên của chiếc vali. Toàn bộ chủ thể đã vào vị trí sẵn sàng, sau đó không còn ai đi vào khung hình nữa.
+【Trục thời gian hành động】Cú máy 1 — (0.0–4.0 giây) Khóa chặt vị trí đặt máy và bố cục. 0.5 giây Chân phải mẹ kế đạp mạnh một cái, vali trượt ra khỏi ngưỡng cửa; 0.8 giây Mẹ kế: "Cái nhà này không có chỗ cho mày."; 2.6 giây Vali va vào bắp chân nữ chính rồi dừng lại, cô cúi đầu liếc nhìn một cái, không hề lùi bước. Cắt cứng tại 4.0 giây, cắt ngay ở khung hình cô ngước mắt lên.
 ```
 
-最容易错的一处：开头写成灵堂全景或葬礼铺垫。第一秒就要是踢箱子这个动作。
+Chỗ dễ viết sai nhất: phần mở đầu lại viết thành toàn cảnh linh đường hoặc cảnh tang lễ dẫn dắt. Ngay giây đầu tiên phải là động tác đá văng vali.

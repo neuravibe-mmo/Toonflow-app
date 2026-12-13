@@ -1,125 +1,125 @@
-# 赛事集锦
+# Highlight giải đấu
 
-只做**已发生的事的排序**。判据：静音播前 3 秒，看不看得出谁赢了？看不出就重排结果条；看得出但回合之间说不出因果，就重剪回合组。
+Chỉ làm việc **sắp xếp lại những gì đã xảy ra**. Tiêu chí đánh giá: Tắt tiếng phát 3 giây đầu, có nhìn ra được ai thắng không? Nếu không nhìn ra thì xếp lại thanh kết quả; nếu nhìn ra nhưng giữa các pha bóng không nói được quan hệ nhân quả thì dựng lại cụm pha bóng.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：单场高光、轮次与赛季回顾、球员个人集锦、赛事周报；竖屏切片 60–90 秒，横屏全场集锦 3–8 分钟。
-- 不适用：完整回放与战术长片；赛前造势 → `eventPreview.md`；球迷情绪 → `fanSupport.md`；动作拆解 → `sportsTutorial.md`。
-- 主线是剪辑；只要剪辑、不需要任何生成时，按 `sopRouting.md` 一说明边界。
+- Áp dụng: highlight một trận đấu, tổng kết vòng đấu và mùa giải, highlight cá nhân cầu thủ, bản tin giải đấu hàng tuần; video cắt dọc 60–90 giây, highlight toàn trận ngang 3–8 phút.
+- Không áp dụng: phát lại đầy đủ và video dài phân tích chiến thuật; tạo nhiệt trước trận → `eventPreview.md`; cảm xúc cổ động viên → `fanSupport.md`; phân tích kỹ thuật động tác → `sportsTutorial.md`.
+- Tuyến chính là dựng phim; khi chỉ cần dựng phim mà không cần generate bất kỳ gì, làm rõ ranh giới theo Mục I của `sopRouting.md`.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-一次一个。
+Hỏi từng câu một.
 
-1. 结果是什么：比分、逆转、个人纪录？写成一句话。——决定前 3 秒放什么。
-2. 给谁看：本队球迷、中立观众、没看比赛的人？——三种人的"结果"定义不一样。
-3. 手上有几路机位、有没有现场声或解说音轨？——决定剪辑与混音方式。
-4. 做一条，还是"主片 + 切片组"？——决定时长档位。
+1. Kết quả là gì: tỷ số, lội ngược dòng, kỷ lục cá nhân? Viết thành một câu. —— Quyết định 3 giây đầu đặt gì.
+2. Cho ai xem: cổ động viên đội nhà, khán giả trung lập, người chưa xem trận đấu? —— Định nghĩa "kết quả" của ba nhóm người này khác nhau.
+3. Trong tay có mấy góc máy, có âm thanh hiện trường hoặc track bình luận viên không? —— Quyết định cách dựng và mix âm thanh.
+4. Làm một video, hay làm bộ "Phim chính + Nhóm clip cắt ngắn"? —— Quyết định phân khúc thời lượng.
 
-答不上来落保守值：竖屏 60 秒短版、给中立观众看，说明可推翻。
+Nếu không trả lời được thì chốt phương án an toàn: bản ngắn dọc 60 giây, cho khán giả trung lập xem, nêu rõ có thể thay đổi.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 短版（竖屏切片） | 长版（横屏全场） |
+| Hạng mục | Bản ngắn (Clip cắt dọc) | Bản dài (Toàn trận ngang) |
 |---|---|---|
-| 时长 | 60–90 秒 | 3–8 分钟 |
-| 结果出现 | 前 3 秒 | 前 15 秒 |
-| 回合数 | 3–6 个，每个 8–12 秒 | 9–24 个，每个 8–12 秒 |
-| 剪切节奏 | 回合内 2–3 秒切一次，得分镜 8–10 秒 | 同左 |
+| Thời lượng | 60–90 giây | 3–8 phút |
+| Kết quả xuất hiện | 3 giây đầu | 15 giây đầu |
+| Số pha bóng (hiệp/tình huống) | 3–6 pha, mỗi pha 8–12 giây | 9–24 pha, mỗi pha 8–12 giây |
+| Nhịp cắt cảnh | Trong một pha cắt mỗi 2–3 giây, cảnh ghi điểm 8–10 giây | Như bên trái |
 
-## 四、结构
+## IV. Cấu trúc
 
-短版 60 秒、长版 5 分钟两个基准：
+Hai mốc chuẩn: bản ngắn 60 giây, bản dài 5 phút:
 
-| 段落 | 短版 | 长版 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Bản ngắn | Bản dài | Tỷ trọng | Đoạn này cần hoàn thành việc gì |
 |---|---|---|---|---|
-| 结果条 | 0–3 秒 | 0–15 秒 | 0–5% | 比分、胜负或最炸一球，一句字卡说清谁赢了 |
-| 反向交代 | 3–9 秒 | 15–45 秒 | 5–15% | 为什么值得看：赛前预期、排名落差、恩怨 |
-| 回合组 | 9–45 秒 | 45–225 秒 | 15–75% | 短版 4 回合、长版 15 回合，按因果排 |
-| 决胜 | 45–54 秒 | 225–270 秒 | 75–90% | 决定胜负的那一下，给一个完整回合，不切碎 |
-| 定格收尾 | 54–60 秒 | 270–300 秒 | 90–100% | 结果、关键数据、下一场 |
+| Thanh kết quả | 0–3 giây | 0–15 giây | 0–5% | Tỷ số, thắng thua hoặc cú đánh bùng nổ nhất, một dòng text card nói rõ ai thắng |
+| Bối cảnh đối lập | 3–9 giây | 15–45 giây | 5–15% | Tại sao đáng xem: kỳ vọng trước trận, chênh lệch thứ hạng, duyên nợ |
+| Cụm pha bóng | 9–45 giây | 45–225 giây | 15–75% | Bản ngắn 4 pha, bản dài 15 pha, xếp theo quan hệ nhân quả |
+| Pha quyết định | 45–54 giây | 225–270 giây | 75–90% | Pha bóng quyết định thắng thua, giữ trọn vẹn một tình huống đầy đủ, không cắt vụn |
+| Đóng băng kết thúc | 54–60 giây | 270–300 giây | 90–100% | Kết quả, số liệu then chốt, trận tiếp theo |
 
-短版拉到 90 秒时，结果条、反向交代、决胜、收尾的秒数不变，多出来的全给回合组。高光段少于 3 个不做集锦，改做单条切片；多于 24 个拆"主片 + 切片组"。回合之间要有因果：这一球为什么发生、改变了什么——堆进球是素材流，不是集锦。
+Khi kéo bản ngắn lên 90 giây, số giây của Thanh kết quả, Bối cảnh đối lập, Pha quyết định và Kết thúc giữ nguyên, phần dư ra dồn hết cho Cụm pha bóng. Nếu ít hơn 3 đoạn highlight thì không làm video tổng hợp, chuyển sang làm clip cắt lẻ; nhiều hơn 24 đoạn thì tách thành "Phim chính + Nhóm clip cắt ngắn". Giữa các pha bóng phải có nhân quả: pha này vì sao xảy ra, đã thay đổi điều gì —— xếp chồng các bàn thắng lên nhau chỉ là luồng tư liệu thô, không phải highlight.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 资产 | 要不要 | 合格标准 |
+| Tài sản | Có cần không | Tiêu chuẩn đạt |
 |---|---|---|
-| 结果清单 | 必须 | 时间码、比分、球员、事件类型，行行对准——同时决定剪辑顺序与字幕 |
-| 机位优先表 | 多机位必须 | 得分用主机位，反应切观众与替补席 |
-| 解说音轨 | 有就用 | 与现场声分层 |
-| 比分条与数据条模板 | 必须 | 字号、位置、安全区固定 |
-| 封面首帧 | 必须 | 用结果镜头 |
+| Bảng danh sách kết quả | Bắt buộc | Timecode, tỷ số, cầu thủ, loại sự kiện, khớp từng dòng —— đồng thời quyết định thứ tự dựng và phụ đề |
+| Bảng ưu tiên góc máy | Bắt buộc khi có nhiều góc máy | Ghi điểm dùng góc máy chính, phản ứng cắt sang khán giả và băng ghế dự bị |
+| Track bình luận viên | Có thì dùng | Tách lớp với âm thanh hiện trường |
+| Mẫu thanh tỷ số & thanh số liệu | Bắt buộc | Cỡ chữ, vị trí, vùng an toàn (safe zone) cố định |
+| Khung hình bìa (ảnh đầu) | Bắt buộc | Dùng cảnh kết quả |
 
-**不生成比赛画面、队徽、球衣、球员脸**；慢镜用素材自身变速，不用生成补帧造瞬间。生成只补转场、空镜、数据条底。
+**Không generate hình ảnh trận đấu, logo đội bóng, áo đấu, khuôn mặt cầu thủ**; slow-motion dùng tính năng thay đổi tốc độ của chính tư liệu gốc, không dùng generate nội suy khung hình để tạo khoảnh khắc. Generate chỉ bổ sung cảnh chuyển tiếp, cảnh không (B-roll), nền thanh số liệu.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、三 | 不写剧本，写结果清单 + 回合顺序；每个回合标"改变了什么" |
-| S2–S3 | — | 不做角色板；只做比分条、数据条、封面首帧 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 四；[提示词写法](../../methods/promptWriting.md) 二 | 只写补镜（转场、空镜、数据条底），一条一句交付目标 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先剪回合，再补镜；补镜插在回合之间，不插在动作内部 |
-| S6 | [声音](../../methods/sound.md) 二、六 | 现场声铺底、解说抬峰值、音乐让路；比分与球员名逐字校 |
+| S1 | [Kịch bản và lời bình](../../methods/scriptsAndNarration.md) I, III | Không viết kịch bản phim, viết bảng danh sách kết quả + thứ tự pha bóng; mỗi pha đánh dấu "đã thay đổi điều gì" |
+| S2–S3 | — | Không làm board nhân vật; chỉ làm thanh tỷ số, thanh số liệu, khung hình bìa |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) IV; [Cách viết prompt](../../methods/promptWriting.md) II | Chỉ viết cảnh bổ sung (chuyển tiếp, cảnh không B-roll, nền thanh số liệu), mỗi clip một câu mục tiêu bàn giao |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Dựng các pha bóng trước rồi mới bổ sung cảnh; cảnh bổ sung chèn vào giữa các pha, không chèn vào bên trong động tác |
+| S6 | [Âm thanh](../../methods/sound.md) II, VI | Âm thanh hiện trường làm nền, bình luận viên đẩy cao trào, nhạc nhường đường; tỷ số và tên cầu thủ soát từng chữ |
 
-本类目用不上：故事与剧作、资产设计、表演与动作、分段与装配。
+Danh mục này không dùng đến: Kể chuyện và biên kịch, Thiết kế tài sản, Diễn xuất và hành động, Phân đoạn và lắp ghép.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 结果一句话与时长版本先定 | 规格 |
-| S1 | 结果清单 + 回合顺序 | 结果清单 |
-| S2 | 多机位素材、解说音轨、比分数据 | 素材表 |
-| S3 | 比分条、数据条、封面首帧 | 图形资产 |
-| S4 | 补镜提示词（可空） | 补镜清单 |
-| S5 | 剪回合 → 补镜 | 粗剪 |
-| S6 | 现场声、解说、音乐、字幕 | 混音版 |
-| S7 | 按第八节清单验收 | 短版 + 长版 |
+| S0 | Chốt trước một câu kết quả và các phiên bản thời lượng | Quy cách |
+| S1 | Bảng danh sách kết quả + Thứ tự pha bóng | Bảng danh sách kết quả |
+| S2 | Tư liệu nhiều góc máy, track bình luận viên, số liệu tỷ số | Bảng tư liệu |
+| S3 | Thanh tỷ số, thanh số liệu, khung hình bìa | Tài sản đồ họa |
+| S4 | Prompt cảnh bổ sung (có thể trống) | Danh sách cảnh bổ sung |
+| S5 | Dựng pha bóng → Bổ sung cảnh | Bản cắt thô |
+| S6 | Âm thanh hiện trường, bình luận viên, nhạc, phụ đề | Bản mix âm thanh |
+| S7 | Nghiệm thu theo danh sách Mục VIII | Bản ngắn + Bản dài |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 时长与回合数按第三节
-- [ ] 前 3 秒给出比分或最炸一球（长版 15 秒内）
-- [ ] 每个回合说清了"改变了什么"
-- [ ] 决胜那一下给足 8 秒以上
-- [ ] 比分、时间、球员名与号码逐字核对
-- [ ] 没有生成的比赛画面、队徽、球衣、球员脸
-- [ ] 整画面冲击（闪白、震屏）≤ 3 处
-- [ ] 竖屏与横屏各自成立，不是裁边
+- [ ] Thời lượng và số pha bóng theo Mục III
+- [ ] 3 giây đầu đưa ra tỷ số hoặc pha bóng bùng nổ nhất (bản dài trong vòng 15 giây)
+- [ ] Mỗi pha bóng đều nói rõ "đã thay đổi điều gì"
+- [ ] Pha quyết định được giữ đủ từ 8 giây trở lên
+- [ ] Tỷ số, thời gian, tên cầu thủ và số áo được đối chiếu từng chữ
+- [ ] Không có hình ảnh trận đấu, logo đội bóng, áo đấu, khuôn mặt cầu thủ được generate
+- [ ] Hiệu ứng chấn động toàn màn hình (lóe trắng, rung màn hình) ≤ 3 chỗ
+- [ ] Bản dọc và bản ngang tự đứng vững độc lập, không phải cắt mép từ nhau
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 只堆进球，看完不知道谁赢了 | 结果没前置 | 开头加结果条；回合按因果重排 |
-| 中立观众看不懂背景 | 默认观众看过比赛 | 反向交代段补一句字卡 |
-| 竖版主角跑出画面 | 硬裁中央 | 跟随主体横转竖 |
-| 音乐盖住解说 | 音乐铺满 | 解说段压低音乐 |
-| 比分条和实际比分对不上 | 剪辑时没对结果清单 | 每个回合的比分条从结果清单取，不凭记忆 |
-| 中立观众不知道谁是谁 | 球员只有号码 | 关键球员第一次出现时上一次名字条 |
+| Chỉ xếp chồng bàn thắng, xem xong không biết ai thắng | Không đưa kết quả lên đầu | Thêm thanh kết quả ở đầu; xếp lại các pha bóng theo quan hệ nhân quả |
+| Khán giả trung lập không hiểu bối cảnh | Mặc định khán giả đã xem trận đấu | Đoạn Bối cảnh đối lập bổ sung một dòng text card |
+| Bản dọc nhân vật chính chạy ra khỏi khung hình | Cắt cứng từ chính giữa | Bám theo chủ thể khi chuyển từ ngang sang dọc |
+| Nhạc lấn át giọng bình luận viên | Nhạc trải đầy suốt bài | Hạ nhỏ nhạc ở các đoạn có bình luận viên |
+| Thanh tỷ số không khớp với tỷ số thực tế | Lúc dựng không đối chiếu bảng danh sách kết quả | Thanh tỷ số của mỗi pha bóng lấy từ bảng danh sách kết quả, không nhớ bằng trí nhớ |
+| Khán giả trung lập không biết ai là ai | Cầu thủ chỉ có số áo | Khi cầu thủ then chốt xuất hiện lần đầu tiên thì hiện thanh tên một lần |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："我们城市业余足球联赛决赛，我拍了两台机，想发个集锦。"
-- 落值：两台机位实拍素材；竖屏 60 秒。
-- 结果一句话："蓝队第 88 分钟 1 比 2 逆转夺冠。"
+- Yêu cầu: "Trận chung kết giải bóng đá nghiệp dư thành phố của chúng tôi, tôi quay bằng hai máy, muốn đăng một video highlight."
+- Chốt giá trị: Tư liệu quay thực tế hai góc máy; bản dọc 60 giây.
+- Một câu kết quả: "Đội Xanh lội ngược dòng thắng 1-2 ở phút 88 để vô địch."
 
-结果清单（S1 的产物）：
+Bảng danh sách kết quả (đầu ra của S1):
 
-| 时间码 | 比分 | 球员 | 事件 | 改变了什么 |
+| Timecode | Tỷ số | Cầu thủ | Sự kiện | Đã thay đổi điều gì |
 |---|---|---|---|---|
-| 23' | 1:0 | 红 9 | 进球 | 红队领先 |
-| 61' | 1:1 | 蓝 7 | 进球 | 扳平，蓝队开始压上 |
-| 79' | 1:1 | 蓝门将 | 扑点 | 守住平局 |
-| 88' | 1:2 | 蓝 10 | 进球 | 逆转 |
+| 23' | 1:0 | Đỏ số 9 | Ghi bàn | Đội Đỏ dẫn trước |
+| 61' | 1:1 | Xanh số 7 | Ghi bàn | Gỡ hòa, Đội Xanh bắt đầu dâng cao |
+| 79' | 1:1 | Thủ môn Xanh | Cản phá penalty | Giữ vững tỷ số hòa |
+| 88' | 1:2 | Xanh số 10 | Ghi bàn | Lội ngược dòng |
 
-结构落地：0–3 秒 88 分钟那一脚 + 比分条"1:2"；3–9 秒字卡"上半场落后，蓝队去年在决赛输过"；9–45 秒前三个回合按因果排；45–54 秒 88 分钟完整回合，不切碎；54–60 秒捧杯 + "下赛季见"。
+Triển khai cấu trúc: 0–3 giây cú sút phút 88 + thanh tỷ số "1:2"; 3–9 giây text card "Bị dẫn trước trong hiệp 1, Đội Xanh từng thua ở trận chung kết năm ngoái"; 9–45 giây ba pha bóng đầu xếp theo nhân quả; 45–54 giây trọn vẹn pha bóng phút 88, không cắt vụn; 54–60 giây nâng cúp + "Hẹn gặp lại mùa giải sau".
 
-最容易错的一处：开头放赛前合影。结果条必须先出，静音也看得出谁赢了。
+Chỗ dễ sai nhất: Mở đầu đặt ảnh chụp tập thể trước trận. Thanh kết quả bắt buộc phải ra trước, tắt tiếng vẫn nhìn ra được ai thắng.

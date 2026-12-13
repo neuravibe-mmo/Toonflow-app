@@ -1,109 +1,109 @@
-# 声音
+# Âm thanh
 
-S4 写进视频提示词的声音，和 S6 的配音、音效、配乐、字幕。表演上"话怎么说"不在本文。
+Âm thanh viết vào prompt video ở S4, cùng phần lồng tiếng, hiệu ứng âm thanh (SFX), nhạc nền (BGM) và phụ đề ở S6. Cách "nói lời thoại thế nào" về mặt diễn xuất không nằm trong tài liệu này.
 
-## 一、生成音频默认打开
+## 1. Tạo âm thanh mặc định được bật
 
-项目 `AGENTS.md` 的生产偏好默认打开视频的同遍音频。打开不等于不用写：提示词里照常写底噪、带秒数的声事件和"不要配乐"，不因为默认打开就省掉声音块。
+Tùy chọn sản xuất trong `AGENTS.md` của dự án mặc định bật âm thanh đồng bộ (cùng lượt) cho video. Bật không có nghĩa là không cần viết: trong prompt vẫn viết tiếng nền, các sự kiện âm thanh có mốc giây và "không có nhạc nền (BGM)", không vì mặc định bật mà lược bỏ khối âm thanh.
 
-只有唱歌镜临时关掉，且属失败处置，不是默认：模型唱不好，嘴对不上或拒演。先录好歌轨 → 这一镜关掉生成音频 → 嘴型按歌轨写 → 后期把歌轨铺上。
+Chỉ tắt tạm thời ở cảnh hát, và đó là biện pháp xử lý khi lỗi chứ không phải mặc định: model hát không tốt, không khớp khẩu hình hoặc từ chối diễn. Thu âm sẵn track bài hát trước → tắt tạo âm thanh ở cảnh này → viết khẩu hình theo track bài hát → hậu kỳ ghép track bài hát lên.
 
-关之前说清哪几镜关、为什么、关掉后这一段靠什么出声。
+Trước khi tắt phải nói rõ tắt ở những cảnh nào, tại sao, và sau khi tắt thì đoạn đó lấy âm thanh từ đâu.
 
-## 二、四层：底噪、事件、远近、收尾
+## 2. Bốn tầng: tiếng nền, sự kiện, xa gần, kết thúc
 
-一段声音要写得能逐项勾：
+Một đoạn âm thanh phải viết sao cho có thể tích chọn từng mục:
 
-- **底噪是声源清单**：日光灯电流、房间低频、屋顶雨声。写得出源，模型才填得满；写"安静"两个字，得到一层空。
-- **至少三个带秒数的声事件**，每个落到具体时刻，一条一个可听事件，分号隔开，顺序即时间序。
-- **远近三层**：远处走廊的脚步、中景椅子的轻响、贴身的呼吸。只写一层，声音就贴在脸上。
-- **全片只有一次"最响的一下"**，落在有动作的那一秒。
-- **收尾写声音怎么退**："所有声音退到只剩雨和呼吸"。
+- **Tiếng nền là danh sách nguồn âm**: tiếng dòng điện đèn huỳnh quang, tần số thấp trong phòng, tiếng mưa trên mái nhà. Viết ra được nguồn âm thì model mới lấp đầy được không gian; viết hai chữ "yên tĩnh" sẽ chỉ nhận được một lớp trống rỗng.
+- **Ít nhất ba sự kiện âm thanh có mốc giây**, mỗi sự kiện gắn vào một thời điểm cụ thể, mỗi mục một sự kiện nghe được, phân cách bằng dấu chấm phẩy, thứ tự chính là trình tự thời gian.
+- **Ba lớp xa gần**: tiếng bước chân ngoài hành lang ở xa, tiếng ghế khẽ kêu ở trung cảnh, hơi thở sát bên người. Chỉ viết một lớp thì âm thanh sẽ dính bệt ngay trước mặt.
+- **Toàn phim chỉ có một lần "tiếng lớn nhất"**, rơi đúng vào giây có hành động đó.
+- **Phần kết viết âm thanh rút đi thế nào**: "Mọi âm thanh rút xuống chỉ còn tiếng mưa và hơi thở".
 
-## 三、声画共用一根时钟
+## 3. Âm và hình dùng chung một đồng hồ
 
-声音的秒数和动作时间轴同源：滴水声写在 15.7 秒，画面就在 15.7 秒落水。两边对不上，观众听到的和看到的不是一件事。
+Số giây của âm thanh và trục thời gian hành động cùng một nguồn: tiếng nhỏ giọt viết ở giây 15.7 thì hình ảnh cũng rơi nước ở giây 15.7. Hai bên không khớp nhau thì thứ khán giả nghe và thứ khán giả thấy không phải cùng một việc.
 
-每段静默都要装进三种功能之一：**评估、决定、拒绝回答**（"这段静默是一次评估：他把回答咽回去，然后开口"）。装不上功能的静默直接剪掉，否则看起来就是掉帧。
+Mỗi khoảng lặng đều phải gán vào một trong ba chức năng: **đánh giá, quyết định, từ chối trả lời** ("Khoảng lặng này là một lần đánh giá: anh ta nuốt câu trả lời lại, rồi mới mở miệng"). Khoảng lặng không gán được chức năng thì cắt bỏ thẳng, nếu không trông sẽ như bị rớt khung hình.
 
-## 四、声音身份：一条音色块，逐镜不改
+## 4. Danh tính âm thanh: một khối âm sắc, giữ nguyên từng cảnh
 
-每个有台词的角色**有且只有一条音色块**，一两句，每一镜逐字相同。音高、口音、语速不许逐镜改——同一角色三场戏变声，观众立刻听出换了人。四项齐全：
+Mỗi nhân vật có lời thoại **có duy nhất một khối âm sắc**, dài một hai câu, giống hệt nhau từng chữ ở mỗi cảnh. Không được đổi cao độ, giọng địa phương hay tốc độ nói qua từng cảnh — cùng một nhân vật mà đổi giọng qua ba phân cảnh, khán giả nghe ra ngay là đổi người. Đủ bốn yếu tố:
 
 ```text
-［年龄］岁的［出身 / 口音］。［音高与音色］；［语速与说话方式］；［情绪特点，以及压力下怎么变］。
+[Tuổi] tuổi, [xuất thân / giọng địa phương]. [Cao độ và âm sắc]; [tốc độ nói và cách nói]; [đặc điểm cảm xúc, và thay đổi thế nào khi chịu áp lực].
 ```
 
-> 三十多岁的本地口音男声。声音偏低、略沙；说话慢，句尾常常收住不说完；平时压着情绪，被逼急了反而更轻、更慢。
+> Giọng nam địa phương ngoài ba mươi tuổi. Giọng hơi trầm, hơi khàn; nói chậm, cuối câu thường thu lại không nói hết; bình thường nén cảm xúc, bị dồn vào đường cùng lại nói càng nhẹ, càng chậm.
 
-分工：表演段写"说话在戏里怎么表现"（节奏变化、低语、说一半停住）；音色块锁"声音本身"，两者不打架。给台词加"愤怒地说"会和音色块冲突——情绪写进表演段，不改音色块。出场但不说话的角色不写音色块。
+Phân công: đoạn diễn xuất viết "cách nói được thể hiện thế nào trong cảnh diễn" (thay đổi nhịp điệu, thì thầm, nói nửa chừng thì dừng); khối âm sắc khóa "bản thân giọng nói", hai bên không đánh nhau. Thêm "nói một cách giận dữ" vào lời thoại sẽ xung đột với khối âm sắc — cảm xúc viết vào đoạn diễn xuất, không sửa khối âm sắc. Nhân vật xuất hiện nhưng không nói thì không viết khối âm sắc.
 
-## 五、对白纪律
+## 5. Kỷ luật đối thoại
 
-台词块写四个事实：**谁说、什么时间窗、谁闭嘴、混音怎么让路**。
+Khối lời thoại viết bốn sự thật: **ai nói, khung thời gian nào, ai ngậm miệng, mix âm nhường đường thế nào**.
 
-- 说话人与时间窗："甲（0.5–2.0 秒，画面左半）"。
-- **只念引号里那句**：逐字照剧本；台词之外只有呼吸与空间声。不写会多出剧本没有的"嘿""等等"。
-- **不说话的人嘴唇静止**，只有呼吸与眨眼，台词之间闭合。
-- 镜头一开始就说话的，在动作开始后 0.3 秒内起句（片段首尾各 0.5 秒的剪辑余量不算在内，所以一条片段的第一句台词最早落在 0.5–0.8 秒）；需要余韵的，台词前后各留 1 秒以上。前两秒全是动作，台词会被挤到后段截断。
-- **一镜一句**，一个说话人一个切分点，回答放进下一镜。抢话可以，关键词保持干净。
-- 混音写一句可执行的："环境声在台词下面让路；人声近、干净"，再从声场三选一：隔着门传来 / 贴着麦几乎没有房间感 / 带大空间的短回响。
-- 台词保留原语言和原文，不翻译、不显示成字幕、口型对齐。
-- 要带上一镜的台词做衔接，只作声音上下文，不点人名物名——点了就会被画出来。
+- Người nói và khung thời gian: "A (0.5–2.0 giây, nửa trái khung hình)".
+- **Chỉ đọc đúng câu trong dấu ngoặc kép**: từng chữ theo đúng kịch bản; ngoài lời thoại chỉ có hơi thở và âm thanh không gian. Không viết rõ thì model sẽ tự thêm những từ như "này", "chờ đã" không có trong kịch bản.
+- **Người không nói thì môi đứng yên**, chỉ có hơi thở và chớp mắt, khép môi giữa các câu thoại.
+- Cảnh vừa bắt đầu đã nói thì vào câu trong vòng 0.3 giây sau khi hành động bắt đầu (không tính phần dư dựng phim 0.5 giây ở đầu và cuối mỗi đoạn, nên câu thoại đầu tiên của một đoạn rơi sớm nhất vào 0.5–0.8 giây); cảnh cần dư âm thì chừa trước và sau lời thoại mỗi bên trên 1 giây. Hai giây đầu toàn là hành động thì lời thoại sẽ bị dồn ra đoạn sau và bị cắt cụt.
+- **Một cảnh một câu**, một người nói một điểm cắt, câu trả lời đẩy sang cảnh tiếp theo. Nói chen ngang có thể được, nhưng từ khóa phải giữ sạch sẽ.
+- Phần mix âm viết một câu thực thi được: "Âm thanh môi trường nhường đường bên dưới lời thoại; giọng người gần, sạch", rồi chọn một trong ba trường âm: truyền qua cánh cửa / sát mic hầu như không có cảm giác phòng / có độ vang ngắn của không gian lớn.
+- Lời thoại giữ nguyên ngôn ngữ gốc và nguyên văn, không dịch, không hiển thị thành phụ đề, khớp khẩu hình.
+- Cần mang lời thoại của cảnh trước sang để nối mạch thì chỉ dùng làm ngữ cảnh âm thanh, không gọi đích danh tên người tên vật — gọi ra là sẽ bị vẽ vào hình.
 
-## 六、配乐
+## 6. Nhạc nền (BGM)
 
-- **镜头提示词里默认不写配乐**，只写现场声与画内人声；配乐在 S6 统一铺，写"音乐后期添加"。
-- 画内有声源（收音机、街头乐手）时，把"有源声"和"配乐"分开写：有源声进声事件，配乐仍不写。
-- 配乐算本镜叙事（卡点、MV、歌词版）时，进项目层定曲目与节拍点，镜头里只写动作与节拍的对位，不让模型自己编曲。
-- 音乐来源、TTS 音色在项目 `AGENTS.md` 的生产偏好里定，没定就问。
+- **Trong prompt cảnh quay mặc định không viết nhạc nền (BGM)**, chỉ viết âm thanh hiện trường và giọng người trong khung hình; nhạc nền (BGM) sẽ được trải đồng bộ ở S6, viết "Âm nhạc thêm ở hậu kỳ".
+- Khi có nguồn phát âm thanh trong khung hình (đài radio, nhạc công đường phố), tách riêng "âm thanh có nguồn phát" và "nhạc nền (BGM)": âm thanh có nguồn phát đưa vào sự kiện âm thanh, nhạc nền (BGM) vẫn không viết.
+- Khi nhạc nền (BGM) tính là phần tự sự của cảnh này (bắt nhịp, MV, bản có lời bài hát), đưa vào tầng dự án để chốt bản nhạc và điểm nhịp, trong cảnh quay chỉ viết sự đối vị giữa hành động và nhịp điệu, không để model tự phối nhạc.
+- Nguồn nhạc, âm sắc TTS được định trong tùy chọn sản xuất của `AGENTS.md` dự án, chưa định thì phải hỏi.
 
-## 七、剧本声源标记怎么落成声音
+## 7. Ký hiệu nguồn âm trong kịch bản chuyển thành âm thanh thế nào
 
-| 剧本标记 | 提示词里怎么写 |
+| Ký hiệu kịch bản | Viết thế nào trong prompt |
 |---|---|
-| 角色台词 | 台词块：说话人、时间窗、原文；其他人嘴唇静止 |
-| `画外音` | 声明说话人不在画面里；画内可见角色嘴唇闭合 |
-| `旁白` / `心声` | 默认不进视频生成，S6 后期配；画面里人物嘴唇闭合 |
-| `书声` | 画面给文件或书信，声音后期配；不让模型自己念 |
-| `系统音` | 作为声事件写进时间轴（"3.2 秒广播提示音响起"） |
-| `画面字` | 进画面描述，引号内保留原文 |
+| Lời thoại nhân vật | Khối lời thoại: người nói, khung thời gian, nguyên văn; người khác môi đứng yên |
+| `画外音` (giọng ngoài hình / OS) | Khai báo người nói không có trong khung hình; nhân vật nhìn thấy trong khung hình khép môi |
+| `旁白` (lời dẫn / VO) / `心声` (tiếng lòng) | Mặc định không đưa vào tạo video, lồng ở hậu kỳ S6; nhân vật trong khung hình khép môi |
+| `书声` (giọng đọc văn bản/thư) | Hình ảnh quay tài liệu hoặc thư từ, âm thanh lồng ở hậu kỳ; không để model tự đọc |
+| `系统音` (âm thanh hệ thống) | Viết vào trục thời gian như một sự kiện âm thanh ("3.2 giây tiếng chuông thông báo phát thanh vang lên") |
+| `画面字` (chữ trên màn hình) | Đưa vào mô tả hình ảnh, trong dấu ngoặc kép giữ nguyên văn |
 
-## 八、可直接用的写法
+## 8. Cách viết dùng được ngay
 
-**音频块**（按材质逐条铺开，时间点按本镜实际写）：
+**Khối âm thanh** (trải từng dòng theo chất liệu, mốc thời gian viết theo thực tế của cảnh này):
 
 ```text
-底噪：屋顶的雨，木屋结构的低频，日光灯电流，远处狗叫两声又停。
-0.8 秒 风把窗纸推响一下；3.2 秒 远处有车碾过湿石；7.6 秒 屋檐的水线断开；
-12.0 秒 湿外套在椅背上摩擦；15.7 秒 一滴水砸进桌面水洼正中；
-21.4 秒 全片最响的一下：门被撞开。
-远近：远处街上的雨与人声，中景衣料与椅木，贴身的呼吸。
-收尾：所有声音退到只剩雨和呼吸。只有现场声与画内人声，音乐后期添加。
+Tiếng nền: tiếng mưa trên mái nhà, tần số thấp của kết cấu nhà gỗ, dòng điện đèn huỳnh quang, tiếng chó sủa từ xa hai tiếng rồi dừng.
+0.8 giây gió thổi giấy dán cửa sổ kêu sột soạt một tiếng; 3.2 giây có xe cán qua đá ướt ở đằng xa; 7.6 giây dòng nước mái hiên đứt đoạn;
+12.0 giây áo khoác ướt cọ vào lưng ghế; 15.7 giây một giọt nước rơi trúng giữa vũng nước trên mặt bàn;
+21.4 giây tiếng lớn nhất toàn phim: cánh cửa bị tông bật mở.
+Xa gần: tiếng mưa và tiếng người trên phố ở xa, tiếng vải áo và gỗ ghế ở trung cảnh, hơi thở sát bên người.
+Kết thúc: mọi âm thanh rút xuống chỉ còn tiếng mưa và hơi thở. Chỉ có âm thanh hiện trường và giọng người trong khung hình, âm nhạc thêm ở hậu kỳ.
 ```
 
-**收尾常量**（按本镜选一句，逐字粘贴）：
+**Hằng số kết thúc** (chọn một câu theo cảnh này, dán nguyên văn từng chữ):
 
-- 无对白、无音乐、仅现场环境声。
-- 除写好的台词外全部为现场同期声，音乐后期添加。
-- 台词之外没有人声。
+- Không đối thoại, không âm nhạc, chỉ có âm thanh môi trường hiện trường.
+- Ngoài những lời thoại đã viết sẵn, toàn bộ là âm thanh đồng bộ hiện trường, âm nhạc thêm ở hậu kỳ.
+- Ngoài lời thoại không có giọng người.
 
-## 九、S6：配音、音效、字幕
+## 9. S6: Lồng tiếng, hiệu ứng âm thanh (SFX), phụ đề
 
-- **配音先于口型**：用外部配音或 TTS 时，先定配音时长，再按语音节拍写动作时间轴；口型对不上就只重跑这一条，不整段重来。
-- 用原生音频时，S6 只补生成里没有的：旁白、心声、书声、配乐、补强的音效。
-- 音效给冲击点和规则触发点；全片响度统一，台词始终压在音乐和环境声之上。写实短剧以现场同期声和台词交锋为主，音效与配乐克制点在反转、冲突峰值或集尾切断处；漫剧更仰赖配音张力、情绪转折处的配乐切入与高频动作反应音效（心跳骤停、器物出鞘、定格重音）托住画面冲击，`心声` 与 `旁白` 混音时可拉开一点近麦或空间感以便一耳朵分清画内开口与内心独白。
-- 字幕避开画面底部与右侧边缘区域，不遮脸；剧情片的字幕只放台词，不放设定解释。
+- **Lồng tiếng đi trước khẩu hình**: khi dùng lồng tiếng ngoài hoặc TTS, chốt thời lượng lồng tiếng trước, rồi mới viết trục thời gian hành động theo nhịp giọng nói; khẩu hình không khớp thì chỉ chạy lại riêng đoạn này, không làm lại cả chuỗi.
+- Khi dùng âm thanh gốc, S6 chỉ bù những gì chưa có trong lúc tạo: `旁白` (lời dẫn), `心声` (tiếng lòng), `书声` (giọng đọc văn bản/thư), nhạc nền (BGM), hiệu ứng âm thanh (SFX) tăng cường.
+- Hiệu ứng âm thanh (SFX) đặt vào điểm va chạm và điểm kích hoạt quy tắc; độ lớn âm thanh toàn phim thống nhất, lời thoại luôn đè lên trên nhạc nền và âm thanh môi trường. Phim ngắn tả thực lấy âm thanh đồng bộ hiện trường và màn đối đáp lời thoại làm chủ đạo, SFX và nhạc nền tiết chế đặt ở cú lật, đỉnh cao xung đột hoặc điểm cắt cuối tập; phim truyện tranh (motion comic) dựa nhiều hơn vào sức căng lồng tiếng, nhạc nền cắt vào ở điểm chuyển cảm xúc và SFX phản ứng hành động tần suất cao (tim ngừng đập, vũ khí rút khỏi vỏ, trọng âm dừng hình) để nâng đỡ cú sốc thị giác; khi mix `心声` và `旁白` có thể kéo giãn một chút độ gần mic hoặc cảm giác không gian để vừa nghe đã phân biệt được lời nói mở miệng trong hình và độc thoại nội tâm.
+- Phụ đề tránh vùng cạnh dưới và cạnh phải của khung hình, không che mặt; phụ đề phim cốt truyện chỉ đặt lời thoại, không đặt giải thích thiết lập.
 
-## 十、常见失败
+## 10. Lỗi thường gặp
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 跨镜音色漂移 | 音色块被同义改写 | 音色块逐字冻结，换一个词就算失败 |
-| 跨镜环境声不匹配 | 每镜各写一套气氛 | 一条共享气氛，压在连续底噪上 |
-| 全片一层底噪、该响的地方一片安静 | 四层没写全 | 补声事件与远近三层 |
-| 不该说话的人嘴在动 | 没写其他人嘴唇静止 | 每个台词块写谁闭嘴 |
-| 多出一句没人写的话 | 让模型自由发挥 | "只念引号里那句" |
-| 台词被截断 | 开头堆了动作 | 0.3 秒内起句，或拆镜 |
-| 想要收音机却得到配乐 | 有源声与配乐没分开 | 有源声写进声事件，配乐写"后期添加" |
-| 嘴对空、拒演唱歌 | 模型不会唱 | 先录轨、关生成音频、锁嘴型、后期铺轨 |
+| Trôi âm sắc qua các cảnh | Khối âm sắc bị viết lại bằng từ đồng nghĩa | Đóng băng nguyên văn từng chữ khối âm sắc, đổi một từ cũng tính là lỗi |
+| Âm thanh môi trường giữa các cảnh không khớp | Mỗi cảnh tự viết một bộ không khí riêng | Một đoạn không khí dùng chung, đặt đè trên tiếng nền liên tục |
+| Cả phim chỉ có một lớp tiếng nền, chỗ cần vang lên lại im phăng phắc | Chưa viết đủ bốn tầng | Bổ sung sự kiện âm thanh và ba lớp xa gần |
+| Người không nên nói miệng lại mấp máy | Không viết người khác môi đứng yên | Mỗi khối lời thoại phải viết rõ ai ngậm miệng |
+| Dư ra một câu không ai viết | Để model tự do ứng biến | "Chỉ đọc đúng câu trong dấu ngoặc kép" |
+| Lời thoại bị cắt cụt | Phần đầu chất đống hành động | Vào câu trong vòng 0.3 giây, hoặc tách cảnh |
+| Muốn tiếng đài radio nhưng lại ra nhạc nền | Chưa tách riêng âm thanh có nguồn phát và nhạc nền | Âm thanh có nguồn phát viết vào sự kiện âm thanh, nhạc nền viết "thêm ở hậu kỳ" |
+| Miệng hát không khớp, từ chối diễn cảnh hát | Model không biết hát | Thu track trước, tắt tạo âm thanh, khóa khẩu hình, hậu kỳ ghép track |

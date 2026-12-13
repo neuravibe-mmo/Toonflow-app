@@ -1,136 +1,136 @@
-# 片头包装
+# Đóng gói phần mở đầu
 
-判据只有一条：**第二支片子拿去直接套，不用改一个像素。** 交付的是可复用资产：片头、logo 演绎、尾标、转场、角标。一次做好，后面每条片子都省一遍。
+Tiêu chí chỉ có một: **lấy ngay cho video thứ hai dùng trực tiếp mà không cần sửa một pixel nào.** Thứ bàn giao là tài sản tái sử dụng được: intro, diễn hoạt logo, outro, chuyển cảnh, nhãn góc (watermark/bug). Làm kỹ một lần, mọi video sau đều tiết kiệm được một lượt công.
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：品牌、栏目、账号、剧集的固定开场与收尾。
-- 不适用：一次性活动开场 → `documentariesAndEvents/eventOpening.md`；预告 → `trailer.md`；整片画风（在流程第二步定）；动态海报 → `animatedPoster.md`。
-- **一句话判据：换一支片子还能直接用吗？** 不能，就是在做作品，不是做资产。
+- Áp dụng: phần mở đầu và kết thúc cố định cho thương hiệu, chuyên mục, kênh tài khoản, sê-ri phim.
+- Không áp dụng: mở màn sự kiện làm một lần → `documentariesAndEvents/eventOpening.md`; trailer → `trailer.md`; phong cách hình ảnh toàn phim (chốt ở bước thứ hai của quy trình); poster động → `animatedPoster.md`.
+- **Tiêu chí một câu: đổi sang video khác có dùng trực tiếp được ngay không?** Không dùng được thì tức là đang làm một tác phẩm đơn lẻ, chứ không phải làm tài sản.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。
+Mỗi lần hỏi một câu.
 
-1. **有品牌规范吗？** logo 矢量、字体、色值、安全边距。——没有就先做一页"最小规范"（logo 最小尺寸、安全边距、主色三个值）。
-2. 用在哪几处：片头、片尾、转场、角标，还是都要？
-3. 要不要声音标识？多长？
-4. 要几种比例？有没有超宽？
-5. 谁能用、怎么用：要不要一份使用说明？
+1. **Có bộ quy chuẩn thương hiệu (brand guidelines) không?** File vector logo, phông chữ, mã màu, vùng an toàn (safe margin). —— Nếu chưa có thì làm trước một trang "quy chuẩn tối thiểu" (kích thước tối thiểu của logo, vùng an toàn, ba mã màu chủ đạo).
+2. Dùng ở những vị trí nào: intro, outro, chuyển cảnh, nhãn góc, hay dùng tất cả?
+3. Có cần nhận diện âm thanh (sonic logo) không? Dài bao nhiêu?
+4. Cần mấy tỷ lệ khung hình? Có bản siêu rộng không?
+5. Ai được phép dùng, dùng như thế nào: có cần một bản hướng dẫn sử dụng không?
 
-答不上来落保守值：片头 4 秒、尾标三档、横竖方三种比例、声音标识 ≤ 3 秒，说明可推翻。
+Nếu không trả lời được thì lấy giá trị bảo thủ: intro 4 giây, outro ba mức thời lượng, ba tỷ lệ ngang/dọc/vuông, nhận diện âm thanh ≤ 3 giây, và nói rõ là có thể điều chỉnh lại sau.
 
-## 三、规格
+## 3. Quy cách
 
-| 件 | 时长 | 用在哪 | 怎么做 |
+| Hạng mục | Thời lượng | Dùng ở đâu | Làm thế nào |
 |---|---|---|---|
-| 片头 | 4 秒 | 常规栏目、账号开场 | 材质底可生成，logo 矢量合成 |
-| 片头·形象片 | 8 秒 | 品牌形象片、发布会 | 上限 8 秒，再长观众就跳 |
-| 尾标·短版 | 1.5 秒 | 30 秒以内的社媒物料 | 短于生成下限，只用动效与矢量合成 |
-| 尾标·标准版 | 3 秒 | 超过 30 秒的视频 | 同上 |
-| 尾标·电影感版 | 5 秒 | 形象片、叙事内容、纪录片 | 材质可生成，logo 矢量合成 |
+| Intro | 4 giây | Chuyên mục thông thường, mở đầu kênh | Nền chất liệu có thể tạo sinh, logo ghép bằng file vector |
+| Intro · Phim hình ảnh | 8 giây | Phim hình ảnh thương hiệu, họp báo | Tối đa 8 giây, dài hơn nữa khán giả sẽ tua qua |
+| Outro · Bản ngắn | 1.5 giây | Tư liệu mạng xã hội dưới 30 giây | Ngắn hơn ngưỡng dưới của tạo sinh, chỉ dùng motion graphic và ghép vector |
+| Outro · Bản tiêu chuẩn | 3 giây | Video dài trên 30 giây | Như trên |
+| Outro · Bản điện ảnh | 5 giây | Phim hình ảnh, nội dung tự sự, phim tài liệu | Chất liệu có thể tạo sinh, logo ghép bằng file vector |
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 比例 | 横、竖、方三套各自重排 | 不裁边 |
-| 安全区 | 四边留 ≥ 5%，避开底部信息栏 | |
-| 声音标识 | ≤ 3 秒，单独一条音频 | 不与其他声音混 |
+| Tỷ lệ | Dàn trang lại riêng cho ba bộ ngang, dọc, vuông | Không cắt xén viền |
+| Vùng an toàn | Chừa bốn cạnh ≥ 5%, tránh thanh thông tin phía dưới | |
+| Nhận diện âm thanh | ≤ 3 giây, một track âm thanh riêng | Không trộn lẫn với các âm thanh khác |
 
-## 四、结构
+## 4. Cấu trúc
 
-片头：
+Intro:
 
-| 段落 | 占比 | 4 秒 | 8 秒 | 这一段要完成什么 |
+| Phân đoạn | Tỷ lệ | 4 giây | 8 giây | Đoạn này cần hoàn thành việc gì |
 |---|---|---|---|---|
-| 触发 | 0–10% | 0–0.4 秒 | 0–0.8 秒 | 一个动作或一个声音抓注意力，不是先出 logo |
-| 建立 | 10–60% | 0.4–2.4 秒 | 0.8–4.8 秒 | 图形从中心展开，带出品牌色与字体 |
-| 定格 | 60–85% | 2.4–3.4 秒 | 4.8–6.8 秒 | logo 完整出现，停住，让人看清 |
-| 收 | 85–100% | 3.4–4 秒 | 6.8–8 秒 | 留出与正片叠化的尾巴，不硬切黑 |
+| Kích hoạt | 0–10% | 0–0.4 giây | 0–0.8 giây | Một chuyển động hoặc một âm thanh để kéo sự chú ý, không hiện logo ngay lập tức |
+| Thiết lập | 10–60% | 0.4–2.4 giây | 0.8–4.8 giây | Hình khối mở ra từ tâm, kéo theo màu sắc thương hiệu và phông chữ |
+| Đứng hình | 60–85% | 2.4–3.4 giây | 4.8–6.8 giây | Logo xuất hiện đầy đủ, dừng lại để người xem nhìn rõ |
+| Thu về | 85–100% | 3.4–4 giây | 6.8–8 giây | Chừa đuôi để chuyển cảnh mờ chồng (dissolve) vào phim chính, không hard cut sang đen |
 
-尾标：出现 0–20%（logo 从品牌色或主视觉里浮现）→ 定格 20–80%（完全清晰，停够时间）→ 叠化 80–100%（与正片叠化，不留硬边）；1.5 / 3 / 5 秒三档按同一占比。
+Outro: Xuất hiện 0–20% (logo nổi lên từ màu thương hiệu hoặc hình ảnh chủ đạo) → Đứng hình 20–80% (rõ nét hoàn toàn, dừng đủ thời gian) → Mờ chồng 80–100% (chuyển cảnh mờ chồng với phim chính, không để cạnh cứng); ba mức 1.5 / 3 / 5 giây chia theo cùng tỷ lệ.
 
-四条硬约束：动画从中心起；声音标识与画面同帧；品牌专属转场一条片子里用一次，不反复叠；三档尾标一次做齐。
+Bốn ràng buộc cứng: hoạt ảnh bắt đầu từ tâm; nhận diện âm thanh khớp cùng khung hình với hình ảnh; chuyển cảnh riêng của thương hiệu chỉ dùng một lần trong một video, không lặp đi lặp lại; làm đủ cả ba mức outro trong một lần.
 
-## 五、资产清单
+## 5. Danh mục tài nguyên
 
-| 资产 | 要不要 | 合格标准 |
+| Tài nguyên | Có cần không | Tiêu chuẩn đạt |
 |---|---|---|
-| 品牌规范 | 必须 | logo 矢量（含单色版）、主辅色值、字体、最小尺寸与安全边距 |
-| 声音标识 | 必须 | ≤ 3 秒，单独音频 |
-| 模板工程 | 必须 | 可改字、可换色，交给客户也能改 |
-| 尺寸输出清单 | 必须 | 每个比例的文件名、时长、格式 |
-| 使用说明 | 必须 | 谁能用、怎么用、不能怎么改（拉伸、改色、加阴影） |
+| Quy chuẩn thương hiệu | Bắt buộc | File vector logo (gồm cả bản đơn sắc), mã màu chính phụ, phông chữ, kích thước tối thiểu và vùng an toàn |
+| Nhận diện âm thanh | Bắt buộc | ≤ 3 giây, âm thanh tách riêng |
+| Dự án mẫu (template project) | Bắt buộc | Đổi được chữ, đổi được màu, giao cho khách hàng vẫn tự sửa được |
+| Danh sách xuất file theo kích thước | Bắt buộc | Tên tệp, thời lượng, định dạng của từng tỷ lệ |
+| Hướng dẫn sử dụng | Bắt buộc | Ai dùng được, dùng thế nào, không được sửa thế nào (kéo giãn, đổi màu, đổ bóng) |
 
-片头基本不靠生成，靠动效。生成只做材质底（金属、纸、玻璃）与背景氛围，**不带任何文字或标识**——模型画的 logo 必错，最终 logo 一律矢量合成。
+Intro về cơ bản không dựa vào AI tạo sinh, mà dựa vào motion graphic (đồ họa chuyển động). Tạo sinh chỉ làm nền chất liệu (kim loại, giấy, thủy tinh) và không khí hậu cảnh, **không kèm bất kỳ chữ viết hay ký hiệu nào** —— logo do mô hình vẽ ra chắc chắn sai, logo cuối cùng luôn phải ghép từ file vector.
 
-## 六、方法论调用
+## 6. Tham chiếu phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、六 | 不写分镜，写逐帧表：第几帧 logo 到哪个位置、停几帧 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一 | 不做角色与场景板；做模板工程与三档时长的动效样式 |
-| S4 | [光与色](../../methods/lightingAndColor.md) 四、五、六；[表演与动作](../../methods/actingAndMovement.md) 十一；[提示词写法](../../methods/promptWriting.md) 二 | 材质片只写画风、光照、材质的物理行为；品牌色写成占比；材质片描述做成常量，跨片复用 |
-| S5 | [生成与返修](../../methods/generationAndRevision.md) 一 | 先做横版主版，做到能停住再派生其他比例 |
-| S6 | [声音](../../methods/sound.md) 三 | 声音标识对帧，误差 ≤ 1 帧 |
+| S1 | [Kịch bản và lời bình](../../methods/scriptsAndNarration.md) phần 1, 6 | Không viết phân cảnh (storyboard), mà viết bảng từng khung hình (frame-by-frame): khung hình thứ mấy logo tới vị trí nào, dừng mấy khung hình |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) phần 1 | Không làm bảng nhân vật và bối cảnh; làm dự án mẫu và kiểu chuyển động (motion style) cho ba mức thời lượng |
+| S4 | [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) phần 4, 5, 6; [Diễn xuất và chuyển động](../../methods/actingAndMovement.md) phần 11; [Cách viết prompt](../../methods/promptWriting.md) phần 2 | Clip chất liệu chỉ viết phong cách hình ảnh, ánh sáng, hành vi vật lý của chất liệu; màu thương hiệu viết thành tỷ lệ phần trăm; mô tả clip chất liệu làm thành hằng số để tái sử dụng xuyên suốt các video |
+| S5 | [Tạo sinh và chỉnh sửa](../../methods/generationAndRevision.md) phần 1 | Làm bản chính tỷ lệ ngang trước, làm đến mức dừng lại ổn thỏa rồi mới phái sinh sang các tỷ lệ khác |
+| S6 | [Âm thanh](../../methods/sound.md) phần 3 | Nhận diện âm thanh khớp theo khung hình, sai số ≤ 1 khung hình |
 
-画风文字在流程第二步冻结；同一个品牌只冻结一次，跨片复用。
+Văn bản mô tả phong cách hình ảnh được đóng băng ở bước thứ hai của quy trình; cùng một thương hiệu chỉ đóng băng một lần, tái sử dụng qua nhiều video.
 
-本类目用不上：故事与剧作、分段与装配、表演与动作的表演部分。
+Danh mục này không dùng tới: câu chuyện và kịch tác, chia đoạn và lắp ghép, phần diễn xuất trong mục diễn xuất và chuyển động.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 收规范（收不到先做最小规范）；定档位 | 规范 + 规格 |
-| S1 | 逐帧表 | 逐帧表 |
-| S2 | logo 矢量、字体、[声音](../../methods/sound.md)标识盘点 | 素材表 |
-| S3 | 模板工程与动效样式 | 样式 |
-| S4 | 材质与背景氛围提示词 | 材质提示词 |
-| S5 | 材质片生成 + 动效合成；横版主版 → 其他比例 | 各件各比例 |
-| S6 | [声音](../../methods/sound.md)标识对帧；响度对齐 | 带声版 |
-| S7 | 出透明底版与带底版；写使用说明；版本表登记 | 交付包 |
+| S0 | Thu thập quy chuẩn (chưa thu được thì làm quy chuẩn tối thiểu trước); chốt các mức thời lượng | Quy chuẩn + Quy cách |
+| S1 | Bảng từng khung hình | Bảng từng khung hình |
+| S2 | Kiểm kê file vector logo, phông chữ, nhận diện [âm thanh](../../methods/sound.md) | Bảng tư liệu |
+| S3 | Dự án mẫu và kiểu chuyển động | Bộ style |
+| S4 | Prompt chất liệu và không khí nền | Prompt chất liệu |
+| S5 | Tạo sinh clip chất liệu + ghép chuyển động; bản chính ngang → các tỷ lệ khác | Từng hạng mục theo từng tỷ lệ |
+| S6 | Khớp khung hình nhận diện [âm thanh](../../methods/sound.md); căn chỉnh độ lớn âm lượng (loudness) | Bản có tiếng |
+| S7 | Xuất bản nền trong suốt và bản có nền; viết hướng dẫn sử dụng; ghi vào bảng phiên bản | Gói bàn giao |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 片头 4 秒（形象片 8 秒），不超过 8 秒
-- [ ] 尾标三档都在
-- [ ] 三种比例单独排过版，logo 与字没被切
-- [ ] logo 没被拉伸、改色、加阴影，四边安全距 ≥ 5%
-- [ ] 声音标识与画面同帧
-- [ ] 透明底版叠在任何底色上都不脏边
-- [ ] 生成的材质片不带文字与标识；短尾标没有走生成
-- [ ] 附使用说明
+- [ ] Intro 4 giây (phim hình ảnh 8 giây), không vượt quá 8 giây
+- [ ] Có đủ cả ba mức outro
+- [ ] Ba tỷ lệ được dàn trang riêng biệt, logo và chữ không bị cắt mất
+- [ ] Logo không bị kéo giãn, đổi màu, đổ bóng, khoảng cách an toàn bốn cạnh ≥ 5%
+- [ ] Nhận diện âm thanh khớp cùng khung hình với hình ảnh
+- [ ] Bản nền trong suốt khi đặt lên bất kỳ màu nền nào cũng không bị bẩn viền
+- [ ] Clip chất liệu tạo sinh không chứa chữ viết và ký hiệu; outro ngắn không chạy qua AI tạo sinh
+- [ ] Có kèm hướng dẫn sử dụng
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| logo 被拉伸变形 | 没锁比例 | 锁比例，按安全区缩放 |
-| 动画抢过品牌本身 | 动作太多 | 减到 1–2 个动作，让 logo 停够时间 |
-| 只有一种比例 | 图省事 | 三种比例一次做齐 |
-| 声音比画面晚 | 没对帧 | 先定声音，再定画面收尾 |
-| 每支片子都要重做 | 没做模板 | 做成模板工程加使用说明 |
-| 角标和正片字幕打架 | 角标位置没避开字幕区 | 角标放在右上角，避开底部字幕与平台界面区 |
-| 换了一首配乐后声音标识被盖住 | 声音标识和配乐混在一条轨里 | 声音标识单独一轨，正片配乐在片头结束后再进 |
+| Logo bị kéo giãn biến dạng | Chưa khóa tỷ lệ | Khóa tỷ lệ, thu phóng theo vùng an toàn |
+| Chuyển động lấn át cả thương hiệu | Quá nhiều động tác | Giảm xuống còn 1–2 động tác, để logo dừng đủ thời gian |
+| Chỉ có một tỷ lệ khung hình | Làm cho xong chuyện | Làm đủ ba tỷ lệ trong một lần |
+| Âm thanh chậm hơn hình ảnh | Chưa khớp khung hình | Chốt âm thanh trước, rồi mới chốt phần kết của hình ảnh |
+| Video nào cũng phải làm lại từ đầu | Chưa làm template | Làm thành dự án mẫu kèm hướng dẫn sử dụng |
+| Nhãn góc đánh nhau với phụ đề phim chính | Vị trí nhãn góc chưa tránh vùng phụ đề | Đặt nhãn góc ở góc trên bên phải, tránh vùng phụ đề dưới đáy và giao diện nền tảng |
+| Đổi nhạc nền khác thì nhận diện âm thanh bị át mất | Nhận diện âm thanh và nhạc nền trộn chung một track | Tách nhận diện âm thanh ra một track riêng, nhạc nền phim chính chỉ vào sau khi intro kết thúc |
 
-## 十、示例
+## 10. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："我们做美食账号，想要一个每期都能用的片头。"
-- 落值：品牌规范：主色橙、辅色深灰；片头 4 秒 + 尾标三档；声音标识是 2.5 秒的下锅"滋啦"声；横、竖、方三种比例。
+- Yêu cầu: "Chúng tôi làm kênh ẩm thực, muốn có một intro dùng được cho mọi số."
+- Chốt thông số: Quy chuẩn thương hiệu: màu chính cam, màu phụ xám đậm; intro 4 giây + outro ba mức; nhận diện âm thanh là tiếng xèo xèo khi đồ ăn vào chảo dài 2.5 giây; ba tỷ lệ ngang, dọc, vuông.
 
-逐帧表（S1 的产物，4 秒 = 120 帧，按 30 帧每秒）：
+Bảng từng khung hình (đầu ra của S1, 4 giây = 120 khung hình, tính theo 30 khung hình/giây):
 
-| 帧 | 段落 | 发生什么 |
+| Khung hình | Phân đoạn | Chuyện gì xảy ra |
 |---|---|---|
-| 0–12 | 触发 | 声音标识第 0 帧起，画面中心一点火苗亮起 |
-| 12–72 | 建立 | 火苗从中心展开成一个橙色圆，栏目名逐字落位 |
-| 72–102 | 定格 | logo 完整停住 |
-| 102–120 | 收 | 圆缩小到右上角变成角标，与正片叠化 |
+| 0–12 | Kích hoạt | Nhận diện âm thanh bắt đầu ở khung hình thứ 0, chính giữa khung hình lóe lên một đốm lửa |
+| 12–72 | Thiết lập | Ngọn lửa bung ra từ tâm thành một vòng tròn màu cam, tên chuyên mục lần lượt rơi vào đúng vị trí |
+| 72–102 | Đứng hình | Logo dừng hẳn đầy đủ |
+| 102–120 | Thu về | Vòng tròn thu nhỏ lên góc trên bên phải biến thành nhãn góc, chuyển cảnh mờ chồng với phim chính |
 
-生成只做一条材质底：铸铁锅面的纹理特写，暖光从左上方来，画面里没有任何文字和标识；logo、栏目名、角标都是矢量合成。
+AI tạo sinh chỉ làm một clip nền chất liệu: cận cảnh bề mặt vân chảo gang, ánh sáng ấm chiếu từ phía trên bên trái, trong khung hình không có bất kỳ chữ viết hay ký hiệu nào; logo, tên chuyên mục, nhãn góc đều ghép bằng vector.
 
-最容易错的一处：让模型直接生成"带 logo 的片头"。字和 logo 一定会画错，只让模型出材质。
+Điểm dễ sai nhất: bảo mô hình tạo sinh trực tiếp ra "intro có sẵn logo". Chữ và logo chắc chắn sẽ vẽ sai, chỉ để mô hình xuất ra chất liệu nền.

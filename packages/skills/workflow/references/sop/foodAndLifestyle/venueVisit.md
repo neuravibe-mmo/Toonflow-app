@@ -1,124 +1,124 @@
-# 探店
+# Khám phá quán (Review tại điểm)
 
-替观众做一个决定：**这家店值不值得来、什么时候来、点什么、别点什么。** 先给判断，再给证据。判据：看完能说出人均多少、值不值得来、什么时候别来——缺一件就是空镜合集。
+Giúp khán giả đưa ra một quyết định: **quán này có đáng đến không, nên đến vào lúc nào, nên gọi món gì và đừng gọi món gì.** Đưa ra nhận định trước, rồi mới đưa bằng chứng. Tiêu chí đánh giá: xem xong phải nói được chi phí bình quân mỗi người là bao nhiêu, có đáng đi không, khi nào không nên đến — thiếu một yếu tố tức là chỉ là một tập hợp cảnh trống (empty shot).
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：到店实拍，餐饮、咖啡馆、面包店、小吃摊、新店首探与复访对比；45–90 秒。
-- 不适用：一道菜怎么做 → `cookingVideo.md`；厨具好不好用 → `productUnboxing.md`；城市与目的地为主体 → `promotionalVideos/cityTourism.md`；门店官方形象片 → `promotionalVideos/companyPromo.md`。
-- **一句话判据：有没有一个"只有到店才能拍到"的判断依据？** 分量、上菜速度、等位、真实价格。没有到店证据就是素材拼接。
+- Phù hợp: quay thực tế tại quán ăn, quán cà phê, tiệm bánh, quán ăn vặt đường phố, đi thử quán mới khai trương và quay lại kiểm chứng; thời lượng 45–90 giây.
+- Không phù hợp: hướng dẫn nấu một món ăn → `cookingVideo.md`; đánh giá dụng cụ nhà bếp dùng có tốt không → `productUnboxing.md`; lấy thành phố và điểm đến làm chủ thể → `promotionalVideos/cityTourism.md`; phim giới thiệu hình ảnh chính thức của cửa hàng → `promotionalVideos/companyPromo.md`.
+- **Tiêu chí gói gọn trong một câu: có tìm được một căn cứ đánh giá "chỉ đến tận quán mới quay được" hay không?** Định lượng món, tốc độ lên món, tình trạng xếp hàng chờ bàn, giá thực tế. Không có bằng chứng tại chỗ thì chỉ là video ghép cảnh.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc khi khởi động
 
-一次一个。
+Hỏi từng câu một.
 
-1. 一句话结论是什么？"人均 40，分量吓人"——第一句就要它。
-2. 人均、地址、营业时间、要不要等位？——四个数必须给。
-3. 最值得拍的 2–3 个点，分别对应什么画面？——想不出画面，这个点就不成立。
-4. 一个真实缺点是什么？——说不出缺点，先别拍。
+1. Kết luận tóm gọn trong một câu là gì? Ví dụ "40 nghìn một người, suất ăn nhiều đến choáng" — câu đầu tiên phải nói ngay điều này.
+2. Chi phí bình quân/người, địa chỉ, giờ mở cửa, có phải xếp hàng chờ không? — Bắt buộc phải cung cấp đủ 4 thông số này.
+3. 2–3 điểm đáng quay nhất là gì, và mỗi điểm tương ứng với khung hình nào? — Không hình dung ra được cảnh quay thì điểm đó không đạt.
+4. Một nhược điểm thực tế của quán là gì? — Không nêu được nhược điểm thì khoan hãy quay.
 
-答不上来落保守值：60 秒、必须有一个真实缺点，说明可推翻。
+Nếu chưa trả lời được, chốt mức an toàn: 60 giây, bắt buộc có một nhược điểm thực tế; ghi chú rõ có thể thay đổi.
 
-## 三、规格
+## III. Quy cách kỹ thuật
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 45–90 秒，60 秒基准 | |
-| 声音 | 现场声（环境、出锅、上菜）+ 口播 | 纯配乐空镜完播最差 |
-| 字幕 | 人均、地址、营业时间、招牌菜名；价目给全 | |
-| 真实性 | 菜品、分量、环境、价格与到店一致：不换盘、不补摆、不用别桌的菜 | |
+| Thời lượng | 45–90 giây, chuẩn 60 giây | |
+| Âm thanh | Âm thanh hiện trường (không gian quán, tiếng xào nấu, bưng món) + lời dẫn (VO/on-cam) | Video chỉ ghép cảnh trống với nhạc nền có tỷ lệ xem hết thấp nhất |
+| Phụ đề | Chi phí bình quân/người, địa chỉ, giờ mở cửa, tên món đặc trưng; hiển thị đầy đủ bảng giá | |
+| Tính chân thực | Món ăn, định lượng, không gian, giá cả phải đúng với thực tế tại quán: không tráo đĩa, không bày biện thêm đồ, không mượn món của bàn khác | |
 
-## 四、结构
+## IV. Cấu trúc
 
-60 秒基准；45 与 90 秒按同一占比：
+Chuẩn 60 giây; bản 45 giây và 90 giây chia theo cùng tỷ lệ:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 结论钩子 | 0–3 秒 | 0–5% | 直接抛判断或反差；不说"大家好""今天带大家来" |
-| 身份与场景 | 3–9 秒 | 5–15% | 品类 + 人均 + 场合；门头与环境 1–2 镜带过 |
-| 核心亮点 | 9–36 秒 | 15–60% | 2–3 个点，每点配一个可拍画面 |
-| 劝退 | 36–48 秒 | 60–80% | 一个真实缺点，说清"什么人别来" |
-| 行动 | 48–60 秒 | 80–100% | 几点去、点什么、怎么停车；不喊"快来打卡" |
+| Hook kết luận | 0–3 giây | 0–5% | Tung thẳng nhận định hoặc sự tương phản; không nói "Xin chào mọi người", "Hôm nay mình sẽ dẫn các bạn đến..." |
+| Định danh & bối cảnh | 3–9 giây | 5–15% | Phân khúc món + giá bình quân/người + dịp phù hợp; mặt tiền và không gian lướt qua 1–2 cảnh |
+| Điểm sáng cốt lõi | 9–36 giây | 15–60% | 2–3 điểm nổi bật, mỗi điểm đi kèm một cảnh quay thực tế |
+| Điểm khuyên tránh | 36–48 giây | 60–80% | Một nhược điểm thực tế, nói rõ "những ai không nên đến" |
+| Hành động | 48–60 giây | 80–100% | Mấy giờ nên đi, gọi món gì, gửi xe thế nào; không hô hào "mau tới check-in đi" |
 
-三条硬约束：前 8 秒不出现门头空镜和自我介绍；每个亮点配一个画面（"鱼是现捞的，端上来锅还在响"才是信息）；缺点要影响某类人。
+Ba ràng buộc cứng: 8 giây đầu không được chiếu cảnh trống mặt tiền và giới thiệu bản thân; mỗi điểm sáng phải gắn với một hình ảnh cụ thể ("cá bắt sống tại bể, bưng ra nồi vẫn còn sôi xèo xèo" mới là thông tin có giá trị); nhược điểm phải thực sự ảnh hưởng đến một nhóm đối tượng cụ thể.
 
-## 五、资产清单
+## V. Danh mục tài nguyên
 
-| 资产 | 要不要 | 说明 |
+| Tài nguyên | Bắt buộc không | Ghi chú |
 |---|---|---|
-| 门店外观 | 必须 | 门头、招牌、入口；不用别的时段冒充 |
-| 店内空间 | 必须 | 座位、吧台、动线；观众要判断"坐得下吗、吵不吵" |
-| 菜品 | 必须 | 上桌即拍 |
-| 价目表 | 必须 | 人均与招牌价的依据 |
-| 出镜人 | 必须 | 同一人、同一套衣服，跨集不换 |
-| 信息卡 | 必须 | 人均、地址、营业时间卡 |
+| Ngoại cảnh cửa hàng | Bắt buộc | Mặt tiền, biển hiệu, lối vào; không dùng cảnh quay ở khung giờ khác để đánh tráo |
+| Không gian bên trong | Bắt buộc | Chỗ ngồi, quầy pha chế/bếp, lối đi; giúp khán giả đánh giá "có đủ chỗ ngồi không, có ồn không" |
+| Món ăn | Bắt buộc | Quay ngay khi vừa bưng lên bàn |
+| Bảng giá / Menu | Bắt buộc | Căn cứ cho mức giá bình quân và giá món đặc trưng |
+| Người xuất hiện (Host) | Bắt buộc | Cùng một người, cùng một bộ trang phục, không thay đổi xuyên suốt một tập |
+| Thẻ thông tin (Info card) | Bắt buộc | Thẻ ghi chi phí bình quân/người, địa chỉ, giờ mở cửa |
 
-**实拍就是证据**：门店、菜品、环境一律实拍，不生成。生成只做封面、信息卡底图与示意转场。
+**Cảnh quay thật chính là bằng chứng**: mặt tiền, món ăn, không gian quán đều phải quay thực tế, không dùng AI tạo sinh. Khâu generate chỉ làm ảnh bìa, nền thẻ thông tin và cảnh chuyển tiếp minh họa.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách áp dụng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、三、四、八 | 产出"结论 + 2–3 个画面 + 一个缺点"；不写完整分镜 |
-| S2–S3 | — | 只做封面与信息卡；实拍就是参考，不做菜品板 |
-| S4 | — | 只写字卡、包装与示意镜；实拍段不写提示词 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 现场一次拍完：进门—上菜—试吃—结账，每点补一个特写 |
-| S6 | [声音](../../methods/sound.md) 二、九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 店内太吵就补录口播，保留环境声底；人均、地址、营业时间同屏 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) I, II, III, IV, VIII | Đầu ra gồm "kết luận + 2–3 cảnh quay + 1 nhược điểm"; không viết bảng phân cảnh (storyboard) chi tiết đầy đủ |
+| S2–S3 | — | Chỉ làm ảnh bìa và thẻ thông tin; ảnh/video quay thực tế là tham chiếu chuẩn, không lập bảng thiết kế món ăn |
+| S4 | — | Chỉ viết prompt cho thẻ chữ, đồ họa đóng gói (packaging) và cảnh minh họa; các đoạn quay thực tế không viết prompt |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Quay trọn gói một lần tại hiện trường: bước vào cửa — lên món — ăn thử — thanh toán, mỗi điểm bổ sung một cảnh cận (CU) |
+| S6 | [Âm thanh](../../methods/sound.md) II, IX; [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) VI | Nếu trong quán quá ồn thì thu âm lại lời dẫn (VO) và giữ lại lớp âm thanh môi trường nền; hiển thị chi phí bình quân, địa chỉ, giờ mở cửa trên cùng một màn hình |
 
-本类目用不上：故事与剧作、资产设计、表演与动作、分段与装配。
+Các phần không dùng cho thể loại này: cốt truyện và biên kịch, thiết kế tài nguyên, diễn xuất và chuyển động, phân đoạn và lắp ráp.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Công việc của thể loại này | Đầu ra |
 |---|---|---|
-| S0 | 定一句话结论与时长 | 规格 |
-| S1 | 结论句 + 画面清单 + 缺点 | 画面清单 |
-| S2 | 门店、菜品、价目、出镜人、信息卡 | 资产表 |
-| S3 | 封面与信息卡 | 图形资产 |
-| S4 | 字卡与示意镜提示词（可空） | — |
-| S5 | 到店实拍 + 剪辑 | 粗剪 |
-| S6 | 口播、环境声、信息字幕 | 混音版 |
-| S7 | 第八节清单；信息与菜单核对 | 成片 |
+| S0 | Chốt câu kết luận và thời lượng | Quy cách |
+| S1 | Câu kết luận + danh sách cảnh quay + nhược điểm | Danh sách cảnh quay |
+| S2 | Mặt tiền, món ăn, bảng giá, host, thẻ thông tin | Bảng tài nguyên |
+| S3 | Ảnh bìa và thẻ thông tin | Tài nguyên đồ họa |
+| S4 | Prompt cho thẻ chữ và cảnh minh họa (có thể bỏ trống) | — |
+| S5 | Quay thực tế tại quán + dựng phim | Bản dựng thô (rough cut) |
+| S6 | Lời dẫn, âm thanh hiện trường, phụ đề thông tin | Bản mix âm thanh |
+| S7 | Kiểm tra theo danh sách Mục VIII; đối chiếu thông tin với menu | Thành phẩm |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 时长 45–90 秒
-- [ ] 前 3 秒是判断或反差
-- [ ] 人均、地址、营业时间、招牌菜名上屏，与菜单核对过
-- [ ] 2–3 个亮点各有一个画面
-- [ ] 有一个具体缺点，说清什么人别来
-- [ ] 菜品、分量、环境、价格与到店一致
+- [ ] Thời lượng 45–90 giây
+- [ ] 3 giây đầu là nhận định hoặc sự tương phản
+- [ ] Chi phí bình quân/người, địa chỉ, giờ mở cửa, tên món đặc trưng hiển thị trên màn hình và đã đối chiếu với menu
+- [ ] Mỗi điểm trong 2–3 điểm sáng đều có một khung hình tương ứng
+- [ ] Có một nhược điểm cụ thể, nói rõ nhóm người nào không nên đến
+- [ ] Món ăn, định lượng, không gian, giá cả khớp với thực tế tại quán
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 前 8 秒就划走 | 门头空镜 + 自我介绍 | 第一句换成判断，门头压到 1 秒以内 |
-| 像软文 | 只夸不贬 | 补一个真实缺点和什么人别来 |
-| 亮点记不住 | 说了四个以上 | 砍到 2–3 个 |
-| 分量对不上 | 用了别桌的菜 | 上桌即拍，对不上就重拍 |
-| 信息错 | 人均、时间是估的 | 核对后再上屏 |
-| 人均算的是双人套餐 | 没说清口径 | 人均按一个人一顿正常点单算，并写清口径 |
-| 店里太暗拍得发黑 | 没补光又不敢提高感光 | 带一盏小补光灯，靠窗座位拍菜 |
+| Bị lướt qua ngay trong 8 giây đầu | Cảnh trống mặt tiền + tự giới thiệu bản thân | Đổi câu đầu thành nhận định trực diện, ép cảnh mặt tiền xuống dưới 1 giây |
+| Giống bài quảng cáo trá hình (PR) | Chỉ khen không chê | Bổ sung một nhược điểm có thật và nói rõ ai không nên đi |
+| Người xem không nhớ nổi điểm nổi bật | Liệt kê từ 4 điểm trở lên | Cắt gọn còn 2–3 điểm |
+| Định lượng món không khớp thực tế | Quay ké món của bàn khác | Quay ngay khi món bàn mình được bưng ra, sai lệch thì quay lại |
+| Sai thông tin | Giá bình quân, giờ giấc tự ước lượng | Đối chiếu lại trước khi đưa lên màn hình |
+| Giá bình quân tính theo combo 2 người | Không nói rõ cách tính | Tính theo suất ăn bình thường của một người một bữa và ghi rõ quy cách tính |
+| Trong quán quá tối, quay bị bệt đen | Không bù sáng và không dám tăng ISO | Mang theo một đèn trợ sáng nhỏ, chọn ngồi gần cửa sổ để quay món ăn |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写；店名和地址用"某"代替。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu; nội dung dự án viết theo thực tế; tên quán và địa chỉ thay bằng "X".
 
-- 需求："我常去的一家社区面馆，想做个探店。"
-- 落值：60 秒；人均 22 元、某路 × 号、6:00–14:00、中午排队约 30 分钟。
-- 结论句："人均 22，一碗牛肉面能吃到撑，但中午 12 点别去。"
+- Yêu cầu: "Tôi muốn làm một video review quán mì bình dân gần nhà mà tôi hay ăn."
+- Chốt thông số: 60 giây; bình quân 22 tệ/người, số × đường X, mở cửa 6:00–14:00, buổi trưa xếp hàng khoảng 30 phút.
+- Câu kết luận: "Bình quân 22 tệ một người, ăn một bát mì bò no căng bụng, nhưng đừng dại đến vào lúc 12 giờ trưa."
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Nội dung hiển thị |
 |---|---|---|
-| 0–3 秒 | 结论钩子 | 一碗面端上桌，牛肉盖满碗面；口播结论句 |
-| 3–9 秒 | 身份与场景 | 社区面馆、人均 22、适合一个人吃早午饭；门头 1 秒 |
-| 9–36 秒 | 核心亮点 | 后厨现切牛肉；汤锅里的骨头；加面免费，第二份端上来 |
-| 36–48 秒 | 劝退 | 12 点门口排队的人，店里只有风扇："怕热、赶时间的别中午来" |
-| 48–60 秒 | 行动 | "11 点前到，点大碗牛肉面，加面跟老板说一声" |
+| 0–3 giây | Hook kết luận | Một bát mì được bưng ra bàn, thịt bò phủ kín mặt bát; lời dẫn đọc câu kết luận |
+| 3–9 giây | Định danh & bối cảnh | Quán mì khu dân cư, bình quân 22 tệ, hợp ăn sáng/trưa một mình; cảnh mặt tiền 1 giây |
+| 9–36 giây | Điểm sáng cốt lõi | Bếp sau thái thịt bò tươi tại chỗ; nồi nước dùng hầm xương; thêm mì miễn phí, bát mì thêm được bưng ra |
+| 36–48 giây | Điểm khuyên tránh | Dòng người xếp hàng trước cửa lúc 12 giờ, trong quán chỉ có quạt máy: "Ai sợ nóng hoặc đang vội thì đừng đến buổi trưa" |
+| 48–60 giây | Hành động | "Đến trước 11 giờ, gọi bát mì bò tô lớn, muốn thêm mì thì gọi chủ quán một tiếng" |
 
-拍摄前问过老板和店员，排队的顾客拍背影。
+Trước khi quay đã hỏi xin phép chủ quán và nhân viên; khách đang xếp hàng chỉ quay từ phía sau lưng.
 
-最容易错的一处：只拍了牛肉面好看，没给"什么时候别来"。那个缺点才让人相信你说的人均和分量。
+Chỗ dễ sai nhất: chỉ mải quay bát mì bò trông ngon mắt mà quên nói "khi nào không nên đến". Chính nhược điểm đó mới khiến người xem tin vào mức giá và định lượng bạn chia sẻ.

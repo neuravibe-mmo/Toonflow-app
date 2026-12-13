@@ -1,211 +1,211 @@
-# 十二类叙事与视听方法
+# Mười hai thể loại phương pháp tự sự và nghe nhìn
 
-本文件融合各类型的导演规划与分镜表方法。先读通用使用规则，再完整读取已确认的主类型；类型融合时再读实际采用的辅助类型。每类方法都需转成具体集、场、镜头的决定，不能只把类型名贴进提示词。
+Tài liệu này tích hợp phương pháp lập kế hoạch đạo diễn và bảng phân cảnh của từng thể loại. Trước tiên hãy đọc các quy tắc sử dụng chung, sau đó đọc đầy đủ thể loại chính đã xác nhận; khi kết hợp thể loại thì đọc thêm các thể loại phụ thực tế áp dụng. Phương pháp của mỗi thể loại đều phải được chuyển hóa thành quyết định cụ thể cho từng tập, từng cảnh và từng cú máy, không được chỉ dán tên thể loại vào Prompt.
 
-## 使用与落画布
+## Sử dụng và đưa lên Canvas
 
-- 用户的故事、结局、画幅、情绪基调和确认记录优先。类型是方法选择，不是禁止混合、喜剧只能开心或仙侠不能甜蜜的边界。
-- 下文时长、固定机位比例、配乐覆盖和次数来自旧方法的节奏参考，均非当前模型规格。按单集长度、台词、表演、实际模型时长/镜头能力重新取舍。
-- 亚秒停顿、闪切、黑屏可作为表演或后期剪辑意图；模型不支持时不提交非法时长，也不凭空发明一个后期工具。
-- 连续运镜写清起幅、路线、沿途新增信息与落幅。多人交互或长镜头有一致性风险时先检查真实能力，保留剧情目的，再选择拆解、分段或后期实现。
-- “少配乐”“静默”需区分无音乐、只留环境音、彻底无声。声音计划写清来源和出入点，不假定生成模型一定能输出所有声部。下文配乐方法用于已有配乐要求或待确认提案，不擅自给未要求的项目新增音乐。
-- 反转允许真实局部与视点误导；幻觉、梦境、回忆有可辨标记。不能用客观画面造假、结尾临时添事实骗过观众。
-- 剧本画布的“叙事方法决策”记录：主/辅类型、离场感受、段落节拍、人物关系/知识变化、代表动作、声音意图和禁用方法。它与正式剧本文字分开。
-- 每集制作画布的“导演方案”承接这些决定；逐镜落实叙事目的、观众新增信息、景别构图与理由、动作/反应、运镜起落、时长依据、对白/声音和转场。按 [分镜表](../storyboardTable.md) 的七列保存可执行内容，设计理由写入其配套说明，不把这些知识维度变成另一套表格或工具字段。
-- 合并只解决重复信息，不能删掉有功能的反应、对切或留白；镜头少不等于叙事好。
+- Câu chuyện, cái kết, tỷ lệ khung hình, tông cảm xúc và biên bản xác nhận của người dùng được ưu tiên hàng đầu. Thể loại là lựa chọn phương pháp, không phải ranh giới cấm pha trộn, không phải quy định phim hài chỉ được vui vẻ hay tiên hiệp không được ngọt ngào.
+- Các thông số thời lượng, tỷ lệ góc máy cố định, độ phủ nhạc nền và số lần xuất hiện bên dưới chỉ là tham khảo nhịp điệu từ phương pháp cũ, hoàn toàn không phải thông số kỹ thuật của model hiện tại. Hãy cân nhắc chọn lọc lại dựa trên độ dài mỗi tập, lời thoại, diễn xuất, cũng như thời lượng/năng lực cú máy thực tế của model.
+- Khoảng dừng dưới một giây, cắt chớp (flash cut), màn hình đen có thể dùng làm ý đồ diễn xuất hoặc dựng hậu kỳ; khi model không hỗ trợ thì không gửi thời lượng không hợp lệ, cũng không tự bịa ra một công cụ hậu kỳ nào.
+- Chuyển động máy quay liên tục phải ghi rõ khung hình khởi đầu, lộ trình, thông tin mới xuất hiện dọc đường và khung hình kết thúc. Khi tương tác nhiều người hoặc cú máy dài (long take) có rủi ro về tính nhất quán, hãy kiểm tra năng lực thực tế trước, giữ nguyên mục đích kịch bản rồi mới chọn cách tách nhỏ, phân đoạn hoặc xử lý hậu kỳ.
+- "Ít nhạc nền" và "tĩnh lặng" cần phân biệt rõ giữa không nhạc nền, chỉ giữ âm thanh môi trường, và im bặt hoàn toàn. Kế hoạch âm thanh cần ghi rõ nguồn âm và điểm vào/ra, không mặc định rằng model tạo sinh chắc chắn xuất được toàn bộ các lớp âm thanh. Phương pháp nhạc nền dưới đây chỉ dùng cho các dự án đã có yêu cầu nhạc nền hoặc đề xuất chờ xác nhận, không tự ý thêm nhạc cho dự án không yêu cầu.
+- Cú lật (twist) cho phép dùng chi tiết cục bộ có thật và dẫn hướng sai theo điểm nhìn; ảo giác, giấc mơ, hồi ức phải có dấu hiệu nhận biết rõ ràng. Không được dùng khung hình khách quan để làm giả hoặc cuối phim mới bịa thêm sự thật để lừa khán giả.
+- "Quyết định phương pháp tự sự" trên Canvas kịch bản ghi lại: thể loại chính/phụ, cảm giác đọng lại sau khi xem, nhịp điệu phân đoạn, biến đổi quan hệ/tri thức nhân vật, hành động tiêu biểu, ý đồ âm thanh và phương pháp bị cấm. Phần này tách biệt với văn bản kịch bản chính thức.
+- "Phương án đạo diễn" trên Canvas sản xuất của mỗi tập sẽ kế thừa các quyết định này; cụ thể hóa theo từng cú máy: mục đích tự sự, thông tin mới cho khán giả, cỡ cảnh bố cục và lý do, hành động/phản ứng, điểm đầu/cuối chuyển động máy, căn cứ thời lượng, thoại/âm thanh và chuyển cảnh. Lưu nội dung thực thi được theo 7 cột của [Bảng phân cảnh](../storyboardTable.md), lý do thiết kế viết vào phần ghi chú đi kèm, không biến các chiều tri thức này thành một hệ thống bảng hay trường công cụ khác.
+- Việc gộp cảnh chỉ giải quyết thông tin trùng lặp, không được xóa bỏ phản ứng, cắt đối xứng hoặc khoảng lắng có chức năng; ít cú máy không đồng nghĩa với kể chuyện hay.
 
-## 甜宠言情
+## Ngôn tình ngọt sủng
 
-**内核与节拍。** 用克制的靠近表达关系增量：初见发现 → 暗恋克制 → 靠近又退缩 → 误会/分离 → 行动解开心结 → 更深的靠近/承诺。每轮推拉要改变理解或关系，不能恢复原状后重复。冷中给暖、疏中见密；高潮可以情绪更密而剪辑仍从容。
+**Cốt lõi và nhịp điệu.** Dùng sự tiến lại gần một cách tiết chế để thể hiện mức độ phát triển của mối quan hệ: gặp gỡ phát hiện → thầm mến kìm nén → lại gần rồi rụt lại → hiểu lầm/chia xa → hành động tháo gỡ nút thắt lòng → xích lại gần hơn/hứa hẹn. Mỗi lượt kéo-đẩy phải làm thay đổi sự thấu hiểu hoặc mối quan hệ, không được quay về nguyên trạng rồi lặp lại. Trong lạnh có ấm, trong xa cách thấy gắn bó; cao trào có thể đẩy cảm xúc dày đặc hơn nhưng dựng phim vẫn ung dung, từ tốn.
 
-**信息与表演。** 观众从偷看、想说又停、物件传递、手指接近、呼吸与身体距离读取情感。先写双方不知道或不敢表达什么，再写行动如何泄露。初期客套距离大，中期靠近但有物件/人群/犹豫阻隔，后期在已确认关系下消除距离。具体动作优于“很甜”。
+**Thông tin và diễn xuất.** Khán giả đọc được tình cảm qua ánh mắt nhìn trộm, muốn nói lại thôi, trao truyền đồ vật, ngón tay chạm khẽ gần nhau, nhịp thở và khoảng cách cơ thể. Trước tiên hãy viết rõ hai bên chưa biết điều gì hoặc không dám bộc lộ điều gì, sau đó mới viết hành động làm lộ tâm tư ra sao. Giai đoạn đầu giữ khoảng cách xã giao lớn; giai đoạn giữa tiến lại gần nhưng có vật cản/đám đông/sự do dự ngăn cách; giai đoạn sau xóa bỏ khoảng cách khi mối quan hệ đã được xác nhận. Hành động cụ thể luôn tốt hơn việc chỉ mô tả "rất ngọt".
 
-**镜头与空间。** 同场由半身到近景、特写再到必要大特写；帘、门、窗与前景层次表示隔阂，减少遮挡表示亲密。中心构图留给正式告白等仪式，平时用三分和关系同框。缓推表示靠近/注意力收窄，缓拉表示抽离；约60%静止是可选基调。远景承载孤独或共同空间，不能一律当废镜。
+**Cú máy và không gian.** Trong cùng một cảnh đi từ bán thân đến cận cảnh (MS/MCU), đặc tả (CU) rồi mới đến siêu đặc tả (ECU) khi cần thiết; rèm, cửa, cửa sổ và lớp tiền cảnh biểu thị sự ngăn cách, giảm bớt vật che chắn biểu thị sự thân mật. Bố cục trung tâm dành cho nghi thức như tỏ tình chính thức, bình thường dùng bố cục một phần ba và đặt hai nhân vật liên quan trong cùng khung hình. Đẩy máy chậm (dolly in chậm) biểu thị sự lại gần/thu hẹp sự chú ý, kéo máy chậm (dolly out chậm) biểu thị sự tách ra; khoảng 60% máy tĩnh là tông nền có thể cân nhắc. Viễn cảnh (WS/ELS) gánh vác cảm giác cô đơn hoặc không gian chung, tuyệt đối không đánh đồng thành cảnh thừa.
 
-**节奏、合并与转场。** 表情2–3秒、对白3–4秒、亮相3–5秒、远景4–6秒可作初排；无新信息的长停顿应缩短。定场1–2镜即可，能缓推同时引入人物就不拆三段；有持续动作与信息的长镜可参考≤12秒。场内硬切，跨场用一个环境/独处片段缓冲，大段情绪转换再用叠化或淡入淡出。
+**Nhịp điệu, gộp cảnh và chuyển cảnh.** Có thể sắp xếp sơ bộ biểu cảm 2–3 giây, lời thoại 3–4 giây, xuất hiện tạo dáng 3–5 giây, viễn cảnh 4–6 giây; các khoảng dừng dài không có thông tin mới nên rút ngắn. Thiết lập bối cảnh chỉ cần 1–2 cú máy, nếu có thể đẩy chậm đồng thời đưa nhân vật vào khung thì không tách làm ba đoạn; cú máy dài có hành động và thông tin liên tục có thể tham khảo mức ≤12 giây. Trong cùng cảnh dùng `hard cut`, chuyển giữa các cảnh dùng một đoạn môi trường/ở một mình làm bước đệm, chuyển biến cảm xúc lớn mới dùng hòa tan cảnh (dissolve) hoặc mờ dần vào/ra (fade in/out).
 
-**声音。** 初见、对视和转身可撤掉音乐只留环境音；按情绪段落确定一首基调，不逐场换曲。日常轻器乐，暗涌单一乐器低声，和解温暖渐入，暧昧用轻打击或拨弦表现心跳。旧配乐覆盖≤60%仅供留白规划，每场选1–2个可辨环境声。
+**Âm thanh.** Lúc mới gặp, nhìn nhau và quay lưng đi có thể rút nhạc chỉ giữ âm thanh môi trường; xác định một bản nhạc chủ đạo theo từng đoạn cảm xúc, không đổi nhạc theo từng cảnh. Đời thường dùng nhạc cụ nhẹ nhàng, sóng ngầm tình cảm dùng một nhạc cụ trầm đơn lẻ, lúc làm hòa thì nhạc ấm áp vào dần, lúc mập mờ dùng bộ gõ nhẹ hoặc tiếng gảy dây đàn thể hiện nhịp tim. Mức phủ nhạc nền cũ ≤60% chỉ để tham khảo quy hoạch khoảng lắng, mỗi cảnh chọn 1–2 âm thanh môi trường dễ nhận biết.
 
-**禁忌与输出。** 不靠连续快切或满配乐强推甜感，不滥用眼唇大特写。旧版把拥抱/接吻改成局部是生成限制下的选项，当前不得未经同意删改此类剧情。写入每场“关系从何状态到何状态、距离如何变化、关键反应何时被观众看见”，再由分镜落实完整动作或可行拆镜。
+**Điều cấm kỵ và đầu ra.** Không dựa vào cắt nhanh liên tục hay nhồi nhạc nền kín đặc để ép tạo cảm giác ngọt ngào, không lạm dụng siêu đặc tả (ECU) mắt và môi. Phiên bản cũ đổi cảnh ôm/hôn thành góc máy cục bộ là lựa chọn dưới giới hạn tạo sinh, hiện tại không được tự ý xóa sửa các tình tiết này khi chưa có sự đồng ý. Ghi rõ cho mỗi cảnh "quan hệ chuyển từ trạng thái nào sang trạng thái nào, khoảng cách thay đổi ra sao, phản ứng then chốt được khán giả nhìn thấy vào lúc nào", sau đó bảng phân cảnh sẽ cụ thể hóa thành hành động trọn vẹn hoặc cách tách cú máy khả thi.
 
-## 悬疑推理
+## Trinh thám hồi hộp
 
-**内核与节拍。** 正常表面出现裂缝 → 发现异常 → 调查 → 看似成立的解释 → 新证据推翻 → 回溯拼图。真相可分3–5层，释放一条有价值的信息后留下新的具体疑问；收紧—短松—更紧，不以一直不回答代替悬念。开篇尽早给可追问的异常，旧30秒可作短篇参考。
+**Cốt lõi và nhịp điệu.** Bề mặt bình thường xuất hiện vết nứt → phát hiện bất thường → điều tra → lời giải thích tưởng như hợp lý → bị bằng chứng mới lật ngược → truy ngược ghép mảnh sự thật. Chân tướng có thể chia 3–5 lớp, sau khi tung ra một thông tin có giá trị phải để lại câu hỏi cụ thể mới; siết chặt—nới ngắn—siết chặt hơn, không lấy việc mãi không trả lời làm sự hồi hộp. Mở đầu đưa ra bất thường có thể truy vấn càng sớm càng tốt, mốc 30 giây cũ có thể dùng tham khảo cho phim ngắn.
 
-**信息设计。** 每段列出事实、观众知道/误以为知道的事、角色所知与被遮挡信息。误导线索须有日常合理解释；重要证据至少“自然出现”与“揭示意义”两次。可用倒叙、插叙和并行视点，但每次跳时空有视觉/字幕等清晰标记。核心反转用道具状态、空间全貌或视点重释呈现，小信息可用对白。
+**Thiết kế thông tin.** Mỗi phân đoạn liệt kê sự thật, điều khán giả biết/tưởng rằng mình biết, điều nhân vật biết và thông tin bị che giấu. Manh mối gây hiểu lầm phải có lời giải thích hợp lý trong đời thường; bằng chứng quan trọng tối thiểu phải xuất hiện hai lần: "xuất hiện tự nhiên" và "tiết lộ ý nghĩa". Có thể dùng đảo ngược thời gian, xen kẽ mạch truyện và góc nhìn song song, nhưng mỗi lần nhảy không-thời gian phải có dấu hiệu thị giác/phụ đề rõ ràng. Cú lật cốt lõi thể hiện qua trạng thái đạo cụ, toàn cảnh không gian hoặc tái giải thích điểm nhìn (POV); thông tin nhỏ có thể dùng lời thoại.
 
-**表演与线索。** 可疑行为有日常外衣，如看表、擦手、折信；允许多种解释，不能每次配一个“坏人脸”。微表情和手指停顿是线索，不是一套必然测谎规律。关键动作一镜聚焦一到两项，避免多项杂动作淹没证据；未说完的话配有意义的沉默。
+**Diễn xuất và manh mối.** Hành vi khả nghi mang lớp vỏ đời thường, như xem đồng hồ, lau tay, gấp thư; cho phép nhiều cách lý giải, không thể lúc nào cũng gắn cho một "gương mặt kẻ xấu". Vi biểu cảm và sự khựng lại của ngón tay là manh mối, không phải quy luật máy phát hiện nói dối tuyệt đối. Hành động then chốt trong một cú máy chỉ tập trung một đến hai điểm, tránh nhiều động tác lộn xộn làm chìm bằng chứng; câu nói bỏ lửng đi kèm với sự im lặng có chủ đích.
 
-**镜头与构图。** 中景展示够多但藏关键局部；特写用于有理由的证据注意；全景揭示原来被遮住的全貌。线索可放边缘、前景和深焦背景，但必须真实可见。遮挡缓推是窥视，横移是搜索，缓拉是揭示，突然停镜是发现。荷兰角留给失序节点，中心或环绕用于审视/对峙，不把每镜都拍成异常。
+**Cú máy và bố cục.** Trung cảnh (MS) cho thấy đủ nhiều nhưng giấu đi phần cục bộ then chốt; đặc tả (CU) dùng để thu hút chú ý vào bằng chứng có lý do; toàn cảnh (WS) vén màn toàn bộ không gian vốn bị che khuất. Manh mối có thể đặt ở rìa khung, tiền cảnh và hậu cảnh lấy nét sâu, nhưng bắt buộc phải nhìn thấy thật sự. Đẩy chậm qua vật che chắn là rình mò, trượt ngang (track) là tìm kiếm, kéo chậm (pull back) là vén màn, dừng máy đột ngột là phát hiện. Góc nghiêng Hà Lan (Dutch angle) để dành cho nút thắt mất trật tự, bố cục trung tâm hoặc quay vòng (orbit) dùng cho thẩm vấn/đối chất, không biến mọi cú máy đều thành bất thường.
 
-**节奏与揭示。** 日常2–4秒；关键发现比日常多1–2秒；反转前4–5秒蓄压；揭示可1–1.5秒冲击或5–6秒缓揭。先角色反应后所见让观众等待，先观众看到后角色反应制造焦虑；选择后写明顺序。反转后留1–2镜消化。调查不盲目碎切，追逐才适合加速；闪回可用匹配动作/物件切入。
+**Nhịp điệu và tiết lộ.** Đời thường 2–4 giây; phát hiện then chốt nhiều hơn đời thường 1–2 giây; trước cú lật dồn nén áp lực 4–5 giây; màn tiết lộ có thể là cú sốc 1–1.5 giây hoặc hé mở chậm 5–6 giây. Cho phản ứng nhân vật trước rồi mới thấy sự việc khiến khán giả chờ đợi, cho khán giả thấy trước rồi mới đến phản ứng nhân vật tạo cảm giác lo âu; sau khi chọn phải ghi rõ trình tự. Sau cú lật chừa 1–2 cú máy để thẩm thấu. Quá trình điều tra không cắt vụn mù quáng, cảnh rượt đuổi mới phù hợp tăng tốc; hồi tưởng (flashback) có thể cắt vào bằng `match cut` hành động/đồ vật.
 
-**声音。** 日常配乐混入微弱不协调；调查用低声节奏或倒计时环境音；反转前抽音乐甚至静默。未知声源可误导，最终需有合理声源解释。关键场景写一个反常声音及其什么时候恢复/揭晓；旁白仅补必要推理，不代替证据。
+**Âm thanh.** Nhạc nền đời thường pha lẫn sự bất hòa âm nhẹ; điều tra dùng tiết tấu trầm thấp hoặc âm thanh môi trường dạng đếm ngược; trước cú lật rút sạch nhạc nền thậm chí im lặng. Nguồn âm chưa rõ có thể đánh lạc hướng, nhưng cuối cùng phải có lời giải thích hợp lý về nguồn phát. Cảnh then chốt ghi rõ một âm thanh bất thường cùng thời điểm nó bình thường trở lại/được giải mã; lời bình (VO) chỉ bổ sung suy luận cần thiết, không thay thế bằng chứng.
 
-**禁忌与输出。** 不用特写、超长停留或提示音给伏笔画箭头；不破坏道具位置连续性；不靠新增事实反转。创作决策节点保存“线索—初次出现—误读—兑现”，分镜表保存精确道具状态与揭示顺序；成片画面不贴“这是伏笔”的解释标签。
+**Điều cấm kỵ và đầu ra.** Không dùng đặc tả (CU), dừng khung siêu lâu hay âm báo hiệu để "vẽ mũi tên" chỉ vào chi tiết cài cắm; không phá vỡ tính liên tục vị trí đạo cụ; không dựa vào sự thật mới bịa thêm để lật kèo. Node quyết định sáng tác lưu "manh mối — lần đầu xuất hiện — hiểu sai — ứng nghiệm", bảng phân cảnh lưu chính xác trạng thái đạo cụ và trình tự tiết lộ; khung hình thành phẩm không dán nhãn giải thích kiểu "đây là chi tiết cài cắm".
 
-## 热血少年与动作
+## Thiếu niên nhiệt huyết và Hành động
 
-**内核与节拍。** 先建立为什么而战，再让危机和真正失败检验信念；每轮蓄力 → 临界 → 爆发 → 代价/喘息。低谷需有损失与反思，成长通过从躲闪到迎击、从倒下到再次站起来看见。高潮可叠主角站起、伙伴赶到、信念兑现三层，过度叠加会抵消力量。
+**Cốt lõi và nhịp điệu.** Trước hết xây dựng lý do chiến đấu, sau đó dùng khủng hoảng và thất bại thực sự để thử thách niềm tin; mỗi lượt đi theo: tích tụ lực → điểm tới hạn → bùng nổ → cái giá/khoảng thở. Giai đoạn chạm đáy phải có mất mát và tự vấn, sự trưởng thành được nhìn thấy qua việc từ né tránh chuyển sang nghênh chiến, từ gục ngã đến đứng dậy lần nữa. Cao trào có thể xếp chồng ba lớp: nhân vật chính đứng dậy, đồng đội kịp đến, niềm tin được đền đáp; nhưng xếp chồng quá mức sẽ triệt tiêu sức nặng.
 
-**信息与表演。** 战斗先给双方目标、能力差距与限制，让翻盘有可追溯的准备。代价用伤口、颤抖、疲惫和被破坏环境呈现；不是角色喊“我变强了”。伙伴用交换眼神、交付后背和主动承担风险建立信任；救援可按主角绝望 → 声音/光影入侵 → 揭示伙伴三拍。
+**Thông tin và diễn xuất.** Trước trận đấu đưa ra mục tiêu hai bên, chênh lệch năng lực và giới hạn để màn lật ngược có sự chuẩn bị truy vết được. Cái giá thể hiện bằng vết thương, sự run rẩy, kiệt sức và môi trường bị tàn phá; không phải nhân vật hét lên "tôi mạnh lên rồi". Đồng đội xây dựng lòng tin qua trao đổi ánh mắt, giao phó sau lưng và chủ động gánh rủi ro; cảnh giải cứu có thể đi theo ba nhịp: nhân vật chính tuyệt vọng → âm thanh/ánh sáng xâm nhập → lộ diện đồng đội.
 
-**镜头与攻防。** 低谷俯拍，站起或兑现仰拍；从俯到仰可在同场映射逆转。全景交代站位和攻防方向，中近景看动作，特写聚焦临界眼神/拳头；中心构图和环绕留给少数英雄时刻。攻—防—退—再攻有来回，最后一击按蓄力、出招、命中、结果四拍组织，不能全是命中特写。
+**Cú máy và công thủ.** Chạm đáy quay góc cao (high angle), đứng dậy hoặc đền đáp niềm tin quay góc thấp (low angle); chuyển từ góc cao xuống góc thấp trong cùng một cảnh có thể ánh xạ sự đảo ngược tình thế. Toàn cảnh (WS) bàn giao vị trí đứng và hướng công thủ, trung cận cảnh (MCU) xem động tác, đặc tả (CU) tập trung vào ánh mắt/nắm đấm tại điểm tới hạn; bố cục trung tâm và quay vòng (orbit) dành cho số ít khoảnh khắc anh hùng. Công—thủ—lùi—tái công phải có qua có lại, đòn cuối cùng tổ chức theo bốn nhịp: tụ lực, ra đòn, trúng đích, kết quả, không thể toàn là đặc tả (CU) trúng đòn.
 
-**节奏。** 蓄力4–5秒、必要升格约6–8秒；冲击1–1.5秒；日常2–4秒。慢长蓄力接快短爆发形成反差；平时保留日常温情/幽默喘息。快推传力量，跟拍传并肩与追击，横移传速度；可读性优先于晃动。连续退避再冲锋有充分空间信息时可合成长镜。
+**Nhịp điệu.** Tụ lực 4–5 giây, quay chậm (overcranking) khi cần thiết khoảng 6–8 giây; va chạm 1–1.5 giây; đời thường 2–4 giây. Tụ lực chậm dài nối với bùng nổ nhanh ngắn tạo sự tương phản; lúc bình thường giữ lại khoảng thở ấm áp/hài hước đời thường. Đẩy nhanh (push in nhanh) truyền tải sức mạnh, quay theo (follow shot) truyền tải sự sát cánh và truy đuổi, trượt ngang (track) truyền tải tốc độ; tính dễ đọc ưu tiên hơn độ rung lắc. Chuỗi động tác liên tiếp lùi né rồi xung phong khi có đủ thông tin không gian có thể gộp thành cú máy dài.
 
-**声音与台词。** 危机先撤音乐再给低声压力；爆发前3–5秒可只留呼吸/心跳，主题曲在临界动作切入。鼓点从稀到密映射蓄力，拳风、脚步、碎石等声层承载力度。信念宣言精选，站起可沉默；呐喊和环绕都留给少数真正兑现，不每招重复。
+**Âm thanh và lời thoại.** Khi khủng hoảng rút nhạc trước rồi đưa áp lực âm trầm; trước khi bùng nổ 3–5 giây có thể chỉ giữ tiếng thở/nhịp tim, nhạc chủ đề cắt vào đúng động tác tới hạn. Tiếng trống từ thưa đến dày ánh xạ quá trình tụ lực, các lớp âm tiếng gió đấm, bước chân, đá vỡ gánh vác uy lực. Tuyên ngôn niềm tin phải chọn lọc tinh gọn, lúc đứng dậy có thể im lặng; tiếng gào thét và góc quay vòng đều để dành cho số ít khoảnh khắc thực sự đền đáp niềm tin, không lặp lại ở mọi chiêu thức.
 
-**转场与禁忌。** 战斗内硬切，回忆短插只补当下信念，段落间环境镜头让情绪降下来。闪白/短黑屏是剪辑意图，按能力处理。禁止无理由升级、永远无代价获胜、只拍乱战不交代空间。写入每轮“差距—准备—失败/代价—选择—兑现”和分镜力量方向。
+**Chuyển cảnh và điều cấm kỵ.** Trong trận chiến dùng `hard cut`, hồi tưởng ngắn xen vào chỉ bổ sung niềm tin ở hiện tại, giữa các phân đoạn dùng cảnh môi trường để hạ nhiệt cảm xúc. Chớp trắng/màn hình đen ngắn là ý đồ dựng phim, xử lý theo năng lực thực tế. Cấm thăng cấp vô lý, thắng mãi không trả giá, chỉ quay đánh loạn xạ mà không làm rõ không gian. Ghi rõ mỗi lượt "chênh lệch — chuẩn bị — thất bại/cái giá — lựa chọn — ứng nghiệm" và phương hướng lực trong bảng phân cảnh.
 
-## 喜剧搞笑
+## Hài hước gây cười
 
-**内核与节拍。** 角色认真追求一个目标，性格碰撞和预期违背产生喜感。铺垫建立正常逻辑 → 小意外 → 补救更糟 → 误会连锁 → 失控 → 真情/回归 → 最后一记余包袱。荒诞必须有内部因果，角色越认真越有效，不能自己先替观众笑。
+**Cốt lõi và nhịp điệu.** Nhân vật theo đuổi nghiêm túc một mục tiêu, sự va chạm tính cách và phá vỡ kỳ vọng tạo ra tiếng cười. Dẫn dắt thiết lập logic bình thường → sự cố nhỏ → chữa cháy càng tệ hơn → chuỗi hiểu lầm → mất kiểm soát → chân tình/quay về → mảng miếng dư âm cuối cùng. Sự phi lý bắt buộc phải có nhân quả nội tại, nhân vật càng nghiêm túc càng hiệu quả, không được tự cười thay cho khán giả trước.
 
-**包袱与信息。** 三遍法则：第一次建模式，第二次强化，第三次改变；重复时第三遍必须有新差异。误会链写明A误解了什么、B如何误解其反应、第三人知道多少。尴尬可从自己出错、被人看到、补救失败到集体失控升级；不要把无关段子拼起来。
+**Mảng miếng hài và thông tin.** Quy tắc ba lần: lần thứ nhất dựng mô thức, lần thứ hai củng cố, lần thứ ba thay đổi; khi lặp lại thì lần thứ ba bắt buộc phải có điểm khác biệt mới. Chuỗi hiểu lầm phải ghi rõ A hiểu nhầm điều gì, B hiểu nhầm phản ứng của A ra sao, người thứ ba biết đến đâu. Sự ngượng ngùng có thể leo thang từ tự mình mắc lỗi, bị người khác nhìn thấy, chữa cháy thất bại cho đến mất kiểm soát tập thể; không được chắp vá các mẩu chuyện không liên quan.
 
-**表演与调度。** 写具象反差，如郑重其事地完成荒唐任务；为笑点保留旁观者。包袱后接反应，群戏可依次有惊呆、偷笑、假装没看见等不同反应；多人同时失控用全景让观众自行发现。真情段落露出角色脆弱或善意，别急着消解一切情感。
+**Diễn xuất và điều độ.** Viết ra sự tương phản cụ thể, chẳng hạn làm một việc hoang đường với thái độ cực kỳ trịnh trọng; giữ lại người quan sát cho điểm gây cười. Sau mảng miếng hài phải nối tiếp phản ứng, cảnh nhóm có thể lần lượt có các phản ứng khác nhau như sững sờ, cười trộm, giả vờ không thấy; nhiều người mất kiểm soát cùng lúc dùng toàn cảnh (WS) để khán giả tự phát hiện. Phân đoạn chân tình để lộ sự yếu đuối hoặc thiện ý của nhân vật, đừng vội triệt tiêu mọi cảm xúc.
 
-**镜头。** 全景给观众角色不知道的背景，中景承载性格互动，近景捕捉反应，特写短暂放大错误细节。约60%固定旁观可作基础；急推放大石化，甩镜揭示荒谬，缓推发现细节，失控时才跟拍。能一镜看到连锁失控就不拆碎；三遍相同构图第三次改变，形式也参与包袱。
+**Cú máy.** Toàn cảnh (WS) cấp cho khán giả bối cảnh mà nhân vật không biết, trung cảnh (MS) gánh vác tương tác tính cách, cận cảnh (MCU) bắt phản ứng, đặc tả (CU) phóng đại ngắn gọn chi tiết sai sót. Khoảng 60% máy tĩnh quan sát có thể làm nền tảng; đẩy gấp (crash zoom/dolly in nhanh) phóng đại trạng thái hóa đá, lia quét nhanh (whip pan) vạch trần sự hoang đường, đẩy chậm để phát hiện chi tiết, chỉ quay theo (follow shot) khi mất kiểm soát. Nếu một cú máy nhìn thấy được chuỗi mất kiểm soát thì không tách vụn; ba lần cùng bố cục thì lần thứ ba phải đổi, hình thức cũng tham gia vào mảng miếng hài.
 
-**节奏与剪辑。** 铺垫3–4秒、包袱1.5–2秒、反应2–3秒，笑点后可留1–2秒给消化。吐槽紧接上句，包袱前微停顿；旧“笑点间隔不超过60秒”仅用于检查喜感长时间缺席，不能破坏必要真情段。连锁失误可逐次缩短硬切；“绝不这样做”直接切到正在做、计划与灾难交替剪辑都能形成视觉包袱。
+**Nhịp điệu và dựng phim.** Dẫn dắt 3–4 giây, tung mảng miếng 1.5–2 giây, phản ứng 2–3 giây, sau điểm gây cười có thể chừa 1–2 giây để thẩm thấu. Màn đáp trả hài hước bám sát ngay câu trước, trước mảng miếng hài khựng nhẹ một nhịp; mốc "khoảng cách giữa các điểm cười không quá 60 giây" cũ chỉ dùng để kiểm tra xem sự hài hước có bị vắng mặt quá lâu không, không được phá hỏng phân đoạn chân tình cần thiết. Chuỗi sai lầm nối tiếp có thể rút ngắn dần bằng `hard cut`; câu "tuyệt đối không làm thế" cắt thẳng sang cảnh đang làm, hoặc dựng xen kẽ kế hoạch với thảm họa đều tạo thành mảng miếng thị giác.
 
-**声音。** 荒谬画面配正经音乐或继续正常环境音；极荒谬动作前突然全停形成反差。环境声可充当包袱：不合时宜的手机响、肚子叫；重复声音建立节拍，第三次打破。真情时撤配乐，避免每个包袱都加小丑音效和罐头笑声。
+**Âm thanh.** Hình ảnh hoang đường ghép với nhạc nghiêm túc hoặc tiếp tục âm thanh môi trường bình thường; trước hành động cực kỳ hoang đường đột ngột im bặt toàn bộ để tạo tương phản. Âm thanh môi trường có thể đóng vai mảng miếng hài: chuông điện thoại reo không đúng lúc, tiếng bụng kêu; âm thanh lặp lại tạo nhịp, lần thứ ba phá vỡ. Lúc chân tình thì rút nhạc nền, tránh gắn hiệu ứng chú hề và tiếng cười đóng hộp cho mọi mảng miếng.
 
-**禁忌与输出。** 铺垫未建立就抖包袱、包袱后没有反应、快推进剪断笑声、花哨运镜抢角色戏都应检查。写入“预期—打破点—反应者—消化空间—三遍变化”，由分镜落实信息差和精确节拍。
+**Điều cấm kỵ và đầu ra.** Cần kiểm tra các lỗi: chưa dựng xong dẫn dắt đã tung mảng miếng, sau mảng miếng không có phản ứng, đẩy cắt quá nhanh cắt ngang tiếng cười, chuyển động máy hoa mỹ cướp đất diễn của nhân vật. Ghi rõ "kỳ vọng — điểm phá vỡ — người phản ứng — khoảng trống thẩm thấu — biến đổi ba lần", bảng phân cảnh cụ thể hóa độ lệch thông tin và nhịp điệu chính xác.
 
-## 科幻末世
+## Khoa học viễn tưởng hậu tận thế
 
-**内核与节拍。** 生存危机 → 寻找资源/庇护 → 信任试探 → 短暂微光 → 更大代价 → 道德选择 → 带伤继续。每次行动有资源成本；信任从试探、合作到更高赌注的背叛或坚守。结尾可以仅获得继续走的可能，不强制世界恢复正常。
+**Cốt lõi và nhịp điệu.** Khủng hoảng sinh tồn → tìm kiếm tài nguyên/nơi trú ẩn → thử thách lòng tin → tia sáng mong manh ngắn ngủi → cái giá lớn hơn → lựa chọn đạo đức → mang thương tích tiếp tục bước đi. Mỗi hành động đều có chi phí tài nguyên; lòng tin đi từ thăm dò, hợp tác đến phản bội hoặc giữ vững ở mức đánh cược cao hơn. Kết thúc có thể chỉ giành được khả năng đi tiếp, không ép buộc thế giới khôi phục bình thường.
 
-**信息释放。** 用文明残物代替设定演讲：家庭照片、废校车、失效设备和寻人启事说明曾经的生活。近期末日保留刚离开的痕迹，中期锈蚀与杂草，远期坍塌与植被覆盖；环境衰败程度保持时间一致。每次到达地点同时给资源、威胁、出口信息，环境也是敌人。
+**Nhả thông tin.** Dùng tàn tích văn minh thay cho diễn thuyết thiết lập bối cảnh: ảnh gia đình, xe buýt trường học bỏ hoang, thiết bị hỏng và tờ rơi tìm người nói lên cuộc sống trước kia. Hậu tận thế giai đoạn gần giữ dấu vết mới rời đi, giai đoạn trung bình là rỉ sét và cỏ dại, giai đoạn xa là đổ nát và thực vật phủ kín; mức độ suy tàn của môi trường phải nhất quán theo thời gian. Mỗi lần đến một địa điểm phải đồng thời cung cấp thông tin về tài nguyên, mối đe dọa và lối thoát, môi trường cũng là kẻ thù.
 
-**行为与抉择。** 搜索用扫描空间 → 靠近目标 → 检查物品 → 有/无结果；争夺资源同时给对方恐惧和自己犹豫，避免只拍抢夺。道德抉择三拍：处境全景、人物挣扎、实际选择。牺牲用最后对视、走向危险、留下者反应；微小善意贵在代价清楚。
+**Hành vi và lựa chọn.** Tìm kiếm đi theo: quét không gian → tiếp cận mục tiêu → kiểm tra vật phẩm → có/không có kết quả; tranh giành tài nguyên đồng thời thể hiện nỗi sợ của đối phương và sự do dự của bản thân, tránh chỉ quay cảnh cướp đoạt. Lựa chọn đạo đức gồm ba nhịp: toàn cảnh tình thế, sự giằng xé của nhân vật, lựa chọn thực tế. Sự hy sinh thể hiện qua ánh nhìn cuối cùng, bước về phía nguy hiểm, phản ứng của người ở lại; thiện ý nhỏ bé quý ở chỗ cái giá phải rõ ràng.
 
-**镜头。** 废墟远景与微小人影表现文明尺度；狭窄通道、前景残骸和倾斜空间表现压力；特写看龟裂嘴唇、脏手、最后一口水。设备中景给全貌再特写损坏细节，遗物大特写慎用。微手持随危险程度增减，缓移搜索，快推危机，缓拉从细节揭开荒芜；清晰地理优先于混乱感。
+**Cú máy.** Viễn cảnh (ELS/WS) phế tích với bóng người nhỏ bé thể hiện quy mô văn minh; hành lang hẹp, mảnh vỡ tiền cảnh và không gian nghiêng thể hiện áp lực; đặc tả (CU) soi đôi môi nứt nẻ, bàn tay lấm lem, ngụm nước cuối cùng. Thiết bị quay trung cảnh (MS) lấy toàn diện rồi đặc tả (CU) chi tiết hư hỏng, hạn chế lạm dụng siêu đặc tả (ECU) di vật. Cầm tay nhẹ (handheld nhẹ) tăng giảm theo mức độ nguy hiểm, di chuyển chậm để tìm kiếm, đẩy nhanh khi gặp khủng hoảng, kéo chậm từ chi tiết để mở ra sự hoang tàn; tính rõ ràng của địa lý ưu tiên hơn cảm giác hỗn loạn.
 
-**节奏与转场。** 废墟5–6秒、生存行动2–4秒、危机1.5–2秒、道德抉择4–5秒；探索长镜可参考8–10秒并持续新增空间信息。荒原行走是段落呼吸，可几镜无对白配乐，但仍给迁移/状态变化。场内硬切，跨场可用废墟片段、信号干扰或同地点衰变对比；回忆文明用更明亮质感与当下区分。
+**Nhịp điệu và chuyển cảnh.** Phế tích 5–6 giây, hành động sinh tồn 2–4 giây, khủng hoảng 1.5–2 giây, lựa chọn đạo đức 4–5 giây; cú máy dài thám hiểm có thể tham khảo 8–10 giây và liên tục bổ sung thông tin không gian. Bước đi trên vùng hoang nguyên là khoảng thở của phân đoạn, có thể vài cú máy không thoại không nhạc nền, nhưng vẫn phải cho thấy sự dịch chuyển/biến đổi trạng thái. Trong cảnh dùng `hard cut`, chuyển cảnh có thể dùng đoạn phế tích, nhiễu tín hiệu hoặc đối chiếu sự suy tàn tại cùng một địa điểm; hồi ức về văn minh dùng chất cảm tươi sáng hơn để phân biệt với hiện tại.
 
-**声音。** 缺失本应存在的城市/机器声音表现消亡；风、金属、漏气、无信号广播和间歇报警构成稀疏音景。决定是否抛弃同伴时撤配乐，只留呼吸环境声；希望微光才让单一温暖器乐进入。旧配乐≤30%提示克制，不要求机械计时。
+**Âm thanh.** Sự vắng mặt của âm thanh đô thị/máy móc vốn dĩ phải tồn tại biểu thị sự diệt vong; tiếng gió, kim loại, rò khí, sóng phát thanh mất tín hiệu và tiếng còi báo động ngắt quãng tạo nên bối cảnh âm thanh thưa thớt. Lúc quyết định có bỏ rơi đồng đội hay không thì rút nhạc nền, chỉ giữ tiếng thở và âm thanh môi trường; khi có tia hy vọng mới cho một nhạc cụ ấm áp đơn lẻ đi vào. Mức nhạc nền cũ ≤30% nhắc nhở sự tiết chế, không yêu cầu đong đếm máy móc.
 
-**禁忌与输出。** 不让资源无限补充、伤势无故消失，不用角色长谈解释整个灾变，也不用无意义废墟空镜凑氛围。写入每段“资源余量/成本—威胁—信任变化—道德代价—微光”和环境时间状态。
+**Điều cấm kỵ và đầu ra.** Không để tài nguyên tự bổ sung vô hạn, vết thương tự biến mất vô cớ, không dùng thoại dài để giải thích cả thảm họa, cũng không dùng cảnh trống phế tích vô nghĩa để câu giờ không khí. Ghi rõ cho mỗi đoạn "lượng tài nguyên còn lại/chi phí — mối đe dọa — biến đổi lòng tin — cái giá đạo đức — tia sáng nhỏ" và trạng thái thời gian của môi trường.
 
-## 都市职场
+## Đô thị công sở
 
-**内核与节拍。** 用利益链推动行为：升职、保位、预算、专业信誉和安全感。占优 → 对手借事件反击 → 被动 → 找突破 → 小胜/小败 → 新代价；关键转折落实到邮件、泄密、资源决定等具体事件。中间有阶段结果，结尾保留关系或原则的代价，避免无成本逆袭。
+**Cốt lõi và nhịp điệu.** Dùng chuỗi lợi ích thúc đẩy hành vi: thăng chức, giữ vị trí, ngân sách, uy tín chuyên môn và cảm giác an toàn. Chiếm ưu thế → đối thủ mượn sự kiện phản công → bị động → tìm đột phá → thắng nhỏ/thua nhỏ → cái giá mới; bước ngoặt then chốt phải rơi vào các sự kiện cụ thể như email, rò rỉ thông tin, quyết định phân bổ nguồn lực. Giữa chừng có kết quả từng giai đoạn, kết thúc giữ lại cái giá về quan hệ hoặc nguyên tắc, tránh mô-típ lội ngược dòng không mất gì.
 
-**信息与表演。** 写谁掌握什么、抄送给谁、公开话与真实意图差在哪里。观众先知背叛会焦虑，跟主角同知会共情，按场选择。会议微笑、按笔帽、签字犹豫、洗手间深呼吸体现压力；独处与通勤是卸下面具和切换角色的叙事，不只是过场。
+**Thông tin và diễn xuất.** Viết rõ ai nắm giữ thông tin gì, CC cho ai, lời nói công khai khác với ý đồ thực sự ở chỗ nào. Khán giả biết trước sự phản bội sẽ thấy lo âu, biết cùng lúc với nhân vật chính sẽ đồng cảm, tùy từng cảnh mà lựa chọn. Nụ cười trong phòng họp, bấm nắp bút, ngập ngừng khi ký tên, hít sâu trong nhà vệ sinh thể hiện áp lực; ở một mình và đi làm về là phần tự sự cởi bỏ mặt nạ và chuyển đổi vai trò, không đơn thuần là cảnh chuyển tiếp.
 
-**空间与镜头。** 主位、门边、独立办公室/开放工位、玻璃与隔板体现权力。中景保留正式社交距离，近景意味着信任或压迫，特写揭露微表情。上级靠近/下属退让、同盟并肩/对手隔桌都须由剧情支持。会议从全景到对抗近景，关键潜台词接听者反应；群体发言不必逐人切镜。
+**Không gian và cú máy.** Ghế chủ tọa, mép cửa, phòng làm việc riêng/bàn làm việc mở, kính và vách ngăn thể hiện quyền lực. Trung cảnh (MS) giữ khoảng cách xã giao chính thức, cận cảnh (MCU) hàm ý sự tin tưởng hoặc chèn ép, đặc tả (CU) bóc trần vi biểu cảm. Cấp trên tiến lại/cấp dưới lùi bước, đồng minh sóng vai/đối thủ ngồi cách bàn đều phải có kịch bản chống lưng. Cuộc họp đi từ toàn cảnh (WS) đến cận cảnh đối đầu, ẩn ý lời thoại then chốt nối tiếp bằng phản ứng người nghe; phát biểu tập thể không nhất thiết cắt từng người một.
 
-**运镜与节奏。** 约65%固定可作冷静观察基调，走动用极微手持；缓推审视、缓拉孤立、横移呈群体关系。对白2–4秒，沉默博弈3–4秒，日常碎片1.5–2秒，独处4–5秒；镜头是否延长由信息变化判断。能横移兼顾说话与反应可合镜，不能因此抹掉关键攻防。
+**Chuyển động máy và nhịp điệu.** Khoảng 65% máy tĩnh tạo tông quan sát điềm tĩnh, khi đi lại dùng cầm tay cực nhẹ; đẩy chậm để dò xét, kéo chậm để cô lập, trượt ngang (track) thể hiện quan hệ tập thể. Lời thoại 2–4 giây, đấu trí im lặng 3–4 giây, mảnh ghép đời thường 1.5–2 giây, ở một mình 4–5 giây; có kéo dài cú máy hay không quyết định bằng sự thay đổi thông tin. Nếu trượt ngang bao quát được cả người nói lẫn phản ứng thì có thể gộp cảnh, nhưng không được vì thế mà xóa bỏ thế công thủ then chốt.
 
-**声音与转场。** 键盘、空调、翻纸、咖啡机、电梯、消息震动给空间身份；关键会议撤配乐，让沉默施压。音乐多为低声底噪或克制器乐，旧覆盖≤40%是参考。日常用闹钟—通勤—打卡—加班蒙太奇，办公室硬切安静的家表现割裂，手机新消息可触发下段；大跨度用明确时间线索。
+**Âm thanh và chuyển cảnh.** Tiếng bàn phím, điều hòa, lật giấy, máy pha cà phê, thang máy, rung thông báo tin nhắn định danh cho không gian; cuộc họp then chốt rút nhạc nền để sự im lặng gây áp lực. Âm nhạc chủ yếu là nền âm trầm hoặc nhạc cụ tiết chế, độ phủ cũ ≤40% là mức tham khảo. Đời thường dùng montage đồng hồ báo thức — đi làm — chấm công — tăng ca; cắt `hard cut` từ văn phòng sang căn nhà tĩnh lặng biểu thị sự đứt gãy; tin nhắn mới trên điện thoại có thể kích hoạt phân đoạn tiếp theo; bước nhảy thời gian lớn dùng manh mối thời gian rõ ràng.
 
-**台词与禁忌。** 台词可礼貌地拒绝/试探，但听者反应须能帮助理解；重要问话后的沉默标明施压者。少旁白解释心理，避免行业细节失真、把所有斗争写成吵架、把职场拍成励志广告。写入“利益动机—信息权限—权力位置—表里意图—代价”，让每场变化可追溯。
+**Lời thoại và điều cấm kỵ.** Lời thoại có thể từ chối/thăm dò một cách lịch sự, nhưng phản ứng người nghe phải giúp khán giả hiểu; sự im lặng sau câu hỏi quan trọng chỉ rõ người đang gây áp lực. Ít dùng lời bình (VO) giải thích tâm lý, tránh sai lệch chi tiết chuyên ngành, tránh biến mọi cuộc đấu thành cãi vã, tránh quay phim công sở thành quảng cáo truyền cảm hứng. Ghi rõ "động cơ lợi ích — quyền hạn thông tin — vị thế quyền lực — ý đồ trong ngoài — cái giá", để mỗi biến đổi trong cảnh đều truy vết được.
 
-## 古风仙侠
+## Cổ phong tiên hiệp
 
-**内核与节拍。** 天道/责任与个人情感相冲突；宿命是选择的起点。预言或旧因 → 修行与羁绊 → 心劫 → 身劫 → 天劫/终极选择 → 新领悟。每次领悟要改变行动和代价，不能只升级战力。前世、今生、来世可形成因果层，但必须与已确认原作相符。
+**Cốt lõi và nhịp điệu.** Thiên đạo/trách nhiệm xung đột với tình cảm cá nhân; số mệnh là điểm khởi đầu của lựa chọn. Lời tiên tri hoặc nhân quả cũ → tu hành và ràng buộc tình cảm → tâm kiếp → thân kiếp → thiên kiếp/lựa chọn tối hậu → lĩnh ngộ mới. Mỗi lần lĩnh ngộ phải làm thay đổi hành động và cái giá, không thể chỉ tăng cấp chiến lực. Tiền kiếp, kim sinh, lai thế có thể tạo thành các tầng nhân quả, nhưng bắt buộc phải khớp với nguyên tác đã xác nhận.
 
-**信息与表演。** 预言、天象、信物和旧记忆分次出现，观众等待它们怎样兑现；师徒赠物、道侣默契、宿敌对视比长篇解释更有力。角色面对宿命选择接受或抗争，行为体现从执念到放下、从求仙到问心。诗化意象要落成可见物理变化，不能只有抽象词。
+**Thông tin và diễn xuất.** Lời tiên tri, thiên tượng, tín vật và ký ức cũ xuất hiện theo từng đợt, khán giả chờ đợi xem chúng ứng nghiệm thế nào; sư đồ tặng vật, đạo lữ ăn ý, túc địch nhìn nhau có sức nặng hơn lời giải thích dài dòng. Nhân vật đối diện số mệnh chọn chấp nhận hay phản kháng, hành vi thể hiện từ chấp niệm đến buông bỏ, từ cầu tiên đến vấn tâm. Ý tượng thi vị phải rơi xuống thành biến đổi vật lý nhìn thấy được, không thể chỉ có từ ngữ trừu tượng.
 
-**天地与镜头。** 山脚到山巅的空间可映射境界；平静、风雨、雷动、云开分别与情绪变化呼应，但不擅自新增法则。大量天地留白中放微小人物，云雾遮蔽、前中远景层叠增加空间；中心构图留给仪式。远景讲孤独和格局，特写讲信物/灵力，大特写只在见微知著时使用。
+**Thiên địa và cú máy.** Không gian từ chân núi lên đỉnh núi có thể ánh xạ cảnh giới; bình yên, mưa gió, sấm động, mây tan lần lượt hô ứng với biến đổi cảm xúc, nhưng không tự ý bịa thêm quy tắc thế giới. Đặt nhân vật nhỏ bé trong khoảng trống rộng lớn của đất trời, mây mù che phủ và các lớp tiền-trung-hậu cảnh xếp tầng tăng chiều sâu không gian; bố cục trung tâm dành cho nghi thức. Viễn cảnh (ELS/WS) kể về cô độc và tầm vóc, đặc tả (CU) nói về tín vật/linh lực, siêu đặc tả (ECU) chỉ dùng khi lấy cái nhỏ thấy cái lớn.
 
-**运镜与战斗。** 静止或极缓约70%为参考；缓摇如展卷、缓推入境、缓拉出世、升降对应飞升/入世，飞行跟拍稳而从容。法术写起手—蓄力—释放的完整意图；一招一镜而非碎切，终局可蓄力—对视—出手—停顿—结果。天象升级随具体招式标明，不能特效遮住因果。
+**Chuyển động máy và chiến đấu.** Tĩnh hoặc cực chậm khoảng 70% để tham khảo; lia chậm (pan chậm) như mở cuộn tranh, đẩy chậm nhập cảnh, kéo chậm xuất thế, nâng hạ máy (crane) tương ứng với phi thăng/nhập thế, bay theo quay vững vàng và ung dung. Pháp thuật viết rõ ý đồ trọn vẹn khởi thủ — tụ lực — phóng thích; một chiêu một cú máy chứ không cắt vụn, trận chung kết có thể đi theo tụ lực — nhìn nhau — ra tay — dừng nhịp — kết quả. Thiên tượng nâng cấp phải ghi rõ đi theo chiêu thức cụ thể nào, không để kỹ xảo che lấp nhân quả.
 
-**节奏与转场。** 意境5–6秒、互动3–4秒、一招3–5秒、悟道可6–8秒且有风云水光等自然动态。修行沉默可以多镜，只要人物/时间/境界在变化。云雾覆盖散开、四季流转、水面倒影、梦境叠化分别负责空间、时间、回忆；同场仍可干净硬切。
+**Nhịp điệu và chuyển cảnh.** Ý cảnh 5–6 giây, tương tác 3–4 giây, một chiêu 3–5 giây, ngộ đạo có thể 6–8 giây và có chuyển động tự nhiên của mây gió nước ánh sáng. Sự tĩnh lặng khi tu hành có thể dùng nhiều cú máy, miễn là nhân vật/thời gian/cảnh giới đang thay đổi. Mây mù phủ rồi tan, bốn mùa luân chuyển, hình phản chiếu mặt nước, hòa tan cảnh (dissolve) giấc mơ lần lượt đảm nhiệm chuyển không gian, thời gian và hồi ức; trong cùng cảnh vẫn có thể `hard cut` gọn gàng.
 
-**声音与台词。** 松涛、瀑布、风铃、远钟是主要音景；古琴箫笛埙一句一停，战斗鼓锣钟，关键一声剑鸣可比满配乐更有力。吟唱留给重大仪式。对白言简意深，诗化旁白配山水/远景；采用融合类型时不机械禁止现代音色。
+**Âm thanh và lời thoại.** Tiếng thông reo, thác nước, chuông gió, chuông chùa xa là bối cảnh âm thanh chính; đàn cổ cầm, tiêu, sáo, huân dừng ngắt theo từng câu, chiến đấu dùng trống chiêng chuông, một tiếng kiếm ngân đúng lúc có sức nặng hơn cả bản nhạc nền đầy ắp. Tiếng ngâm xướng dành cho nghi thức trọng đại. Lời thoại hàm súc sâu xa, lời bình (VO) thi vị ghép với non nước/viễn cảnh; khi áp dụng thể loại kết hợp không máy móc cấm âm sắc hiện đại.
 
-**禁忌与输出。** 不把仙侠一律改成快节奏打怪，不因通用“少意象”删掉本类型有效空镜，不用炫技运镜和满屏法术代替抉择。写入“命运伏笔—人物执念—每次劫的代价—悟道行动—信物/天象兑现”和每段天地对应关系。
+**Điều cấm kỵ và đầu ra.** Không biến tất cả tiên hiệp thành đánh quái nhịp nhanh, không vì quy tắc chung "ít ý tượng" mà xóa bỏ cảnh trống (empty shot) hiệu quả của thể loại này, không dùng chuyển động máy khoe kỹ thuật và pháp thuật ngập màn hình để thay thế cho sự lựa chọn. Ghi rõ "chi tiết cài cắm số mệnh — chấp niệm nhân vật — cái giá mỗi kiếp nạn — hành động ngộ đạo — tín vật/thiên tượng ứng nghiệm" và quan hệ tương ứng với thiên địa ở mỗi đoạn.
 
-## 历史史诗
+## Sử thi lịch sử
 
-**内核与节拍。** 用时代洪流中个体的选择照见忠义、生死、个人与集体。宏观局势与微观人物交织，积蓄 → 爆发 → 沉淀形成大波浪；群像各有情感弧，在关键历史节点交汇。规划每个人的“最后一次”回望、举杯或并肩，使仪式来自不可逆意义。
+**Cốt lõi và nhịp điệu.** Dùng lựa chọn của cá nhân giữa dòng chảy thời đại để soi chiếu trung nghĩa, sinh tử, cá nhân và tập thể. Cục diện vĩ mô và nhân vật vi mô đan xen, tích tụ → bùng nổ → lắng đọng tạo thành những con sóng lớn; tuyến đa nhân vật đều có vòng cung cảm xúc riêng, giao nhau tại các nút thắt lịch sử then chốt. Lên kế hoạch cho "lần cuối cùng" ngoái nhìn, nâng chén hoặc sát cánh của mỗi người, để nghi thức bắt nguồn từ ý nghĩa không thể đảo ngược.
 
-**信息与人物。** 不靠长旁白重述背景；命令的后果、秩序崩塌、平民生活和人物取舍说明时代。白发、新草、孩子长大、新人坐旧位表达时间跨度。大抉择可沉默完成，动作要说明选择，不能只有庄重台词。
+**Thông tin và nhân vật.** Không dựa vào lời bình (VO) dài để kể lại bối cảnh; hệ quả của mệnh lệnh, sự sụp đổ của trật tự, đời sống dân thường và sự đánh đổi của nhân vật tự khắc giải thích thời đại. Tóc bạc, cỏ non, đứa trẻ lớn lên, người mới ngồi vào chỗ cũ thể hiện bước nhảy thời gian. Lựa chọn lớn có thể hoàn thành trong im lặng, hành động phải giải thích được sự lựa chọn, không thể chỉ có lời thoại trang trọng.
 
-**空间与构图。** 朝堂对称表示秩序，站跪/高低/前后表示权力，势均力敌者平视；群像有贯穿的焦点人物。远景给时代尺度后，人物特写作为人性锚点；纵深位置与空旷中的小人影讲孤独。定场应同时说明时代处境，避免只有地名字幕。
+**Không gian và bố cục.** Triều đường đối xứng biểu thị trật tự, đứng quỳ/cao thấp/trước sau biểu thị quyền lực, những kẻ ngang tài ngang sức quay ngang tầm mắt (eye-level); tuyến đa nhân vật có nhân vật tiêu điểm xuyên suốt. Sau khi viễn cảnh (ELS/WS) đặt ra quy mô thời đại, đặc tả (CU) nhân vật đóng vai trò điểm neo nhân tính; vị trí theo chiều sâu và bóng người nhỏ bé giữa khoảng không mênh mông kể về sự cô độc. Định khung bối cảnh phải đồng thời giải thích tình thế thời đại, tránh chỉ dùng mỗi phụ đề địa danh.
 
-**运镜与时长。** 静止或极缓约70%可作基调；俯瞰平移像时代画卷，缓推聚焦抉择，缓拉从个体揭开全局，重大仪式可不动见证。远景5–7秒、对峙4–5秒、仪式动作3–5秒、特写3–4秒；战斗靠空间与景别变化，不一概压成碎片。行军、迁徙、朝堂可连续涵盖，长镜参考≤15秒并持续更新信息。
+**Chuyển động máy và thời lượng.** Tĩnh hoặc cực chậm khoảng 70% có thể làm tông nền; lia ngang từ trên cao như bức họa thời đại, đẩy chậm tập trung vào lựa chọn, kéo chậm từ cá nhân để mở ra toàn cục, nghi thức trọng đại có thể bất động để chứng kiến. Viễn cảnh 5–7 giây, đối đầu 4–5 giây, động tác nghi thức 3–5 giây, đặc tả 3–4 giây; chiến đấu dựa vào biến đổi không gian và cỡ cảnh, không ép tất cả thành mảnh vụn. Hành quân, di cư, triều hội có thể bao quát liên tục, cú máy dài tham khảo ≤15 giây và liên tục cập nhật thông tin.
 
-**声音与转场。** 低音器乐与鼓承载重量，战歌/吟唱承载群体，重大决定和余震可只留环境声。战场分近处呼吸兵刃、中景人声、远处号角马蹄；不是一团噪音。空镜做情绪缓冲，意象叠化表达年代，渐黑/渐亮用于大段历史翻页，场内硬切。
+**Âm thanh và chuyển cảnh.** Nhạc cụ trầm và trống gánh vác sức nặng, chiến ca/ngâm xướng gánh vác tập thể, quyết định trọng đại và dư chấn có thể chỉ giữ âm thanh môi trường. Chiến trường phân lớp rõ tiếng thở và binh khí ở gần, tiếng người ở trung cảnh, tiếng tù và vó ngựa ở xa; không phải một mớ tạp âm. Cảnh trống (empty shot) làm bước đệm cảm xúc, hòa tan cảnh (dissolve) ý tượng biểu thị năm tháng, mờ tối/mờ sáng dùng cho việc lật sang trang lịch sử lớn, trong cảnh dùng `hard cut`.
 
-**禁忌与输出。** 仪式每个动作要有意义，不用规模代替重量；不以所有人慷慨演说替代抉择，不把群像强行缩成单线爽剧。写入“历史事件—受影响个体—选择—时代后果—个人代价”，导演方案再落实宏微转换、权力站位与仪式动作。
+**Điều cấm kỵ và đầu ra.** Mọi động tác trong nghi thức phải có ý nghĩa, không dùng quy mô hoành tráng thay cho sức nặng; không lấy bài diễn văn hào sảng của tất cả mọi người để thay thế cho sự lựa chọn, không gượng ép thu gọn tuyến đa nhân vật thành phim giải trí sảng khoái một tuyến. Ghi rõ "sự kiện lịch sử — cá nhân chịu ảnh hưởng — lựa chọn — hệ quả thời đại — cái giá cá nhân", phương án đạo diễn tiếp tục cụ thể hóa chuyển đổi vĩ mô-vi mô, vị thế quyền lực và động tác nghi thức.
 
-## 家庭温情
+## Gia đình ấm áp
 
-**内核与节拍。** 日常循环下有逐渐老去、即将离家或关系疏远的暗线；日常 → 笨拙关心 → 代际分歧 → 分离威胁 → 行动和解 → 回归/传承。高潮可以是一顿重回同桌的饭，不必争吵爆发。“最后一次”的日常与孩子重复父母动作带出时间重量。
+**Cốt lõi và nhịp điệu.** Dưới vòng lặp đời thường là mạch ngầm của sự già đi dần, sắp rời xa nhà hoặc mối quan hệ rạn nứt; đời thường → quan tâm vụng về → bất đồng thế hệ → nguy cơ chia lìa → hành động làm hòa → trở về/trao truyền. Cao trào có thể chỉ là một bữa cơm cùng ngồi lại bên bàn ăn, không nhất thiết phải cãi vã bùng nổ. Những việc đời thường "lần cuối cùng" và việc con cái lặp lại động tác của cha mẹ mang lại sức nặng của thời gian.
 
-**信息与表演。** 爱由备伞、添饭、留灯、行李塞食物等习惯动作透露；家常话表面简单，行动补全情感。观众可看到当事人没看到的关心。两代人选择对照，既有传承又有差异；不要把重复本身删掉，比较重复中关系发生的改变。
+**Thông tin và diễn xuất.** Tình yêu thương lộ ra qua các động tác thói quen như chuẩn bị ô dù, xới thêm cơm, để đèn chờ, nhét đồ ăn vào hành lý; chuyện nhà bề ngoài giản dị, hành động lấp đầy cảm xúc. Khán giả có thể nhìn thấy sự quan tâm mà người trong cuộc không thấy. Đối chiếu lựa chọn giữa hai thế hệ, vừa có kế thừa vừa có khác biệt; đừng xóa bỏ bản thân sự lặp lại, hãy so sánh sự thay đổi của mối quan hệ bên trong sự lặp lại đó.
 
-**物件与空间。** 食物传递关心、旧物传递时间、钥匙和门传递归属。餐桌满座、空位、只剩两人就是关系变化；厨房、客厅、孩子房间各有功能。中景/全景保家人同框，前后景给默默注视，门窗框给保护与离开；特写用于颤抖的手、压下的笑、热汤等情感证据。
+**Đồ vật và không gian.** Thức ăn truyền tải sự quan tâm, đồ cũ truyền tải thời gian, chìa khóa và cánh cửa truyền tải cảm giác thuộc về. Bàn ăn đủ chỗ, ghế trống, hay chỉ còn hai người chính là sự thay đổi mối quan hệ; nhà bếp, phòng khách, phòng của con đều có công năng riêng. Trung cảnh/toàn cảnh (MS/WS) giữ các thành viên gia đình trong cùng khung hình, tiền-hậu cảnh cho ánh nhìn âm thầm, khung cửa/cửa sổ biểu thị sự che chở và rời đi; đặc tả (CU) dùng cho bàn tay run rẩy, nụ cười kìm nén, bát canh nóng và các bằng chứng cảm xúc tương tự.
 
-**运镜、时长与合并。** 以静止和安稳缓移为主，旧约70%供参考；缓推发现留饭，缓拉目送，跟移端菜至餐桌可完整呈生活流。日常3–4秒、沉默4–5秒、细节2–3秒、目送5–6秒。餐桌戏不必逐人碎切；归家或端菜长镜参考≤12秒，速度跟随生活而不是炫技。
+**Chuyển động máy, thời lượng và gộp cảnh.** Lấy tĩnh và di chuyển chậm êm ái làm chủ đạo, mốc cũ khoảng 70% để tham khảo; đẩy chậm phát hiện phần cơm để dành, kéo chậm dõi theo bóng lưng tiễn biệt, di chuyển theo (tracking) cảnh bưng món ăn lên bàn có thể trình bày trọn vẹn dòng chảy đời sống. Đời thường 3–4 giây, im lặng 4–5 giây, chi tiết 2–3 giây, dõi theo tiễn biệt 5–6 giây. Cảnh bàn ăn không cần cắt vụn từng người; cú máy dài về nhà hoặc dọn cơm tham khảo ≤12 giây, tốc độ đi theo nhịp sống chứ không khoe kỹ thuật.
 
-**声音与对白。** 炒菜、水壶、拖鞋、电视模糊声构成家的节律，关键亲情撤音乐保生活声；“吃了吗”“到了打电话”配动作足够。旧配乐≤40%提醒节制，和解可温暖渐入，代际回响再给完整主题。钥匙声与进门招呼可重复成为安心锚点。
+**Âm thanh và lời thoại.** Tiếng xào nấu, ấm nước, dép lê, tiếng tivi mờ tạo nên nhịp điệu ngôi nhà; tình thân then chốt rút nhạc giữ âm thanh đời sống; "ăn cơm chưa", "đến nơi thì gọi điện" đi kèm động tác là đủ. Nhạc nền cũ ≤40% nhắc nhở sự tiết chế, lúc làm hòa có thể đưa nhạc ấm áp vào dần, đến đoạn vọng lại giữa các thế hệ mới đưa trọn vẹn chủ đề. Tiếng chìa khóa và câu chào khi vào cửa có thể lặp lại để trở thành điểm neo an tâm.
 
-**转场、禁忌与输出。** 早中晚、季节循环与生活细节负责转场，大段落可缓叠化，同场硬切。避免苦情堆砌、强迫催泪、台词总结爱的伟大、快剪打断习惯动作。写入“重复日常—本次差异—未说出的关心—物件/空位变化—和解行动”，保留有信息的从容与沉默。
+**Chuyển cảnh, điều cấm kỵ và đầu ra.** Sáng trưa tối, vòng quay mùa và chi tiết sinh hoạt đảm nhiệm chuyển cảnh, đoạn lớn có thể hòa tan chậm (slow dissolve), trong cảnh dùng `hard cut`. Tránh nhồi nhét bi kịch, ép khóc, dùng lời thoại tổng kết sự vĩ đại của tình yêu thương, cắt nhanh làm đứt mạch động tác thói quen. Ghi rõ "đời thường lặp lại — khác biệt lần này — sự quan tâm chưa nói thành lời — biến đổi đồ vật/chỗ trống — hành động làm hòa", giữ lại sự từ tốn và im lặng có chứa thông tin.
 
-## 青春成长
+## Thanh xuân trưởng thành
 
-**内核与节拍。** 围绕第一次心动、失败、告别或挺身而出的笨拙，成长走“以为懂了 → 被事实打破 → 作出新选择”。日常相聚与共同经历累积，再走向分离和回望；疼痛有具体代价，甜蜜与遗憾共享“时间不能重来”的底色。
+**Cốt lõi và nhịp điệu.** Xoay quanh sự vụng về của lần đầu rung động, thất bại, chia tay hay dám đứng ra bảo vệ; trưởng thành đi theo "tưởng rằng đã hiểu → bị sự thật đập vỡ → đưa ra lựa chọn mới". Tụ họp đời thường và trải nghiệm chung tích lũy dần, rồi hướng tới chia ly và ngoái nhìn; nỗi đau có cái giá cụ thể, ngọt ngào và nuối tiếc chia sẻ chung lớp nền "thời gian không thể quay lại".
 
-**结构与信息。** 允许情绪线串联碎片，也允许现在回望过去的双线；每个关键变化绑定具体“那一天”的天气、活动或物件。用老师、朋友、家长等旁观者发现主角变化。教室/操场建立归属，回家路承载心事，秘密基地承载承诺；同地从并肩到独行说明关系。
+**Cấu trúc và thông tin.** Cho phép dùng tuyến cảm xúc xâu chuỗi các mảnh ghép, cũng cho phép cấu trúc hai tuyến hiện tại nhìn lại quá khứ; mỗi bước ngoặt quan trọng gắn chặt với thời tiết, hoạt động hoặc đồ vật cụ thể của "ngày hôm đó". Dùng người quan sát như thầy cô, bạn bè, phụ huynh để phát hiện sự thay đổi của nhân vật chính. Lớp học/sân trường xây dựng cảm giác thuộc về, con đường về nhà gánh vác tâm sự, căn cứ bí mật gánh vác lời hứa; cùng một địa điểm từ đi song song đến đi một mình nói lên mối quan hệ.
 
-**表演与关系。** 想说又停、碰手缩回、故意绕路又偷看体现笨拙；群戏每人有不同小动作，叠话不必句句整齐。身体距离从隔座、并肩、各站一边到再次靠近，可记录关系状态。真正成长可能是不再争辩或不再追赶，让沉默与行动说话。
+**Diễn xuất và quan hệ.** Muốn nói lại thôi, chạm tay rồi rụt lại, cố tình đi đường vòng lại nhìn trộm thể hiện sự vụng về; cảnh nhóm mỗi người có động tác nhỏ riêng, thoại chồng lên nhau không cần đều tăm tắp từng câu. Khoảng cách cơ thể từ ngồi cách bàn, song song, đứng mỗi người một bên đến xích lại gần nhau lần nữa có thể ghi lại trạng thái quan hệ. Sự trưởng thành thực sự có thể là không còn tranh cãi hay không còn đuổi theo nữa, để sự im lặng và hành động lên tiếng.
 
-**镜头与节奏。** 群像全/中景给“在一起”，前后景给单向注视，对称并排给平等陪伴；远景可自由或孤独，须写理由。动静交替，跟拍奔跑有生命力，缓推注意到变化，缓拉告别，成长时停镜。日常碎片2–3秒、情感4–5秒、顿悟3–4秒、季节远景4–6秒；旧静止50/跟拍缓推30/微手持20只是可选比例。
+**Cú máy và nhịp điệu.** Cảnh nhóm dùng toàn/trung cảnh (WS/MS) để tạo cảm giác "ở bên nhau", tiền-hậu cảnh dành cho ánh nhìn đơn phương, song song đối xứng dành cho sự đồng hành bình đẳng; viễn cảnh có thể là tự do hoặc cô độc, nhưng phải viết rõ lý do. Động tĩnh đan xen, quay theo (follow shot) lúc chạy nhảy mang lại sức sống, đẩy chậm để nhận ra sự thay đổi, kéo chậm để chia tay, dừng máy lúc trưởng thành. Mảnh ghép đời thường 2–3 giây, cảm xúc 4–5 giây, ngộ ra 3–4 giây, viễn cảnh mùa 4–6 giây; tỷ lệ cũ 50 tĩnh / 30 quay theo & đẩy chậm / 20 cầm tay nhẹ chỉ là phương án tùy chọn.
 
-**合并与转场。** 日常碎切本身有功能，不强行合并；告白、争吵、和解尽量保持连续发展；群戏一镜保整体。奔跑/穿越校园长镜参考≤12秒并有心情变化。时间用同角度黑板、座位、树叶的变化对比；重大情绪转折给空镜缓冲，日常用快切蒙太奇。
+**Gộp cảnh và chuyển cảnh.** Bản thân các cú cắt vụn đời thường đã có chức năng, không gượng ép gộp lại; tỏ tình, cãi vã, làm hòa cố gắng giữ sự phát triển liên tục; cảnh nhóm giữ một cú máy để bảo toàn tổng thể. Cú máy dài chạy nhảy/băng qua sân trường tham khảo ≤12 giây và phải có biến đổi tâm trạng. Thời gian dùng sự đối chiếu cùng góc máy của bảng đen, chỗ ngồi, tán lá cây; bước ngoặt cảm xúc lớn cho cảnh trống làm đệm, đời thường dùng montage cắt nhanh.
 
-**声音。** 铃、球鞋摩擦、翻书、哨声、自行车构成记忆锚点；主题旋律不同编排勾起旧情绪。群体欢闹到单一声部可以表现告别，成长节点撤配乐。笑转哭、哭转笑的人声足够时不强加音乐。
+**Âm thanh.** Tiếng chuông trường, tiếng giày thể thao ma sát, lật sách, tiếng còi, xe đạp tạo thành điểm neo ký ức; giai điệu chủ đề phối khí khác nhau gợi lại cảm xúc cũ. Từ tiếng ồn ào tập thể rút về một lớp âm duy nhất có thể biểu thị sự chia ly, nút thắt trưởng thành rút nhạc nền. Khi giọng nói chuyển từ cười sang khóc hoặc khóc sang cười đã đủ sức nặng thì không ép thêm nhạc.
 
-**禁忌与输出。** 不写完美成熟的少年、不把成长变成功利胜负、不用一场说教替代经历。写入“第一次—错误理解—付出代价—新行动—那一天/记忆空间”，再让镜头的同地变化与声音回响对应起来。
+**Điều cấm kỵ và đầu ra.** Không viết thiếu niên trưởng thành hoàn hảo, không biến sự trưởng thành thành thắng thua thực dụng, không dùng một bài thuyết giáo thay thế cho trải nghiệm. Ghi rõ "lần đầu tiên — hiểu sai — trả giá — hành động mới — ngày hôm đó/không gian ký ức", rồi cho sự biến đổi cùng địa điểm của cú máy và tiếng vọng âm thanh tương ứng với nhau.
 
-## 恐怖灵异
+## Kinh dị tâm linh
 
-**内核与节拍。** 正常安全 → 微妙异常 → 异常侵蚀 → 假性安全 → 最坏预感确认 → 日常中残留异常。威胁从远处/外面进入熟悉空间，再到身边无处逃；高潮既可是危险出现，也可是“原来一直如此”的理解改变。
+**Cốt lõi và nhịp điệu.** Bình thường an toàn → bất thường tinh vi → bất thường xâm thực → an toàn giả tạo → xác nhận linh cảm tồi tệ nhất → dư âm bất thường còn sót lại trong đời thường. Mối đe dọa đi từ xa/bên ngoài tiến vào không gian quen thuộc, rồi áp sát bên cạnh không còn đường thoát; cao trào có thể là nguy hiểm hiện hình, cũng có thể là sự thay đổi nhận thức kiểu "hóa ra vẫn luôn như vậy".
 
-**信息控制。** 每段写观众与角色各知道多少；怪物全貌或威胁来源延迟、分次揭示，让了解更多反而更怕。熟悉空间多出的椅子、人影、照片细节比凭空血腥有效。真假难辨时标记体验视点，结局必须能解释先前异常，不无依据篡改现实。
+**Kiểm soát thông tin.** Mỗi phân đoạn ghi rõ khán giả và nhân vật mỗi bên biết bao nhiêu; toàn diện quái vật hoặc nguồn gốc mối đe dọa phải trì hoãn và hé lộ từng phần, khiến biết càng nhiều lại càng sợ. Một chiếc ghế thừa ra, bóng người, chi tiết trong bức ảnh ở không gian quen thuộc hiệu quả hơn cảnh máu me vô căn cứ. Khi thật giả khó phân phải đánh dấu điểm nhìn trải nghiệm, cái kết bắt buộc phải giải thích được các bất thường trước đó, không bóp méo hiện thực vô căn cứ.
 
-**表演与镜头。** 先写僵住、压住呼吸、手指攥紧、缓退等身体反应，不每次尖叫狂奔。特写限制周边视野，远景暴露角色未知危险，门缝/遮挡/纵深焦外与偏侧留白保留潜在威胁。定场就可埋一处不对劲；不急于给完整恐惧源，反应常更有效。
+**Diễn xuất và cú máy.** Trước hết viết các phản ứng cơ thể như cứng đờ, nín thở, ngón tay bấu chặt, lùi chậm, không phải lần nào cũng hét toáng bỏ chạy. Đặc tả (CU) giới hạn tầm nhìn xung quanh, viễn cảnh (WS/ELS) phơi bày nguy hiểm mà nhân vật chưa biết, khe cửa/vật che chắn/vùng ngoài nét (out of focus) theo chiều sâu và khoảng trống lệch bên giữ lại mối đe dọa tiềm ẩn. Ngay từ cú máy định khung đã có thể gài một điểm không ổn; đừng vội đưa toàn diện nguồn gây sợ, phản ứng nhân vật thường hiệu quả hơn.
 
-**运镜与时长。** 静止约70%是参考，极缓推逼近，缓拉揭示身后，运动突然停下制造注意，微幅呼吸感可暗示窥视。寂静3–4秒、反应3–4秒、氛围远景5–7秒可供初排；惊吓约1–1.5秒，与等待形成差异。探索走廊到房间尽量维持连续不安，长镜参考≤15秒且有信息渐变。
+**Chuyển động máy và thời lượng.** Tĩnh khoảng 70% để tham khảo, đẩy cực chậm áp sát, kéo chậm hé lộ phía sau, chuyển động dừng đột ngột để gây chú ý, nhịp thở khẽ của máy có thể ám chỉ ánh nhìn rình rập. Tĩnh lặng 3–4 giây, phản ứng 3–4 giây, viễn cảnh không khí 5–7 giây có thể dùng để sắp xếp sơ bộ; cú dọa (jump scare) khoảng 1–1.5 giây để tạo khác biệt với quãng chờ đợi. Hành trình thám hiểm từ hành lang vào phòng cố gắng duy trì cảm giác bất an liên tục, cú máy dài tham khảo ≤15 giây và có sự biến chuyển dần về thông tin.
 
-**声音。** 正常环境声 → 稀薄 → 安静 → 声源不明的异常；假性安全恢复日常声，结尾同一异常音重现。低声不协和、低频音色可作氛围设计，不把固定次声频率当作必然恐惧效果。跳吓少用，先有静默积累；声音先于下个场景可形成入侵感。
+**Âm thanh.** Âm thanh môi trường bình thường → thưa dần → tĩnh lặng → bất thường không rõ nguồn âm; giai đoạn an toàn giả tạo khôi phục âm thanh đời thường, kết thúc lặp lại đúng âm thanh bất thường đó. Nghịch âm trầm, âm sắc tần số thấp có thể dùng làm thiết kế không khí, nhưng không coi tần số hạ âm cố định là hiệu ứng gây sợ tất yếu. Hạn chế dùng jump scare, phải có tích tụ im lặng trước; âm thanh đi trước cảnh tiếp theo có thể tạo cảm giác xâm nhập.
 
-**转场、禁忌与输出。** 悬压段不随便插舒缓空镜，假性安全另有明确目的；硬切、短黑屏或声音先行按节奏取用。不可用持续巨响、连续跳吓、过早全貌、过多解释对白消耗恐惧。写入“安全区—异常证据—双方所知—假安全—确认—余韵异常”，逐镜明确藏什么、露什么。
+**Chuyển cảnh, điều cấm kỵ và đầu ra.** Đoạn nén căng thẳng không tùy tiện chèn cảnh trống (empty shot) thư giãn, an toàn giả tạo phải có mục đích rõ ràng riêng; `hard cut`, màn hình đen ngắn hoặc âm thanh đi trước tùy theo nhịp điệu mà chọn. Không được dùng tiếng ồn lớn kéo dài, jump scare liên hoàn, lộ toàn diện quá sớm hay lời thoại giải thích quá nhiều làm tiêu hao nỗi sợ. Ghi rõ "vùng an toàn — bằng chứng bất thường — hai bên đều biết gì — an toàn giả — xác nhận — bất thường dư âm", xác định rõ từng cú máy giấu gì, lộ gì.
 
-## 心理博弈
+## Đấu trí tâm lý
 
-**内核与节拍。** 表面和平 → 试探 → 裂缝 → 察觉 → 反将一军 → 更深伪装 → 揭底。每回合短暂释放后赌注升级，角色动机各自可理解；观众不必简单站队。认知层可以有“我知道你知道”，但必须让证据足以支持。
+**Cốt lõi và nhịp điệu.** Hòa bình bề mặt → thăm dò → vết nứt → nhận ra → phản công ngược → ngụy trang sâu hơn → lật bài ngửa. Sau mỗi hiệp giải phóng ngắn ngủi thì mức cược lại nâng lên, động cơ của các nhân vật đều có thể hiểu được; khán giả không cần chọn phe đơn giản. Tầng nhận thức có thể có kiểu "tôi biết anh biết", nhưng bắt buộc phải có đủ bằng chứng chống lưng.
 
-**信息与视点。** 每段做三方表：A所知/假装不知、B所知/假装不知、观众所知；选择上帝视点看陷阱或跟随视点共同被骗。切换视角必须产生认知更新，反转前用多个独立细节预埋，不拿层数越多当越好。
+**Thông tin và điểm nhìn.** Mỗi phân đoạn lập bảng ba bên: A biết gì/giả vờ không biết gì, B biết gì/giả vờ không biết gì, khán giả biết gì; chọn điểm nhìn toàn tri để xem cái bẫy hoặc bám theo điểm nhìn nhân vật để cùng bị lừa. Chuyển đổi góc nhìn bắt buộc phải tạo ra cập nhật nhận thức, trước cú lật phải cài sẵn nhiều chi tiết độc lập, không lấy số lớp chồng chéo càng nhiều làm thước đo hay.
 
-**对白与微动作。** 每句标表面话、真实目的和动作：问话进攻，回避防守，反问反击，沉默施压。标记沉默由谁制造、谁承受；喝水、指尖停顿、眼神偏移可被误读，不能把它们当固定测谎器。多义回答要结合上下文成立，避免故作神秘的空话。
+**Lời thoại và vi động tác.** Mỗi câu đánh dấu lời bề mặt, mục đích thực sự và động tác: đặt câu hỏi là tấn công, né tránh là phòng thủ, hỏi vặn lại là phản kích, im lặng là gây áp lực. Đánh dấu sự im lặng do ai tạo ra và ai là người chịu trận; uống nước, đầu ngón tay khựng lại, ánh mắt liếc lệch đều có thể bị hiểu sai, không thể coi chúng là máy phát hiện nói dối cố định. Câu trả lời đa nghĩa phải đứng vững được khi đặt trong ngữ cảnh, tránh những câu nói sáo rỗng làm ra vẻ bí ẩn.
 
-**空间与景别。** 对称双人中景表示平衡，第三人三角构图引入变量，偏侧或被困角落表示不利；起身、走窗边、背对让空间权力变化。中景看肢体，近景/特写读破绽，远景看格局，大特写只投关键线索。正反打每次切换是一轮攻防，不为减少镜头强行合成双人镜。
+**Không gian và cỡ cảnh.** Trung cảnh (MS) hai người đối xứng biểu thị thế cân bằng, bố cục tam giác người thứ ba đưa vào biến số, lệch bên hoặc bị dồn vào góc biểu thị bất lợi; đứng dậy, đi ra bên cửa sổ, quay lưng lại làm thay đổi quyền lực không gian. Trung cảnh xem ngôn ngữ cơ thể, cận cảnh/đặc tả (MCU/CU) đọc sơ hở, viễn cảnh xem cục diện, siêu đặc tả (ECU) chỉ chiếu vào manh mối then chốt. Quay đối đáp (shot/reverse shot) mỗi lần chuyển cảnh là một hiệp công thủ, không vì giảm số cú máy mà gượng ép gộp thành cú máy hai người.
 
-**运镜与节奏。** 核心对峙静止，旧约60%–65%是参考；极缓推施压、缓拉揭全貌、微偏移示天平倾斜，揭底才可骤变景别。对白3–5秒、对峙沉默4–6秒、微表情2–3秒、反转1–2秒；实际停顿以台词和计算过程为准。空间走位推动心理变化时可长镜参考≤12秒。
+**Chuyển động máy và nhịp điệu.** Đối đầu cốt lõi giữ tĩnh, mốc cũ khoảng 60%–65% để tham khảo; đẩy cực chậm gây áp lực, kéo chậm vén toàn cục, lệch nhẹ khung hình biểu thị cán cân nghiêng đi, chỉ đến lúc lật bài ngửa mới được đổi cỡ cảnh đột ngột. Lời thoại 3–5 giây, đối đầu im lặng 4–6 giây, vi biểu cảm 2–3 giây, đảo ngược 1–2 giây; khoảng dừng thực tế lấy lời thoại và quá trình tính toán của nhân vật làm chuẩn. Khi sự di chuyển trong không gian thúc đẩy biến đổi tâm lý có thể dùng cú máy dài tham khảo ≤12 giây.
 
-**声音与转场。** 和平段轻衬或无音乐，试探渐入低声不协和，摊牌突然抽掉音乐，僵持只留环境与呼吸。温暖音色可配合角色假象，但最终有依据；心跳不能每次等同说谎。回合或视点转换用干净硬切，短闪回补当下识破的线索，场景切换保张力，必要时给角色独处思考。
+**Âm thanh và chuyển cảnh.** Đoạn hòa bình lót nhạc nhẹ hoặc không nhạc, lúc thăm dò đưa dần nghịch âm trầm, lúc ngửa bài rút phắt nhạc nền, lúc giằng co chỉ giữ môi trường và hơi thở. Âm sắc ấm áp có thể phối hợp tạo vỏ bọc giả tạo của nhân vật, nhưng cuối cùng phải có căn cứ; tiếng tim đập không thể lần nào cũng đồng nghĩa với nói dối. Chuyển hiệp hoặc chuyển điểm nhìn dùng `hard cut` gọn gàng, hồi tưởng ngắn bù đắp manh mối vừa nhìn thấu ở hiện tại, chuyển cảnh giữ nguyên độ căng thẳng, khi cần thiết cho nhân vật không gian ở một mình suy tính.
 
-**禁忌与输出。** 每镜须有信息层，不用无功能氛围和普遍快切打断读表情；不靠最后突然出现的证据证明某人早已全知。写入“回合目标—双方底牌—观众位置—台词双层含义—微动作—沉默归属—优势如何转移”，分镜按完整回合组织。
+**Điều cấm kỵ và đầu ra.** Mỗi cú máy phải có tầng thông tin, không dùng không khí vô chức năng và cắt nhanh tràn lan làm đứt mạch đọc biểu cảm; không dựa vào bằng chứng đột ngột xuất hiện ở phút chót để chứng minh ai đó đã sớm biết tuốt. Ghi rõ "mục tiêu hiệp đấu — bài tẩy hai bên — vị trí khán giả — nghĩa kép lời thoại — vi động tác — quyền chủ động im lặng — ưu thế chuyển dịch thế nào", bảng phân cảnh tổ chức theo từng hiệp hoàn chỉnh.
 
-## 类型选择与复核模板
+## Mẫu lựa chọn và rà soát thể loại
 
 ```text
-主类型 / 辅类型 / 本项目为何需要它们：
-本段起始状态 → 新信息/新选择 → 结束状态：
-采用的节拍与未采用的模板（原因）：
-观众与角色的信息差：
-人物动作、距离/权力关系的变化：
-关键镜头目的、起幅/落幅、可读信息：
-声音来源、音乐出入点、沉默的具体含义：
-剪辑与时长估算；真实模型不支持时的待选实现：
-禁忌复核：是否违反用户剧情、类型承诺、因果、连续性或确认记录：
+Thể loại chính / Thể loại phụ / Lý do dự án này cần chúng:
+Trạng thái mở đầu đoạn → Thông tin mới/Lựa chọn mới → Trạng thái kết thúc:
+Nhịp điệu được áp dụng và các mẫu không áp dụng (kèm lý do):
+Độ lệch thông tin giữa khán giả và nhân vật:
+Biến đổi hành động nhân vật, khoảng cách/quan hệ quyền lực:
+Mục đích cú máy then chốt, khung hình khởi đầu/kết thúc, thông tin đọc được:
+Nguồn âm thanh, điểm vào/ra của nhạc nền, ý nghĩa cụ thể của khoảng lặng:
+Ước tính dựng phim và thời lượng; phương án thay thế khi model thực tế không hỗ trợ:
+Rà soát điều cấm kỵ: có vi phạm kịch bản người dùng, cam kết thể loại, nhân quả, tính liên tục hay biên bản xác nhận không:
 ```
 
-这些决定先写进真实文本节点并回读，再供用户确认；方法选择本身不授权跨阶段自动生成。
+Các quyết định này trước tiên cần được ghi vào node văn bản thực tế và đọc lại, sau đó trình người dùng xác nhận; bản thân việc chọn phương pháp không đồng nghĩa với việc cấp quyền tự động tạo sinh vượt giai đoạn.

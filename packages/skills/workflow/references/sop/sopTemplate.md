@@ -1,80 +1,80 @@
-# SOP 模板
+# Mẫu SOP
 
-新增或修改类目 SOP 时照这份写。执行制作时不用读本文件。
+Khi thêm mới hoặc chỉnh sửa SOP của một danh mục thì viết theo tài liệu này. Khi thực thi sản xuất không cần đọc tệp này.
 
-SOP 只写**本类目的取值和偏离**。通用做法一律引用 `references/methods/`，不复述：板上不要边缘光、十次测试、尾帧接力的条件、负向怎么写、止损阶梯……这些都已在方法论里写全，SOP 只写"本类目在这里取什么值、哪里和通用做法不一样"。
+SOP chỉ viết **giá trị áp dụng và điểm khác biệt của danh mục này**. Các cách làm chung đều dẫn chiếu `references/methods/`, không nhắc lại: trên bảng tài sản không dùng ánh sáng viền, thử nghiệm mười lần, điều kiện nối tiếp khung hình cuối, cách viết phủ định, thang cắt lỗ…… tất cả những thứ này đã viết đầy đủ trong phương pháp luận, SOP chỉ viết "danh mục này ở đây lấy giá trị nào, chỗ nào khác với cách làm chung".
 
-## 固定结构
+## Cấu trúc cố định
 
 ```markdown
-# {子类名}
+# {Tên danh mục con}
 
-{两三句：这一类交付什么；一句话判据。}
+{Hai ba câu: danh mục này bàn giao sản phẩm gì; tiêu chí phán đoán trong một câu.}
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：……
-- 不适用：…… → 去哪个 SOP；不归本 skill 的写明
-- **一句话判据**：……
+- Áp dụng: ……
+- Không áp dụng: …… → đi tới SOP nào; những phần không thuộc skill này thì ghi rõ
+- **Tiêu chí phán đoán trong một câu**: ……
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，按顺序，已知的跳过；最多五问，每问后写"——决定什么"。只问影响片子内容、结构与制作的问题。
-最后一句：答不上来时落的保守值，并说明可推翻。保守值只落规格类的值（时长、比例、条数、版本）；决定这是哪部片子的方向（故事、主张、画风）问不出来时，给两版让用户挑，不替他落。
+Hỏi từng câu một, theo thứ tự, bỏ qua câu đã biết; tối đa năm câu, sau mỗi câu viết "——quyết định điều gì". Chỉ hỏi những vấn đề ảnh hưởng đến nội dung, cấu trúc và khâu sản xuất của phim.
+Câu cuối cùng: giá trị bảo thủ được chốt khi người dùng không trả lời được, và giải thích rõ có thể đảo ngược. Giá trị bảo thủ chỉ chốt cho các giá trị thuộc loại quy cách (thời lượng, tỷ lệ, số clip, phiên bản); khi không hỏi ra được định hướng quyết định đây là bộ phim gì (câu chuyện, chủ trương, phong cách hình ảnh), hãy đưa ra hai phương án để người dùng chọn, không tự chốt thay họ.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
-只写决定结构的数：时长、集数或条数、段数、字数、版本。
-不写模型时长上限与参考数（引用结构规则的"容量"）；不写死画幅（画幅按项目偏好，只写本类目对画幅的要求，如"竖版要重新构图"）。
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
+Chỉ viết các con số quyết định cấu trúc: thời lượng, số tập hoặc số clip, số đoạn, số chữ, phiên bản.
+Không viết giới hạn thời lượng tối đa của model và số lượng tham chiếu (dẫn chiếu phần "Dung lượng" trong quy tắc cấu trúc); không chốt cứng tỷ lệ khung hình (tỷ lệ khung hình theo tùy chọn dự án, chỉ viết yêu cầu của danh mục này đối với tỷ lệ khung hình, ví dụ "bản dọc cần bố cục lại").
 
-## 四、结构
+## IV. Cấu trúc
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
-一张基准时长的表，区间首尾相接、从 0 到 100%；其他时长一句话按占比换算。
-三条硬约束。
+| Đoạn | Thời lượng | Tỷ trọng | Đoạn này cần hoàn thành việc gì |
+Một bảng theo thời lượng chuẩn, các khoảng thời gian nối tiếp đầu đuôi khép kín, từ 0 đến 100%; các thời lượng khác quy đổi theo tỷ trọng bằng một câu.
+Ba ràng buộc cứng.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 类型 | 数量 | 必须做板 | 说明 |
-一句话写清：哪些生成、哪些用真实素材、哪些绝不生成。
+| Loại | Số lượng | Bắt buộc làm bảng tài sản | Ghi chú |
+Viết rõ trong một câu: phần nào tạo bằng AI, phần nào dùng tư liệu thực tế, phần nào tuyệt đối không tạo bằng AI.
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
-| 阶段 | 读 | 本类目怎么用 |
-按 S1 / S2–S3 / S4 / S5 / S6 列；"读"写到节，"怎么用"只写本类目的取值或偏离。
-最后一句：本类目用不上的方法。
+Các tệp dưới đây đều nằm trong `references/methods/`.
+| Giai đoạn | Đọc | Danh mục này dùng thế nào |
+Liệt kê theo S1 / S2–S3 / S4 / S5 / S6; cột "Đọc" ghi rõ tới từng mục, cột "Dùng thế nào" chỉ viết giá trị áp dụng hoặc điểm khác biệt của danh mục này.
+Câu cuối cùng: các phương pháp không dùng đến ở danh mục này.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
-S0–S7 八行都在。某阶段本类目不做，写"不做"和原因。
+| Giai đoạn | Danh mục này làm gì | Sản phẩm đầu ra |
+Phải có đủ tám hàng S0–S7. Giai đoạn nào danh mục này không làm thì ghi "Không làm" kèm lý do.
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 可检查的条目；数字与第三、四节一致
+- [ ] Các hạng mục có thể kiểm tra được; các con số khớp với mục III và IV
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
-只写本类目特有的；通用失败（换脸、越轴、平光、口型漂……）不写，去 [生成与返修](../methods/generationAndRevision.md) 二。
+| Triệu chứng | Nguyên nhân | Cách sửa |
+Chỉ viết các lỗi đặc thù của danh mục này; các lỗi phổ biến (đổi mặt, vượt trục, ánh sáng bệt, trôi khẩu hình……) không viết, chuyển sang phần II của [Tạo và chỉnh sửa lại](../methods/generationAndRevision.md).
 
-## 十、示例
+## X. Ví dụ
 
-开头一句：示例只演示用法，不是模板，项目内容按实际写。
-- 需求：用户原话一句
-- 落值：第二节问完后定下的规格
-- 一句话：本类目的判据落到这个例子上是什么
-- 结构落地：按第四节基准时长，逐段写出这一条实际放什么画面和声音
-- 第一份产出：本类目 S1 或 S4 的关键产物（提示词开头、镜卡、证据表、拍点表、步骤卡……），只写一小段
-- 最容易错的一处：这个例子里最可能翻车的地方和对策
+Câu mở đầu: Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định, nội dung dự án viết theo thực tế.
+- Nhu cầu: một câu nguyên văn của người dùng
+- Chốt giá trị: quy cách đã chốt sau khi hỏi xong mục II
+- Một câu tóm tắt: tiêu chí phán đoán của danh mục này khi áp dụng vào ví dụ này là gì
+- Hiện thực hóa cấu trúc: dựa theo thời lượng chuẩn ở mục IV, viết từng đoạn xem clip này thực tế đặt hình ảnh và âm thanh gì
+- Sản phẩm đầu tiên: sản phẩm then chốt ở S1 hoặc S4 của danh mục này (phần mở đầu prompt, thẻ cảnh quay, bảng bằng chứng, bảng nhịp quay, thẻ bước……), chỉ viết một đoạn ngắn
+- Chỗ dễ sai nhất: điểm dễ hỏng nhất trong ví dụ này và đối sách
 ```
 
-## 写作规则
+## Quy tắc viết
 
-1. **不复述方法论。** 想写一条通用规则时，先查它在不在方法论里；在，就在第六节引用；不在，先补进方法论，再引用。
-2. **同一个数只有一个值。** 第三、四、七、八节里同一项的数字必须一致；时间码区间首尾相接。
-3. **真实与生成分开。** 纪实、宣传、电商、赛事这类真实性优先的类目，写清生成只补什么；不用生成的人脸、读数、现场冒充真实。
-4. **示例要和本文数字一致。** 第十节的时间码落在第四节的区间里，规格落在第三节的范围里；示例里出现的提示词遵守所选模型的结构规则。
-5. **人话。** 按 `references/responseStyle.md` 的口气写给执行者看，不写"该方案""维度""闭环链路"。
+1. **Không nhắc lại phương pháp luận.** Khi muốn viết một quy tắc chung, hãy kiểm tra xem nó đã có trong phương pháp luận chưa; nếu có rồi thì dẫn chiếu ở mục VI; nếu chưa có thì bổ sung vào phương pháp luận trước rồi mới dẫn chiếu.
+2. **Cùng một con số chỉ có một giá trị duy nhất.** Con số của cùng một hạng mục ở mục III, IV, VII, VIII phải nhất quán với nhau; các khoảng mã thời gian (timecode) nối tiếp đầu đuôi khép kín.
+3. **Tách bạch thực tế và tạo bằng AI.** Với các danh mục ưu tiên tính chân thực như phim tài liệu, quảng bá, thương mại điện tử, giải đấu, cần viết rõ phần tạo bằng AI chỉ bổ sung những gì; không dùng khuôn mặt, chỉ số đo, hiện trường tạo bằng AI để giả mạo thực tế.
+4. **Ví dụ phải khớp với các con số trong tài liệu này.** Mã thời gian ở mục X phải nằm trong khoảng của mục IV, quy cách phải nằm trong phạm vi của mục III; prompt xuất hiện trong ví dụ phải tuân thủ quy tắc cấu trúc của model đã chọn.
+5. **Nói tiếng người.** Viết cho người thực thi xem theo giọng văn trong `references/responseStyle.md`, không viết kiểu sáo rỗng như "giải pháp này", "chiều kích", "chuỗi khép kín".

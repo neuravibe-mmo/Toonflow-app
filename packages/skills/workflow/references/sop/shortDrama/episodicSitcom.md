@@ -1,135 +1,135 @@
-# 单元情景剧
+# Phim tình huống theo đơn nguyên
 
-每集一个独立故事，观众随便挑一集都能进来。撑住一整季的是**固定人物 + 固定空间 + 固定规则**，不是一条主线。
+Mỗi tập là một câu chuyện độc lập, khán giả chọn ngẫu nhiên bất kỳ tập nào cũng có thể bắt nhịp vào xem ngay. Thứ nâng đỡ cả một mùa phim là **nhân vật cố định + không gian cố định + quy tắc cố định**, chứ không phải một tuyến truyện chính xuyên suốt.
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：情景喜剧、家庭单元剧、职场单元剧、志怪民俗单元剧（一事一单元）。一季 10–20 个单元，一个单元 1–3 集；目的是让人笑着（或疼一下）看完，下一集还愿意来。
-- 不适用：有主线贯穿、必须按顺序看 → `portraitDrama.md` / `landscapeDrama.md`；有分支要观众选 → `interactiveDrama.md`；静帧加位移 → `motionComic.md`；一集只讲一个知识点 → `educationalVideos/scienceExplainer.md`。
-- **一句话判据：把任意一集抽掉，整季还成立吗？** 成立才是单元剧；不成立就是连续剧。
+- Phù hợp: phim hài tình huống (sitcom), phim gia đình theo đơn nguyên, phim công sở theo đơn nguyên, phim dân gian kỳ bí theo đơn nguyên (mỗi sự việc một đơn nguyên). Một mùa gồm 10–20 đơn nguyên, mỗi đơn nguyên dài 1–3 tập; mục đích là khiến người xem bật cười (hoặc nhói lòng một chút) khi xem hết và vẫn sẵn sàng quay lại xem tập tiếp theo.
+- Không phù hợp: có tuyến truyện chính xuyên suốt, bắt buộc xem theo thứ tự → `portraitDrama.md` / `landscapeDrama.md`; có nhánh rẽ để khán giả lựa chọn → `interactiveDrama.md`; khung hình tĩnh kèm dịch chuyển → `motionComic.md`; mỗi tập chỉ giảng một điểm kiến thức → `educationalVideos/scienceExplainer.md`.
+- **Tiêu chí phán đoán trong một câu: Rút bỏ bất kỳ tập nào ra thì cả mùa phim có còn đứng vững không?** Đứng vững mới là phim theo đơn nguyên; không đứng vững là phim dài tập nối tiếp.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，已知的跳过。
+Mỗi lần hỏi một câu, bỏ qua những câu đã biết.
 
-1. 固定下来的是什么：**一个空间**（家、办公室、小店）、**一组人**，还是**一条规则**（每集来一件邪物、一个客人、一桩投诉）？——这是整季的"单元引擎"，定不下来别写第二集。
-2. 一集多长、一季几个单元？——决定每个单元能装几场、要备多少道具。
-3. 这一集结束，**什么变了一格**：关系、位置，还是信息？——只把事办完、什么都不变的单元，观众记不住。
-4. 观众在哪一下笑出来（或疼一下）？——说不出来就还没有戏，只有情节。
+1. Thứ được cố định lại là gì: **một không gian** (nhà ở, văn phòng, tiệm nhỏ), **một nhóm người**, hay **một quy tắc** (mỗi tập có một tà vật tìm đến, một vị khách ghé qua, một vụ khiếu nại)? — Đây là "động cơ đơn nguyên" của cả mùa phim, chưa chốt được thì đừng viết tập thứ hai.
+2. Một tập dài bao lâu, một mùa có mấy đơn nguyên? — Quyết định mỗi đơn nguyên chứa được mấy cảnh và cần chuẩn bị bao nhiêu đạo cụ.
+3. Khi tập này kết thúc, **điều gì đã dịch chuyển một nấc**: mối quan hệ, vị trí hay thông tin? — Những đơn nguyên chỉ giải quyết xong việc mà chẳng có gì thay đổi thì khán giả không nhớ nổi.
+4. Khán giả sẽ bật cười (hoặc nhói lòng) ở khoảnh khắc nào? — Không nói ra được thì vẫn chưa có kịch tính, mới chỉ có tình tiết.
 
-问两次还是"都行"，落保守值：单集 4 分钟、一季 12 个单元，说明可推翻；单元引擎与情绪落点问不出来，给两版具体的让他挑。
+Hỏi hai lần vẫn trả lời "sao cũng được" thì chốt theo mức bảo thủ: mỗi tập 4 phút, một mùa 12 đơn nguyên, đồng thời ghi chú là có thể điều chỉnh lại; nếu không hỏi ra được động cơ đơn nguyên và điểm rơi cảm xúc, hãy đưa ra hai phương án cụ thể để khách hàng tự chọn.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 单集时长 | 3–5 分钟，主推 4 分钟 | 全季一套时长 |
-| 单元 / 集数 | 一季 10–20 个单元，一个单元 1–3 集 | 一个单元讲完一件事，不留跨集主线 |
-| 单集场次 | ≤ 3 场，同一固定空间 | 场次一多，固定空间的红利就没了 |
-| 固定场景 | 一季 1–2 个主场景母版 | 换地点＝换一季，不是换一集 |
-| 条数 | 单集时长 ÷ 所选模型单次上限，向上取整 | 条数决定排期，不决定结构 |
+| Thời lượng mỗi tập | 3–5 phút, ưu tiên chính 4 phút | Dùng chung một mức thời lượng cho cả mùa |
+| Số đơn nguyên / số tập | Một mùa 10–20 đơn nguyên, mỗi đơn nguyên 1–3 tập | Một đơn nguyên kể trọn một việc, không để lại tuyến chính xuyên tập |
+| Số cảnh mỗi tập | ≤ 3 cảnh, trong cùng một không gian cố định | Quá nhiều cảnh sẽ đánh mất lợi thế của không gian cố định |
+| Bối cảnh cố định | Một mùa 1–2 bản mẫu bối cảnh chính | Đổi địa điểm = đổi mùa mới, không phải đổi tập |
+| Số đoạn (clip) | Thời lượng mỗi tập ÷ giới hạn tối đa một lần tạo của model đã chọn, làm tròn lên | Số đoạn quyết định lịch trình sản xuất, không quyết định cấu trúc |
 
-## 四、结构
+## IV. Cấu trúc
 
-一集 4 分钟：
+Một tập dài 4 phút:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Nhiệm vụ cần hoàn thành của đoạn này |
 |---|---|---|---|
-| 冷开场 | 0:00–0:20 | 0–8.3% | 直接进一件反常的事；不上集回顾、不解释人物关系、不打剧名卡 |
-| 单元问题成立 | 0:20–0:50 | 8.3–20.8% | 谁想要什么、谁不让、为什么偏偏今天；不用记前情也跟得上 |
-| 试错两轮 | 0:50–2:40 | 20.8–66.7% | 两个办法各失败一次；每次失败改掉一样东西（筹码、信息、位置） |
-| 结算 | 2:40–3:40 | 66.7–91.7% | 有人付了代价、关系变了一格；笑点和痛点都落在动作上 |
-| 回稳态留钩 | 3:40–4:00 | 91.7–100% | 空间复原到开场状态，留一件"这一集才知道的事" |
+| Mở đầu lạnh (Cold Open) | 0:00–0:20 | 0–8.3% | Đi thẳng vào một sự việc bất thường; không tóm tắt tập trước, không giải thích quan hệ nhân vật, không chèn thẻ tên phim |
+| Thiết lập vấn đề đơn nguyên | 0:20–0:50 | 8.3–20.8% | Ai muốn gì, ai không nhượng bộ, tại sao lại đúng vào hôm nay; không cần nhớ chuyện cũ vẫn theo kịp |
+| Thử và sai hai vòng | 0:50–2:40 | 20.8–66.7% | Hai cách giải quyết lần lượt thất bại mỗi cách một lần; mỗi lần thất bại làm thay đổi một thứ (quân bài mặc cả, thông tin, vị trí) |
+| Tất toán | 2:40–3:40 | 66.7–91.7% | Có người phải trả giá, mối quan hệ dịch chuyển một nấc; điểm gây cười và điểm nhói lòng đều rơi trên hành động |
+| Quay về trạng thái ổn định & gài móc | 3:40–4:00 | 91.7–100% | Không gian khôi phục lại trạng thái lúc mở đầu, để lại một "điều chỉ tập này mới biết" |
 
-3 分钟版：0:00–0:15 / 0:15–0:45 / 试错一轮 0:45–1:55 / 1:55–2:45 / 2:45–3:00。5 分钟版：0:00–0:25 / 0:25–1:00 / 1:00–3:30 / 3:30–4:40 / 4:40–5:00。
+Bản 3 phút: 0:00–0:15 / 0:15–0:45 / Thử và sai một vòng 0:45–1:55 / 1:55–2:45 / 2:45–3:00. Bản 5 phút: 0:00–0:25 / 0:25–1:00 / 1:00–3:30 / 3:30–4:40 / 4:40–5:00.
 
-**系列层靠三样**：固定搭配（一组人怎么凑在一起，这是观众回来的理由）；运行规则（每单元按同一逻辑启动，能写在一张卡片上，如"邪物出现 → 欲望冲突 → 因果闭环"）；内容土壤（一类能持续长出新故事的题材资源，土壤不够，第 6 集就开始重复）。
+**Cấp độ series dựa vào ba thứ**: Tổ hợp cố định (một nhóm người vì sao lại tụ lại với nhau, đây là lý do khán giả quay lại); quy tắc vận hành (mỗi đơn nguyên khởi động theo cùng một logic, có thể viết gọn trên một tấm thẻ, ví dụ "tà vật xuất hiện → xung đột dục vọng → vòng khép nhân quả"); nguồn đất nội dung (một nhóm đề tài có thể liên tục nảy sinh câu chuyện mới; nếu nguồn đất không đủ, đến tập thứ 6 sẽ bắt đầu lặp lại).
 
-三条硬约束：单集 ≤ 3 场；一季固定场景 1–2 个；笑点、痛点落在可见动作或物件上，不靠台词解释"这很好笑"。
+Ba ràng buộc cứng: mỗi tập ≤ 3 cảnh; một mùa có 1–2 bối cảnh cố định; điểm gây cười và điểm nhói lòng phải rơi lên hành động hoặc đồ vật nhìn thấy được, không dựa vào lời thoại giải thích kiểu "chuyện này buồn cười lắm".
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng thiết kế | Mô tả |
 |---|---|---|---|
-| 核心人物 | 3–4 | 是 | 四视图 + 无表情 / 微笑两张特写 |
-| 常驻配角 | ≤ 3 | 否，有旧图复用 | 每单元只出现一次的不做板 |
-| 固定空间 | 1–2 | 是（空间母版） | 子区域靠母版取，不另起一张 |
-| 单元道具 | 每集 1 件 | 是 | 这一集的笑点、痛点靠它落地 |
-| 临时人物 | 每集 ≤ 2 | 否 | 只服务这一集，不进资产表 |
-| 服装变体 | 每单元可换 | 从上一状态改 | 轮廓、体量、识别物不变 |
+| Nhân vật cốt lõi | 3–4 | Có | Bảng 4 góc nhìn + hai ảnh cận mặt không biểu cảm / mỉm cười |
+| Nhân vật phụ thường trực | ≤ 3 | Không, có ảnh cũ thì tái sử dụng | Nhân vật chỉ xuất hiện một lần mỗi đơn nguyên thì không làm bảng |
+| Không gian cố định | 1–2 | Có (bản mẫu không gian) | Các khu vực con lấy từ bản mẫu, không dựng riêng một tấm mới |
+| Đạo cụ đơn nguyên | 1 món mỗi tập | Có | Điểm gây cười và điểm nhói lòng của tập này dựa vào nó để hạ cánh |
+| Nhân vật tạm thời | ≤ 2 mỗi tập | Không | Chỉ phục vụ riêng tập này, không đưa vào bảng tài sản |
+| Biến thể trang phục | Có thể đổi theo từng đơn nguyên | Sửa từ trạng thái trước | Đường nét tổng thể, khối lượng và vật nhận diện không đổi |
 
-钱花在反复出现的三样上（人、空间、规则道具），不花在每集新景。事实类画面（证件、通报、检测读数）出现时不编造可被当真的信息。
+Tiền phải chi vào ba thứ lặp đi lặp lại (con người, không gian, đạo cụ quy tắc), không chi vào việc dựng bối cảnh mới cho từng tập. Khi xuất hiện các khung hình mang tính sự thật (giấy tờ, thông báo, chỉ số đo kiểm), không được bịa đặt thông tin có thể bị người xem tin là thật.
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Thể loại này áp dụng như thế nào |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 二、五、八（笑点）、十二；[结构规则/剧本](../../methods/formatRules/script.md) | 先写 5 个单元的一句话，每句必须是"只能发生在这组人身上"；单集 ≤ 3 场，比剧本自检默认的 6 场更严 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一至七 | 只立反复出现的三样；空间母版要读得出体积 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二、八至十；[镜头设计](../../methods/shotDesign.md) 五、六；[表演与动作](../../methods/actingAndMovement.md) 二、八；[声音](../../methods/sound.md) 二、三 | 空间地图做成全季常量，每集逐字粘贴，只改陈设；喜剧节奏靠一拍静默（停手、对视、低头）；群戏一两人主争，其余人站队 |
-| S5 | [分段与装配](../../methods/segmentationAndAssembly.md) 九；[生成与返修](../../methods/generationAndRevision.md) | 先跑满一个单元再批量；跨集核对陈设、光向、人物轮廓 |
-| S6 | [声音](../../methods/sound.md) | 一季一套环境声底；笑点处留半拍静默；不用罐头笑声 |
+| S1 | [Phát triển câu chuyện & Kịch bản](../../methods/storyDevelopment.md) mục II, V, VIII (điểm gây cười), XII; [Quy tắc cấu trúc / Kịch bản](../../methods/formatRules/script.md) | Viết trước câu tóm tắt một câu cho 5 đơn nguyên, mỗi câu phải là "chuyện chỉ có thể xảy ra với nhóm người này"; mỗi tập ≤ 3 cảnh, nghiêm ngặt hơn mức mặc định 6 cảnh của bước tự kiểm tra kịch bản |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) mục I đến VII | Chỉ lập bảng cho ba thứ xuất hiện lặp lại; bản mẫu không gian phải đọc rõ được thể tích |
+| S4 | [Phân đoạn & Lắp ráp](../../methods/segmentationAndAssembly.md) mục II, VIII đến X; [Thiết kế góc máy](../../methods/shotDesign.md) mục V, VI; [Diễn xuất & Chuyển động](../../methods/actingAndMovement.md) mục II, VIII; [Âm thanh](../../methods/sound.md) mục II, III | Làm bản đồ không gian thành hằng số cho cả mùa, mỗi tập dán lại nguyên văn và chỉ sửa đồ bài trí; nhịp hài dựa vào một nhịp im lặng (dừng tay, nhìn nhau, cúi đầu); cảnh đông người chỉ có một hai người tranh cãi chính, những người còn lại chọn phe đứng nhìn |
+| S5 | [Phân đoạn & Lắp ráp](../../methods/segmentationAndAssembly.md) mục IX; [Tạo sinh & Chỉnh sửa](../../methods/generationAndRevision.md) | Chạy trọn vẹn một đơn nguyên trước rồi mới sản xuất hàng loạt; đối chiếu xuyên tập về bài trí, hướng sáng và đường nét nhân vật |
+| S6 | [Âm thanh](../../methods/sound.md) | Cả mùa dùng một lớp âm thanh nền môi trường thống nhất; chừa nửa nhịp im lặng tại điểm gây cười; không dùng tiếng cười thu sẵn (canned laughter) |
 
-本类目用不上：脚本与口播。
+Thể loại này không dùng đến: kịch bản lời bình và đọc thoại dẫn chuyện.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 先定单元引擎，再定单集时长与单元数 | 规格 + 引擎卡片 |
-| S1 | 5 个单元的一句话 → 首单元剧本；不写跨集主线 | 单元表 + 首单元剧本 |
-| S2 | 只立反复出现的三样；临时人物与单元道具各归各集 | 资产表（含复用范围） |
-| S3 | 空间母版与核心人物先做 | 已采用资产 |
-| S4 | 每集从空间母版起手，只换道具与临时人物；末镜单独一条 | 每集提示词 |
-| S5 | 跑满一个单元再批量 | 已采用片段 |
-| S6 | 环境声、静默拍、字幕 | 混音母版 + 字幕 |
-| S7 | 按第八节验收，乱序抽集连看 | 成片 |
+| S0 | Chốt động cơ đơn nguyên trước, rồi chốt thời lượng mỗi tập và số đơn nguyên | Quy cách + thẻ động cơ |
+| S1 | Câu tóm tắt một câu cho 5 đơn nguyên → kịch bản đơn nguyên đầu tiên; không viết tuyến chính xuyên tập | Bảng đơn nguyên + kịch bản đơn nguyên đầu tiên |
+| S2 | Chỉ lập tài sản cho ba thứ lặp lại; nhân vật tạm thời và đạo cụ đơn nguyên quy về từng tập riêng | Bảng tài sản (kèm phạm vi tái sử dụng) |
+| S3 | Làm bản mẫu không gian và nhân vật cốt lõi trước | Tài sản đã chốt duyệt |
+| S4 | Mỗi tập đều bắt đầu từ bản mẫu không gian, chỉ thay đạo cụ và nhân vật tạm thời; cảnh cuối tách thành một đoạn riêng | Prompt cho từng tập |
+| S5 | Chạy trọn vẹn một đơn nguyên rồi mới làm hàng loạt | Các clip đã chốt duyệt |
+| S6 | Âm thanh môi trường, nhịp im lặng, phụ đề | Bản mix âm thanh tổng + phụ đề |
+| S7 | Nghiệm thu theo mục VIII, rút ngẫu nhiên các tập không theo thứ tự để xem liền mạch | Thành phẩm |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 单集 3–5 分钟；一季 10–20 个单元
-- [ ] 乱序抽 3 集连看，每集都能独立看懂
-- [ ] 开场 20 秒内进入反常事件，没有风景、没有字幕卡
-- [ ] 单集 ≤ 3 场，场场在固定空间；同一扇窗、同一张桌、同一盏灯至少有一个在画
-- [ ] 单元结束时至少变了一格（关系、位置、信息）
-- [ ] 笑点、痛点落在可见动作或物件上，遮住台词仍成立
+- [ ] Mỗi tập 3–5 phút; một mùa 10–20 đơn nguyên
+- [ ] Rút ngẫu nhiên 3 tập xáo trộn thứ tự xem liền nhau, mỗi tập đều hiểu được độc lập
+- [ ] Trong vòng 20 giây đầu phải bước vào sự việc bất thường, không có cảnh phong cảnh, không có thẻ phụ đề giới thiệu
+- [ ] Mỗi tập ≤ 3 cảnh, cảnh nào cũng ở trong không gian cố định; cùng một ô cửa sổ, cùng một cái bàn hoặc cùng một ngọn đèn phải có ít nhất một thứ nằm trong khung hình
+- [ ] Khi kết thúc đơn nguyên, ít nhất có một yếu tố đã dịch chuyển một nấc (quan hệ, vị trí, thông tin)
+- [ ] Điểm gây cười và điểm nhói lòng rơi lên hành động hoặc đồ vật nhìn thấy được, che phần lời thoại đi vẫn đứng vững
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 看到第 4 集像连续剧的下半段 | 把跨集主线当成留存手段 | 每集重写冷开场，前情只留一件物或一句话 |
-| 每集都靠同一个笑点 | 单元引擎只有一个梗 | 换规则不换人物：加一条"这一集才生效的规矩" |
-| 固定空间拍成了好几个房间 | 空间地图没做成常量 | 回到空间母版，锁死出入口、主活动区、稳定地标 |
-| 结尾强行升华 | 怕观众没看懂 | 换成一件具体的事：谁把东西放下了、谁先走了 |
-| 4 分钟塞了 10 分钟信息 | 把完整故事压成一集 | 砍到一个目标、一个阻力、一次结算 |
-| 一季越拍越像模板 | 内容土壤不够 | 回 S1 补题材土壤，缺土壤就缩季数 |
-| 第 2 集就要观众记人名 | 配角功能重叠 | 每人只留一个可见标签，超过 3 个就合并 |
-| 固定人物每集一个样子 | 只靠口头禅区分 | 同一个人用同一套办法处理每集的事，有时成、有时砸 |
-| 临时人物抢了主角的戏 | 单元问题落在客人身上 | 客人带来问题，解决问题的必须是固定人物 |
+| Xem đến tập 4 giống nửa sau của phim dài tập | Dùng tuyến chính xuyên tập làm công cụ giữ chân người xem | Viết lại phần mở đầu lạnh cho từng tập, chuyện cũ chỉ giữ lại một món đồ hoặc một câu nói |
+| Tập nào cũng dựa vào cùng một mảng miếng gây cười | Động cơ đơn nguyên chỉ có một trò đùa | Đổi quy tắc chứ không đổi nhân vật: thêm một "luật lệ chỉ có hiệu lực trong tập này" |
+| Không gian cố định lại quay thành nhiều căn phòng khác nhau | Bản đồ không gian chưa được cố định thành hằng số | Quay về bản mẫu không gian, khóa cứng lối ra vào, khu hoạt động chính và các mốc định vị ổn định |
+| Kết thúc cố nâng tầm thông điệp gượng gạo | Sợ khán giả không hiểu | Đổi sang một việc cụ thể: ai đặt món đồ xuống, ai bước đi trước |
+| 4 phút nhồi nhét thông tin của 10 phút | Nén cả một câu chuyện hoàn chỉnh thành một tập | Cắt gọn về còn một mục tiêu, một lực cản và một lần tất toán |
+| Càng quay về sau càng giống khuôn mẫu lặp lại | Nguồn đất nội dung không đủ | Quay lại S1 bổ sung nguồn đề tài; nếu thiếu nguồn đất thì rút ngắn số tập của mùa |
+| Mới đến tập 2 đã bắt khán giả phải nhớ tên người | Chức năng nhân vật phụ bị chồng chéo | Mỗi người chỉ giữ một nhãn nhận diện nhìn thấy được, quá 3 người thì gộp lại |
+| Nhân vật cố định mỗi tập một kiểu tính cách | Chỉ phân biệt bằng câu cửa miệng | Cùng một người dùng cùng một bộ cách thức xử lý chuyện của mỗi tập, lúc thành công, lúc hỏng bét |
+| Nhân vật tạm thời cướp đất diễn của nhân vật chính | Vấn đề đơn nguyên rơi lên đầu vị khách | Khách mang vấn đề đến, người giải quyết vấn đề bắt buộc phải là nhân vật cố định |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định; nội dung dự án viết theo thực tế.
 
-- 需求："想做个暖一点的单元剧，每集一个小故事，在一个修车铺里。"
-- 落值：4 分钟一集、一季 12 个单元；单元引擎：固定空间（小区门口的修车铺）+ 固定的人（老板老周、学徒阿杰、隔壁奶茶店店主）+ 规则（每集来一辆"有故事的车"）。
-- 一句话：这一集变了一格的是"修车铺和奶茶店的关系松了一点"。
+- Yêu cầu: "Muốn làm một bộ phim theo đơn nguyên hơi ấm áp, mỗi tập một câu chuyện nhỏ, bối cảnh trong một tiệm sửa xe."
+- Giá trị chốt: mỗi tập 4 phút, một mùa 12 đơn nguyên; động cơ đơn nguyên: không gian cố định (tiệm sửa xe ở cổng khu dân cư) + nhóm người cố định (ông chủ Lão Chu, thợ học việc A Kiệt, chủ tiệm trà sữa bên cạnh) + quy tắc (mỗi tập có một chiếc "xe mang theo câu chuyện" chạy vào).
+- Tóm tắt một câu: điều dịch chuyển một nấc trong tập này là "mối quan hệ giữa tiệm sửa xe và tiệm trà sữa bớt căng thẳng đi một chút".
 
-| 时间 | 段落 | 画面与声音 |
+| Thời gian | Phân đoạn | Hình ảnh và âm thanh |
 |---|---|---|
-| 0:00–0:20 | 冷开场 | 一个穿西装的男人把一辆旧轿车推进铺子，后备箱一路弹开、合上、又弹开 |
-| 0:20–0:50 | 单元问题成立 | 他要在下午三点前修好后备箱锁——婚礼要用这辆车去接新娘，车是他父亲留下的；老周说这锁的零件早停产了 |
-| 0:50–2:40 | 试错两轮 | 阿杰网上买到"同款"锁，装上发现钥匙对不上，只剩一小时；老周想拆奶茶店冰柜的锁芯改装，店主不肯，两家第一次翻脸 |
-| 2:40–3:40 | 结算 | 老周用一根鞋带把后备箱系死，打了个蝴蝶结；新郎看着结笑了，他父亲当年也这么系过 |
-| 3:40–4:00 | 回稳态留钩 | 铺子恢复原样，半截鞋带挂在工具墙上；奶茶店店主隔着门问能不能借把钳子 |
+| 0:00–0:20 | Mở đầu lạnh | Một người đàn ông mặc vest đẩy một chiếc xe sedan cũ vào tiệm, cốp sau suốt dọc đường cứ bật mở, đóng sập xuống, rồi lại bật mở |
+| 0:20–0:50 | Thiết lập vấn đề đơn nguyên | Anh ta cần sửa xong khóa cốp trước ba giờ chiều — đám cưới phải dùng chiếc xe này đi đón dâu, xe là do người cha quá cố để lại; Lão Chu nói linh kiện của loại khóa này đã ngừng sản xuất từ lâu |
+| 0:50–2:40 | Thử và sai hai vòng | A Kiệt đặt mua trên mạng được ổ khóa "cùng loại", lắp vào mới phát hiện chìa khóa không khớp, chỉ còn một tiếng nữa; Lão Chu định tháo lõi khóa tủ đá của tiệm trà sữa sang chế lại, chủ tiệm không chịu, hai nhà lần đầu trở mặt |
+| 2:40–3:40 | Tất toán | Lão Chu lấy một sợi dây giày buộc chết cốp xe lại, thắt thành một chiếc nơ bướm; chú rể nhìn nút thắt bật cười, năm xưa cha anh cũng từng buộc như thế |
+| 3:40–4:00 | Quay về trạng thái ổn định & gài móc | Tiệm sửa xe trở lại nguyên trạng, nửa đoạn dây giày treo trên bức tường dụng cụ; chủ tiệm trà sữa đứng qua khe cửa hỏi có thể mượn chiếc kìm không |
 
-空间常量（全季每条逐字粘贴）：
+Hằng số không gian (dán nguyên văn vào mọi đoạn trong cả mùa):
 
 ```text
-修车铺：卷帘门朝南，开在画面右侧；门内 3 米是举升机；左墙整面是工具墙，挂满扳手和一卷旧鞋带；后墙一扇小窗正对奶茶店的后门。午后阳光从卷帘门斜照进来，影子朝画面左后方。
+Tiệm sửa xe: cửa cuốn hướng về phía nam, mở ở phía bên phải khung hình; vào sâu 3 mét bên trong cửa là cầu nâng xe; toàn bộ bức tường bên trái là tường dụng cụ, treo đầy cờ lê và một cuộn dây giày cũ; bức tường phía sau có một ô cửa sổ nhỏ đối diện thẳng sang cửa sau của tiệm trà sữa. Ánh nắng buổi chiều chiếu xiên từ cửa cuốn vào, bóng đổ về phía sau bên trái khung hình.
 ```
 
-最容易错的一处：笑点写成台词抖机灵。这一集的笑点和痛点都在那根鞋带上，遮住台词也成立。
+Chỗ dễ sai nhất: viết điểm gây cười thành màn đấu khẩu lém lỉnh. Điểm gây cười và điểm nhói lòng của tập này đều nằm ở sợi dây giày đó, che hết lời thoại đi vẫn đứng vững.

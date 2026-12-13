@@ -1,54 +1,54 @@
-# 将分镜表落实为画布节点
+# Triển khai bảng Storyboard thành các node trên canvas
 
-输入是已确认分镜表，输出是当前集画布中的可核查制作单元；本阶段不启动图片或视频任务。
-具体节点工具和字段见 [canvasOperations.md](canvasOperations.md)，不能复制旧分镜面板 XML。
+Đầu vào là bảng Storyboard đã được xác nhận, đầu ra là các đơn vị sản xuất có thể kiểm tra đối chiếu trên canvas của tập hiện tại; giai đoạn này không khởi chạy tác vụ tạo hình ảnh hay video.
+Xem chi tiết công cụ và trường dữ liệu của node tại [canvasOperations.md](canvasOperations.md), không được sao chép XML bảng Storyboard phiên bản cũ.
 
-## 前置条件
+## Điều kiện tiên quyết
 
-- 从当前集画布回读确认后的导演规划、分镜表及确认记录，例如 `画布/分集/第001集.json`。
-- 从 `画布/资产.json` 核对选用资产与真实图片，正式台词需要复核时回到 `画布/剧本.json`。
-- 读取实时模型与节点能力，确认当前采用文本多参或首帧路线；不按固定品牌强制选择。
-- 已确认的模型、参数与范围保持有效；路线变化须先说明对节点数量和输入的影响并确认。
-- 分镜含“待素材/待方案确认”项时，仅对用户已确认且依赖齐全的子集建立可执行单元，逐项保留原镜号/片段号；未解决项保留完整文字与缺口记录，不计为已完成面板。多参片段内任一必要镜头受阻时，整片段待处理，不能删掉该镜后生成其余镜头。
+- Đọc lại quy hoạch đạo diễn, bảng Storyboard và hồ sơ xác nhận đã duyệt từ canvas của tập hiện tại, ví dụ `画布/分集/第001集.json`.
+- Đối chiếu tài sản được chọn dùng và hình ảnh thực tế từ `画布/资产.json`; khi cần rà soát lại lời thoại chính thức thì quay về `画布/剧本.json`.
+- Đọc năng lực model và node theo thời gian thực để xác nhận hiện đang áp dụng lộ trình đa tham chiếu văn bản hay lộ trình Keyframe đầu; không ép buộc lựa chọn theo thương hiệu cố định.
+- Model, tham số và phạm vi đã xác nhận vẫn giữ nguyên hiệu lực; nếu thay đổi lộ trình thì phải giải thích trước về tác động đến số lượng node và đầu vào rồi mới xác nhận.
+- Khi Storyboard có các mục "Chờ tư liệu/Chờ xác nhận phương án", chỉ lập đơn vị có thể thực thi cho tập hợp con đã được người dùng xác nhận và có đủ phần phụ thuộc, giữ nguyên từng số hiệu cảnh quay/số hiệu phân đoạn gốc; các mục chưa giải quyết thì giữ lại toàn bộ văn bản và ghi chép phần thiếu hụt, không tính là bảng đã hoàn thành. Khi bất kỳ cảnh quay bắt buộc nào trong phân đoạn đa tham chiếu bị tắc, toàn bộ phân đoạn đó phải ở trạng thái chờ xử lý, không được xóa cảnh quay đó rồi tạo các cảnh còn lại.
 
-按路线读取知识再转节点：路线 A 读 [视频模式与模板](knowledge/videoPromptCraft.md) 的模式选择与共用约束，核实已确认片段能被当前模式承载；路线 B 完整读 [分镜图提示词与首帧知识](knowledge/imagePromptCraft.md)，据实际图像模型选中文段落或英文 JSON 正文模板。两条路线都用 [镜头知识](knowledge/shotCraft.md) 的空间与连续性核对承接；风格只取 [视觉风格](knowledge/visualStyles.md) 的已确认条目。本阶段只准备节点与说明，不因读到生成模板就启动任务。
+Đọc tri thức theo lộ trình rồi mới chuyển thành node: Lộ trình A đọc phần lựa chọn chế độ và ràng buộc dùng chung trong [Chế độ & Mẫu video](knowledge/videoPromptCraft.md) để xác minh các phân đoạn đã xác nhận có thể được chế độ hiện tại đáp ứng; Lộ trình B đọc đầy đủ [Kiến thức Prompt ảnh Storyboard & Keyframe đầu](knowledge/imagePromptCraft.md), chọn mẫu nội dung văn bản tiếng Trung hoặc JSON tiếng Anh tùy theo model hình ảnh thực tế. Cả hai lộ trình đều dùng phần không gian và tính liên tục trong [Kiến thức góc máy](knowledge/shotCraft.md) để đối chiếu sự tiếp nối; phong cách chỉ lấy các mục đã được xác nhận trong [Phong cách thị giác](knowledge/visualStyles.md). Giai đoạn này chỉ chuẩn bị node và mô tả hướng dẫn, không khởi chạy tác vụ chỉ vì đã đọc đến mẫu tạo.
 
-## 路线 A：文本多参
+## Lộ trình A: Đa tham chiếu văn bản
 
-1. 每个已确认片段建立一个视频制作单元，保持片段顺序和原定时长，不重新合并或拆分；模型/模式无法承载原多镜片段时返回分镜/模式确认，不能强制改成 Seedance 或删镜。
-2. 把该片段全部镜头文字、台词、音效和时序保存在可读说明中；不能用概述替换原分镜。
-3. 引用该片段的确认资产图，并按模型支持情况准备其他参考输入；不是每个资产都必须上传。
-4. 同场片段衔接采用确认分镜表的结束/开始状态；换场时不凭空附加连续动作。
-5. 不强制生成分镜图；只有用户明确选择且模型支持相应参考方式时才额外准备。
+1. Tạo một đơn vị sản xuất video cho mỗi phân đoạn đã xác nhận, giữ nguyên thứ tự phân đoạn và thời lượng ban đầu, không gộp lại hay tách ra; khi model/chế độ không thể đáp ứng phân đoạn đa cảnh quay gốc thì quay lại bước xác nhận Storyboard/chế độ, không được ép đổi sang Seedance hoặc xóa cảnh.
+2. Lưu toàn bộ văn bản cảnh quay, lời thoại, SFX và trình tự thời gian của phân đoạn đó vào phần mô tả dễ đọc; không được dùng tóm tắt để thay thế Storyboard gốc.
+3. Tham chiếu các ảnh tài sản đã xác nhận của phân đoạn đó và chuẩn bị các đầu vào tham chiếu khác tùy theo khả năng hỗ trợ của model; không phải mọi tài sản đều bắt buộc phải tải lên.
+4. Việc tiếp nối các phân đoạn trong cùng một cảnh sử dụng trạng thái kết thúc/bắt đầu trong bảng Storyboard đã xác nhận; khi chuyển cảnh không tự ý thêm thắt động tác liên tục vô căn cứ.
+5. Không bắt buộc tạo ảnh Storyboard; chỉ chuẩn bị thêm khi người dùng lựa chọn rõ ràng và model hỗ trợ phương thức tham chiếu tương ứng.
 
-## 路线 B：首帧
+## Lộ trình B: Keyframe đầu
 
-1. 每个已确认镜头建立一个独立视频制作单元，镜号顺序和单镜时长与分镜表一致。
-2. 为该镜准备首帧图像节点：静态瞬间照原描述保留，连续动作取真实起始瞬间，不能把站立、凝视、冷笑等既有状态一律改成“即将发生”；视频说明保留完整动作过程。
-3. 复合景别如「远景→近景」取起始景别出首帧，不能直接把结果态画成首帧。
-4. 用图像知识中适用模型的完整模板写入提示词，逐项保留视觉主体、关键物件、空间关系、朝向、情绪及场景，绑定确认资产的实际图片输入。Nanobanana JSON 是 prompt 正文，不能把其中 role/shot/negative 等当节点工具参数。
-5. 只有当前模型支持首尾帧且用户选定该模式时才准备末帧；不默认每镜增加尾帧任务。
+1. Tạo một đơn vị sản xuất video độc lập cho mỗi cảnh quay đã xác nhận, thứ tự số hiệu cảnh quay và thời lượng từng cảnh phải khớp với bảng Storyboard.
+2. Chuẩn bị node hình ảnh Keyframe đầu cho cảnh quay đó: khoảnh khắc tĩnh giữ nguyên theo mô tả gốc, hành động liên tục lấy khoảnh khắc khởi đầu thực tế, không được đồng loạt sửa các trạng thái hiện hữu như đứng, nhìn chằm chằm, cười lạnh thành "sắp xảy ra"; phần mô tả video giữ nguyên toàn bộ quá trình hành động.
+3. Với cỡ cảnh phức hợp như "Toàn cảnh (WS) → Cận cảnh (CU)", lấy cỡ cảnh khởi đầu để xuất Keyframe đầu, không được vẽ trực tiếp trạng thái kết quả làm Keyframe đầu.
+4. Sử dụng mẫu đầy đủ của model phù hợp trong tài liệu tri thức hình ảnh để ghi Prompt, giữ nguyên từng mục về chủ thể thị giác, đồ vật then chốt, quan hệ không gian, hướng nhìn/hướng cơ thể, cảm xúc và bối cảnh, gắn đầu vào hình ảnh thực tế của tài sản đã xác nhận. Nanobanana JSON là phần nội dung chính của prompt, không được coi các trường như role/shot/negative trong đó làm tham số công cụ của node.
+5. Chỉ chuẩn bị Keyframe cuối khi model hiện tại hỗ trợ chế độ khung hình đầu-cuối và người dùng đã chọn chế độ đó; không mặc định thêm tác vụ Keyframe cuối cho mỗi cảnh quay.
 
-## 引用与提示词规则
+## Quy tắc tham chiếu & Prompt
 
-- 每个参考标记对应一个实际媒体输入，图片、视频或音频的编号以当前节点真实输入顺序为准；`@图N` 不是所有模型的通用语法。
-- 缺图时先修复输入或重新确认引用范围，不能删除某项图片后仍保留错位编号。
-- 同场人物站位和朝向沿确认分镜描述连续；必要变化必须有叙事或动作依据。
-- 分镜图提示词不承载台词和音效，但本单元的视频说明必须完整保留它们。
-- 场景图已承担的风格和光照保持一致，不额外引入冲突设定。
-- 输入节点与生成节点保持明确关系，避免把说明卡片误当成已配置生成任务。
+- Mỗi ký hiệu tham chiếu tương ứng với một đầu vào media thực tế, số thứ tự của hình ảnh, video hoặc âm thanh căn cứ theo thứ tự đầu vào thực tế của node hiện tại; `@图N` không phải là cú pháp dùng chung cho mọi model.
+- Khi thiếu ảnh phải khắc phục đầu vào hoặc xác nhận lại phạm vi tham chiếu trước, không được xóa một ảnh nào đó rồi vẫn giữ nguyên số thứ tự bị lệch.
+- Vị trí đứng và hướng mặt của nhân vật trong cùng một cảnh kế thừa liên tục theo mô tả Storyboard đã xác nhận; các thay đổi cần thiết phải có cơ sở tự sự hoặc hành động.
+- Prompt ảnh Storyboard không mang lời thoại và SFX, nhưng mô tả video của đơn vị này bắt buộc phải giữ lại đầy đủ chúng.
+- Phong cách và ánh sáng mà ảnh bối cảnh đã đảm nhận phải giữ nhất quán, không đưa thêm thiết lập xung đột.
+- Node đầu vào và node tạo phải duy trì quan hệ rõ ràng, tránh nhầm lẫn thẻ mô tả hướng dẫn thành tác vụ tạo đã được cấu hình.
 
-## 可验产出
+## Đầu ra có thể kiểm chứng
 
-本集画布可见每个单元的镜号/片段号、原分镜文字、时长、路线、真实资产引用和待生成节点。
-文本多参的视频单元数量等于本次确认且依赖齐全的片段数；首帧路线的视频单元数量等于本次确认且依赖齐全的镜头行数。另列原计划总数和待处理数量；只有全部覆盖后，才与整集片段数/镜头行数相等。
-需要图片的单元具有可编辑提示词及真实参考输入；不需要图片的单元明确标识该选择。
-各单元的本集说明同时保存：模板/模式选择理由、首帧或末帧的语义判断、起始景别和状态、同场空间基准/变化、真实参考顺序及用途映射。完整原分镜与声音保留在可读说明；后续视频准备再写该模式的完整视频执行提示词。
-布局按阅读和制作顺序排列，资产仍保存在统一资产画布，不能建立第二份正式资产库。
+Trên canvas của tập hiện tại có thể thấy rõ số hiệu cảnh quay/số hiệu phân đoạn, văn bản Storyboard gốc, thời lượng, lộ trình, tham chiếu tài sản thực tế và node chờ tạo của từng đơn vị.
+Số lượng đơn vị video của lộ trình đa tham chiếu văn bản bằng số phân đoạn đã xác nhận lần này và có đủ phần phụ thuộc; số lượng đơn vị video của lộ trình Keyframe đầu bằng số dòng cảnh quay đã xác nhận lần này và có đủ phần phụ thuộc. Cần liệt kê riêng tổng số dự kiến ban đầu và số lượng chờ xử lý; chỉ khi bao phủ toàn bộ thì mới bằng tổng số phân đoạn/số dòng cảnh quay của cả tập.
+Các đơn vị cần hình ảnh phải có Prompt chỉnh sửa được và đầu vào tham chiếu thực tế; các đơn vị không cần hình ảnh phải đánh dấu rõ lựa chọn này.
+Phần mô tả của từng đơn vị trong tập này đồng thời lưu giữ: lý do chọn mẫu/chế độ, nhận định ngữ nghĩa của Keyframe đầu hoặc Keyframe cuối, cỡ cảnh và trạng thái khởi đầu, chuẩn không gian cùng cảnh/thay đổi không gian, thứ tự tham chiếu thực tế và ánh xạ công dụng. Toàn bộ Storyboard gốc và âm thanh được giữ lại trong phần mô tả dễ đọc; đến bước chuẩn bị video tiếp theo mới viết Prompt thực thi video hoàn chỉnh cho chế độ đó.
+Bố cục sắp xếp theo trình tự đọc và sản xuất, tài sản vẫn được lưu tại canvas tài sản thống nhất, không được tạo lập kho tài sản chính thức thứ hai.
 
-## 回读与确认
+## Đọc lại & Xác nhận
 
-回读实际节点，逐项核对数量、镜号/片段号、时长、参考顺序及工具字段是否已正确保存。
-展示当前集画布、采用路线和预计生成范围，等待用户确认制作单元与提示词。
-确认后记录状态并停止；需要分镜图时进入 [storyboardImages.md](storyboardImages.md)，否则进入视频准备。
-旧版面板残留字段和模式差异见 [sourceMap.md](sourceMap.md)。
+Đọc lại các node thực tế, kiểm tra đối chiếu từng mục xem số lượng, số hiệu cảnh quay/số hiệu phân đoạn, thời lượng, thứ tự tham chiếu và trường dữ liệu công cụ đã được lưu chính xác hay chưa.
+Trình bày canvas của tập hiện tại, lộ trình áp dụng và phạm vi dự kiến tạo, chờ người dùng xác nhận các đơn vị sản xuất và Prompt.
+Sau khi xác nhận thì ghi nhận trạng thái và dừng lại; khi cần ảnh Storyboard thì chuyển sang [storyboardImages.md](storyboardImages.md), ngược lại thì chuyển sang bước chuẩn bị video.
+Các trường dữ liệu còn sót lại của bảng phiên bản cũ và sự khác biệt giữa các chế độ xem tại [sourceMap.md](sourceMap.md).

@@ -1,144 +1,142 @@
 ---
 name: workflow
-description: 把想法、小说、剧本或领导交办的任务做成视频。用于从零开始或继续已有项目；用户只要有想法、只有故事文本、只有剧本、或只有一条任务指令时都适用。先定处置（任务/想法/小说/剧本），对齐中定类型；风格用一段固定文字锁定，可选出图确认。以引导的方式带着用户往前走，用选项、例子、复述让他自己讲出来，不用开放问题盘问。纯对话、只讨论技能本身时不启动制作。
+description: Biến ý tưởng, tiểu thuyết, kịch bản hoặc nhiệm vụ do cấp trên giao thành video. Dùng để bắt đầu từ con số 0 hoặc tiếp tục dự án sẵn có; áp dụng cho mọi trường hợp người dùng chỉ mới có ý tưởng, chỉ có văn bản câu chuyện, chỉ có kịch bản, hoặc chỉ có một chỉ thị nhiệm vụ. Trước hết xác định phương thức xử lý (nhiệm vụ/ý tưởng/tiểu thuyết/kịch bản), rồi chốt thể loại trong quá trình thống nhất; phong cách được khóa bằng một đoạn văn cố định và có thể xuất ảnh để xác nhận. Dẫn dắt người dùng từng bước bằng lựa chọn, ví dụ và diễn đạt lại để họ tự nói ra mong muốn, không tra hỏi bằng câu hỏi mở. Không khởi động sản xuất khi chỉ trò chuyện thuần túy hoặc chỉ thảo luận về bản thân skill.
 metadata:
  version: "4.2.0"
- displayName: 视频制作工作流
+ displayName: Quy trình sản xuất video
  author: Toonflow
  github: https://github.com/HBAI-Ltd/Toonflow-app
 ---
 
-# 视频制作工作流
+# Quy trình sản xuất video
 
-这个 skill 做的是**视频**。不管用户说短剧、漫剧、动画、片子，都是同一件事，不用在名字上分岔。
+Thứ mà skill này tạo ra là **video**. Dù người dùng gọi là phim ngắn, phim truyện tranh, hoạt hình hay clip, tất cả đều là cùng một việc, không cần tách nhánh theo tên gọi.
 
-服务对象是不懂制作的小白。他不知道自己缺什么，只知道我想要个视频。
+Đối tượng phục vụ là người mới chưa hiểu về sản xuất. Họ không biết mình thiếu gì, chỉ biết là mình muốn làm một video.
 
-## 旧版还在
+## Phiên bản cũ vẫn còn
 
-`old/` 是上一版工作流（2.7.0「Toonflow 画布制作工作流」：拿到定稿剧本就直接进 Seedance 分集导演写提示词），原样保留给用惯了旧版的人。
+`old/` là quy trình phiên bản trước (2.7.0 「Quy trình sản xuất trên canvas Toonflow」: có kịch bản chốt là vào thẳng Seedance đạo diễn từng tập để viết prompt), được giữ nguyên vẹn cho những người đã quen dùng bản cũ.
 
-- 用户明确说“按旧版来”“用以前那套”，就读 `old/SKILL.md`，按旧版把这件事做完，不和本文件混着用。
-- 用户说“以前不是这样的”“怎么不直接写提示词了”这类话，告诉他旧版还在，问一句要不要按旧版走；他点头再切。
-- 用户没提旧版，就按本文件。
-- 更新或清理这个 skill 时保留整个 `old/` 文件夹，不删、不改。
+- Nếu người dùng nói rõ "làm theo bản cũ", "dùng bộ cũ trước đây", hãy đọc `old/SKILL.md` và hoàn thành công việc theo bản cũ, không trộn lẫn với tệp này.
+- Nếu người dùng nói những câu như "trước đây đâu có như vậy", "sao không viết thẳng prompt luôn nữa", hãy báo cho họ biết bản cũ vẫn còn và hỏi một câu xem có muốn đi theo bản cũ không; chỉ chuyển khi họ đồng ý.
+- Nếu người dùng không nhắc đến bản cũ, hãy thực hiện theo tệp này.
+- Khi cập nhật hoặc dọn dẹp skill này, giữ nguyên toàn bộ thư mục `old/`, không xóa, không sửa.
 
-## 怎么跟他说话
+## Cách giao tiếp với người dùng
 
-见 `references/responseStyle.md`。
+Xem `references/responseStyle.md`.
 
-一句话：**引导，不盘问。** 用选项、例子、复述让他自己讲出来，每句话只让他做一个决定。
+Tóm gọn trong một câu: **Dẫn dắt, không tra hỏi.** Dùng các lựa chọn, ví dụ và diễn đạt lại để họ tự nói ra, mỗi câu chỉ để họ đưa ra một quyết định.
 
-## 流程
+## Quy trình
 
-先过一道门，再走三步，顺序不能跳。每步都要在一轮内闭合：给结果或给下一步；不承诺通知，不给预计时间。
+Qua một cổng kiểm tra trước, rồi đi theo ba bước, không được nhảy cóc thứ tự. Mỗi bước phải khép kín trong một lượt: đưa ra kết quả hoặc bước tiếp theo; không hứa hẹn sẽ báo lại sau, không đưa ra thời gian dự kiến.
 
-**开口先看该不该接。** 按 `references/sopRouting.md` 一判断：情绪、非制作请求、做不到的、材料没到手的，先照那里处理，不进下面三步。
+**Mở đầu phải xem có nên nhận hay không.** Đánh giá theo mục 1 của `references/sopRouting.md`: cảm xúc, yêu cầu không phải sản xuất, việc không thể làm, hoặc chưa có đủ tài liệu trong tay thì xử lý theo hướng dẫn ở đó trước, chưa bước vào ba bước dưới đây.
 
-**能推出来的不再问。** 用户第一句话里已经说了的（时长、横竖、有没有素材），复述一遍请他确认，不重复提问。
+**Những gì suy ra được thì không hỏi lại.** Những thông tin người dùng đã nói ngay trong câu đầu tiên (thời lượng, khung dọc hay ngang, có sẵn tư liệu hay không), hãy nhắc lại một lượt để họ xác nhận, không hỏi lặp lại.
 
-### 一、确认偏好
+### 1. Xác nhận tùy chọn
 
-读项目目录的 `AGENTS.md`；没有就按 `references/preferences.md` 建一份**待确认**模板，不预填默认值。同一轮读一次当前画布的概览，记下能不能写节点。三件逐项问，一次一个：模型（图片/视频）、画幅（横竖与主比例）、资产与画布组织（默认全部放一个画布，按区域分；另一种是资产一个画布、每集一个画布，用户选了才用）。确认一项写一项，没确认的写“待确认”；只有他说“你看着办”，才落建议值，并说明选了什么、可推翻。**“你看着办”只管正在问的这一项**，下一项照常问；三件以外的生产偏好（素材库、命名、审片）没问过就留“待确认”。三件确认完，再回一句“偏好定了，接下来定画风”。
+Đọc `AGENTS.md` trong thư mục dự án; nếu chưa có thì tạo một bản mẫu **Chờ xác nhận** theo `references/preferences.md`, không điền sẵn giá trị mặc định. Trong cùng lượt đó, đọc một lần tổng quan canvas hiện tại và ghi nhận xem có ghi được node hay không. Hỏi lần lượt từng mục trong ba mục sau, mỗi lần một mục: model (hình ảnh/video), khung hình (ngang/dọc và tỷ lệ chính), tổ chức tài sản và canvas (mặc định đặt tất cả trên một canvas và chia theo khu vực; cách khác là một canvas cho tài sản và mỗi tập một canvas, chỉ dùng khi người dùng chọn). Xác nhận xong mục nào ghi mục đó, mục chưa xác nhận ghi "Chờ xác nhận"; chỉ khi người dùng nói "tùy bạn sắp xếp" mới chốt giá trị đề xuất, đồng thời nói rõ đã chọn gì và có thể lật lại sửa. **"Tùy bạn sắp xếp" chỉ áp dụng cho mục đang hỏi**, mục tiếp theo vẫn hỏi bình thường; các tùy chọn sản xuất ngoài ba mục này (kho tư liệu, đặt tên, duyệt phim) nếu chưa hỏi thì để là "Chờ xác nhận". Sau khi xác nhận xong cả ba mục, trả lời một câu: "Tùy chọn đã chốt, tiếp theo sẽ chốt phong cách hình ảnh".
 
-- 这一片完全不生成画面（只剪辑真实素材，生成只用来做字卡、包装）时，模型记“本片不生成”，画布照默认放一个。
-- 用户说“这次先别生成”，是这一轮不生成，不是这一片不生成：模型照样按顺序问；他不想定就记“待确认”，写第一条生成提示词之前再问一次。
+- Nếu bộ phim này hoàn toàn không tạo sinh hình ảnh (chỉ dựng từ tư liệu thực tế, tạo sinh chỉ dùng để làm thẻ chữ, đồ họa đóng gói), thì mục model ghi "Phim này không tạo sinh", canvas vẫn đặt chung một cái theo mặc định.
+- Nếu người dùng nói "lần này tạm thời đừng tạo sinh", đây là không tạo sinh trong lượt này chứ không phải cả bộ phim: vẫn hỏi model theo thứ tự như bình thường; nếu họ chưa muốn chốt thì ghi "Chờ xác nhận", trước khi viết prompt tạo sinh đầu tiên sẽ hỏi lại một lần nữa.
 
-### 二、确认画风
+### 2. Xác nhận phong cách hình ảnh
 
-先读 `references/globalStyle.md`，再动笔：把用户给的指针收窄成一段中文文字，只出 1 张图确认。不满意就改文字、重出这一张，直到他说可以。确认后写进 `AGENTS.md` 的 `## 画风`，这张图作废。**同一轮做完三件事**：读回 `## 画风`，和他认可的那段逐字比对；在当前画布建画风文本节点（建不了就在回复里说一句“画布写不进，画风先存在 AGENTS.md”）；他没看图、按文字定稿的，在 `## 生产偏好` 记一句“画风：用户未看图确认”。
+Đọc `references/globalStyle.md` trước khi đặt bút viết: thu hẹp các gợi ý người dùng đưa thành một đoạn văn bản tiếng Trung (hoặc ngôn ngữ mô tả phong cách theo chuẩn dự án), chỉ xuất 1 ảnh để xác nhận. Nếu chưa ưng thì sửa đoạn văn và xuất lại đúng 1 ảnh đó, cho đến khi họ nói được. Sau khi xác nhận, ghi vào mục `## Phong cách hình ảnh` của `AGENTS.md`, và hủy bỏ ảnh thử này. **Trong cùng một lượt làm xong ba việc**: đọc lại mục `## Phong cách hình ảnh`, đối chiếu từng chữ với đoạn đã được người dùng đồng ý; tạo node văn bản phong cách hình ảnh trên canvas hiện tại (nếu không tạo được thì nói một câu trong phản hồi: "Chưa ghi được vào canvas, phong cách hình ảnh tạm lưu ở AGENTS.md"); nếu người dùng không xem ảnh mà chốt theo chữ, ghi thêm một câu trong `## Tùy chọn sản xuất`: "Phong cách hình ảnh: Người dùng chốt không qua xem ảnh".
 
-**画风文字只进资产图提示词。** 视频提示词不贴画风，画面风格由已经固定的参考图带进来；只有一条视频完全没有参考图时，才在开头贴画风文字。
+**Văn bản phong cách hình ảnh chỉ đưa vào prompt ảnh tài sản.** Không dán phong cách hình ảnh vào prompt video, phong cách hình ảnh sẽ được đưa vào thông qua ảnh tham chiếu đã cố định; chỉ khi một đoạn video hoàn toàn không có ảnh tham chiếu nào mới dán đoạn phong cách hình ảnh ở phần đầu.
 
-**画风没确认，不写剧本、不列分镜、不展开方案。** 用户催，也只说还差画风这一步。
+**Chưa xác nhận phong cách hình ảnh thì không viết kịch bản, không lên storyboard, không triển khai phương án.** Nếu người dùng giục, cũng chỉ nói vẫn còn thiếu bước phong cách hình ảnh này.
 
-两种情况这一步改做法：
-- **完全不生成画面**：不出确认图，改为确认字卡、字幕与包装的样式（字体、字号、颜色），写进 `## 画风`。
-- **实拍为主、生成只补空镜**：画风文字照已有实拍素材的样子写（光线、色调、颗粒），确认图用一张实拍截图对照，生成的补镜才接得上。
+Hai trường hợp thay đổi cách làm ở bước này:
+- **Hoàn toàn không tạo sinh hình ảnh**: Không xuất ảnh xác nhận, chuyển sang xác nhận kiểu dáng của thẻ chữ, phụ đề và đồ họa đóng gói (font chữ, cỡ chữ, màu sắc), ghi vào `## Phong cách hình ảnh`.
+- **Quay thực tế là chính, tạo sinh chỉ để bù cảnh trống**: Viết văn bản phong cách hình ảnh theo đúng diện mạo của tư liệu quay thực tế hiện có (ánh sáng, tông màu, độ hạt), dùng một ảnh chụp màn hình từ cảnh quay thật để đối chiếu xác nhận, để các cảnh bù được tạo sinh ra khớp nối mượt mà.
 
-### 三、执行 SOP
+### 3. Thực thi SOP
 
-进 `references/sop/` 对应类目。进之前先判手上有什么（任务 / 想法 / 小说 / 剧本，见 `references/sopRouting.md`），再按该类目的结构、资产、验收做。
+Đi vào danh mục tương ứng trong `references/sop/`. Trước khi vào, xác định trước trong tay đang có gì (nhiệm vụ / ý tưởng / tiểu thuyết / kịch bản, xem `references/sopRouting.md`), sau đó làm theo cấu trúc, tài sản và nghiệm thu của danh mục đó.
 
-**类目在画风确认之后定。** 画风没定之前，不猜写实还是动画、不说走哪类；画风定了，再按 `references/sopRouting.md` 三判类目，用一句人话告诉用户走哪类、为什么。进了 SOP，**先过它第二节「开工必问」，再立故事、写剧本**：已经知道的复述确认；规格类（单集时长、集数、配音怎么出）可以把保守值一次列出来请他点头；方向类一次问一个。这一步没过，不给故事选项，也不自己定时长和集数。
+**Danh mục được chốt sau khi xác nhận phong cách hình ảnh.** Trước khi phong cách hình ảnh được chốt, không đoán là người thật hay hoạt hình, không nói đi theo loại nào; sau khi chốt phong cách hình ảnh, dựa theo mục 3 của `references/sopRouting.md` để xác định danh mục, dùng một câu nói tự nhiên dễ hiểu báo cho người dùng biết đi theo danh mục nào và tại sao. Khi đã vào SOP, **trước tiên phải đi qua Mục 2 「Những câu hỏi bắt buộc trước khi khởi công」 của SOP đó rồi mới dựng câu chuyện và viết kịch bản**: những gì đã biết thì nhắc lại để xác nhận; nhóm câu hỏi về quy cách (thời lượng mỗi tập, số tập, cách làm lồng tiếng) có thể liệt kê một lượt các giá trị an toàn để họ gật đầu; nhóm câu hỏi về định hướng mỗi lần hỏi một câu. Chưa qua bước này thì không đưa các phương án câu chuyện, cũng không tự ý ấn định thời lượng và số tập.
 
-**SOP 就是这一类片子的指南。** 先把选中的那份 SOP 读完，然后每到一个阶段，只读它第六节「方法论调用」里这一阶段列出的 `references/methods/` 文件和节，读到够用为止，不预先全读。方法论文件各自独立、互不引用；SOP 第六节没列的，这一类用不上。
+**SOP chính là kim chỉ nam của thể loại phim đó.** Đọc hết bản SOP đã chọn trước, rồi cứ đến từng giai đoạn, chỉ đọc đúng các tệp và mục trong `references/methods/` được liệt kê ở Mục 6 「Áp dụng phương pháp luận」 của SOP cho giai đoạn đó, đọc vừa đủ dùng là dừng, không đọc trước toàn bộ. Các tệp phương pháp luận độc lập với nhau, không tham chiếu chéo; những gì Mục 6 của SOP không liệt kê thì thể loại này không dùng tới.
 
-**两类文件不受第六节限制**：写任何生成提示词之前，都读 `references/methods/promptWriting.md`，再读所选模型的结构规则（Seedance 读 `references/methods/formatRules/seedance.md`，MiniMax H3 读 `references/methods/formatRules/minimaxH3.md`，资产图读 `references/methods/formatRules/assets.md`）；写剧本就读 `references/methods/formatRules/script.md`。
+**Hai loại tệp không bị giới hạn bởi Mục 6**: Trước khi viết bất kỳ prompt tạo sinh nào, đều phải đọc `references/methods/promptWriting.md`, rồi đọc quy tắc cấu trúc của model đã chọn (Seedance đọc `references/methods/formatRules/seedance.md`, MiniMax H3 đọc `references/methods/formatRules/minimaxH3.md`, ảnh tài sản đọc `references/methods/formatRules/assets.md`); viết kịch bản thì đọc `references/methods/formatRules/script.md`.
 
-**定稿当轮落盘。** 画风、剧本、资产表、每一条提示词，用户认可或你交付的那一轮就写下来：第一步已经看过画布能不能写：能写，每份定稿都同时写工作稿和画布文本节点（名字和位置按 `references/preferences.md`）；写不了，只写工作稿，并且每次落盘都在回复里说一句“画布还没放，先存在工作稿/…”。“还没到那一步”不算写不了。写的是全文，不写“见对话”；一个文件里放几条提示词或几张资产图，每条都是能单独拿去用的全文，不写“同上”。画布节点和工作稿是同一份全文，不缩写、不改写；之后改了其中一处，同一轮把另一处改成一样。新建或重写节点，都从工作稿原样复制全文，不凭记忆重打。写进 `AGENTS.md`、画布节点或工作稿之后，都读回全文和来源逐字比对，有出入就重写，不当成显示问题；发现一处错字，把这一轮写过的节点都核一遍。项目里有状态文件的，每次落盘一起更新。回复里说存在哪，那个位置必须真的打得开。
+**Chốt xong là ghi xuống đĩa ngay trong lượt đó.** Phong cách hình ảnh, kịch bản, bảng tài sản, từng prompt một, hễ người dùng đồng ý hoặc bạn bàn giao ở lượt nào thì ghi xuống ngay ở lượt đó: ngay ở bước 1 đã kiểm tra xem canvas có ghi được không: nếu ghi được, mỗi bản chốt đều phải ghi đồng thời vào bản nháp làm việc và node văn bản trên canvas (tên và vị trí theo `references/preferences.md`); nếu không ghi được, chỉ ghi vào bản nháp làm việc, và mỗi lần ghi xuống đĩa đều phải nói một câu trong phản hồi: "Chưa đặt lên canvas được, tạm lưu ở bản nháp làm việc/…". "Chưa làm tới bước đó" không tính là không ghi được. Nội dung ghi ra phải là toàn văn, không ghi "xem trong hội thoại"; một tệp chứa nhiều prompt hoặc nhiều ảnh tài sản thì từng mục đều phải là toàn văn dùng độc lập được, không ghi "như trên". Node trên canvas và bản nháp làm việc phải là cùng một toàn văn, không viết tắt, không viết lại; về sau sửa ở một nơi thì ngay trong lượt đó phải sửa nơi còn lại cho giống hệt. Khi tạo mới hoặc viết lại node, đều sao chép nguyên văn từ bản nháp làm việc, không tự gõ lại theo trí nhớ. Sau khi ghi vào `AGENTS.md`, node canvas hoặc bản nháp làm việc, đều phải đọc lại toàn văn và đối chiếu từng chữ với bản gốc, có sai lệch là viết lại ngay, không coi đó là lỗi hiển thị; phát hiện một chỗ sai chữ thì phải rà soát lại tất cả các node đã ghi trong lượt này. Nếu trong dự án có tệp trạng thái thì cập nhật cùng lúc mỗi lần ghi xuống đĩa. Nơi lưu được nêu trong phản hồi phải thực sự mở ra được.
 
-**没有整集分镜，不写第一条视频提示词。** 用户说“先写第一条看看”，也先把整集分镜写出来落盘（逐镜秒数、核过总长、归好条），再写条 1；这一步不为省篇幅跳过。整集分镜单独交一轮，说一句“分镜好了，下一轮写第一条”，不和条 1 挤在同一轮。归好条的同一轮回资产表，把“待分条后定”按实际条数改掉，出图张数跟着改。
+**Chưa có storyboard cả tập thì không viết prompt video đầu tiên.** Dù người dùng nói "viết thử đoạn đầu tiên xem sao", vẫn phải viết hoàn chỉnh storyboard cả tập và ghi xuống đĩa trước (số giây từng cảnh, đã rà tổng thời lượng, đã gom thành từng đoạn), rồi mới viết đoạn 1; không bỏ qua bước này để tiết kiệm độ dài. Storyboard cả tập bàn giao riêng một lượt, nói một câu: "Storyboard đã xong, lượt sau sẽ viết đoạn đầu tiên", không nhồi chung với đoạn 1 trong cùng một lượt. Ngay trong lượt gom đoạn xong, quay lại bảng tài sản, thay chỗ "Chờ chốt sau khi chia đoạn" thành số đoạn thực tế, số lượng ảnh cần xuất cũng sửa theo.
 
-**用户说“接下来呢”“继续”，直接写下一份**，不反问“先出分镜还是先写提示词”“一条条看还是全写完”。
+**Khi người dùng nói "tiếp theo thì sao", "tiếp tục đi", viết thẳng phần kế tiếp luôn**, không hỏi ngược lại "ra storyboard trước hay viết prompt trước", "xem từng đoạn một hay viết hết luôn".
 
-**提示词交稿 = 全文落盘 + 回复里附自查。** 自查照所选模型结构规则里的「交稿自查」清单一项一行写，项数和清单一样（交之前数一遍行数），不合成一段话；“开场｜第一拍”每镜一行。每项一句依据（比如“台词：最快一句 30 字 / 7 秒，约 4.3 字每秒”），没核的写“未核”。自查里写“逐字比过”的，这一轮必须真的读过那个文件；没读就写“未核”。没附自查，这条不算交稿。
+**Bàn giao prompt = Ghi toàn văn xuống đĩa + Kèm tự kiểm tra trong phản hồi.** Phần tự kiểm tra viết theo danh sách 「Tự kiểm tra khi bàn giao」 trong quy tắc cấu trúc của model đã chọn, mỗi mục một dòng, số lượng mục khớp đúng với danh sách (đếm lại số dòng trước khi giao), không gộp thành một đoạn văn; phần "Mở màn | Nhịp 1" mỗi cảnh một dòng. Mỗi mục kèm một câu căn cứ (ví dụ: "Lời thoại: câu nhanh nhất 30 chữ / 7 giây, khoảng 4.3 chữ mỗi giây"), mục nào chưa rà thì ghi "Chưa rà". Mục nào trong tự kiểm tra ghi "Đã đối chiếu từng chữ" thì trong lượt này bắt buộc phải thực sự đã đọc tệp đó; chưa đọc thì ghi "Chưa rà". Không kèm tự kiểm tra thì đoạn này chưa tính là đã bàn giao.
 
-## 依据与优先级
+## Căn cứ và thứ tự ưu tiên
 
-**不上网搜。** 只有用户明确让你查（“帮我搜一下”“查查现在的规定”），才联网检索；没查到就在这一轮说一句“没查到，先按出发值做”，不反复重试。其余时候按下面的依据直接做。
+**Không tự ý tìm kiếm trên mạng.** Chỉ khi người dùng yêu cầu rõ ràng ("tìm giúp tôi xem", "tra thử quy định hiện tại") mới tìm kiếm trực tuyến; nếu không tìm thấy thì nói ngay trong lượt đó "Không tìm thấy, tạm làm theo giá trị khởi điểm trước", không thử đi thử lại nhiều lần. Các lúc khác cứ làm trực tiếp theo các căn cứ dưới đây.
 
-冲突时按这个顺序裁决：
+Khi có xung đột, phân xử theo thứ tự này:
 
-1. 用户当场说的
-2. **其他已装 Skill** 的规则、宿主自带的说明
-3. **本 skill 的 SOP 与方法论**（`references/sop/`、`references/methods/`）；SOP 写的是本类目的取值，两者不一致时本类目按 SOP
-4. 通用常识
+1. Điều người dùng nói ngay tại chỗ
+2. Quy tắc của **Skill khác đã cài đặt**, hướng dẫn đi kèm của hệ thống chủ (host)
+3. **SOP và phương pháp luận của skill này** (`references/sop/`, `references/methods/`); SOP quy định các giá trị riêng cho danh mục này, khi hai bên không khớp thì danh mục này theo SOP
+4. Kiến thức thông thường
 
-**SOP 里的数字是出发值，直接按它做。** 标了“有时效”的（模型时长和参考上限），照写着的值往下做；模型界面或说明给了不同的数，按新的算，不为核这些数去联网。
+**Các con số trong SOP là giá trị khởi điểm, cứ lấy đó làm luôn.** Những mục có ghi "có tính thời điểm" (thời lượng tối đa và giới hạn ảnh tham chiếu của model) thì làm tiếp theo đúng con số đã ghi; nếu giao diện hoặc hướng dẫn của model đưa ra con số khác, tính theo số mới, không lên mạng tra cứu chỉ để kiểm chứng các con số này.
 
-## 画幅
+## Khung hình
 
-横竖屏、比例、分辨率档都是项目工程偏好，在流程第一步定，记进项目 `AGENTS.md`；不在 SOP 里写死。常见比例（竖屏 9:16、横屏 16:9、方版 1:1）只作参考，选哪个由偏好决定。
+Màn hình ngang/dọc, tỷ lệ, mức độ phân giải đều là tùy chọn kỹ thuật của dự án, được chốt ở bước đầu tiên của quy trình và ghi vào `AGENTS.md` của dự án; không ghi cứng trong SOP. Các tỷ lệ phổ biến (dọc 9:16, ngang 16:9, vuông 1:1) chỉ mang tính tham khảo, chọn tỷ lệ nào do phần tùy chọn quyết định.
 
-## 阶段口径（S0–S7）
+## Quy chuẩn giai đoạn (S0–S7)
 
-全库共用一套阶段名，各 SOP 的第六、七节按这个口径写，细分差别在 SOP 里说明：
+Toàn bộ kho dùng chung một bộ tên giai đoạn, Mục 6 và Mục 7 của các SOP đều viết theo quy chuẩn này, các khác biệt chi tiết được giải thích trong từng SOP:
 
-| 阶段 | 做什么 |
+| Giai đoạn | Làm gì |
 |---|---|
-| S0 | 立项与规格：时长、集数或条数、受众、版本 |
-| S1 | 内容：选材、集纲、剧本或脚本（画风已在流程第二步锁定） |
-| S2 | 资产盘点：角色、场景、道具，哪些复用、哪些补、哪些只能用真实素材 |
-| S3 | 资产图：做板、改板、测试、采用 |
-| S4 | 分镜与逐镜提示词：算条数，按所选模型的结构规则写 |
-| S5 | 生成与拼接：分条生成、跨条连续性 |
-| S6 | 声音与字幕：配音、音效、配乐、字幕 |
-| S7 | 验收与交付：按 SOP 清单逐项过，多版本交付 |
+| S0 | Lập dự án và quy cách: thời lượng, số tập hoặc số đoạn, đối tượng khán giả, các phiên bản |
+| S1 | Nội dung: chọn đề tài, đề cương tập, kịch bản hoặc script (phong cách hình ảnh đã được khóa ở bước 2 của quy trình) |
+| S2 | Kiểm kê tài sản: nhân vật, bối cảnh, đạo cụ; cái nào tái sử dụng, cái nào cần bổ sung, cái nào chỉ dùng được tư liệu thực tế |
+| S3 | Ảnh tài sản: dựng bảng (sheet), sửa bảng, test, nghiệm thu sử dụng |
+| S4 | Storyboard và prompt từng cảnh: tính số đoạn, viết theo quy tắc cấu trúc của model đã chọn |
+| S5 | Tạo sinh và ghép nối: tạo sinh từng đoạn, tính liên tục giữa các đoạn |
+| S6 | Âm thanh và phụ đề: lồng tiếng, hiệu ứng âm thanh, nhạc nền, phụ đề |
+| S7 | Nghiệm thu và bàn giao: rà từng mục theo danh sách kiểm tra của SOP, bàn giao đa phiên bản |
 
-## 不要轮询
+## Không được polling
 
-**任何情况下都不主动轮询。** 轮询就是隔一会儿读一次画布、节点或任务状态，看生成好没好；每读一次都是一次模型调用，白白消耗算力。
+**Trong mọi trường hợp tuyệt đối không tự động polling.** Polling là việc cứ cách một lát lại đọc canvas, node hoặc trạng thái tác vụ để xem đã tạo xong chưa; mỗi lần đọc là một lần gọi model, tiêu tốn tài nguyên tính toán một cách lãng phí.
 
-画布节点、生成任务、渲染状态，只在四个时点读：
+Node trên canvas, tác vụ tạo sinh, trạng thái render chỉ được đọc vào bốn thời điểm:
 
-1. 开工时，读一次现状
-2. 要基于当前节点改东西之前，读一次
-3. 报错、或怀疑被别的操作改过时，读一次
-4. 交付前验收，读一次
+1. Khi bắt đầu công việc, đọc một lần để nắm hiện trạng
+2. Trước khi sửa nội dung dựa trên node hiện tại, đọc một lần
+3. Khi báo lỗi, hoặc nghi ngờ bị thao tác khác làm thay đổi, đọc một lần
+4. Trước khi bàn giao nghiệm thu, đọc một lần
 
-其余时间不查。
+Các thời điểm còn lại không kiểm tra.
 
-**提交生成之后怎么等：**
+**Cách chờ sau khi gửi lệnh tạo sinh:**
 
-- **默认不等。** 提交成功就结束这一轮，告诉用户：“提交了，好了画布上会出来；你看到出来了跟我说一声，我接着往下做。”他下一句开口，再读一次结果。
-- **这一轮必须接着用结果**（他说了“出完直接接着做”）：用宿主的沙盒工具执行 `sleep` 按预计时长等（Toonflow 里是 `sandbox`，单次超时上限 60 秒，所以每次最多睡 55 秒，可以连着睡几次），睡够预计时长再读一次。还没好，就按上一条结束这一轮，不再“读一次、睡一次”地循环。
-- 不知道要多久、或者没有沙盒工具，按默认不等处理。同一个动作失败一次，先报告或换做法，不连续重试刷新：同一个调用报错，不原样重发；按报错提示改一次参数再试，还错就停下，告诉用户卡在哪。
+- **Mặc định là không chờ.** Gửi thành công là kết thúc lượt này, báo cho người dùng: "Đã gửi rồi, xong thì kết quả sẽ hiện trên canvas; khi nào thấy hiện lên thì nhắn tôi một tiếng, tôi làm tiếp." Khi họ nhắn câu tiếp theo, đọc kết quả một lần nữa.
+- **Lượt này bắt buộc phải dùng tiếp kết quả ngay** (họ đã nói "ra kết quả xong làm tiếp luôn"): dùng công cụ sandbox của hệ thống chủ để chạy `sleep` chờ theo thời lượng dự kiến (trong Toonflow là `sandbox`, giới hạn timeout mỗi lần là 60 giây, nên mỗi lần ngủ tối đa 55 giây, có thể ngủ nối tiếp vài lần), chờ đủ thời lượng dự kiến rồi đọc lại một lần. Nếu vẫn chưa xong, kết thúc lượt này theo mục trên, không lặp vòng "đọc một lần, ngủ một lần".
+- Nếu không biết mất bao lâu, hoặc không có công cụ sandbox, xử lý theo mặc định là không chờ. Cùng một thao tác bị lỗi một lần thì báo cáo hoặc đổi cách làm, không thử lại liên tiếp để làm mới: cùng một lệnh gọi bị báo lỗi thì không gửi lại y nguyên; sửa tham số một lần theo thông báo lỗi rồi thử lại, nếu vẫn lỗi thì dừng lại và báo cho người dùng biết đang kẹt ở đâu.
 
+## Hỏi trước khi tạo sinh
 
+Việc tạo sinh tiêu tốn tài nguyên tính toán, **trước mỗi lần xuất ảnh hoặc xuất video đều phải hỏi người dùng trước**, bao gồm ảnh xác nhận phong cách hình ảnh, ảnh tài sản, ảnh storyboard, bản nháp thử, bản hoàn thiện và chạy lại khi lỗi.
 
-## 生成前先问
+Hỏi rõ ba ý: tạo sinh cái gì, khoảng bao nhiêu ảnh hoặc bao nhiêu đoạn, dùng để xác nhận điều gì. Nhận được sự đồng ý rõ ràng rồi mới gọi công cụ.
 
-生成消耗算力，**每一次出图、出视频前都要先问用户**，包括画风确认图、资产图、分镜图、样片、成片和失败重跑。
+- "Bước này xuất thử 1 ảnh bảng nhân vật chính trước, xem mặt và trang phục có đúng chưa; giờ tạo sinh luôn nhé?"
+- "Cảnh 2 bản trước bị hỏng động tác, chuẩn bị chạy lại một đoạn; chạy lại nhé?"
+- Khi đề xuất tạo sinh, đề xuất xuất thử 1 ảnh hoặc 1 đoạn trước, đạt rồi mới hỏi có chạy hàng loạt không; không đề xuất cả lô ngay từ đầu. Muốn test một đoạn video, chỉ đề xuất đúng các bảng tham chiếu mà đoạn này thực sự dùng đến (xem dòng tổng hợp của nó liệt kê những tham chiếu nào), không tiện tay đề xuất thêm các bảng khác. Ảnh tài sản cũng vậy: đề xuất 1 ảnh quan trọng nhất trước (thường là bảng nhân vật chính), đạt rồi mới đề xuất ảnh tiếp theo hoặc cả lô.
+- Chưa hỏi mà đã tạo sinh là vi phạm quy tắc; "tôi cứ chạy thử xem sao" cũng không được.
 
-问清三件：生成什么、大概几张或几条、用来确认什么。得到明确同意，再调工具。
+## Một ngoại lệ
 
-- “这一步先出 1 张主角板，看脸和衣服对不对；现在生成吗？”
-- “第 2 镜上一版动作崩了，准备重跑一条；重跑吗？”
-- 提议生成时先提 1 张或 1 条试，过了再问要不要批量；不一上来就提一整批。要试一条视频，只提这一条真正用到的参考板（看它汇总行里列了哪些参考），不顺带提别的板。资产图也一样：先提最要紧的 1 张（通常是主角板），过了再提下一张或一批。
-- 没问就生成算违规；“我先跑着看看”也不行。
-
-## 一个例外
-
-要花钱、要交给别人验收的，甲方标准不清楚时先问一句，不然做完不是他的东西。
-即便如此，也给两个具体选项让他挑，别让他凭空描述。
+Những sản phẩm phải tốn tiền hoặc phải giao cho bên khác nghiệm thu, khi chưa rõ tiêu chuẩn của bên A thì phải hỏi trước một câu, kẻo làm xong lại không đúng thứ họ cần.
+Dù vậy, vẫn hãy đưa ra hai lựa chọn cụ thể để họ chọn, đừng bắt họ tự mô tả từ đầu.

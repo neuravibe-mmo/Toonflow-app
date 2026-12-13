@@ -1,119 +1,119 @@
-# 分段与装配
+# Phân đoạn và lắp ghép
 
-S0 估时长、S4 拆分镜时用：一个故事要生成几条、每条装几镜、在哪秒切、跨条怎么接上。每镜画面怎么决定、块怎么排，不在本文。
+Dùng khi ước lượng thời lượng ở S0 và tách phân cảnh ở S4: một câu chuyện cần tạo bao nhiêu clip, mỗi clip chứa bao nhiêu shot, cắt ở giây thứ mấy, và các clip nối tiếp với nhau như thế nào. Cách quyết định hình ảnh từng shot và cách sắp xếp block không nằm trong tài liệu này.
 
-## 一、先判形态
+## I. Xác định hình thái trước
 
-用户给了几个动作：一个＝**单镜**；有对话来回＝**场景**；有起承转合＝**段落**。形态判错，后面全是返工。
+Người dùng đưa ra bao nhiêu hành động: một = **cảnh đơn**; có đối thoại qua lại = **cảnh (scene)**; có mở – thân – chuyển – kết = **đoạn (sequence)**. Xác định sai hình thái, toàn bộ phần sau đều phải làm lại.
 
-## 二、估时长与条数
+## II. Ước lượng thời lượng và số clip
 
-**时长＝分项累加 + 并行取大 + 顺序相扣**，不是字数乘系数。分项估五样：说完对白、完成动作、辨认画内信息、反应停顿、转场。能边说边做的重叠段取大，必须看完再反应的依次累加。
+**Thời lượng = cộng dồn từng hạng mục + song song lấy giá trị lớn hơn + nối tiếp thì cộng lần lượt**, không phải lấy số chữ nhân hệ số. Ước lượng tách riêng 5 yếu tố: nói hết lời thoại, hoàn thành động tác, nhận diện thông tin trong khung hình, khoảng dừng phản ứng, chuyển cảnh. Đoạn chồng lấn có thể vừa nói vừa làm thì lấy giá trị lớn hơn; đoạn bắt buộc phải xem xong mới phản ứng thì cộng dồn lần lượt.
 
-> 算例：对白要 12 秒，全程边说边封箱 8 秒，重叠段计 12 秒；随后读封条 4 秒、反应 2 秒、转场 2 秒，共约 20 秒。若封箱必须等对白说完才开始，就顺序累加。
+> Ví dụ tính: lời thoại mất 12 giây, vừa nói vừa dán kín thùng trong 8 giây, đoạn chồng lấn tính 12 giây; sau đó đọc niêm phong 4 giây, phản ứng 2 giây, chuyển cảnh 2 giây, tổng cộng khoảng 20 giây. Nếu việc dán thùng bắt buộc phải đợi nói xong thoại mới bắt đầu thì cộng dồn lần lượt.
 
-只有梗概没有细节时，按可见节拍估区间（`△`、台词各算一拍）：60 秒约 12–24 拍，90 秒约 18–36 拍，120 秒约 24–48 拍；写明假设。
+Khi chỉ có tóm tắt cốt truyện mà chưa có chi tiết, ước lượng khoảng thời lượng theo số nhịp nhìn thấy được (`△` và lời thoại mỗi thứ tính một nhịp): 60 giây khoảng 12–24 nhịp, 90 giây khoảng 18–36 nhịp, 120 giây khoảng 24–48 nhịp; ghi rõ giả định.
 
-四个时长分开记、不互相推算：剧情所需时间、模型单次上限、生成素材总时长、最终剪辑时长。
+Bốn loại thời lượng phải ghi riêng, không suy ngược lẫn nhau: thời lượng cần cho kịch bản, giới hạn tối đa mỗi lần tạo của model, tổng thời lượng footage được tạo, thời lượng dựng cuối cùng.
 
-**先出整集分镜，再归条。** 逐场按内容估每一镜的秒数，写成整集分镜，再按单次上限归条；不先定“6 条 × 15 秒”再把内容平均塞进去。
+**Lên storyboard trọn tập trước, rồi mới gom thành các clip.** Đánh giá số giây của từng shot theo nội dung qua từng cảnh, viết thành storyboard hoàn chỉnh của cả tập, sau đó mới gom thành các clip theo giới hạn mỗi lần tạo; không ấn định trước "6 clip × 15 giây" rồi nhồi nội dung đều vào.
 
-**分镜写完，逐镜相加核一次总长。** 和定好的单集时长差出一成以上，当场删镜或并镜，不拖到写提示词时再更正。归条定了，回资产表把按条数待定的项改掉。
+**Viết xong storyboard, cộng dồn từng shot để đối chiếu lại tổng thời lượng một lần.** Nếu chênh lệch hơn 10% so với thời lượng tập đã chốt, lập tức cắt bớt hoặc gộp shot ngay tại chỗ, không kéo dài đến lúc viết prompt mới sửa. Khi đã chốt việc gom clip, quay lại bảng tài sản (asset) để cập nhật các hạng mục đang chờ theo số lượng clip.
 
-**条数＝⌈总时长 ÷ 单次上限⌉。** 单次上限按所用模型的能力（以平台界面或模型说明为准），换模型只换上限，公式不变。这是预算公式，不是质量公式：它只回答"要生成几次"，不回答"该切多碎"。
+**Số clip = ⌈Tổng thời lượng ÷ Giới hạn mỗi lần tạo⌉.** Giới hạn mỗi lần tạo dựa theo năng lực của model sử dụng (lấy theo giao diện nền tảng hoặc tài liệu model làm chuẩn); đổi model chỉ đổi giới hạn, công thức giữ nguyên. Đây là công thức ngân sách, không phải công thức chất lượng: nó chỉ trả lời "cần tạo mấy lần", không trả lời "nên cắt vụn đến mức nào".
 
-- 前 n−1 条填到上限，最后一条吃余数；余数短于模型的单次下限（常见是 4 秒）就改成均分。
-- 只在上限处拆：70 秒按 30 秒上限是 30 + 30 + 10，不拆成 25 + 25 + 20——多一刀，就多一次世界重建。
-- 不满上限时用真内容补：反打、细节插入、环境覆盖、短暂的节拍停顿；不靠放慢动作。
-- 生成时长开到本条实际需要的长度，镜头切换写在正文里，不靠平台的自动多镜开关。
+- n−1 clip đầu điền sát giới hạn tối đa, clip cuối cùng nhận phần dư; nếu phần dư ngắn hơn giới hạn tối thiểu mỗi lần tạo của model (thường là 4 giây) thì đổi sang chia đều.
+- Chỉ tách tại điểm chạm giới hạn: 70 giây với giới hạn 30 giây là 30 + 30 + 10, không tách thành 25 + 25 + 20 — thêm một nhát cắt là thêm một lần tái tạo lại thế giới.
+- Khi chưa đầy giới hạn thì bù bằng nội dung thực: quay đối đáp (reverse shot), chèn chi tiết (insert), phủ bối cảnh (coverage), khoảng dừng nhịp ngắn; không dựa vào việc làm chậm chuyển động.
+- Thiết lập thời lượng tạo đúng bằng độ dài thực tế mà clip này cần, việc chuyển cảnh viết trong phần nội dung chính, không dựa vào công tắc tự động đa cảnh (multi-shot) của nền tảng.
 
-| 总时长 | 单次上限 | 条数 | 每条 |
+| Tổng thời lượng | Giới hạn mỗi lần tạo | Số clip | Mỗi clip |
 |---|---|---|---|
-| 15 秒（4 + 5 + 6 秒三镜） | 15 秒 | 1 | 15 秒，三镜两次硬切 |
-| 70 秒 | 30 秒 | 3 | 30 + 30 + 10 |
-| 90 秒 | 15 秒 | 6 | 6 × 15 |
+| 15 giây (ba shot 4 + 5 + 6 giây) | 15 giây | 1 | 15 giây, ba shot với hai lần hard cut |
+| 70 giây | 30 giây | 3 | 30 + 30 + 10 |
+| 90 giây | 15 giây | 6 | 6 × 15 |
 
-把同一场的三镜拆成三条独立短片，代价是三次重启、三次调光、三次换脸。
+Tách ba shot của cùng một cảnh thành ba clip ngắn độc lập đồng nghĩa với cái giá là ba lần khởi tạo lại, ba lần chỉnh sáng, ba lần đổi mặt.
 
-## 三、片段是生成单位，镜头是观看单位
+## III. Clip là đơn vị tạo, shot là đơn vị xem
 
-场次承载连续戏；片段是一次生成；镜头是片段里的观看单位。一个片段可以含多镜，共用一份提示词、一个视频节点、一次生成，不按分镜表每行建一个节点。
+Cảnh (scene) chứa mạch diễn liên tục; clip là một lần tạo; shot là đơn vị người xem tiếp nhận bên trong clip. Một clip có thể chứa nhiều shot, dùng chung một bản prompt, một node video, một lần tạo, không tạo mỗi dòng trên bảng phân cảnh thành một node.
 
-**片段边界选在这四处**：动作结果、话轮反应、信息揭示、阶段目标变化。不机械填满模型上限；完整的交接、接触或决定性反应尽量留在一次生成里。
+**Ranh giới clip chọn ở 4 điểm sau**: kết quả hành động, phản ứng lượt thoại, hé lộ thông tin, thay đổi mục tiêu chặng. Không lấp đầy giới hạn model một cách máy móc; các màn trao nhận trọn vẹn, tiếp xúc trực tiếp hoặc phản ứng mang tính quyết định cố gắng giữ trong cùng một lần tạo.
 
-> 例：甲把信放在桌上、乙读后抬眼——在乙读完并抬眼后收第一段，第二段从这个已到达的状态开始。在"手刚碰到信"时切断，再让下一段凭空变成已读完，就是反面。
+> Ví dụ: A đặt bức thư lên bàn, B đọc xong ngước mắt lên — kết thúc đoạn thứ nhất sau khi B đọc xong và ngước mắt lên, đoạn thứ hai bắt đầu từ trạng thái đã đạt được này. Cắt ngay lúc "tay vừa chạm vào thư", rồi để đoạn sau tự dưng biến thành đã đọc xong chính là ví dụ phản diện.
 
-**分镜只落到文字和镜号。** 多参考直接生成的输入是资产图加文字，中间不需要首帧图；不为每个片段先产一张首帧图。
+**Storyboard chỉ dừng ở văn bản và số hiệu shot.** Đầu vào của tạo video đa tham chiếu trực tiếp là ảnh tài sản cộng văn bản, ở giữa không cần ảnh first frame; không tạo trước một ảnh first frame cho từng clip.
 
-## 四、镜卡：每镜要答得出什么
+## IV. Thẻ cảnh (shot card): mỗi shot phải trả lời được những gì
 
-一镜填四栏：
+Một shot điền 4 cột:
 
-| 栏 | 内容 |
+| Mục | Nội dung |
 |---|---|
-| 素材 | 地点、内外、时间、画内所有人及状态、道具、动作 1–3 句、台词原文、秒数 |
-| 调度 | 这一镜的目标（一句话）；任务（角色为得到想要的做了什么，一个动词：审问、揭穿、羞辱）；变化（从开头到结尾变了什么）；走位；表演 |
-| 镜头 | 景别、焦段、机位、运动 |
-| 剪辑 | 切点秒数、和前后镜的关系 |
+| Dữ liệu cảnh | Địa điểm, nội/ngoại cảnh, thời gian, tất cả mọi người trong khung hình và trạng thái, đạo cụ, 1–3 câu mô tả hành động, nguyên văn lời thoại, số giây |
+| Dàn dựng | Mục tiêu của shot này (một câu); nhiệm vụ (nhân vật làm gì để đạt được điều mình muốn, một động từ: thẩm vấn, vạch trần, sỉ nhục); thay đổi (từ đầu đến cuối có gì thay đổi); di chuyển (blocking); diễn xuất |
+| Máy quay | Cỡ cảnh, tiêu cự, vị trí đặt máy, chuyển động máy |
+| Dựng phim | Số giây tại điểm cắt, quan hệ với shot trước và shot sau |
 
-素材和镜头靠材料就能填；**调度填不满才是真问题**——目标或任务缺一条，这条提示词一定写不出来。
+Dữ liệu cảnh và máy quay dựa vào tài liệu là điền được; **dàn dựng không điền nổi mới là vấn đề thực sự** — thiếu một trong hai yếu tố mục tiêu hoặc nhiệm vụ thì chắc chắn không thể viết ra prompt cho shot này.
 
-- **每镜要答得出"变了什么"**：开头一句、结尾一句，两句一样就砍掉这镜。
-- **一个说话人一个切分点**：一镜一人一句台词，回答放进下一镜。两人对答走正反打：两个机位写进同一条的切点表，而不是两句台词塞进同一镜。
+- **Mỗi shot phải trả lời được "đã thay đổi điều gì"**: một câu mở đầu, một câu kết thúc, nếu hai câu giống nhau thì cắt bỏ shot đó.
+- **Một người nói một điểm tách**: một shot một người một câu thoại, câu trả lời đưa sang shot tiếp theo. Hai người đối đáp đi theo shot-reverse-shot: hai góc máy viết vào bảng điểm cắt của cùng một clip, không nhồi hai câu thoại vào cùng một shot.
 
-## 五、有些内容要改内容，不是改提示词
+## V. Có những nội dung phải sửa nội dung, không phải sửa prompt
 
-模型拍不出来，不是措辞不好。四类在分镜时就改：
+Model không quay ra được không phải do câu chữ chưa khéo. Bốn dạng sau phải sửa ngay từ lúc làm storyboard:
 
-- **过渡动作改成状态**："投掷中，手臂已展开，重量已转到前脚"能成；"伸手进包、掏出、抡起"会塌。
-- **一镜两个大动作就拆**：破门单独一镜、放在动作链最前，走近另起一镜；否则人走到门口就开始磨蹭。
-- **动作总量不超过可用时长**：8 秒里塞 20 秒的动作，必然被压成乱码。
-- **同框超过 15 人换写法**：人群做成一个资产，加前景几个配角，写"画面边缘都是身体"，不写人数。
+- **Đổi động tác chuyển tiếp thành trạng thái**: "Đang ném, cánh tay đã vung mở hết cỡ, trọng tâm đã dồn sang chân trước" sẽ lên hình ổn; "thò tay vào túi, rút ra, vung lên" sẽ bị sụp.
+- **Một shot có hai đại động tác thì tách ra**: phá cửa thành một shot riêng và đặt ở đầu chuỗi hành động, bước lại gần tách thành một shot khác; nếu không nhân vật đi tới cửa sẽ bắt đầu lề mề.
+- **Tổng lượng động tác không vượt quá thời lượng khả dụng**: nhồi 20 giây động tác vào 8 giây chắc chắn sẽ bị nén thành hình ảnh lỗi nát.
+- **Cùng khung hình vượt quá 15 người thì đổi cách viết**: làm cả đám đông thành một tài sản riêng, thêm vài nhân vật phụ ở tiền cảnh, viết "rìa khung hình đều là thân người", không ghi số lượng người.
 
-## 六、单镜还是多镜
+## VI. Cảnh đơn hay đa cảnh
 
-先问"一个机位拍得完吗"。拍得完，又没有下面的理由，就是单镜。
+Hỏi trước "một góc máy có quay hết được không". Nếu quay hết được mà không có các lý do dưới đây, thì đó là cảnh đơn.
 
-改多镜的理由：用户要求剪切或蒙太奇；插入镜、正反打；一个机位放不下这个动作；关键细节要特写；两个同时发生的反应要从不同角度看见；一场戏同时要地理、反应和细节；预告式、碎片化、记忆、梦、冲击、卡点剪辑。"想切得好看"不算；"冲击""卡点"也要指得到具体秒数和动作。
+Lý do để chuyển sang đa cảnh: người dùng yêu cầu cắt dựng hoặc montage; cần insert shot, shot-reverse-shot; một góc máy không chứa hết hành động này; chi tiết then chốt cần đặc tả (CU/ECU); hai phản ứng xảy ra đồng thời cần nhìn từ các góc khác nhau; một cảnh cần đồng thời cả địa lý không gian, phản ứng và chi tiết; kiểu trailer, phân mảnh, ký ức, giấc mơ, cú va chạm, dựng khớp nhịp (beat-sync). "Muốn cắt cho đẹp" không được tính; ngay cả "va chạm" hay "khớp nhịp" cũng phải chỉ ra được số giây và động tác cụ thể.
 
-多镜写在同一条里，内部硬切，不拆成多次生成——拆开就是每次一个新世界。
+Đa cảnh viết trong cùng một clip, bên trong dùng hard cut, không tách thành nhiều lần tạo — tách ra là mỗi lần một thế giới mới.
 
-## 七、切点纪律
+## VII. Kỷ luật điểm cắt
 
-- **所有切点逐条列全，写绝对秒数**："0.0 秒 / 3.5 秒 / 6.5 秒处硬切"。表外的每一秒模型都会自己发明。末尾加一句锁："每一次换机位都在这张切点表里，按秒数落地。"
-- **切在动作中、动作未完成的那一帧**；切在静止处，观众看到的是"跳"。连载剧集的集末卡点镜停在悬念峰值态（如手悬在半空未落、真相刚露半截、瞳孔骤缩定住，并在结束前 0.5 秒保持该姿态留出剪辑余量），不往下写泄气的收尾拍；集末关键卡点镜宜与前序过场分开归条，方便单独返修打磨钩子力度。
-- **每条首尾各留 0.5 秒**：动作 0.5 秒后才开始，结束前 0.5 秒已完成，留给剪辑。
-- 正文不用"然后 / 接着 / 随后"描述切点；淡入淡出、叠化、转场特效一个都不写，只用硬切。
+- **Mọi điểm cắt liệt kê đầy đủ theo từng clip, ghi số giây tuyệt đối**: "Hard cut tại 0.0 giây / 3.5 giây / 6.5 giây". Mọi giây nằm ngoài bảng model đều sẽ tự bịa ra. Cuối đoạn thêm một câu khóa: "Mọi lần đổi góc máy đều nằm trong bảng điểm cắt này, thực hiện đúng theo số giây."
+- **Cắt ngay giữa động tác, tại khung hình mà động tác chưa hoàn tất**; cắt tại điểm tĩnh thì người xem sẽ thấy bị "nhảy". Shot chốt điểm gài cao trào cuối tập của phim dài kỳ phải dừng ở trạng thái đỉnh điểm hồi hộp (như tay treo lơ lửng giữa không trung chưa hạ xuống, sự thật vừa hé lộ nửa chừng, đồng tử co rút đột ngột rồi giữ nguyên, và giữ tư thế đó trước khi kết thúc 0.5 giây để chừa khoảng dư dựng phim), không viết tiếp xuống nhịp kết làm xì hơi; shot chốt cao trào cuối tập nên gom clip riêng với các đoạn chuyển tiếp trước đó, để tiện chỉnh sửa riêng nhằm mài sắc lực hút (hook).
+- **Đầu và cuối mỗi clip đều chừa 0.5 giây**: động tác sau 0.5 giây mới bắt đầu, hoàn thành trước khi kết thúc 0.5 giây, chừa khoảng dư cho khâu dựng.
+- Trong nội dung chính không dùng "rồi / tiếp theo / sau đó" để mô tả điểm cắt; fade in/fade out, dissolve, hiệu ứng chuyển cảnh tuyệt đối không viết một chữ nào, chỉ dùng hard cut.
 
-## 八、起态：第 0 秒要满员
+## VIII. Trạng thái mở đầu: giây thứ 0 phải đủ quân số
 
-不写死起态，模型会先花预算拍一个漂亮空镜，再让人物迟到、位置随机。每条都要写一段**开场状态**：所有人已在场在位、谁在哪、朝着什么、手上有什么、什么已经在动，再落一句锁："所有主体已就位，之后不再有人入画。"（剧情要求有人入画时，写清入画秒数与方向。）
+Không khóa cứng trạng thái mở đầu, model sẽ tiêu tốn ngân sách quay một cảnh trống thật đẹp trước rồi mới để nhân vật đến muộn, vị trí ngẫu nhiên. Mỗi clip đều phải viết một đoạn **trạng thái mở màn**: mọi người đều đã có mặt tại vị trí, ai ở đâu, hướng về cái gì, trên tay cầm gì, cái gì đang chuyển động sẵn, rồi chốt một câu khóa: "Tất cả chủ thể đã vào vị trí, sau đó không còn ai bước vào khung hình." (Khi kịch bản yêu cầu có người bước vào khung hình, ghi rõ số giây và hướng bước vào.)
 
-- 多镜的第一镜可以做 0.5–1 秒的安置：较宽的景别、全员在位、无台词、无动作。这一秒不放台词。
-- 承接上一场时，把上一场台词的尾巴写进这一段开头，口型和语气就接得上。
-- 单人、无协作时纯文字就够；多人协作、要复现走位时，可以另出一张白底站位示意图（只画人物与图例，不画网格底纹）。它是示意，不是首帧，不当场景参考。
+- Shot đầu tiên của clip đa cảnh có thể làm 0.5–1 giây định vị: cỡ cảnh rộng hơn, đủ người tại vị trí, không lời thoại, không động tác. Giây này không đặt lời thoại.
+- Khi nối tiếp cảnh trước, đưa phần đuôi lời thoại của cảnh trước vào phần mở đầu của đoạn này để khớp khẩu hình và ngữ khí.
+- Khi chỉ có một người và không phối hợp nhóm thì thuần văn bản là đủ; khi nhiều người phối hợp và cần tái hiện di chuyển (blocking), có thể xuất riêng một sơ đồ vị trí đứng nền trắng (chỉ vẽ nhân vật và chú giải, không vẽ lưới nền). Đây là sơ đồ minh họa, không phải first frame, không dùng làm tham chiếu bối cảnh.
 
-## 九、跨条连续
+## IX. Liên tục giữa các clip
 
-**每条都是密封文件**：模型没有上一条的记忆。拆成多条时，每条重写光向、镜头、服装、伤势、道具、方位，绝不写"接上一条""同上""继续"这类指向上文的词。
+**Mỗi clip là một hồ sơ niêm phong**: model không có ký ức về clip trước. Khi tách thành nhiều clip, mỗi clip phải viết lại hướng sáng, góc máy, trang phục, vết thương, đạo cụ, phương vị, tuyệt đối không viết các từ quy chiếu lên trên như "tiếp nối clip trước", "như trên", "tiếp tục".
 
-下一条的起态用**已采用片段的实际结尾**核对七项：位置、朝向、持物、动作进度、状态变化、已知信息、持续声音。还没有实际视频时，可以先按剧本写预期起止状态，标明是计划。
+Trạng thái mở đầu của clip tiếp theo phải dùng **phần kết thực tế của clip đã được duyệt** để đối chiếu 7 hạng mục: vị trí, hướng nhìn/hướng người, vật đang cầm, tiến độ động tác, thay đổi trạng thái, thông tin đã biết, âm thanh duy trì. Khi chưa có video thực tế, có thể viết trạng thái đầu-cuối dự kiến theo kịch bản trước, nhưng phải ghi rõ là bản kế hoạch.
 
-**每一刀交一次账**，按受影响的组填：
+**Mỗi nhát cắt phải bàn giao sổ sách một lần**, điền theo nhóm bị ảnh hưởng:
 
-| 组 | 核对 |
+| Nhóm | Đối chiếu |
 |---|---|
-| 人 | 在场人物、视线目标、左右关系、情绪进展 |
-| 地 | 场景地理、屏幕方向、光的方向 |
-| 物与状态 | 服装、伤、道具、手的状态、血雪泥汗水火烟、物体状态 |
-| 不许 | 动作重置、瞬移、无动机改地标距离、切后多人多物 |
+| Người | Nhân vật có mặt, mục tiêu ánh nhìn, quan hệ trái-phải, diễn biến cảm xúc |
+| Bối cảnh | Địa lý bối cảnh, hướng màn hình, hướng ánh sáng |
+| Vật & trạng thái | Trang phục, vết thương, đạo cụ, trạng thái bàn tay, máu/tuyết/bùn/mồ hôi/nước/lửa/khói, trạng thái vật thể |
+| Cấm tuyệt đối | Reset lại động tác, dịch chuyển tức thời, đổi khoảng cách tới mốc cố định không có động cơ, sau khi cắt bị thừa người thừa đồ |
 
-每镜再过五句锁：首帧占位（硬切后第一帧已有什么）、谁在哪一侧距谁多远、视线与身体朝向、与固定地标的距离、切完什么必须没变。**地标邻近单独写**：把人和门框、柱子、桌沿绑在一起，能压住整个人连同空间一起漂移。
+Mỗi shot rà qua thêm 5 câu khóa: vị trí chiếm chỗ ở first frame (khung hình đầu tiên sau hard cut đã có gì sẵn), ai ở bên nào và cách ai bao xa, hướng ánh nhìn và hướng cơ thể, khoảng cách tới mốc địa hình cố định, sau khi cắt điều gì bắt buộc không được đổi. **Độ gần với mốc cố định phải viết riêng**: gắn chặt nhân vật với khung cửa, cây cột, mép bàn sẽ giữ được cả người lẫn không gian không bị trôi lệch.
 
-用上一条末帧当下一条首帧（尾帧接力）是条件式做法，不是默认：只在拆条后确实接不上、而且接头是近景时才用；宽景接头改为重写光向与几何。
+Việc lấy last frame của clip trước làm first frame của clip sau (chuyển tiếp bằng tail-frame) là cách làm có điều kiện, không phải mặc định: chỉ dùng khi tách clip xong thực sự không thể nối khớp được và điểm nối là cận cảnh (close-up); với điểm nối góc rộng thì đổi sang viết lại hướng sáng và hình học không gian.
 
-## 十、常量先行
+## X. Hằng số đi trước
 
-两条以上提示词里必须一模一样的东西，开工前在项目层写成逐字常量：外观描述、空间地图、照明合同、音色、常用锁句（画风不进视频提示词，由参考图带进来）。判据只有一个：它在两个以上镜头里必须完全相同。答不出的不进常量。
+Những thứ bắt buộc phải giống hệt nhau trong từ hai prompt trở lên phải được viết thành hằng số nguyên văn ở cấp độ dự án trước khi khởi công: mô tả ngoại hình, bản đồ không gian, quy ước ánh sáng, âm sắc, các câu khóa thường dùng (phong cách hình ảnh không đưa vào prompt video mà do ảnh tham chiếu mang vào). Chỉ có một tiêu chí duy nhất: nó bắt buộc phải hoàn toàn giống nhau trong từ hai shot trở lên. Thứ gì không trả lời được tiêu chí này thì không đưa vào hằng số.
 
-常量写在一个固定位置——画布上的常量文本节点或项目状态文件，不写进 AGENTS.md（那里只放画风与偏好）；逐镜只改动作、时间轴、机位、视角和本镜特有的锁，其余逐字粘贴。换措辞等于让模型重新采样：相邻两镜同一角色的服装、发色、口音微妙不同，观众说不清哪里怪，只觉得"不是同一部片"。
+Hằng số viết tại một vị trí cố định — node văn bản hằng số trên canvas hoặc tệp trạng thái dự án, không viết vào `AGENTS.md` (nơi đó chỉ đặt phong cách hình ảnh và tùy chọn ưu tiên); từng shot chỉ thay đổi hành động, trục thời gian, góc máy, góc nhìn và khóa đặc thù của riêng shot đó, phần còn lại dán nguyên văn. Đổi cách diễn đạt đồng nghĩa với việc để model lấy mẫu lại (resample): trang phục, màu tóc, giọng điệu của cùng một nhân vật ở hai shot liền kề sẽ khác nhau một cách tinh vi, khán giả không nói rõ được kỳ ở chỗ nào, chỉ thấy "không phải cùng một bộ phim".

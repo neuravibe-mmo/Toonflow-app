@@ -1,144 +1,144 @@
-# 用色彩与光线组织观看
+# Tổ chức cách nhìn bằng màu sắc và ánh sáng
 
-当用户要求风格探索、资产受光不协调、片段观感漂移，或重要动作与信息难以看清时使用。
-已有已确认风格能完成当前任务时直接继承，不为每场补一套调色表，不因情绪变化自动更换色盘。
-基础形制与身份依据见[视觉设计](visualDesign.md)；结论用于非 Seedance 阶段的资产/视觉设计。若主 `SKILL.md` PART A 的 A4 明确调用本方法，只返回必要的色彩与用光设计提案，不建立独立分镜或提示词规则。
-本方法提供设计和提示词控制，文字数值不等于已经制作、加载或验证了可执行 LUT 文件。
+Sử dụng khi người dùng yêu cầu khám phá phong cách, ánh sáng lên asset bị lệch lạc, cảm quan giữa các đoạn bị trôi, hoặc hành động và thông tin quan trọng khó nhìn rõ.
+Khi phong cách đã xác nhận có thể hoàn thành nhiệm vụ hiện tại thì kế thừa trực tiếp, không lập thêm một bảng chỉnh màu cho mỗi cảnh, không tự động đổi bảng màu chỉ vì cảm xúc thay đổi.
+Hình chế cơ bản và căn cứ nhận diện xem tại [Thiết kế thị giác](visualDesign.md); kết luận dùng cho giai đoạn thiết kế asset/thị giác ngoài Seedance. Nếu phần `A4` của `PART A` trong `SKILL.md` chính gọi rõ phương pháp này, chỉ trả về đề xuất thiết kế màu sắc và ánh sáng cần thiết, không thiết lập quy tắc storyboard hay prompt độc lập.
+Phương pháp này cung cấp thiết kế và kiểm soát prompt; giá trị bằng chữ không đồng nghĩa với việc đã tạo, nạp hoặc xác minh tệp LUT thực thi được.
 
-## 1. 先写观众此刻需要看见什么
+## 1. Viết ra điều khán giả cần nhìn thấy ngay lúc này trước
 
-适用：只得到“电影感”“压抑”“温暖”等方向，尚未知道应如何落到画面。
-把抽象情绪改写为观看任务，例如“先看见她攥紧信封，再意识到门后还有人”。
-用剧情事实限定可变化的范围：时间、天气、开灯事件、人物识别色和空间结构不能被风格词改写。
-随后只挑最有作用的手段：主体与背景的明度分离、局部色彩差异、暗部信息量或光线覆盖范围。
-判断是强化剧情、用平静画面反衬冲突、暂不评价，还是表现角色主观感受；不能只按类型查配色。
-输出去向：场景或片段的一句视觉目标，以及为完成该目标选择的光色控制。
-误用：一看见争吵就改成红光，一看见悲伤就染蓝；同场每句台词随情绪换一次滤镜。
+Áp dụng: chỉ nhận được các định hướng như "chất điện ảnh", "ngột ngạt", "ấm áp", chưa biết nên đưa lên khung hình như thế nào.
+Viết lại cảm xúc trừu tượng thành nhiệm vụ quan sát, ví dụ "nhìn thấy cô ấy nắm chặt phong bì trước, rồi mới nhận ra sau cánh cửa còn có người".
+Dùng sự thật kịch bản để giới hạn phạm vi có thể thay đổi: thời gian, thời tiết, sự kiện bật đèn, màu nhận diện nhân vật và cấu trúc không gian không được bị từ khóa phong cách viết lại.
+Sau đó chỉ chọn thủ pháp có tác dụng nhất: tách độ sáng giữa chủ thể và hậu cảnh, chênh lệch màu cục bộ, lượng thông tin vùng tối hoặc phạm vi phủ sáng.
+Phán đoán xem là tăng cường kịch tính, dùng khung hình bình lặng để đối nghịch với xung đột, tạm thời không đánh giá, hay thể hiện cảm nhận chủ quan của nhân vật; không được chỉ tra bảng phối màu theo thể loại.
+Đầu ra hướng tới: một câu mục tiêu thị giác cho cảnh hoặc phân đoạn, và cách kiểm soát ánh sáng – màu sắc được chọn để hoàn thành mục tiêu đó.
+Dùng sai: hễ thấy cãi vã là đổi sang đèn đỏ, hễ thấy đau buồn là nhuộm xanh; cùng một cảnh mà mỗi câu thoại lại đổi một bộ lọc theo cảm xúc.
 
-**教学例**：一家人仍在明亮厨房吃饭，但桌下有人把退学通知藏进包里。
-可以维持原有暖色日常基底，让纸张与包口在关键镜头中可辨；不必突然改成阴冷悬疑空间。
-冲突来自观众知道而其他人不知道，稳定光色本身即可形成反衬。
+**Ví dụ minh họa**: Cả gia đình vẫn đang ăn cơm trong căn bếp sáng sủa, nhưng dưới gầm bàn có người giấu giấy báo buộc thôi học vào túi.
+Có thể duy trì nền màu ấm sinh hoạt vốn có, để tờ giấy và miệng túi nhận diện được trong các cú máy then chốt; không cần đột ngột đổi thành không gian trinh thám lạnh lẽo u ám.
+Xung đột đến từ việc khán giả biết mà những người khác không biết; bản thân ánh sáng và màu sắc ổn định đã có thể tạo ra sự tương phản.
 
-## 2. 把物体本色、环境受光和后期观感分开
+## 2. Tách biệt màu gốc vật thể, ánh sáng môi trường và cảm quan hậu kỳ
 
-适用：参考图的颜色被误当成材质本色，或调色要求开始改变服装、肤色、墙体与物件材质。
+Áp dụng: màu của ảnh tham chiếu bị nhầm thành màu gốc chất liệu, hoặc yêu cầu chỉnh màu bắt đầu làm biến đổi trang phục, màu da, tường và chất liệu đạo cụ.
 
-| 层次 | 决定什么 | 应写在哪里 |
+| Tầng | Quyết định điều gì | Nên viết ở đâu |
 | --- | --- | --- |
-| 资产本色与表面 | 衣服、毛发、墙体和道具的固有配色、纹理、粗糙或透光特征 | 资产锚点及必要保持项 |
-| 环境光与材质响应 | 光从哪里来、照到哪里、明暗关系，以及同一表面如何反射或透光 | 场景状态和片段空间与光线 |
-| 最终色彩处理 | 白平衡目标、综合色偏、暗部与亮部关系、饱和度、对比度及质感 | 片段风格段，必要时附共享基底 |
+| Màu gốc và bề mặt asset | Phối màu cố hữu, họa tiết, độ nhám hoặc đặc tính xuyên sáng của quần áo, lông tóc, tường và đạo cụ | Điểm neo asset và các mục bắt buộc giữ nguyên |
+| Ánh sáng môi trường và phản hồi chất liệu | Ánh sáng đến từ đâu, chiếu tới đâu, quan hệ sáng tối, cũng như cùng một bề mặt phản xạ hay xuyên sáng thế nào | Trạng thái cảnh và không gian cùng ánh sáng của phân đoạn |
+| Xử lý màu sắc cuối cùng | Mục tiêu cân bằng trắng, thiên sắc tổng hợp, quan hệ vùng tối và vùng sáng, độ bão hòa, độ tương phản và chất cảm | Đoạn phong cách của phân đoạn, đính kèm nền dùng chung khi cần |
 
-先确定资产层，再读取当前时段和真实光源关系，最后决定综合色彩处理。
-例如白衬衣在暖灯下可以显暖，但资产仍是白色；不能把每个夜景参考中的蓝色都写成衣物本色。
-后期冷暖处理不能凭空创造新窗口、移动灯具或改变开关事件；需要这些变化时回到剧情和空间设计。
-反过来，实际灯光变化也不必把所有衣物、肤色和道具都染成同一种颜色。
-输出时保留这三层的职责，正式片段中合成一套相容描述，不交两份互相竞争的灯光与调色指令。
+Xác định tầng asset trước, sau đó đọc khung giờ hiện tại và quan hệ nguồn sáng thực, cuối cùng mới quyết định xử lý màu sắc tổng hợp.
+Ví dụ áo sơ mi trắng dưới đèn ấm có thể ngả ấm, nhưng asset vẫn là màu trắng; không được viết toàn bộ sắc xanh trong mọi ảnh tham chiếu cảnh đêm thành màu gốc của quần áo.
+Xử lý tông lạnh/ấm ở hậu kỳ không được tự bịa ra cửa sổ mới, di chuyển đèn hay thay đổi sự kiện bật tắt; khi cần các thay đổi này phải quay về thiết kế kịch bản và không gian.
+Ngược lại, thay đổi ánh sáng thực tế cũng không cần nhuộm toàn bộ quần áo, màu da và đạo cụ thành cùng một màu.
+Khi xuất kết quả cần giữ đúng trách nhiệm của ba tầng này, trong phân đoạn chính thức gộp thành một bộ mô tả tương thích, không giao hai bộ chỉ dẫn ánh sáng và chỉnh màu cạnh tranh lẫn nhau.
 
-## 3. 从画面问题选调色手段
+## 3. Chọn thủ pháp chỉnh màu từ vấn đề trên khung hình
 
-适用：风格词无法指导制作，或几段结果放在一起出现明显差异。先指出问题发生在哪个对象、区域和镜头，再选择改动；没有问题的部分继承已有设计。
+Áp dụng: từ khóa phong cách không đủ hướng dẫn sản xuất, hoặc khi đặt vài đoạn kết quả cạnh nhau thì thấy chênh lệch rõ rệt. Trước hết chỉ rõ vấn đề xảy ra ở đối tượng, vùng và cú máy nào, rồi mới chọn phần cần sửa; những phần không có vấn đề thì kế thừa thiết kế đã có.
 
-**必要信息看不清时，先处理明暗。** 暂时忽略色相，判断手、脸和物件是否与背景混在同一明度。可调整局部对比、暗部密度或高光过渡；不是一律提高全画面对比。阴影除了明暗还可能带色，须分别说明：例如保留柜底暗度，但减弱其中影响黄铜辨认的色偏。黑位抬起过多会冲淡轮廓，亮部压缩过度也可能削弱灯的发光感。
+**Khi thông tin cần thiết nhìn không rõ, xử lý sáng tối trước.** Tạm thời bỏ qua sắc độ, phán đoán xem tay, mặt và đồ vật có bị lẫn vào cùng một độ sáng với hậu cảnh hay không. Có thể điều chỉnh tương phản cục bộ, mật độ vùng tối hoặc chuyển tiếp vùng sáng; không phải lúc nào cũng tăng tương phản toàn khung hình. Bóng đổ ngoài độ sáng tối còn có thể mang sắc thái, cần nói rõ riêng: ví dụ giữ độ tối dưới gầm tủ, nhưng giảm thiên sắc làm ảnh hưởng đến việc nhận diện đồng thau. Nâng điểm đen quá mức sẽ làm nhạt đường nét, nén vùng sáng quá mức cũng có thể làm yếu cảm giác phát sáng của đèn.
 
-**能看清却看错重点时，处理颜色的竞争。** 找出先吸引注意的色块是否符合本镜目标。可以收敛背景饱和度，或让少量已有颜色与主色形成区别；也可以通过构图解决，而不改色。主色与辅色描述的是画面占比、位置和对照关系，不是为角色重新指定衣服颜色。只调整一个区域时要写出范围，避免把肤色和关键识别色一起抽走。
+**Khi nhìn rõ nhưng lại nhìn nhầm trọng tâm, xử lý sự cạnh tranh màu sắc.** Tìm xem mảng màu thu hút chú ý đầu tiên có phù hợp với mục tiêu cú máy này hay không. Có thể thu hẹp độ bão hòa hậu cảnh, hoặc để một lượng nhỏ màu sẵn có tạo khác biệt với màu chủ đạo; cũng có thể giải quyết bằng bố cục mà không cần đổi màu. Màu chủ đạo và màu phụ trợ mô tả tỷ lệ chiếm khung hình, vị trí và quan hệ đối chiếu, không phải để chỉ định lại màu áo cho nhân vật. Khi chỉ điều chỉnh một vùng phải viết rõ phạm vi, tránh rút cạn luôn cả màu da và màu nhận diện then chốt.
 
-**单镜正常、跨镜变色时，检查共同参照。** 找同一材质在相近光照条件下的表现，区分实际光源变化与整体白平衡漂移。冷暖调整先决定中性物体应如何呈现，再判断是否保留某种综合色偏；不要把灯具色温直接写成后期白平衡。若场景事实没有变化，不能靠每镜另换主色来掩盖不一致。
+**Khi từng cú máy đơn lẻ bình thường nhưng đổi góc máy bị lệch màu, kiểm tra tham chiếu chung.** Tìm biểu hiện của cùng một chất liệu dưới điều kiện chiếu sáng tương đồng, phân biệt thay đổi nguồn sáng thực tế với sự trôi cân bằng trắng tổng thể. Khi điều chỉnh lạnh/ấm hãy quyết định vật thể trung tính nên hiển thị như thế nào trước, rồi mới xét có giữ lại một kiểu thiên sắc tổng hợp nào đó hay không; không được viết thẳng nhiệt độ màu đèn thành cân bằng trắng hậu kỳ. Nếu sự thật của cảnh không thay đổi, không được dùng cách mỗi cú máy đổi một màu chủ đạo khác để che lấp sự thiếu nhất quán.
 
-完成一次选择后，用一句能核验的目标收束，例如“暗处工具边界可辨，柜面暖亮区保留，背景红色包装降低存在感”。对比度、饱和度、阴影颜色、主辅色和冷暖仍可组合使用，但每项都应对应这个目标，而不是凑齐固定参数表。
+Sau khi hoàn thành một lựa chọn, chốt lại bằng một câu mục tiêu có thể kiểm chứng, ví dụ "viền dụng cụ trong vùng tối nhận diện được, vùng sáng ấm trên mặt tủ giữ nguyên, bao bì màu đỏ ở hậu cảnh giảm sự hiện diện". Độ tương phản, độ bão hòa, màu bóng đổ, màu chủ – phụ và tông lạnh/ấm vẫn có thể dùng kết hợp, nhưng mỗi hạng mục đều phải tương ứng với mục tiêu này, chứ không gom cho đủ một bảng thông số cố định.
 
-质感需要时再加中间调厚度、颗粒或柔化；先确认它们不会盖住动作、文字与材质差异。结论进入共享风格基底或本段风格约束，具体数值按下一节说明口径。
+Khi cần chất cảm mới thêm độ dày trung tính (midtone), hạt nhiễu (grain) hoặc làm mềm; xác nhận trước rằng chúng không che lấp hành động, chữ viết và khác biệt chất liệu. Kết luận đưa vào nền phong cách dùng chung hoặc ràng buộc phong cách của đoạn hiện tại, giá trị cụ thể tuân theo quy chuẩn ở mục tiếp theo.
 
-## 4. 数值只在含义明确时使用
+## 4. Chỉ dùng giá trị số khi ý nghĩa đã rõ ràng
 
-适用：用户提供了参数，或后期沟通确实需要量化。未指定软件时，优先描述相对关系和可见效果。
-写数值须带上作用对象、单位或标度、参照基准；“对比度 70”缺少定义，无法跨软件复用。
-色相或色值可作颜色参考，但需说明是阴影色偏、资产色还是光色，不能要求全画面填满该色。
-光源色温、相机或调色白平衡、最终视觉冷暖是不同概念，不能仅凭数值大小互相推断。
-二维平涂若没有真实灯光或相机模型，直接写视觉偏冷暖，不强行为每个色块编 Kelvin。
-相对调整也要说相对哪一版；没有共同基准时，“背景比主体更克制”常比任意百分比更可检查。
-模型提示词中的参数是目标描述，不能据此宣称实际输出已精确达标或已经形成技术 LUT。
-误用：从风格库复制一整行数值，换个风格名后当作当前模型的可靠参数配置。
+Áp dụng: người dùng đã cung cấp thông số, hoặc việc trao đổi hậu kỳ thực sự cần định lượng. Khi chưa chỉ định phần mềm, ưu tiên mô tả quan hệ tương đối và hiệu quả nhìn thấy được.
+Viết giá trị số phải kèm đối tượng tác động, đơn vị hoặc thang đo, và mốc tham chiếu; "tương phản 70" thiếu định nghĩa, không thể dùng lại xuyên phần mềm.
+Sắc độ hoặc mã màu có thể làm tham chiếu màu, nhưng cần nói rõ là thiên sắc vùng tối, màu asset hay màu ánh sáng, không được yêu cầu tô kín toàn khung hình bằng màu đó.
+Nhiệt độ màu nguồn sáng, cân bằng trắng máy quay hoặc chỉnh màu, và cảm giác lạnh/ấm thị giác cuối cùng là những khái niệm khác nhau, không thể chỉ dựa vào độ lớn con số để suy ra lẫn nhau.
+Đồ họa 2D tô phẳng (flat) nếu không có mô hình ánh sáng thực hay máy quay thì viết thẳng hướng ngả lạnh/ấm về mặt thị giác, không gượng ép bịa giá trị Kelvin cho từng mảng màu.
+Điều chỉnh tương đối cũng phải nói rõ là tương đối so với bản nào; khi không có mốc chung, "hậu cảnh tiết chế hơn chủ thể" thường dễ kiểm tra hơn một tỷ lệ phần trăm tùy tiện.
+Thông số trong prompt của mô hình là mô tả mục tiêu, không thể căn cứ vào đó để tuyên bố đầu ra thực tế đã đạt chuẩn chính xác hoặc đã hình thành LUT kỹ thuật.
+Dùng sai: chép cả một dòng giá trị số từ thư viện phong cách, đổi tên phong cách rồi coi là cấu hình thông số đáng tin cậy cho mô hình hiện tại.
 
-## 5. 用光先有动机，再有关注层次
+## 5. Dùng ánh sáng phải có động cơ trước, rồi mới tới tầng bậc chú ý
 
-适用：剧情发生光源事件、空间光向需要连续，或明暗安排影响表演和线索阅读。
-普通风格讨论只需说明明暗观感；不为显得专业强行填写灯位、照射角度或灯具清单。
+Áp dụng: kịch bản xảy ra sự kiện nguồn sáng, hướng sáng không gian cần liên tục, hoặc sắp đặt sáng tối ảnh hưởng đến diễn xuất và việc đọc manh mối.
+Thảo luận phong cách thông thường chỉ cần nói rõ cảm quan sáng tối; không cố điền vị trí đèn, góc chiếu hay danh sách thiết bị đèn chỉ để tỏ ra chuyên nghiệp.
 
-1. **找依据**：读取已有窗、门、灯、火或发光物及开关状态；画外光源可合理推断时标为设计提案。
-2. **定观看重点**：当前需要辨识的是脸、手、动作轮廓、出口还是物件；并非永远让脸最亮。
-3. **组织明暗**：决定主要亮区、必要暗部与背景层次，让关注点有区别，允许无关细节退后。
-4. **选软硬**：需要明确投影或强形体分割时用较硬边缘；需要柔和过渡时用较软边缘。
-5. **查空间一致**：方向用窗侧、门外、桌灯附近等实际锚点说明，换机位不把光源移到另一面。
-6. **查行动范围**：人物从明处走入暗处时受光应随位置变化；开门、遮挡、关灯有发生顺序与终态。
+1. **Tìm căn cứ**: đọc cửa sổ, cửa ra vào, đèn, lửa hoặc vật phát sáng sẵn có và trạng thái bật tắt; nguồn sáng ngoài khung hình khi suy luận hợp lý được thì đánh dấu là đề xuất thiết kế.
+2. **Định trọng tâm quan sát**: lúc này cần nhận diện khuôn mặt, bàn tay, đường nét hành động, lối ra hay đồ vật; không phải lúc nào cũng để mặt sáng nhất.
+3. **Tổ chức sáng tối**: quyết định vùng sáng chính, vùng tối cần thiết và tầng bậc hậu cảnh, để điểm thu hút chú ý có sự phân biệt, cho phép chi tiết không liên quan lùi lại.
+4. **Chọn mềm cứng**: cần bóng đổ rõ ràng hoặc phân tách hình khối mạnh thì dùng biên tương đối cứng; cần chuyển tiếp dịu thì dùng biên tương đối mềm.
+5. **Kiểm tra nhất quán không gian**: hướng sáng mô tả bằng điểm neo thực tế như phía cửa sổ, ngoài cửa, gần đèn bàn; đổi góc máy không chuyển nguồn sáng sang phía đối diện.
+6. **Kiểm tra phạm vi di chuyển**: khi nhân vật đi từ chỗ sáng vào chỗ tối, ánh sáng chiếu lên người phải thay đổi theo vị trí; mở cửa, che chắn, tắt đèn đều có trình tự xảy ra và trạng thái cuối.
 
-主光负责主要塑形，环境或反弹光可保留暗部信息；是否增加分离手段由可读性决定，不默认三点布光。
-深色人物未必需要一圈发光边缘，也可通过背景明度、姿态和轮廓留白区分。
-低照度不等于后期一律压黑；低对比也不等于所有区域一样亮，仍要有观看重点。
-光线软硬看阴影过渡，不能只用冷暖或亮度代替；不把“柔光”当作快乐的必然配方。
-输出去向：必要光源关系与变化写入片段起态、动作和终态；综合色彩写入同份提示词的风格段。
+Ánh sáng chính (key light) phụ trách tạo khối chủ đạo, ánh sáng môi trường hoặc ánh sáng phản xạ có thể giữ thông tin vùng tối; có thêm thủ pháp tách nền hay không do mức độ dễ đọc quyết định, không mặc định bố trí ánh sáng ba điểm.
+Nhân vật tông tối không nhất thiết phải có một vòng viền phát sáng quanh người, cũng có thể phân tách bằng độ sáng hậu cảnh, tư thế và khoảng trống quanh đường nét.
+Cường độ sáng thấp không đồng nghĩa với việc hậu kỳ ép đen toàn bộ; tương phản thấp cũng không đồng nghĩa với mọi vùng sáng như nhau, vẫn phải có trọng tâm quan sát.
+Độ mềm cứng của ánh sáng nhìn vào chuyển tiếp bóng đổ, không thể chỉ thay bằng lạnh/ấm hay độ sáng; không coi "ánh sáng mềm" là công thức tất yếu của niềm vui.
+Đầu ra hướng tới: quan hệ nguồn sáng và thay đổi cần thiết viết vào trạng thái đầu, hành động và trạng thái cuối của phân đoạn; màu sắc tổng hợp viết vào đoạn phong cách của cùng bản prompt đó.
 
-**教学例**：角色关掉床头灯后，剧本仍要求看见他把钥匙放入抽屉。
-先检查已确认空间是否有门缝光等依据，再决定动作发生在关灯前还是现有微光中；不能新增月亮或窗户救场。
-若剧情与可见性确实冲突，提出受影响的具体调整，不能在生成提示词里悄悄改事件顺序。
+**Ví dụ minh họa**: Sau khi nhân vật tắt đèn đầu giường, kịch bản vẫn yêu cầu nhìn thấy anh ta bỏ chìa khóa vào ngăn kéo.
+Kiểm tra trước xem không gian đã xác nhận có căn cứ như ánh sáng khe cửa hay không, rồi mới quyết định hành động xảy ra trước khi tắt đèn hay trong ánh sáng mờ hiện có; không được tự ý thêm mặt trăng hay cửa sổ để cứu nguy.
+Nếu kịch bản và khả năng nhìn thấy thực sự xung đột, đưa ra điều chỉnh cụ thể phần bị ảnh hưởng, không được lén đổi trình tự sự kiện trong prompt sinh hình.
 
-## 6. 按媒介换控制对象
+## 6. Đổi đối tượng kiểm soát theo chất liệu thể hiện
 
-相同的“主体清晰、暗部稳定”在不同媒介里需要不同写法；先沿用用户确定的媒介与现有资产。
+Cùng một yêu cầu "chủ thể rõ nét, vùng tối ổn định" ở các chất liệu thể hiện khác nhau sẽ cần cách viết khác nhau; ưu tiên dùng tiếp chất liệu và asset hiện có mà người dùng đã xác định.
 
-| 媒介 | 优先控制 | 需要避免的误用 |
+| Chất liệu thể hiện | Ưu tiên kiểm soát | Lỗi cần tránh |
 | --- | --- | --- |
-| 二维平涂或赛璐璐 | 角色主色、线稿、阴影色块形状与边界、主体和背景的明度层级 | 默认加真实皮肤散射、复杂反射和随机渐变，把既定画风做成立体塑料 |
-| 二维水彩或绘画 | 色块融合、边缘软硬、纸面或笔触的一致性、关键轮廓清晰程度 | 把统一的硬黑线和硬边阴影当作所有二维的必要项 |
-| 风格化或写实三维 | 体积、光源关系、反弹色、表面粗糙度与高光，必要的透光响应 | 给所有材质相同光泽，或无依据加入雾、景深、轮廓光 |
-| 真人或写实影像 | 曝光关系、可信光源、肤色差异、服装识别、材质层次与亮部过渡 | 全面磨平皮肤、统一肤色、用重滤镜掩盖照明或曝光矛盾 |
+| 2D tô phẳng hoặc Cel-shading | Màu chủ đạo nhân vật, nét vẽ (line art), hình dạng và ranh giới mảng bóng đổ, tầng bậc độ sáng giữa chủ thể và hậu cảnh | Mặc định thêm tán xạ dưới da thực tế, phản xạ phức tạp và chuyển sắc ngẫu nhiên, biến phong cách đã định thành nhựa 3D |
+| 2D màu nước hoặc hội họa | Sự hòa trộn mảng màu, độ mềm cứng của biên, tính nhất quán của mặt giấy hoặc nét cọ, độ rõ của đường nét then chốt | Coi nét viền đen cứng và bóng đổ biên cứng đồng nhất là mục bắt buộc cho mọi tác phẩm 2D |
+| 3D cách điệu hoặc tả thực | Khối tích, quan hệ nguồn sáng, màu phản xạ (bounce light), độ nhám bề mặt và điểm bắt sáng (specular), phản hồi xuyên sáng cần thiết | Gán cùng một độ bóng cho mọi chất liệu, hoặc không có căn cứ mà thêm sương mù, độ sâu trường ảnh, ánh sáng viền |
+| Người thật hoặc hình ảnh tả thực | Quan hệ phơi sáng, nguồn sáng đáng tin cậy, khác biệt màu da, nhận diện trang phục, tầng bậc chất liệu và chuyển tiếp vùng sáng | Làm mịn da toàn diện, đồng nhất một màu da, dùng bộ lọc nặng để che đậy mâu thuẫn chiếu sáng hoặc phơi sáng |
 
-二维先检查缩小画面后色块还能否区分；线稿可黑、彩色或弱化，依据既定风格选择。
-阴影色块的面积与边缘应跨镜稳定，不能每次随机加渐变；气氛色影响程度仍要保护识别。
-背景可以降低饱和度或细节，也可以保留明亮背景而用轮廓和明度分离，不把背景降低固定百分比当公式。
-三维先看材质差异：哑光布与金属不应出现相同高光，透明物件也不是只把不透明物件变浅。
-皮肤、蜡、薄叶等需要时才描述透光或内部散射，金属不用这一套；不以强透光表现一切“高级材质”。
-体积雾、景深与辉光只在有依据且不遮住信息时采用，不能用它们替代空间结构和表演。
-真人方向保护的是既定人物及其肤色差异，不把所有人物推成同一种粉橙色。
-输出去向：将媒介控制写入共享风格基底；当前段只补本次必要变化，避免各段混用互相排斥的材质语言。
+Với 2D, kiểm tra trước xem sau khi thu nhỏ khung hình các mảng màu có còn phân biệt được không; nét vẽ có thể đen, có màu hoặc làm mờ bớt, chọn theo phong cách đã định.
+Diện tích và biên của mảng bóng đổ phải ổn định qua các cú máy, không được mỗi lần lại tự thêm chuyển sắc ngẫu nhiên; mức độ ảnh hưởng của màu không khí vẫn phải bảo vệ khả năng nhận diện.
+Hậu cảnh có thể giảm độ bão hòa hoặc chi tiết, cũng có thể giữ hậu cảnh sáng mà tách bằng đường nét và độ sáng, không biến việc giảm hậu cảnh theo phần trăm cố định thành công thức.
+Với 3D, xem khác biệt chất liệu trước: vải mờ (matte) và kim loại không được xuất hiện điểm bắt sáng giống nhau, vật thể trong suốt cũng không phải chỉ là làm nhạt vật thể đục đi.
+Da, sáp, lá mỏng... chỉ khi cần mới mô tả xuyên sáng hoặc tán xạ bên trong, kim loại không dùng bộ này; không dùng độ xuyên sáng mạnh để thể hiện mọi "chất liệu cao cấp".
+Sương khối (volumetric fog), độ sâu trường ảnh (DOF) và quầng sáng (glow) chỉ dùng khi có căn cứ và không che khuất thông tin, không thể dùng chúng thay thế cấu trúc không gian và diễn xuất.
+Hướng người thật bảo vệ nhân vật đã định và sự khác biệt màu da của họ, không đẩy tất cả nhân vật về cùng một tông hồng cam.
+Đầu ra hướng tới: đưa kiểm soát theo chất liệu thể hiện vào nền phong cách dùng chung; đoạn hiện tại chỉ bổ sung thay đổi cần thiết lần này, tránh các đoạn trộn lẫn ngôn ngữ chất liệu bài trừ nhau.
 
-## 7. 用少数风格关系选择方案
+## 7. Chọn phương án bằng số ít quan hệ phong cách
 
-适用：用户尚未定调，需要给出有差异、可比较的候选。优先提出两三个方向，不搬整套风格库。
-每个候选都说明它让观众怎样观看、改变哪些控制、保护什么，而不是只报电影、品牌或滤镜名称。
+Áp dụng: người dùng chưa chốt tông điệu, cần đưa ra các lựa chọn ứng viên có sự khác biệt và so sánh được. Ưu tiên đề xuất hai đến ba hướng, không bê nguyên cả thư viện phong cách.
+Mỗi phương án ứng viên đều phải nói rõ nó khiến khán giả quan sát như thế nào, thay đổi những kiểm soát nào, bảo vệ điều gì, chứ không chỉ đọc tên phim, nhãn hiệu hay tên bộ lọc.
 
-| 候选关系 | 适用判断 | 落地与代价 |
+| Quan hệ ứng viên | Phán đoán áp dụng | Triển khai và đánh đổi |
 | --- | --- | --- |
-| 克制的自然层次 | 重点是行为可信和环境信息，画面不应抢戏 | 收敛综合色偏，保留材质和局部差异；需要靠构图与动作组织重点 |
-| 柔和的亮部与中间调 | 希望观看轻盈或平静，同时允许叙事反衬 | 减弱刺眼高光和过硬反差；仍需保留关键轮廓，不能整体泛白 |
-| 有限的冷暖分离 | 需要把主体或特定区域从环境中辨认出来 | 在已有光色或综合色相上形成差异；不能把每个夜景都做成青橙 |
-| 少量亮区与浓密暗部 | 信息隐藏、揭示顺序或强轮廓承担叙事 | 明确哪些信息允许被遮蔽、何时显露；不能误吞必须看见的动作 |
+| Tầng bậc tự nhiên tiết chế | Trọng tâm là hành vi đáng tin cậy và thông tin môi trường, khung hình không nên lấn át diễn biến | Thu hẹp thiên sắc tổng hợp, giữ nguyên chất liệu và khác biệt cục bộ; cần dựa vào bố cục và hành động để tổ chức trọng tâm |
+| Vùng sáng dịu và trung tính (midtone) | Mong muốn cảm giác xem nhẹ nhàng hoặc bình lặng, đồng thời cho phép đối nghịch tự sự | Giảm điểm sáng gắt và tương phản quá cứng; vẫn cần giữ đường nét then chốt, không thể bệch trắng toàn bộ |
+| Phân tách lạnh/ấm có giới hạn | Cần nhận diện rõ chủ thể hoặc vùng cụ thể tách khỏi môi trường | Tạo khác biệt trên sắc ánh sáng hoặc sắc độ tổng hợp sẵn có; không thể biến mọi cảnh đêm thành xanh ngọc – cam (teal & orange) |
+| Ít vùng sáng và vùng tối đậm đặc | Việc giấu thông tin, trình tự hé lộ hoặc đường nét mạnh gánh vác tự sự | Xác định rõ thông tin nào được phép che khuất, khi nào lộ ra; không được nuốt mất hành động bắt buộc phải nhìn thấy |
 
-选定一种主要关系后再加少量质感，不同时叠上褪色、重颗粒、强辉光、高锐化等所有效果。
-风格名只能帮助沟通方向，真正用于执行的是明暗、色彩分离、材质和可见结果。
-同一种关系可用于相反情绪；暖亮画面可以承载不安，冷色空间也可以容纳亲近。
-输出去向：用户采用的简洁风格基底及允许适配范围；未采用候选不混入正式提示词。
+Sau khi chọn một quan hệ chính mới thêm một lượng nhỏ chất cảm, không chồng cùng lúc tất cả hiệu ứng như phai màu, hạt nhiễu nặng, quầng sáng mạnh, làm nét cao.
+Tên phong cách chỉ giúp giao tiếp định hướng, thứ thực sự dùng để thực thi là sáng tối, phân tách màu sắc, chất liệu và kết quả nhìn thấy được.
+Cùng một loại quan hệ có thể dùng cho các cảm xúc trái ngược; khung hình sáng ấm có thể mang theo sự bất an, không gian lạnh lẽo cũng có thể chứa đựng sự gần gũi.
+Đầu ra hướng tới: nền phong cách ngắn gọn mà người dùng chọn dùng và phạm vi cho phép thích ứng; các ứng viên không được chọn không trộn vào prompt chính thức.
 
-## 8. 让场内稳定、场间有依据地变化
+## 8. Giữ ổn định trong cảnh, thay đổi có căn cứ giữa các cảnh
 
-适用：多段生成、同场换机位、日夜转换或剧情存在主观化视觉变化。
-先固定共同基底：媒介质感、综合色彩关系、明暗范围、资产保护；再按实际日夜和内外景建立必要适配。
-同地点、同时间状态继承同一基底，子区域和反打镜头不另起风格。
-跨场统一的是关系与处理方式，不是所有场同一白平衡、亮度或阴影颜色。
-确需变化时写“触发 → 起态 → 可见过程 → 终态 → 影响范围”，区分现实光源事件与主观化表达。
-重大主观变色作为具体设计提案确认，不借“有意断裂”跳过叙事依据；不凭风格需要新增剪辑转场。
-相邻生成片段从真实已采用结果核对亮度、冷暖、阴影与光源状态，不能只比较计划中的参数。
-输出去向：片段起止状态与必要共享约束；只有当前受影响的段需要调整。
+Áp dụng: sinh nhiều đoạn, đổi góc máy trong cùng một cảnh, chuyển đổi ngày đêm hoặc kịch bản có biến đổi thị giác mang tính chủ quan.
+Cố định nền chung trước: chất cảm chất liệu, quan hệ màu sắc tổng hợp, biên độ sáng tối, bảo vệ asset; sau đó lập các điều chỉnh thích ứng cần thiết theo ngày đêm và nội/ngoại cảnh thực tế.
+Cùng địa điểm, cùng trạng thái thời gian thì kế thừa cùng một nền, tiểu khu vực và cú máy phản diện (reverse shot) không dựng phong cách riêng.
+Thống nhất xuyên cảnh là quan hệ và cách xử lý, không phải mọi cảnh đều dùng chung một cân bằng trắng, độ sáng hay màu bóng đổ.
+Khi thực sự cần thay đổi hãy viết "kích hoạt → trạng thái đầu → quá trình nhìn thấy được → trạng thái cuối → phạm vi ảnh hưởng", phân biệt sự kiện nguồn sáng thực tế với biểu đạt chủ quan hóa.
+Biến đổi màu chủ quan lớn cần xác nhận như một đề xuất thiết kế cụ thể, không mượn cớ "đứt gãy có chủ ý" để bỏ qua căn cứ tự sự; không vì nhu cầu phong cách mà tự thêm chuyển cảnh dựng phim.
+Các đoạn sinh liền kề phải đối chiếu độ sáng, tông lạnh/ấm, bóng đổ và trạng thái nguồn sáng từ kết quả thực tế đã được chấp nhận, không thể chỉ so sánh các thông số trên kế hoạch.
+Đầu ra hướng tới: trạng thái đầu/cuối của phân đoạn và ràng buộc dùng chung cần thiết; chỉ những đoạn hiện bị ảnh hưởng mới cần điều chỉnh.
 
-**教学例**：同一走廊被拆成两段，第一段角色走到红色应急灯下，第二段继续开门。
-第二段起态保留此处已有红光影响和身体位置；不能重新套走廊入口的中性照明，也不让门本色变红。
-若随后应急灯熄灭，注明熄灭事件及剩余光源；光源变化与后期基底如何保留分别说明。
+**Ví dụ minh họa**: Cùng một hành lang bị tách thành hai đoạn, đoạn thứ nhất nhân vật đi tới dưới đèn khẩn cấp màu đỏ, đoạn thứ hai tiếp tục mở cửa.
+Trạng thái đầu của đoạn thứ hai giữ nguyên ảnh hưởng ánh sáng đỏ đã có ở vị trí này và tư thế cơ thể; không được áp lại ánh sáng trung tính ở lối vào hành lang, cũng không làm màu gốc cánh cửa biến thành màu đỏ.
+Nếu sau đó đèn khẩn cấp tắt đi, ghi rõ sự kiện tắt đèn và nguồn sáng còn lại; thay đổi nguồn sáng và cách giữ nền hậu kỳ được nêu riêng.
 
-## 9. 合入提示词并检查实际结果
+## 9. Gộp vào prompt và kiểm tra kết quả thực tế
 
-正式片段先定义资产与当前空间，再写必要光源事件，最后合入简短的色彩和材质观感。
-只写当前需要的控制，例如“中性略冷、低饱和背景、手中凭证保持可辨、阴影保留袖口边界”。
-负面限制只阻止已识别的跑偏，不能一边要求剪影，一边写“所有人物脸部始终清楚”。
-验收依实际可查看的媒体核对观看重点、资产识别、材质、光源关系与相邻段连续性。
-设计记录完整不等于输出通过；不可查看或不可听见的部分沿用主流程的核验边界。
-发现问题先定位层次：本色错改资产，方向错查空间受光，综合色偏错调风格；不要一并重做所有设计。
+Phân đoạn chính thức định nghĩa asset và không gian hiện tại trước, sau đó viết sự kiện nguồn sáng cần thiết, cuối cùng gộp cảm quan màu sắc và chất liệu ngắn gọn vào.
+Chỉ viết các kiểm soát hiện cần thiết, ví dụ "trung tính hơi lạnh, hậu cảnh độ bão hòa thấp, thẻ chứng nhận trên tay giữ rõ nét, vùng tối giữ ranh giới cổ tay áo".
+Giới hạn phủ định chỉ chặn những lệch hướng đã nhận diện, không thể vừa yêu cầu bóng đen ngược sáng (silhouette), vừa viết "khuôn mặt mọi nhân vật luôn rõ nét".
+Nghiệm thu dựa trên media thực tế xem được để đối chiếu trọng tâm quan sát, nhận diện asset, chất liệu, quan hệ nguồn sáng và tính liên tục giữa các đoạn liền kề.
+Hồ sơ thiết kế đầy đủ không đồng nghĩa với đầu ra đạt yêu cầu; phần không thể xem hoặc không thể nghe áp dụng ranh giới kiểm chứng của quy trình chính.
+Khi phát hiện vấn đề hãy định vị tầng trước: sai màu gốc sửa asset, sai hướng kiểm tra ánh sáng không gian, sai thiên sắc tổng hợp chỉnh phong cách; không làm lại toàn bộ thiết kế cùng lúc.

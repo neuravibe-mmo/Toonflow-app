@@ -1,80 +1,80 @@
-# 状态、修订与交付
+# Trạng thái, Chỉnh sửa và Bàn giao
 
-> **Seedance 使用边界：** 本文件只记录版本、真实生成结果、采用与交付。它不能改写主 `SKILL.md` PART A 已确定的提示词规则；任何 Seedance prompt 修订必须回到 PART A。
+> **Ranh giới sử dụng Seedance:** Tệp này chỉ ghi lại phiên bản, kết quả tạo sinh thực tế, việc duyệt dùng và bàn giao. Nó không thể viết lại các quy tắc prompt đã được xác định ở PART A trong `SKILL.md` chính; mọi chỉnh sửa Seedance prompt đều phải quay về PART A.
 
-多阶段或跨轮制作使用一个简洁状态文件和一个画布总览文本节点。优先沿用项目现有台账及确切路径，包括旧版 `production-state.md`；新项目可用 `productionState.md`，多集在项目内各自子目录保存。简单单项文字任务不强制建立整套制作状态。
+Sản xuất đa giai đoạn hoặc qua nhiều vòng sử dụng một tệp trạng thái ngắn gọn và một node văn bản tổng quan trên canvas. Ưu tiên tiếp tục sử dụng sổ theo dõi hiện có của dự án cùng đường dẫn chính xác, bao gồm bản cũ `production-state.md`; dự án mới có thể dùng `productionState.md`, nhiều tập thì lưu trong từng thư mục con riêng bên trong dự án. Nhiệm vụ văn bản đơn lẻ đơn giản không bắt buộc phải lập cả bộ trạng thái sản xuất.
 
-状态文件记录事实与索引，总览只展示当前范围、有效成果、进度、缺项与下一步。专业正文仍在各自文本节点，不复制进整份台账。只有存在实际成果时添加记录，不预建大量空表或空文件夹。
+Tệp trạng thái ghi lại sự thật và chỉ mục, bảng tổng quan chỉ hiển thị phạm vi hiện tại, thành quả hợp lệ, tiến độ, hạng mục còn thiếu và bước tiếp theo. Nội dung chuyên môn chính vẫn nằm ở từng node văn bản riêng, không sao chép vào toàn bộ sổ theo dõi. Chỉ thêm bản ghi khi có thành quả thực tế, không tạo sẵn hàng loạt bảng trống hoặc thư mục rỗng.
 
-## 最少需要记什么
+## Tối thiểu cần ghi những gì
 
 ```markdown
-# 制作状态
+# Trạng thái sản xuất
 
-本次目标与范围：
-当前画布及状态文件路径：
-源剧本或原文版本、采用范围：
-当前阶段、已授权的连续制作范围、待处理事项：
+Mục tiêu và phạm vi lần này:
+Đường dẫn canvas và tệp trạng thái hiện tại:
+Phiên bản kịch bản gốc hoặc nguyên bản, phạm vi áp dụng:
+Giai đoạn hiện tại, phạm vi sản xuất liên tục đã được cấp quyền, các việc cần xử lý:
 
-## 成果
-| 标识 | 用途/场次 | 版本 | 画布/节点 | 当前正文或媒体路径 | 采用的固定版本 | 输入依赖 | 状态与确认依据 |
+## Thành quả
+| Mã định danh | Mục đích / Phân cảnh | Phiên bản | Canvas / Node | Đường dẫn nội dung chính hoặc media hiện tại | Phiên bản cố định được duyệt dùng | Phụ thuộc đầu vào | Trạng thái và căn cứ xác nhận |
 |---|---|---|---|---|---|---|---|
 
-## 生成尝试
-| 本地尝试标识 | 资产/片段、节点 | 提示词快照 | 模型与完整有效参数 | 参考文件、版本、顺序及用途 | 调用前输出 | 授权范围与剩余次数 | 返回与实际文件 |
+## Lần thử tạo sinh
+| Mã lần thử cục bộ | Tài sản / Phân đoạn, Node | Bản chụp Prompt (Snapshot) | Model và đầy đủ tham số hiệu lực | Tệp tham chiếu, phiên bản, thứ tự và mục đích | Đầu ra trước khi gọi | Phạm vi cấp quyền và số lượt còn lại | Kết quả trả về và tệp thực tế |
 |---|---|---|---|---|---|---|---|
 
-## 片段采用
-| 片段与剧情范围 | 本次视频与生成尝试 | 采用决定与拟用区间 | 实际结束状态及来源 | Agent已检查/未检查项 | 后续依赖 |
+## Duyệt dùng phân đoạn
+| Phân đoạn và phạm vi cốt truyện | Video lần này và lần thử tạo sinh | Quyết định duyệt dùng và khoảng dự kiến sử dụng | Trạng thái kết thúc thực tế và nguồn gốc | Mục Agent đã kiểm tra / chưa kiểm tra | Phụ thuộc tiếp theo |
 |---|---|---|---|---|---|
 
-## 交付
-实际交付文件及索引：
-已生成/已采用/已合成/已归集范围：
-缺项与继续所需输入：
+## Bàn giao
+Tệp bàn giao thực tế và chỉ mục:
+Phạm vi đã tạo / đã duyệt dùng / đã tổng hợp / đã tập hợp:
+Hạng mục còn thiếu và đầu vào cần thiết để tiếp tục:
 ```
 
-按任务取用字段，不强制每次填满所有表。制作风格、声音方案与规格可放简报并在此索引。尝试标识是本地记录，不能当成宿主未返回的任务 ID。声称存在的路径必须来自真实读取、写入或节点返回。
+Lấy trường dữ liệu theo nhiệm vụ, không bắt buộc mỗi lần phải điền kín toàn bộ các bảng. Phong cách sản xuất, phương án âm thanh và quy cách có thể đặt trong bản tóm tắt và lập chỉ mục tại đây. Mã lần thử là bản ghi cục bộ, không được coi là task ID mà hệ thống chủ chưa trả về. Đường dẫn được tuyên bố là tồn tại phải xuất phát từ việc đọc, ghi thực tế hoặc giá trị trả về của node.
 
-## 确认版本不能只指向可变正文
+## Phiên bản xác nhận không được chỉ trỏ vào nội dung có thể thay đổi
 
-准备提交审阅时，保存该版正文的独立历史快照，并展示该具体版本；用户确认绑定这个快照。用户已明确指定定稿原文时可直接固定该原文。快照只作为历史依据，不进行双向编辑，不仅在 Agent 修改前才补存。
+Khi chuẩn bị gửi để duyệt, lưu một bản chụp lịch sử độc lập của phiên bản nội dung đó và hiển thị phiên bản cụ thể này; xác nhận của người dùng sẽ gắn chặt với bản chụp này. Khi người dùng đã chỉ định rõ nguyên bản chốt cuối thì có thể cố định trực tiếp nguyên bản đó. Bản chụp chỉ đóng vai trò làm căn cứ lịch sử, không chỉnh sửa hai chiều, và không đợi đến trước khi Agent sửa mới lưu bù.
 
-收到确认后重读当前节点。正文若在等待期间被用户改动，原确认仍对应提交的版本，不能顺便批准后来的内容；列明差异并按用户意图处理，历史快照保持不变。原有已确认文件没有快照时，先比对可获得的确认内容，无法还原的历史标记“版本依据待核实”，不把当前文件冒充旧版。
+Sau khi nhận được xác nhận, đọc lại node hiện tại. Nếu nội dung bị người dùng chỉnh sửa trong lúc chờ, xác nhận ban đầu vẫn tương ứng với phiên bản đã gửi duyệt, không thể tiện thể phê duyệt luôn nội dung sửa sau đó; liệt kê rõ các điểm khác biệt và xử lý theo ý định của người dùng, bản chụp lịch sử vẫn giữ nguyên. Khi tệp đã xác nhận ban đầu không có bản chụp, đối chiếu trước nội dung xác nhận có thể thu thập được, phần lịch sử không thể khôi phục gắn nhãn "căn cứ phiên bản chờ xác minh", không lấy tệp hiện tại mạo danh bản cũ.
 
-已有只读历史文件可直接复用；普通读写工具不能保证用户永远无法修改快照，读取发现不一致时同样核对。没有可用文件写入但能保留独立文本节点时，保留原节点并另建候选，分别登记节点和实际路径；不能保存历史时不覆盖仍被采用的正文，并说明具体限制。
+Tệp lịch sử chỉ đọc đã có có thể tái sử dụng trực tiếp; công cụ đọc/ghi thông thường không thể đảm bảo người dùng vĩnh viễn không thể sửa bản chụp, khi đọc thấy không khớp vẫn phải đối chiếu tương tự. Khi không có quyền ghi tệp khả dụng nhưng giữ lại được node văn bản độc lập, giữ nguyên node gốc và tạo riêng node ứng viên, đăng ký tách biệt node và đường dẫn thực tế; khi không thể lưu lịch sử thì không ghi đè nội dung vẫn đang được duyệt dùng, đồng thời nêu rõ giới hạn cụ thể.
 
-生成前保存实际完整提示词、参数、引用及授权快照；后续编辑不回写这次尝试。提示词版本与结果版本分开：改过文字不代表旧视频由新文字生成。具体执行前复核按[画布执行](canvasExecution.md)。
+Trước khi tạo sinh, lưu bản chụp đầy đủ của prompt thực tế, tham số, tham chiếu và cấp quyền; các chỉnh sửa sau này không ghi ngược lại lần thử này. Phiên bản prompt tách biệt với phiên bản kết quả: sửa chữ không có nghĩa là video cũ được tạo ra từ chữ mới. Kiểm tra lại trước khi thực thi cụ thể làm theo [Thực thi trên Canvas](canvasExecution.md).
 
-## 已采用媒体与局部修订
+## Media đã duyệt dùng và chỉnh sửa cục bộ
 
-已采用文件挂载到独立素材节点，记录实际路径和用途。修订图片或视频使用新候选生成节点，采用后再更新确实需要新版的下游；保留旧采用文件、节点、提示词及历史关系，不先切换还依赖旧结果的片段。
+Tệp đã duyệt dùng được gắn vào node tư liệu độc lập, ghi nhận đường dẫn thực tế và mục đích sử dụng. Chỉnh sửa ảnh hoặc video thì dùng node tạo sinh ứng viên mới, sau khi duyệt dùng mới cập nhật các nhánh hạ nguồn thực sự cần bản mới; giữ lại tệp đã duyệt dùng cũ, node, prompt và quan hệ lịch sử, không vội chuyển đổi các phân đoạn vẫn đang phụ thuộc vào kết quả cũ.
 
-每次变更沿实际输入依赖查影响：人物外观影响用到该状态的片段，台词影响对应片段容量和口型，空间或动作影响相邻交界。未受影响的结果继续有效。新版兼容时只更新对应关系，需要重生成时说明受影响范围和具体方案。
+Mỗi lần thay đổi phải rà soát ảnh hưởng dọc theo phụ thuộc đầu vào thực tế: ngoại hình nhân vật ảnh hưởng đến các phân đoạn dùng trạng thái đó, lời thoại ảnh hưởng đến dung lượng phân đoạn và khẩu hình tương ứng, không gian hoặc động tác ảnh hưởng đến điểm tiếp giáp lân cận. Các kết quả không bị ảnh hưởng tiếp tục có hiệu lực. Khi bản mới tương thích thì chỉ cập nhật quan hệ tương ứng; khi cần tạo sinh lại phải nêu rõ phạm vi bị ảnh hưởng và phương án cụ thể.
 
-处理 Seedance 实际反馈时，以主 `SKILL.md` PART A 的 A8、A11.4、A12.18.1 与对应 A0–A12 条款定位引用、动作、空间、声音、表演、光色、道具和画面崩坏问题；需要改 prompt 时回到 PART A 的受影响项处理。**禁止再调用独立镜头/表演方法建立第二套修订规则。** 不要把所有问题都处理成增加形容词、重设计资产或重跑全片。
+Khi xử lý phản hồi thực tế của Seedance, lấy các điều khoản A8, A11.4, A12.18.1 cùng các mục A0–A12 tương ứng trong PART A của `SKILL.md` chính để định vị các vấn đề về tham chiếu, động tác, không gian, âm thanh, diễn xuất, ánh sáng/màu sắc, đạo cụ và vỡ hình; khi cần sửa prompt thì quay lại mục bị ảnh hưởng trong PART A để xử lý. **Nghiêm cấm gọi lại phương pháp cảnh quay/diễn xuất độc lập để dựng lên bộ quy tắc chỉnh sửa thứ hai.** Không xử lý mọi vấn đề bằng cách nhồi thêm tính từ, thiết kế lại tài sản hay chạy lại toàn bộ phim.
 
-用户已经明确采用的旧资产直接复用，不要求为新模板重新做图。缺少台账时可从用户指定材料和实时画布重建已知索引；未知的确认、生成参数或来源写未知，不凭名称“最终版”、修改时间或最大版本号猜选。
+Tài sản cũ đã được người dùng duyệt dùng rõ ràng thì tái sử dụng trực tiếp, không yêu cầu làm lại ảnh cho mẫu mới. Khi thiếu sổ theo dõi có thể dựng lại chỉ mục đã biết từ tài liệu người dùng chỉ định và canvas thời gian thực; các thông tin xác nhận, tham số tạo sinh hoặc nguồn gốc chưa biết thì ghi là chưa rõ, không đoán chọn dựa vào tên "bản cuối cùng", thời gian sửa đổi hay số phiên bản lớn nhất.
 
-## 核验与采用
+## Kiểm định và Duyệt dùng
 
-读取图片时检查身份、数量、必要视角、服装与物件、环境关系及可读文字。仅工具成功并不证明成图符合要求；用户已明确接受的适用素材不重复要求采用。
+Khi đọc ảnh cần kiểm tra danh tính, số lượng, góc nhìn cần thiết, trang phục và đồ vật, mối quan hệ với môi trường và chữ có thể đọc được. Chỉ riêng việc công cụ chạy thành công không chứng minh ảnh đầu ra đạt yêu cầu; các tư liệu phù hợp đã được người dùng chấp nhận rõ ràng thì không yêu cầu duyệt dùng lại nữa.
 
-视频检查剧情、对白及说话人、OS/VO、身份和在场关系、动作接触、持物和空间连续性、声音及输出规格；同时检查实际生成穿帮：人物脸/发型/服装漂移，多余或缺失的肢体/手指、手脸融合、人物或道具穿模、关键道具闪现/消失/复制/换手、尺寸与结构突变、商品包装结构融化、镜子/玻璃/阴影出现错误复制。连续片段先按内嵌 PART A A8 判定是否真的有关联：有关联才比较人物世界位置、姿态、朝向、持物与环境状态；无关联则只验本段。检查范围取决于本轮真实能力：文件路径、播放器、文件存在或静帧都不证明 Agent 看过全片、听过音轨。用户上传视频也要确认实际模型/工具能读取，不默认附件等于完成审片。
+Đối với video, kiểm tra cốt truyện, lời thoại và người nói, OS/VO, danh tính và mối quan hệ hiện diện, tiếp xúc động tác, tính liên tục của việc cầm vật và không gian, âm thanh cùng quy cách đầu ra; đồng thời kiểm tra lỗi tạo sinh thực tế: trôi khuôn mặt/kiểu tóc/trang phục nhân vật, thừa hoặc thiếu chi/ngón tay, tay và mặt dính liền, nhân vật hoặc đạo cụ xuyên vật thể, đạo cụ then chốt chợt hiện/biến mất/nhân đôi/đổi tay, kích thước và cấu trúc biến đổi đột ngột, cấu trúc bao bì sản phẩm bị chảy biến dạng, gương/kính/bóng đổ xuất hiện bản sao sai lệch. Với các phân đoạn liên tiếp, trước tiên phán đoán theo nội dung nhúng PART A A8 xem có thực sự liên quan hay không: có liên quan mới so sánh vị trí thế giới, tư thế, hướng quay, vật đang cầm của nhân vật và trạng thái môi trường; không liên quan thì chỉ kiểm tra phân đoạn này. Phạm vi kiểm tra phụ thuộc vào năng lực thực tế trong lượt này: đường dẫn tệp, trình phát, sự tồn tại của tệp hay ảnh tĩnh đều không chứng minh Agent đã xem hết toàn bộ video hay đã nghe track âm thanh. Video do người dùng tải lên cũng phải xác nhận model/công cụ thực tế có thể đọc được, không mặc định có tệp đính kèm đồng nghĩa đã duyệt xong phim.
 
-没有视频读取能力时，请用户预览当前结果，报告明显问题、是否采用，以及下一段确实依赖的结束状态。记录“用户预览采用”和 Agent 未核验项，不要求无关质量问卷。采用决定、问题反馈与结束状态可在同一次回复获得。
+Khi không có khả năng đọc video, mời người dùng xem trước kết quả hiện tại, báo cáo các vấn đề rõ rệt, quyết định có duyệt dùng hay không, cùng trạng thái kết thúc mà đoạn tiếp theo thực sự phụ thuộc vào. Ghi nhận "người dùng xem trước và duyệt dùng" cùng các mục Agent chưa kiểm định, không yêu cầu bảng khảo sát chất lượng không liên quan. Quyết định duyệt dùng, phản hồi vấn đề và trạng thái kết thúc có thể nhận trong cùng một lần trả lời.
 
-连续片段要有实际依据：人物位置和朝向、持物与动作进度、已发生事件、外观变化及持续声音。使用可查看视频、真实接戏帧或用户反馈，不用计划末态冒充实际末态。将它们写成下一段明确的初始事实；当前结果错误先处理当前段，不把穿帮升级成新剧情。
+Các phân đoạn liên tiếp phải có căn cứ thực tế: vị trí và hướng quay của nhân vật, vật đang cầm và tiến độ động tác, sự kiện đã xảy ra, thay đổi ngoại hình và âm thanh kéo dài liên tục. Sử dụng video có thể xem được, khung hình nối cảnh thực tế hoặc phản hồi từ người dùng, không lấy trạng thái cuối theo kế hoạch mạo danh trạng thái cuối thực tế. Viết chúng thành các dữ kiện ban đầu rõ ràng cho đoạn tiếp theo; nếu kết quả hiện tại bị lỗi thì xử lý đoạn hiện tại trước, không biến lỗi tạo sinh thành tình tiết mới.
 
-只有真实需要且工具支持时才抽帧或挂前段媒体；不要为了流程要求用户额外做无用途截图。无时空依赖的片段可按已确认计划和具体批次授权推进，结果仍分别核验与采用。
+Chỉ trích xuất khung hình hoặc gắn media đoạn trước khi thực sự cần thiết và được công cụ hỗ trợ; không vì quy trình mà yêu cầu người dùng chụp thêm ảnh màn hình vô ích. Các phân đoạn không có phụ thuộc không gian – thời gian có thể triển khai theo kế hoạch đã xác nhận và cấp quyền từng lô cụ thể, kết quả vẫn được kiểm định và duyệt dùng riêng biệt.
 
-## 按实际完成范围交付
+## Bàn giao theo phạm vi hoàn thành thực tế
 
-- 只要文本：交当前文字、对应节点或真实文件及必要缺项。
-- 分段视频：交已采用片段、顺序、实际生成依据、拟用区间和缺项。生成素材时长合计不等于剪辑成片的实测时长。
-- 单一成片：只有实际提供剪辑、裁切、混音或导出工具且用户已授权时执行；否则说明还需要哪些后期工作，不把两个素材链接称为完整成片。
-- 交付目录：只有具备真实二进制复制能力时才将采用素材复制到项目内目标目录并核验。普通文本 `write` 不能复制图片或视频；能力不足交源文件索引并标记待归集。
+- Chỉ cần văn bản: bàn giao nội dung chữ hiện tại, node tương ứng hoặc tệp thực tế cùng các hạng mục còn thiếu cần thiết.
+- Video phân đoạn: bàn giao các phân đoạn đã duyệt dùng, thứ tự, căn cứ tạo sinh thực tế, khoảng dự kiến sử dụng và các hạng mục còn thiếu. Tổng thời lượng tư liệu tạo sinh không bằng thời lượng đo thực tế của bản dựng thành phẩm.
+- Một thành phẩm hoàn chỉnh duy nhất: chỉ thực hiện khi có cung cấp thực tế công cụ dựng phim, cắt ghép, hòa âm hoặc xuất tệp và người dùng đã cấp quyền; nếu không thì nêu rõ cần những công việc hậu kỳ nào nữa, không gọi việc ghép nối hai đường dẫn tư liệu là thành phẩm hoàn chỉnh.
+- Thư mục bàn giao: chỉ sao chép tư liệu đã duyệt dùng vào thư mục đích bên trong dự án và kiểm định lại khi có khả năng sao chép nhị phân thực sự. Lệnh `write` văn bản thông thường không thể sao chép ảnh hoặc video; khi năng lực không đủ thì bàn giao chỉ mục tệp nguồn và đánh dấu chờ tập hợp.
 
-归集保留原件，旧交付内容不同时使用新版本目录，避免混入落选素材。没有变化且已核验的交付直接复用，不反复复制。默认交付不包含发布、上传或清理源文件；这些按用户另外指定的实际范围执行。
+Khi tập hợp phải giữ lại bản gốc; nếu nội dung bàn giao cũ khác đi thì dùng thư mục phiên bản mới để tránh lẫn tư liệu bị loại. Các phần bàn giao không thay đổi và đã kiểm định thì tái sử dụng trực tiếp, không sao chép lặp đi lặp lại. Bàn giao mặc định không bao gồm đăng tải, tải lên hoặc dọn dẹp tệp nguồn; những việc này thực hiện theo phạm vi thực tế được người dùng chỉ định riêng.
 
-最终回复说明做成了什么、真实节点/文件在哪里、哪些内容由谁核验，以及唯一必要的下一步。全部片段采用、成片合成、目录归集分别据实登记，不因为总览或清单完成就把所有状态改成完成。
+Phản hồi cuối cùng cần nêu rõ đã làm được những gì, node/tệp thực tế nằm ở đâu, những nội dung nào do ai kiểm định, cùng bước tiếp theo duy nhất cần thiết. Việc duyệt dùng toàn bộ phân đoạn, tổng hợp thành phẩm, tập hợp thư mục được đăng ký riêng theo đúng thực tế, không vì bảng tổng quan hoặc danh sách kiểm tra đã xong mà đổi toàn bộ trạng thái thành hoàn thành.

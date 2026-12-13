@@ -1,133 +1,133 @@
-# 直播切片
+# Cắt clip livestream
 
-从**直播回放**里剪出能独立发布的短视频：一条只切一个完整段落（问题 → 反应 → 解法），拿自然流量、带动搜索、给直播间或商品页导流。主线是剪辑，生成只补空镜。
+Cắt các video ngắn có thể đăng độc lập từ **bản phát lại livestream (livestream replay)**: mỗi video chỉ cắt một đoạn hoàn chỉnh (Vấn đề → Phản ứng → Giải pháp) nhằm thu hút lưu lượng tự nhiên (organic traffic), thúc đẩy lượt tìm kiếm và kéo traffic về phòng live hoặc trang sản phẩm. Luồng chính là dựng cắt (editing), AI tạo sinh chỉ dùng để bù cảnh chèn (cutaway/B-roll).
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：手上是带货直播回放，要切出能独立看的短视频。
-- 不适用：自己出镜按脚本重讲 → `salesPitch.md`；商品细节展示 → `productVideo.md`；投流素材 → `feedAds.md`；讲课类直播回放 → `educationalVideos/lectureClips.md`。
-- **一句话判据：剪完的这条，去掉主播名字还成不成立？** 成立，观众会收藏、会去搜；不成立，只是剪了一段"高能"。
-- 本 skill 的边界：如果用户只要纯剪辑、完全不需要生成任何画面或包装，按 `sopRouting.md` 一说明边界，只做剪辑方案与字幕。
+- Phù hợp: đang có bản phát lại livestream bán hàng, cần cắt thành các video ngắn có thể xem độc lập.
+- Không phù hợp: tự lên hình nói lại theo kịch bản → `salesPitch.md`; trình diễn chi tiết sản phẩm → `productVideo.md`; tư liệu chạy quảng cáo trả phí (paid traffic) → `feedAds.md`; bản phát lại livestream dạng giảng dạy → `educationalVideos/lectureClips.md`.
+- **Tiêu chí chốt trong một câu: Sau khi cắt xong, nếu bỏ tên streamer/host đi thì video này có còn đứng vững không?** Nếu còn, người xem sẽ lưu lại và tìm kiếm; nếu không, đó chỉ là một đoạn cắt "bắt trend / cao trào" thuần túy.
+- Ranh giới của skill này: nếu người dùng chỉ cần cắt dựng thuần túy, hoàn toàn không cần tạo sinh bất kỳ hình ảnh hay đóng gói đồ họa nào, thì làm rõ ranh giới theo mục I của `sopRouting.md`, chỉ làm phương án cắt dựng và phụ đề.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-按顺序，一次一个。
+Hỏi theo thứ tự, mỗi lần một câu.
 
-1. 这条切片给谁看：正在挑这类东西的人，还是路过刷到的人？——决定开头切在"问题句"还是"结论句"。
-2. 原片里哪一段是完整的"问题 → 反应 → 解法"？——给时间码，不给"大约半小时那里"。
-3. 看完希望他搜什么词？——标题与评论区关键词指向这个词，不是主播名字。
-4. 挂不挂车、挂哪个？——挂车内容必须和切片讲的一致。
+1. Clip cắt này dành cho ai xem: người đang tìm chọn loại sản phẩm này, hay người lướt ngang qua thấy? —— Quyết định điểm cắt mở đầu nằm ở "câu hỏi vấn đề" hay "câu kết luận".
+2. Trong video gốc, đoạn nào là một mạch hoàn chỉnh "Vấn đề → Phản ứng → Giải pháp"? —— Đưa mã thời gian (timecode) cụ thể, không nói chung chung kiểu "khoảng tầm nửa tiếng".
+3. Xem xong mong muốn người xem tìm kiếm từ khóa nào? —— Tiêu đề và từ khóa ở phần bình luận phải trỏ về từ khóa này, không phải tên streamer/host.
+4. Có gắn giỏ hàng (gắn link sản phẩm) không, gắn sản phẩm nào? —— Nội dung gắn giỏ hàng phải khớp hoàn toàn với nội dung nói trong clip.
 
-答不上来落保守值：45 秒、只切一段、不加解说，说明可推翻。
+Nếu không trả lời được, chốt về giá trị bảo toàn: 45 giây, chỉ cắt một đoạn, không thêm thuyết minh lồng tiếng, và nêu rõ có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 类型 | 开头 | 中段 | 收尾 | 典型时长 |
+| Loại | Mở đầu | Thân bài | Kết thúc | Thời lượng điển hình |
 |---|---|---|---|---|
-| 问题型 | 问题句 | 判断与纠正 | 可执行结论 | 35–60 秒 |
-| 对比型 | 两个选项并置 | 各给一个使用结果 | 一句"选哪个" | 40–60 秒 |
-| 避坑型 | 常见错误做法 | 为什么错、代价 | 正确做法 | 20–45 秒 |
+| Dạng vấn đề | Câu nêu vấn đề | Nhận định và đính chính | Kết luận có thể áp dụng ngay | 35–60 giây |
+| Dạng so sánh | Đặt hai lựa chọn cạnh nhau | Đưa ra một kết quả sử dụng cho mỗi loại | Một câu chốt "nên chọn cái nào" | 40–60 giây |
+| Dạng tránh bẫy (né lỗi) | Cách làm sai phổ biến | Vì sao sai, cái giá phải trả | Cách làm đúng | 20–45 giây |
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 15–60 秒 | 信息必须闭环；超过 60 秒要靠完整案例 |
-| 竖版 | 原片多为横屏，切竖版要重新构图 | 人脸与商品同时在框内 |
-| 开头 | 从问题句中间切入，0–1.5 秒进正题 | 不剪"家人们""欢迎来到直播间" |
-| 字幕 | 全程硬字幕，逐字对齐原声 | 去口水词可以，改语义不行 |
+| Thời lượng | 15–60 giây | Thông tin phải khép kín (đủ vòng lặp); vượt quá 60 giây phải dựa vào case thực tế hoàn chỉnh |
+| Khung dọc | Video gốc thường là khung ngang, cắt sang khung dọc phải bố cục lại | Khuôn mặt và sản phẩm phải cùng nằm trong khung hình |
+| Mở đầu | Cắt thẳng vào giữa câu nêu vấn đề, 0–1.5 giây vào thẳng trọng tâm | Không giữ lại câu "cả nhà ơi", "chào mừng đến phòng live" |
+| Phụ đề | Phụ đề cứng (hardsub) xuyên suốt, khớp từng chữ với âm thanh gốc | Có thể bỏ từ thừa/từ đệm, nhưng không được làm sai lệch ngữ nghĩa |
 
-一条 45 秒切片，通常要从 20–40 分钟原片里删掉 95% 以上。判断标准只有一条：这段话离开直播场景还站得住吗？
+Một clip cắt 45 giây thường phải cắt bỏ hơn 95% thời lượng từ bản gốc dài 20–40 phút. Tiêu chuẩn đánh giá chỉ có một: đoạn nói này tách khỏi bối cảnh livestream thì có còn đứng vững được không?
 
-## 四、结构
+## IV. Cấu trúc
 
-问题型 45 秒基准；对比型、避坑型换段名，占比不变：
+Lấy chuẩn 45 giây dạng vấn đề; dạng so sánh và dạng tránh bẫy đổi tên phân đoạn, giữ nguyên tỷ lệ thời lượng:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Nhiệm vụ cần hoàn thành của đoạn này |
 |---|---|---|---|
-| 问题句直接进 | 0–1.5 秒 | 0–3.3% | 原话最锋利的那半句；不要开场白、封面卡 |
-| 痛点具体化 | 1.5–8 秒 | 3.3–17.8% | 主播点出具体场景与代价，不是泛泛而谈 |
-| 真实判断 / 纠正 | 8–25 秒 | 17.8–55.6% | 这一段是价值：他为什么这么判断、纠正了什么常见说法 |
-| 可复用结论 | 25–40 秒 | 55.6–88.9% | 一句能拿走的话或一个可执行动作（"看水洗标上这一行"） |
-| 收尾 + 搜索承接 | 40–45 秒 | 88.9–100% | 一句收束；标题与关键词指向用户会去搜的词 |
+| Vào thẳng câu vấn đề | 0–1.5 giây | 0–3.3% | Nửa câu sắc bén nhất trong lời nói gốc; không dùng lời mở đầu, không dùng thẻ bìa (cover card) |
+| Cụ thể hóa nỗi đau | 1.5–8 giây | 3.3–17.8% | Host chỉ rõ bối cảnh cụ thể và cái giá phải trả, không nói chung chung |
+| Nhận định thực tế / Đính chính | 8–25 giây | 17.8–55.6% | Đây là đoạn tạo giá trị: vì sao người nói nhận định như vậy, đã đính chính quan niệm sai phổ biến nào |
+| Kết luận có thể tái sử dụng | 25–40 giây | 55.6–88.9% | Một câu nói mang về được hoặc một hành động làm theo được ngay ("nhìn dòng này trên tem hướng dẫn giặt") |
+| Kết thúc + Hứng tìm kiếm | 40–45 giây | 88.9–100% | Một câu chốt gọn; tiêu đề và từ khóa trỏ thẳng vào từ mà người dùng sẽ đi tìm kiếm |
 
-五条硬约束：一条只留一个闭环；不改原意；保留真实语气与停顿；不加伪造字幕，不改数字、价格、规格；收尾做一个"可带走的东西"，不做高能反转。
+Năm ràng buộc cứng: một clip chỉ giữ một vòng khép kín; không sửa ý gốc; giữ nguyên ngữ khí thật và khoảng ngắt nghỉ; không thêm phụ đề bịa đặt, không sửa con số, giá bán, quy cách; phần kết tạo ra một "thứ có thể mang đi dùng", không làm cú bẻ lái giật gân (twist cao trào).
 
-## 五、资产清单
+## V. Danh mục tài nguyên
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng mẫu | Ghi chú |
 |---|---|---|---|
-| 直播回放原片 | 1 场或数段 | 否 | 保留原始文件与时间码 |
-| 主播形象 | 沿用 | 否 | 不生成、不换脸、不换声 |
-| 商品实物 | 按需 | 否 | 与链接一致；实物细节实拍 |
-| 佐证素材 | 按需 | 否 | 检测报告、成分表、水洗标、价格签：实拍，不生成读数 |
-| 字卡 / 花字 | 1 套 | 否 | 后期叠加；只用原话里的词 |
+| Video gốc phát lại livestream | 1 buổi hoặc vài đoạn | Không | Giữ nguyên tệp gốc và mã thời gian (timecode) |
+| Hình ảnh streamer/host | Dùng tiếp bản gốc | Không | Không tạo sinh, không ghép mặt (face swap), không đổi giọng |
+| Sản phẩm thật | Theo nhu cầu | Không | Khớp với link sản phẩm; chi tiết sản phẩm quay thực tế |
+| Tư liệu kiểm chứng | Theo nhu cầu | Không | Phiếu kiểm định, bảng thành phần, tem hướng dẫn giặt, tem giá: quay thực tế, không dùng AI tạo sinh số liệu |
+| Thẻ chữ / Chữ trang trí (text overlay) | 1 bộ | Không | Chèn ở khâu hậu kỳ; chỉ sử dụng đúng các từ có trong lời nói gốc |
 
-**本类目基本不做生成**：只在需要补一个空镜、一个示意底、一个转场时用；生成内容不得替换主播面部、商品实物与任何读数。
+**Danh mục này cơ bản không dùng AI tạo sinh**: chỉ dùng khi cần bù một cảnh trống (cutaway), một nền minh họa hoặc một chuyển cảnh; nội dung tạo sinh tuyệt đối không được thay thế khuôn mặt streamer/host, sản phẩm thực tế và bất kỳ số liệu đọc nào.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách áp dụng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、三、四、六、八 | 不写脚本，是**选段**：按"问题—反应—解法"标出 5–8 个候选闭环，选 1 个；切片的"台词"是原话，只删不改 |
-| S2–S3 | — | 不做资产板；只做字卡模板与封面首帧 |
-| S4 | [光与色](../../methods/lightingAndColor.md) 七；[提示词写法](../../methods/promptWriting.md) 二 | 只在补空镜时写 1–2 条；锁死与原片同一光向、同一色温，否则一眼看出是贴上去的 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 主线是剪辑：切点、重构图、去口水词、补字幕 |
-| S6 | [声音](../../methods/sound.md) 六、九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 原声为主；先按原声打轴，再按字幕删冗余；保留一次停顿或口误；背景音乐压到不盖人声 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) I, III, IV, VI, VIII | Không viết kịch bản, mà là **chọn đoạn**: đánh dấu 5–8 đoạn khép kín ứng viên theo mạch "Vấn đề — Phản ứng — Giải pháp", chọn lấy 1 đoạn; "lời thoại" của clip chính là lời nói gốc, chỉ cắt bớt chứ không viết lại |
+| S2–S3 | — | Không làm bảng tài nguyên (asset board); chỉ làm mẫu thẻ chữ và khung hình đầu (cover) |
+| S4 | [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) VII; [Cách viết Prompt](../../methods/promptWriting.md) II | Chỉ viết 1–2 prompt khi cần bù cảnh chèn (B-roll); khóa chặt hướng sáng và nhiệt độ màu giống hệt video gốc, nếu không nhìn thoáng qua sẽ biết ngay là ghép vào |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Luồng chính là cắt dựng: điểm cắt, bố cục lại khung hình, lược bỏ từ đệm, bổ sung phụ đề |
+| S6 | [Âm thanh](../../methods/sound.md) VI, IX; [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) VI | Lấy âm thanh gốc làm chính; căn timecode theo âm thanh gốc trước, sau đó mới cắt phần thừa theo phụ đề; giữ lại một lần ngắt nghỉ hoặc nói vấp tự nhiên; nén nhạc nền xuống mức không lấn át giọng người |
 
-本类目用不上：故事与剧作、资产设计、表演与动作、分段与装配。
+Danh mục này không dùng tới: Câu chuyện và kịch tính, Thiết kế tài nguyên, Diễn xuất và hành động, Phân đoạn và lắp ghép.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定切片类型与时长 | 一页规格 |
-| S1 | 选段：5–8 个候选闭环，选 1 个 | 候选段清单（带时间码） |
-| S2 | 盘点原片、商品链接、佐证素材 | 素材表 |
-| S3 | 不做资产图；只做字卡模板与封面 | 字卡模板 + 封面 |
-| S4 | 需要补空镜时写 1–2 条，否则跳过 | 补镜清单（可空） |
-| S5 | 剪辑、竖版重构图、补镜叠入 | 剪好的母版 |
-| S6 | 字幕逐字对齐、混音 | 字幕 + 混音 |
-| S7 | 按第八节验收；把切片放回原段落核对原意 | 成片 |
+| S0 | Chốt loại clip cắt và thời lượng | Một trang quy cách |
+| S1 | Chọn đoạn: 5–8 đoạn khép kín ứng viên, chọn 1 đoạn | Danh sách đoạn ứng viên (kèm timecode) |
+| S2 | Kiểm kê video gốc, link sản phẩm, tư liệu kiểm chứng | Bảng tư liệu |
+| S3 | Không tạo ảnh tài nguyên; chỉ làm mẫu thẻ chữ và ảnh bìa (cover) | Mẫu thẻ chữ + Ảnh bìa |
+| S4 | Khi cần bù cảnh chèn (B-roll) thì viết 1–2 prompt, không cần thì bỏ qua | Danh sách cảnh bù (có thể trống) |
+| S5 | Cắt dựng, bố cục lại khung dọc, lồng ghép cảnh bù | Bản master đã dựng |
+| S6 | Căn phụ đề khớp từng chữ, hòa âm (mixing) | Phụ đề + Bản mix âm thanh |
+| S7 | Nghiệm thu theo mục VIII; đặt clip trở lại đoạn gốc để đối chiếu ý nghĩa nguyên bản | Thành phẩm |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 类型写明，段名与类型一致，时长 15–60 秒
-- [ ] 0–1.5 秒直接进问题句
-- [ ] 一条只有一个完整闭环
-- [ ] 字幕逐字对齐原声；语义、数字、价格、规格未改；放回原段落意思不变
-- [ ] 商品实物、检测报告、价格签全部实拍，无生成读数
-- [ ] 挂车内容与切片一致
-- [ ] 标题与关键词指向用户会去搜的词
-- [ ] 生成只用于空镜、示意、转场，未替换主播面部
+- [ ] Ghi rõ loại clip, tên phân đoạn khớp với loại clip, thời lượng 15–60 giây
+- [ ] 0–1.5 giây vào thẳng câu nêu vấn đề
+- [ ] Một clip chỉ có đúng một vòng khép kín hoàn chỉnh
+- [ ] Phụ đề khớp từng chữ với âm thanh gốc; ngữ nghĩa, con số, giá cả, quy cách không bị sửa đổi; đặt lại vào đoạn gốc ý nghĩa không đổi
+- [ ] Sản phẩm thật, phiếu kiểm định, tem giá đều là quay thực tế, không có số liệu tạo sinh
+- [ ] Sản phẩm gắn giỏ hàng khớp với nội dung clip
+- [ ] Tiêu đề và từ khóa trỏ vào từ mà người dùng sẽ tìm kiếm
+- [ ] AI tạo sinh chỉ dùng cho cảnh chèn (cutaway), minh họa, chuyển cảnh, không thay thế khuôn mặt streamer/host
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 前 1.5 秒是"家人们" | 按直播开场剪 | 从问题句中间切入，封面卡与关注引导全删 |
-| 有停留没收藏、像广告 | 只剪"最响的 30 秒"，或剪得太顺、字幕重写 | 补完整闭环；留一次停顿；字幕回到原话 |
-| 意思被剪歪 | 把前后限定条件剪掉了 | 补一句限定条件，放回原段落自检 |
-| 流量一次性 | 没有搜索承接 | 标题与关键词换成用户会搜的词 |
-| 切片里的商品和挂车链接不是同一款 | 换了颜色或规格 | 一条切片对一个规格，换链接就重剪 |
-| 去口水词把限定条件也删了 | 只看字数 | 删词后把切片放回原段落听一遍，意思不变才算 |
+| 1.5 giây đầu là câu "cả nhà ơi" | Cắt theo kiểu mở đầu livestream | Cắt vào giữa câu nêu vấn đề, xóa sạch thẻ bìa và lời kêu gọi follow |
+| Có lượt giữ chân nhưng không có lượt lưu, giống quảng cáo | Chỉ cắt "30 giây nói to/bốc nhất", hoặc cắt quá mượt và viết lại phụ đề | Bổ sung đủ vòng khép kín; giữ lại một khoảng ngừng nghỉ; đưa phụ đề về đúng lời gốc |
+| Ý nghĩa bị cắt lệch đi | Cắt mất điều kiện giới hạn trước hoặc sau | Bổ sung lại một câu điều kiện giới hạn, tự kiểm tra bằng cách đặt lại vào đoạn gốc |
+| Traffic chỉ lên một lần rồi tắt | Không có phần hứng lượt tìm kiếm | Đổi tiêu đề và từ khóa thành từ mà người dùng sẽ gõ tìm |
+| Sản phẩm trong clip và trong link giỏ hàng không phải cùng một mẫu | Đổi màu hoặc đổi quy cách | Một clip chỉ đi với một quy cách, đổi link thì phải cắt lại |
+| Lược bỏ từ đệm làm xóa nhầm cả điều kiện giới hạn | Chỉ nhìn vào số lượng chữ | Sau khi xóa từ thừa, đặt clip lại vào đoạn gốc nghe thử một lượt, ý không đổi mới đạt |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cứng, nội dung dự án viết theo thực tế.
 
-- 需求："我自己的直播间卖羊毛衫，2 小时回放想剪几条。"
-- 落值：给正在挑羊毛衫的人看；问题型 45 秒；看完希望他搜"羊毛衫怎么洗"；挂当场讲的那款。
-- 一句话：去掉主播名字，这条仍然是一条有用的"羊毛衫为什么会缩水"。
+- Yêu cầu: "Phòng livestream của tôi bán áo len lông cừu, có bản phát lại dài 2 tiếng và muốn cắt vài clip."
+- Chốt giá trị: làm cho người đang chọn mua áo len lông cừu xem; dạng vấn đề 45 giây; xem xong mong họ tìm kiếm "cách giặt áo len lông cừu"; gắn đúng mẫu áo được nói trong buổi live đó.
+- Một câu chốt: Bỏ tên streamer đi, clip này vẫn là một video hữu ích giải thích "vì sao áo len lông cừu bị co rút".
 
-候选段清单（S1 的产物）：
+Danh sách đoạn ứng viên (đầu ra của S1):
 
-| 候选 | 原片时间码 | 闭环 | 类型 | 选不选 |
+| Ứng viên | Timecode bản gốc | Vòng khép kín | Loại | Chọn hay không |
 |---|---|---|---|---|
-| 1 | 00:42:10–00:43:05 | 为什么洗了会缩 → 是水温和甩干 → "看水洗标上画着手和盆的那个图标" | 问题型 | 选 |
-| 2 | 01:05:30–01:06:40 | 60 支和 80 支怎么选 → 各给一个穿着结果 → "通勤选 60 支" | 对比型 | 备选，另剪一条 |
-| 3 | 01:30:00–01:30:20 | "家人们三二一上链接" | 没有闭环 | 不选 |
+| 1 | 00:42:10–00:43:05 | Vì sao giặt xong bị co → Do nhiệt độ nước và vắt ly tâm → "Xem biểu tượng vẽ bàn tay và cái chậu trên tem hướng dẫn giặt" | Dạng vấn đề | Chọn |
+| 2 | 01:05:30–01:06:40 | Chọn sợi 60S hay 80S → Đưa kết quả mặc của từng loại → "Đi làm hàng ngày chọn 60S" | Dạng so sánh | Dự phòng, cắt thành clip khác |
+| 3 | 01:30:00–01:30:20 | "Cả nhà ơi 3-2-1 lên link nhé" | Không có vòng khép kín | Không chọn |
 
-候选 1 剪成：0–1.5 秒从"你这件为什么一洗就缩"中间切入；8–25 秒保留她拿起水洗标指给镜头看的那一下和一次口误；40–45 秒落在"看这个图标"；标题写"羊毛衫怎么洗不缩水"。
+Ứng viên 1 được cắt thành: 0–1.5 giây cắt vào giữa câu "vì sao cái áo này của bạn cứ giặt là co"; 8–25 giây giữ nguyên khoảnh khắc cô ấy cầm tem hướng dẫn giặt chỉ vào ống kính và một lần nói vấp tự nhiên; 40–45 giây chốt lại ở câu "nhìn biểu tượng này"; tiêu đề đặt là "Cách giặt áo len lông cừu không bị co".
 
-最容易错的一处：把她后面那句"我说的是这一款"剪掉，切片就成了断章取义。
+Chỗ dễ sai nhất: cắt mất câu "tôi đang nói mẫu này nhé" ở ngay phía sau, khiến clip bị hiểu sai do cắt cúp ngoài ngữ cảnh.

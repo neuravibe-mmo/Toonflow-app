@@ -1,125 +1,125 @@
-# 生活Vlog
+# Vlog Đời sống
 
-不拍"一天"，拍**这一天里的一处变化**。观众不是为了看你吃了什么，是为了在你身上认出自己那点事。判据：看完能说出一句"他今天怎么了"，不是"他今天干了这些事"。
+Không quay "một ngày", mà quay **một sự thay đổi trong ngày hôm đó**. Khán giả xem không phải để biết bạn ăn gì, mà để nhận ra câu chuyện nhỏ của chính họ qua hình ảnh của bạn. Tiêu chí đánh giá: xem xong có thể nói ra một câu "Hôm nay anh/cô ấy bị làm sao vậy", chứ không phải "Hôm nay anh/cô ấy đã làm những việc này".
 
-## 一、适用 / 不适用
+## 1. Áp dụng / Không áp dụng
 
-- 适用：一天或一段时间的生活记录，一个人或一家人的日常，且有一处明确转折（心情、关系、决定、认知）；竖版 60–180 秒，长版 3–8 分钟。
-- 不适用：交付明确信息 → `educationalVideos/skillTutorial.md`；卖一件东西 → `productUnboxing.md`；目的地是主体 → `documentariesAndEvents/travelDocumentary.md`；摆拍剧情 → `shortDrama/`。
-- **一句话判据：有没有一个"本来没计划、发生了、改变了他"的事件？** 没有，就只是记录素材，先别剪。
+- Áp dụng: ghi chép đời sống trong một ngày hoặc một khoảng thời gian, sinh hoạt thường nhật của một người hoặc một gia đình, và có một bước ngoặt rõ ràng (tâm trạng, mối quan hệ, quyết định, nhận thức); bản dọc 60–180 giây, bản dài 3–8 phút.
+- Không áp dụng: truyền tải thông tin rõ ràng → `educationalVideos/skillTutorial.md`; bán một món đồ → `productUnboxing.md`; điểm đến là chủ thể chính → `documentariesAndEvents/travelDocumentary.md`; dàn dựng kịch bản đóng vai → `shortDrama/`.
+- **Tiêu chí một câu: Có một sự kiện "vốn không có trong kế hoạch, nhưng đã xảy ra và làm thay đổi nhân vật" hay không?** Không có thì mới chỉ là tư liệu ghi hình, đừng dựng vội.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc khi khởi công
 
-一次一个。第 3、4 题是删素材的依据，不是可选项。
+Mỗi lần hỏi một câu. Câu số 3, 4 là căn cứ để lọc bỏ tư liệu, không phải tùy chọn.
 
-1. 这段时间里，哪一件事让你情绪变了？——这就是转折。找不到就不拍。
-2. 这件事能不能拍到你本人？——只能拍环境，就做氛围短片，别叫 Vlog。
-3. 做 60–180 秒竖版快剪，还是 3–8 分钟长版？——决定要不要第二个转折。
+1. Trong khoảng thời gian này, sự việc nào làm tâm trạng của bạn thay đổi? —— Đó chính là bước ngoặt. Không tìm ra thì không quay.
+2. Sự việc này có quay được chính bản thân bạn không? —— Nếu chỉ quay được bối cảnh xung quanh thì làm phim ngắn không khí, đừng gọi là Vlog.
+3. Làm bản cắt nhanh khung dọc 60–180 giây, hay bản dài 3–8 phút? —— Quyết định xem có cần bước ngoặt thứ hai hay không.
 
-答不上来落保守值：竖版 60 秒、只讲一个转折，说明可推翻。
+Không trả lời được thì chốt theo giá trị bảo thủ: khung dọc 60 giây, chỉ kể một bước ngoặt, nói rõ là có thể lật lại thay đổi.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 竖版快剪 | 60–180 秒 | |
-| 长版 | 3–8 分钟 | 要有第二个转折才撑得住 |
-| 声音 | 同期声优先：走路、开门、水声、说话；口播少而具体 | |
-| 字幕 | 时间、地点、花销这类硬信息上屏；情绪不靠字幕解释 | |
+| Cắt nhanh khung dọc | 60–180 giây | |
+| Bản dài | 3–8 phút | Phải có bước ngoặt thứ hai mới gánh nổi thời lượng |
+| Âm thanh | Ưu tiên âm thanh đồng bộ hiện trường: bước đi, mở cửa, tiếng nước, lời nói; phần nói trước ống kính ít nhưng cụ thể | |
+| Phụ đề | Thông tin cứng như thời gian, địa điểm, chi tiêu đưa lên màn hình; cảm xúc không dựa vào phụ đề để giải thích | |
 
-## 四、结构
+## 4. Cấu trúc
 
-60 秒竖版；90 秒、3 分钟、8 分钟按同一占比，长版把事件段拆多一轮：
+Khung dọc 60 giây; các bản 90 giây, 3 phút, 8 phút giữ nguyên tỷ lệ phần trăm, bản dài tách thêm một vòng cho đoạn sự kiện:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này phải hoàn thành gì |
 |---|---|---|---|
-| 一个正在发生的动作 | 0–3 秒 | 0–5% | 不打招呼、不自我介绍：系鞋带、关灯、把药盒放进口袋 |
-| 今天要干什么 | 3–9 秒 | 5–15% | 一个当天能完成的具体目标：交材料、清阳台、见一个人 |
-| 两三个事件 | 9–42 秒 | 15–70% | 至少一件事偏离计划；顺到底就是流水账 |
-| 转折 | 42–54 秒 | 70–90% | 情绪或决定在这里变；给一个能看见的动作，不给抒情 |
-| 落点 | 54–60 秒 | 90–100% | 一句"所以我……"，只收一件事，不总结人生 |
+| Một hành động đang diễn ra | 0–3 giây | 0–5% | Không chào hỏi, không tự giới thiệu: buộc dây giày, tắt đèn, bỏ hộp thuốc vào túi áo |
+| Hôm nay định làm gì | 3–9 giây | 5–15% | Một mục tiêu cụ thể có thể hoàn thành trong ngày: nộp hồ sơ, dọn ban công, gặp một người |
+| Hai hoặc ba sự kiện | 9–42 giây | 15–70% | Ít nhất một việc chệch khỏi kế hoạch; suôn sẻ từ đầu đến cuối sẽ thành nhật ký kể lể |
+| Bước ngoặt | 42–54 giây | 70–90% | Tâm trạng hoặc quyết định thay đổi tại đây; đưa ra một hành động nhìn thấy được, không đưa sự trữ tình |
+| Điểm rơi | 54–60 giây | 90–100% | Một câu "Thế nên tôi…", chỉ khép lại một việc, không tổng kết triết lý cuộc đời |
 
-四条硬约束：一条只回答一个问题；流水账的病因是没取舍——拍 80 段用 12 段；允许不完美（没洗的碗、走错的路）；**可以补空镜，不能补事件**。
+Bốn ràng buộc cứng: một clip chỉ trả lời một câu hỏi; căn bệnh của kiểu kể lể dàn trải là không biết chọn lọc — quay 80 đoạn chỉ dùng 12 đoạn; cho phép sự không hoàn hảo (bát chưa rửa, đi nhầm đường); **có thể bù cảnh trống, không thể bù sự kiện**.
 
-## 五、资产清单
+## 5. Danh sách tài sản
 
-| 资产 | 要不要 | 说明 |
+| Tài sản | Có cần không | Giải thích |
 |---|---|---|
-| 本人 | 必须 | 实拍；同一发型、同一副眼镜 |
-| 住处或常去地点 | 必须 | 玄关、厨房、阳台、通勤路线；观众靠它认地方 |
-| 日常道具 | 有戏才要 | 只收反复出现的：杯子、包、钥匙 |
-| 空镜清单 | 必须 | 8–12 个：窗、鞋、水壶、路灯、手部动作 |
-| 音乐 | 必须 | 两段够用：日常段轻、转折段留白 |
+| Chính chủ | Bắt buộc | Quay thực tế; cùng một kiểu tóc, cùng một cặp kính |
+| Nơi ở hoặc địa điểm thường lui tới | Bắt buộc | Lối vào nhà, bếp, ban công, tuyến đường đi làm; khán giả dựa vào đó để nhận diện không gian |
+| Đạo cụ thường ngày | Có kịch tính mới cần | Chỉ giữ những thứ xuất hiện lặp đi lặp lại: cốc nước, túi xách, chìa khóa |
+| Danh sách cảnh trống | Bắt buộc | 8–12 cảnh: cửa sổ, giày, ấm nước, đèn đường, cử động bàn tay |
+| Âm nhạc | Bắt buộc | Hai đoạn là đủ: đoạn thường ngày nhẹ nhàng, đoạn bước ngoặt để khoảng trống |
 
-真实事件一律实拍；生成只补空镜与转场，补的镜头单独记一份。
+Sự kiện có thật thống nhất quay thực tế; tạo sinh chỉ bù cảnh trống và chuyển cảnh, các cảnh bù phải ghi riêng một danh sách.
 
-## 六、方法论调用
+## 6. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Hạng mục này dùng thế nào |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 二（命题句）、八（篇幅四症状）；[脚本与口播](../../methods/scriptsAndNarration.md) 五 | 产出"一个目标 + 三个事件 + 一句落点"，不是时间表；转折没定不进下一步 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、二 | 反复出镜的人与地点才建档；空镜按清单补 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、七；[光与色](../../methods/lightingAndColor.md) 七 | 只写空镜与转场；与当天实拍同一调色 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先粗剪事件顺序，再补空镜 |
-| S6 | [声音](../../methods/sound.md) 二 | 同期声优先，配乐只垫底；转折段留白 |
+| S1 | [Câu chuyện và Kịch tác](../../methods/storyDevelopment.md) 2 (Câu chủ đề), 8 (Bốn triệu chứng thời lượng); [Kịch bản và Lời dẫn](../../methods/scriptsAndNarration.md) 5 | Xuất ra "một mục tiêu + ba sự kiện + một câu điểm rơi", không phải thời gian biểu; chưa chốt bước ngoặt thì không sang bước tiếp theo |
+| S2–S3 | [Thiết kế Tài sản](../../methods/assetDesign.md) 1, 2 | Chỉ lập hồ sơ cho người và địa điểm xuất hiện lặp lại; cảnh trống bù theo danh sách |
+| S4 | [Thiết kế Cảnh quay](../../methods/shotDesign.md) 1, 7; [Ánh sáng và Màu sắc](../../methods/lightingAndColor.md) 7 | Chỉ viết cảnh trống và chuyển cảnh; chỉnh màu đồng nhất với cảnh quay thực tế trong ngày |
+| S5 | [Canvas và Bàn giao](../../methods/canvasAndDelivery.md) 3 | Dựng thô thứ tự sự kiện trước, rồi mới bù cảnh trống |
+| S6 | [Âm thanh](../../methods/sound.md) 2 | Ưu tiên âm thanh đồng bộ hiện trường, nhạc nền chỉ lót dưới; đoạn bước ngoặt để khoảng trống |
 
-本类目用不上：表演与动作、分段与装配的多条拆分。
+Hạng mục này không dùng tới: diễn xuất và hành động, tách nhiều nhánh của phân đoạn và lắp ráp.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 先定"这一处在哪一分钟变"，再定时长 | 规格表 |
-| S1 | 目标 + 事件表 + 落点句 | 事件表 |
-| S2 | 本人、地点、空镜盘点；路人不进盘点 | 资产表 |
-| S3 | 不做剧情场景图 | — |
-| S4 | 空镜与转场提示词（可空） | 补镜清单 |
-| S5 | 粗剪事件顺序 → 补空镜 | 粗剪 |
-| S6 | 同期声、硬信息字幕、配乐 | 混音版 |
-| S7 | 第八节清单 | 成片 |
+| S0 | Chốt "điểm thay đổi này diễn ra ở phút thứ mấy" trước, rồi mới chốt thời lượng | Bảng quy cách |
+| S1 | Mục tiêu + bảng sự kiện + câu điểm rơi | Bảng sự kiện |
+| S2 | Kiểm kê chính chủ, địa điểm, cảnh trống; người qua đường không đưa vào kiểm kê | Bảng tài sản |
+| S3 | Không làm ảnh bối cảnh kịch bản | — |
+| S4 | Prompt cảnh trống và chuyển cảnh (có thể để trống) | Danh sách bù cảnh |
+| S5 | Dựng thô thứ tự sự kiện → bù cảnh trống | Bản dựng thô |
+| S6 | Âm thanh đồng bộ hiện trường, phụ đề thông tin cứng, nhạc nền | Bản mix âm |
+| S7 | Danh sách kiểm tra Mục 8 | Thành phẩm |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 时长与第三节一致
-- [ ] 能一句话说出"他今天怎么了"
-- [ ] 有一个明确转折，且转折是动作不是旁白
-- [ ] 前 3 秒是一个正在发生的动作
-- [ ] 同期声在，没被配乐盖住
-- [ ] 时间、地点、花销与画面一致
-- [ ] 补的空镜有记录
+- [ ] Thời lượng khớp với Mục 3
+- [ ] Có thể nói ra trong một câu "Hôm nay anh/cô ấy bị làm sao vậy"
+- [ ] Có một bước ngoặt rõ ràng, và bước ngoặt đó là hành động chứ không phải lời dẫn
+- [ ] 3 giây đầu là một hành động đang diễn ra
+- [ ] Âm thanh đồng bộ hiện trường vẫn còn, không bị nhạc nền lấn át
+- [ ] Thời gian, địa điểm, chi tiêu khớp với hình ảnh
+- [ ] Cảnh trống được bù có ghi chép lại
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và Cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 流水账 | 没取舍 | 先定转折，再按"推进 / 不推进"删段 |
-| 全程旁白解释情绪 | 拍不到情绪 | 换成动作：把手机扣在桌上、反复看门口 |
-| 假 | 补拍了"应该发生的样子" | 只补空镜，不补事件 |
-| 前 3 秒劝退 | 从起床、打招呼开始 | 从已经在做的那件事切入 |
-| 像广告 | 中途开始推产品 | 要推就走 `productUnboxing.md` |
-| 转折段配了一大段抒情旁白 | 不放心观众看不懂 | 删旁白，留一个动作和环境声 |
+| Kể lể dàn trải | Không biết chọn lọc | Chốt bước ngoặt trước, rồi mới cắt bỏ phân đoạn theo tiêu chí "đẩy mạch / không đẩy mạch" |
+| Toàn bộ dùng lời dẫn giải thích cảm xúc | Không quay được cảm xúc | Đổi thành hành động: úp điện thoại xuống bàn, liên tục nhìn ra cửa |
+| Giả tạo | Quay bù lại "bộ dạng đáng lẽ phải xảy ra" | Chỉ bù cảnh trống, không bù sự kiện |
+| 3 giây đầu khiến người xem thoát ra | Bắt đầu từ lúc thức dậy, chào hỏi | Cắt thẳng vào việc đang làm dở |
+| Giống quảng cáo | Giữa chừng bắt đầu giới thiệu sản phẩm | Muốn quảng bá thì đi theo `productUnboxing.md` |
+| Đoạn bước ngoặt ghép một đoạn dài lời dẫn trữ tình | Không yên tâm là khán giả có hiểu không | Xóa lời dẫn, giữ lại một hành động và âm thanh môi trường |
 
-## 十、示例
+## 10. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："周末搬家，想拍条 Vlog。"
-- 落值：竖版 60 秒；出镜的只有自己，搬家师傅拍背影。
-- 一句话：看完知道"她今天差点没舍得走"。
+- Yêu cầu: "Cuối tuần chuyển nhà, muốn quay một chiếc Vlog."
+- Giá trị chốt: khung dọc 60 giây; lên hình chỉ có mình mình, bác thợ chuyển nhà chỉ quay bóng lưng.
+- Một câu tóm tắt: xem xong biết "Hôm nay cô ấy suýt chút nữa đã không nỡ rời đi".
 
-事件表（S1 的产物）：
+Bảng sự kiện (sản phẩm của S1):
 
-| 项 | 内容 |
+| Hạng mục | Nội dung |
 |---|---|
-| 目标 | 一天搬完，晚上睡在新房子里 |
-| 事件 1 | 搬家师傅迟到两个小时（偏离计划） |
-| 事件 2 | 拆衣柜时翻出一盒三年前的电影票根 |
-| 事件 3 | 楼下奶奶送来一袋橘子 |
-| 转折 | 最后一趟回去关灯，她在空房间的地板上坐了很久 |
-| 落点 | "所以我把钥匙交了，橘子带走了。" |
+| Mục tiêu | Chuyển xong trong một ngày, tối ngủ ở nhà mới |
+| Sự kiện 1 | Thợ chuyển nhà đến trễ hai tiếng (chệch khỏi kế hoạch) |
+| Sự kiện 2 | Lúc tháo tủ quần áo thì tìm thấy một hộp cuống vé xem phim từ ba năm trước |
+| Sự kiện 3 | Bà cụ tầng dưới mang lên tặng một túi quýt |
+| Bước ngoặt | Chuyến cuối cùng quay lại tắt đèn, cô ấy ngồi rất lâu trên sàn căn phòng trống |
+| Điểm rơi | "Thế nên mình trả lại chìa khóa, mang theo túi quýt." |
 
-结构落地：0–3 秒她把最后一个纸箱封上胶带；3–9 秒字幕"今天要搬完"；9–42 秒三个事件；42–54 秒空房间、关灯前她坐下，只有楼道里的声音；54–60 秒新房子里，橘子摆在窗台上。
+Hiện thực hóa cấu trúc: 0–3 giây cô ấy dán băng keo niêm phong thùng carton cuối cùng; 3–9 giây phụ đề "Hôm nay phải chuyển xong"; 9–42 giây ba sự kiện; 42–54 giây căn phòng trống, trước khi tắt đèn cô ấy ngồi xuống, chỉ có tiếng động ngoài hành lang cầu thang; 54–60 giây ở nhà mới, túi quýt đặt trên bệ cửa sổ.
 
-最容易错的一处：转折段配音乐和"告别青春"的旁白。只留她坐在地板上和楼道的声音，观众自己会懂。
+Chỗ dễ sai nhất: đoạn bước ngoặt lồng nhạc và lời dẫn "tạm biệt thanh xuân". Chỉ giữ lại cảnh cô ấy ngồi trên sàn nhà và âm thanh hành lang, khán giả tự khắc sẽ hiểu.

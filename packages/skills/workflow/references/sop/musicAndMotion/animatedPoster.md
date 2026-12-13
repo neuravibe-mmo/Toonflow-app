@@ -1,130 +1,130 @@
-# 动态海报包装
+# Đóng gói Poster động (Animated Poster)
 
-**把一张海报动起来**：3–5 秒，一个动作，一个循环点。它只有一帧的信息量，加一点点运动。判据：暂停任意一帧都像一张能直接发出去的海报；播完一遍，说得出主标题、时间、下一步。
+**Làm một tấm poster chuyển động**: 3–5 giây, một chuyển động duy nhất, một điểm lặp (loop point). Nó chỉ mang lượng thông tin của một khung hình tĩnh, cộng thêm một chút chuyển động. Tiêu chí đánh giá: tạm dừng ở bất kỳ frame nào cũng giống một tấm poster có thể đăng tải ngay; xem hết một lượt phải nói được tiêu đề chính, thời gian và bước tiếp theo.
 
-## 一、适用 / 不适用
+## I. Phù hợp / Không phù hợp
 
-- 适用：活动预告、新品上线、开票与开播提醒、朋友圈与开屏单条动图、信息流首帧动效、一张主视觉的多比例派生。
-- 不适用：长期品牌片头 → `titleSequence.md`；需要叙事 → `trailer.md`；素材踩点 → `beatSyncedMontage.md`。
-- **底线：没有一张立得住的主视觉，就别做动态**——动的只会是废话。
+- Phù hợp: thông báo sự kiện, ra mắt sản phẩm mới, nhắc lịch mở bán vé và phát sóng, ảnh động đơn lẻ đăng mạng xã hội hoặc màn hình chờ (splash screen), hiệu ứng động cho frame đầu trên luồng tin (feed), phiên bản đa tỷ lệ từ một hình ảnh chủ đạo (key visual).
+- Không phù hợp: intro thương hiệu dài hạn → `titleSequence.md`; cần kể chuyện tự sự → `trailer.md`; dựng cắt theo nhịp bằng footage → `beatSyncedMontage.md`.
+- **Nguyên tắc cốt lõi: chưa có một key visual đủ vững thì đừng làm chuyển động** — chuyển động lúc đó chỉ là thứ vô nghĩa.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc khi khởi động
 
-一次一个。
+Hỏi từng câu một.
 
-1. **最终停在哪一帧？主视觉是哪一张？**——定格帧就是封面，先定它。
-2. 要哪几种比例（竖版、方版、横版）？——各自重排，不直接裁切。
-3. 文案定稿了吗？主标题、时间、地点、下一步四样齐吗？
-4. 要不要声音？——默认同时出无声版与有声版。
+1. **Cuối cùng sẽ dừng lại ở frame nào? Key visual là tấm nào?** — Frame dừng hình (freeze frame) chính là ảnh bìa, phải chốt nó trước tiên.
+2. Cần những tỷ lệ nào (dọc, vuông, ngang)? — Mỗi tỷ lệ dàn trang lại riêng, không cắt xén (crop) trực tiếp.
+3. Nội dung chữ (copy) đã chốt bản cuối chưa? Có đủ 4 yếu tố: tiêu đề chính, thời gian, địa điểm và bước tiếp theo không?
+4. Có cần âm thanh không? — Mặc định xuất đồng thời cả bản không tiếng và bản có tiếng.
 
-"你看着办"就落：5 秒、竖版、一个动作、无声版与有声版各一条，说明可推翻。
+Nếu khách hàng nói "tùy bạn quyết định", chốt phương án: 5 giây, khung dọc, một chuyển động, mỗi loại có tiếng và không tiếng làm 1 bản; ghi chú rõ có thể thay đổi.
 
-## 三、规格
+## III. Quy cách kỹ thuật
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 时长 | 3–5 秒（基准 5 秒） | 超过 10 秒注意力明显下降 |
-| 比例 | 竖、方、横三套，各自重排 | |
-| 安全区 | 关键信息避开上下各 15% | 避免边缘信息被压住 |
-| 声音 | 音效 ≤ 3 秒；循环无尾音；另出无声版 | |
-| 真实性 | 产品图用真实去背图（颜色、logo、参数与实物一致）；时间地点与文案一字不差 | |
+| Thời lượng | 3–5 giây (chuẩn 5 giây) | Quá 10 giây sự chú ý sẽ giảm rõ rệt |
+| Tỷ lệ | 3 bộ dọc, vuông, ngang; mỗi bộ dàn trang lại riêng | |
+| Vùng an toàn (Safe Zone) | Thông tin quan trọng tránh lề trên và dưới mỗi bên 15% | Tránh thông tin ở rìa bị che khuất |
+| Âm thanh | Hiệu ứng âm thanh (SFX) ≤ 3 giây; đoạn loop không có tiếng vang đuôi (tail); xuất thêm 1 bản không tiếng | |
+| Tính chân thực | Ảnh sản phẩm dùng ảnh tách nền thật (màu sắc, logo, thông số khớp với hàng thật); thời gian địa điểm khớp từng chữ với bản copy | |
 
-## 四、结构
+## IV. Cấu trúc
 
-5 秒基准：
+Chuẩn 5 giây:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ lệ | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 触发 | 0–0.75 秒 | 0–15% | 一个动作或一次曝光，把视线拉住 |
-| 信息建立 | 0.75–3 秒 | 15–60% | 主视觉展开，标题与关键信息落位 |
-| 定格 | 3–4.25 秒 | 60–85% | 完全清晰的一帧，停住至少 0.5 秒 |
-| 循环收 | 4.25–5 秒 | 85–100% | 回到首帧状态，接得上循环，不闪 |
+| Kích hoạt | 0–0.75 giây | 0–15% | Một chuyển động hoặc một lần lóe sáng, kéo ánh nhìn vào |
+| Thiết lập thông tin | 0.75–3 giây | 15–60% | Key visual mở ra, tiêu đề và thông tin cốt lõi vào đúng vị trí |
+| Dừng hình (Freeze) | 3–4.25 giây | 60–85% | Một frame hoàn toàn sắc nét, giữ yên tối thiểu 0.5 giây |
+| Thu về vòng lặp | 4.25–5 giây | 85–100% | Quay lại trạng thái của frame đầu, nối mượt vào vòng lặp, không nhấp nháy |
 
-3 秒版同比例缩，定格仍不少于 0.5 秒。
+Bản 3 giây thu gọn theo đúng tỷ lệ, thời gian dừng hình vẫn không được ít hơn 0.5 giây.
 
-四条硬约束：只做一个动作（缩放、位移、旋转同时上像模板）；动效从中心或主体起；循环点无跳帧；定格帧就是封面首帧——首帧是黑屏等于白做。
+Bốn ràng buộc cứng: chỉ làm đúng một chuyển động (thu phóng, dịch chuyển và xoay cùng lúc sẽ giống slide mẫu); hiệu ứng động bắt đầu từ tâm hoặc từ chủ thể; điểm lặp không bị nhảy frame; frame dừng hình chính là frame đầu làm ảnh bìa — frame đầu mà đen thui thì coi như công cốc.
 
-## 五、资产清单
+## V. Danh mục tài nguyên
 
-| 资产 | 要不要 | 说明 |
+| Tài nguyên | Bắt buộc không | Ghi chú |
 |---|---|---|
-| 文案层级表 | 必须 | 主标题、副标题、时间、地点、下一步，五级以内 |
-| 字体 | 必须 | 一套字族 |
-| 色板 | 必须 | 主色、底色、强调色三个值 |
-| logo | 有就要 | 矢量 + 单色版 |
-| 产品图 | 电商要 | 真实去背图；颜色以实物为准 |
-| 安全区模板 | 必须 | 每种比例一张 |
-| 音效 | 可选 | 单独音频 |
+| Bảng phân cấp nội dung chữ | Bắt buộc | Tiêu đề chính, tiêu đề phụ, thời gian, địa điểm, bước tiếp theo, tối đa 5 cấp |
+| Font chữ | Bắt buộc | Một họ font thống nhất |
+| Bảng màu | Bắt buộc | 3 giá trị: màu chủ đạo, màu nền, màu nhấn |
+| logo | Có là phải dùng | Bản vector + bản đơn sắc |
+| Ảnh sản phẩm | Thương mại điện tử bắt buộc có | Ảnh tách nền thật; màu sắc lấy theo sản phẩm thực tế |
+| Khuôn vùng an toàn | Bắt buộc | Mỗi tỷ lệ một bản |
+| Hiệu ứng âm thanh (SFX) | Tùy chọn | Tệp âm thanh riêng |
 
-**标题、时间、价格、二维码一律后期上版**，不进生成。生成只做背景纹理与光效（纸纹、金属拉丝、光斑），一条一个元素，不生成"成品海报"。
+**Tiêu đề, thời gian, giá bán, mã QR đều phải ghép ở khâu hậu kỳ**, không đưa vào mô hình tạo sinh. Quá trình generate chỉ tạo vân nền và hiệu ứng ánh sáng (vân giấy, kim loại xước, đốm sáng), mỗi clip một yếu tố, không generate ra "poster hoàn chỉnh".
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách áp dụng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、三 | 写信息层级表 + 动作脚本：一个动作、一个定格、一个循环点 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、四（道具板的文字规则） | 主视觉当资产：跨比例不改；先做定格帧，静帧单独成立才允许动 |
-| S4 | [光与色](../../methods/lightingAndColor.md) 四、五；[提示词写法](../../methods/promptWriting.md) 二 | 只给背景元素写提示词；光只做一层，别让高光吃掉字；各比例共用同一段背景描述 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先出竖版母版，再派生其他比例 |
-| S6 | [声音](../../methods/sound.md) 三 | 音效对帧 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) I, III | Viết bảng phân cấp thông tin + kịch bản chuyển động: một chuyển động, một điểm dừng hình, một điểm lặp |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) I, IV (quy tắc chữ trên bảng đạo cụ) | Coi key visual như một tài nguyên: không đổi xuyên suốt các tỷ lệ; làm frame dừng hình trước, khung hình tĩnh đứng độc lập đẹp rồi mới được cho chuyển động |
+| S4 | [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) IV, V; [Cách viết Prompt](../../methods/promptWriting.md) II | Chỉ viết prompt cho các yếu tố nền; ánh sáng chỉ làm một lớp, đừng để vùng sáng chói nuốt mất chữ; các tỷ lệ dùng chung cùng một đoạn mô tả nền |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Xuất bản gốc khung dọc (master) trước, rồi mới phái sinh sang các tỷ lệ khác |
+| S6 | [Âm thanh](../../methods/sound.md) III | Khớp SFX theo frame |
 
-本类目用不上：故事与剧作、表演与动作、分段与装配。
+Các phần không dùng cho thể loại này: cốt truyện và biên kịch, diễn xuất và chuyển động, phân đoạn và lắp ráp.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Công việc của thể loại này | Đầu ra |
 |---|---|---|
-| S0 | 拿到主视觉、定稿文案、比例清单 | 规格 |
-| S1 | 信息层级表 + 动作脚本 | 两张表 |
-| S2 | 字体、图库、产品图、logo、音效盘点 | 素材表 |
-| S3 | 定格帧 | 定格帧 |
-| S4 | 背景纹理与光效提示词 | 背景提示词 |
-| S5 | 背景生成 + 版式合成；竖版母版 → 其他比例 | 各比例成片 |
-| S6 | 音效、有声版与无声版 | 两版 |
-| S7 | 各比例验收；静帧封面 | 交付包 |
+| S0 | Nhận key visual, bản copy đã chốt, danh sách tỷ lệ | Quy cách |
+| S1 | Bảng phân cấp thông tin + kịch bản chuyển động | Hai bảng dữ liệu |
+| S2 | Kiểm kê font chữ, kho ảnh, ảnh sản phẩm, logo, SFX | Bảng tài nguyên |
+| S3 | Frame dừng hình (freeze frame) | Frame dừng hình |
+| S4 | Prompt vân nền và hiệu ứng ánh sáng | Prompt nền |
+| S5 | Generate nền + ghép dàn trang; bản gốc dọc → các tỷ lệ khác | Thành phẩm các tỷ lệ |
+| S6 | SFX, bản có tiếng và bản không tiếng | Hai phiên bản |
+| S7 | Nghiệm thu từng tỷ lệ; ảnh bìa tĩnh | Gói bàn giao |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 暂停任意一帧都像一张能发的海报
-- [ ] 3–5 秒内说完主标题、时间、下一步
-- [ ] 只做了一个动作
-- [ ] 循环首尾接得上，无跳帧、无闪白
-- [ ] 各比例重排未缩放；关键信息在安全区内
-- [ ] 产品图、价格、时间、地点与实物和定稿一致
+- [ ] Tạm dừng ở bất kỳ frame nào cũng giống một tấm poster có thể đăng tải
+- [ ] Nói rõ được tiêu đề chính, thời gian, bước tiếp theo trong vòng 3–5 giây
+- [ ] Chỉ thực hiện đúng một chuyển động
+- [ ] Điểm đầu và điểm cuối của vòng lặp khớp nhau mượt mà, không nhảy frame, không chớp trắng
+- [ ] Các tỷ lệ được dàn trang lại chứ không kéo giãn/thu phóng; thông tin quan trọng nằm gọn trong vùng an toàn
+- [ ] Ảnh sản phẩm, giá bán, thời gian, địa điểm khớp với thực tế và bản chốt cuối
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 像 PPT 动画 | 元素多、动作多 | 删到一个动作，其余静态 |
-| 循环时闪一下 | 首尾状态不一致 | 首帧状态做尾帧，或加 2 帧过渡 |
-| 封面是黑屏 | 定格帧没放首帧 | 首帧就是定格帧 |
-| 字被界面盖住 | 没按安全区排 | 用模板重排 |
-| 文案过期 | 没锁文案版本 | 交付前对一遍最终文案 |
-| 静帧单独看不成立 | 先做动效后做版式 | 先把定格帧做成一张能发的海报，再加动作 |
-| 时间写成"本周六" | 文案没写具体日期 | 写具体日期与时间 |
+| Trông giống hiệu ứng PowerPoint (PPT) | Quá nhiều thành phần, quá nhiều chuyển động | Cắt giảm chỉ giữ một chuyển động, các phần còn lại đứng yên |
+| Bị chớp nhẹ khi lặp lại | Trạng thái đầu và cuối không đồng nhất | Lấy trạng thái frame đầu làm frame cuối, hoặc thêm 2 frame chuyển tiếp |
+| Ảnh bìa bị đen thui | Không đặt frame dừng hình làm frame đầu | Đặt chính frame dừng hình làm frame đầu tiên |
+| Chữ bị giao diện che khuất | Không dàn theo vùng an toàn | Dùng khuôn vùng an toàn dàn trang lại |
+| Nội dung chữ bị lỗi thời | Không khóa phiên bản copy | Đối chiếu lại với bản copy cuối cùng trước khi bàn giao |
+| Nhìn ở dạng ảnh tĩnh không ổn | Làm hiệu ứng động trước khi chốt bố cục | Hoàn thiện frame dừng hình thành một tấm poster đăng được trước, rồi mới thêm chuyển động |
+| Thời gian ghi là "Thứ Bảy tuần này" | Bản copy không ghi ngày cụ thể | Ghi rõ ngày tháng và giờ cụ thể |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu; nội dung dự án viết theo thực tế.
 
-- 需求："书店办读书会，要一张能动的海报发朋友圈。"
-- 落值：5 秒循环；竖版 + 方版；无声版与有声版（一声翻书声）；文案已定。
+- Yêu cầu: "Hiệu sách tổ chức câu lạc bộ đọc sách, cần một tấm poster động để đăng mạng xã hội."
+- Chốt thông số: vòng lặp 5 giây; khung dọc + khung vuông; bản không tiếng và bản có tiếng (một tiếng lật trang sách); nội dung chữ đã chốt.
 
-信息层级表（S1 的产物）：
+Bảng phân cấp thông tin (sản phẩm của S1):
 
-| 级 | 内容 |
+| Cấp độ | Nội dung |
 |---|---|
-| 主标题 | 夜读会 · 第 12 期 |
-| 副标题 | 一起读完一本短篇 |
-| 时间 | 12 月 14 日 19:30 |
-| 地点 | 某书店二楼 |
-| 下一步 | 扫码报名 |
+| Tiêu đề chính | Đêm Đọc Sách · Kỳ 12 |
+| Tiêu đề phụ | Cùng đọc trọn vẹn một truyện ngắn |
+| Thời gian | 19:30 ngày 14 tháng 12 |
+| Địa điểm | Tầng 2 hiệu sách X |
+| Bước tiếp theo | Quét mã đăng ký |
 
-动作脚本：只有一个动作——画面中央一盏台灯从暗到亮。0–0.75 秒灯丝亮起；0.75–3 秒光铺开，标题与时间落位；3–4.25 秒定格；4.25–5 秒灯光回到首帧的亮度，接上循环。
+Kịch bản chuyển động: chỉ có một chuyển động duy nhất — chiếc đèn bàn ở giữa khung hình sáng dần từ tối lên sáng. 0–0.75 giây dây tóc đèn sáng lên; 0.75–3 giây ánh sáng tỏa ra, tiêu đề và thời gian hiện vào đúng vị trí; 3–4.25 giây dừng hình; 4.25–5 giây ánh đèn quay trở lại độ sáng của frame đầu tiên để nối vào vòng lặp.
 
-背景纸纹由生成完成，标题、时间、地点、二维码全部后期上版。
+Vân giấy nền được thực hiện bằng generate; tiêu đề, thời gian, địa điểm và mã QR toàn bộ được ghép ở khâu hậu kỳ.
 
-最容易错的一处：台灯亮的同时让文字也从四周飞进来。只做一个动作，文字跟着光出现就够了。
+Chỗ dễ sai nhất: vừa bật đèn bàn vừa cho chữ bay từ bốn phía vào. Chỉ cần làm một chuyển động thôi, chữ xuất hiện theo ánh sáng là đủ rồi.

@@ -1,181 +1,181 @@
-# 风格确定
+# Xác định phong cách
 
-**风格不是词，是一组轴上的取值。** 风格确定要做的事只有一件：把用户给的东西，翻译成一个点，写成一段固定文字，冻结。
+**Phong cách không phải là một từ ngữ, mà là một tập hợp các giá trị trên các trục.** Việc xác định phong cách chỉ làm đúng một việc: dịch những gì người dùng đưa ra thành một điểm, viết thành một đoạn văn bản cố định, rồi đóng băng.
 
-下面所有规则都是从这句话推出来的，不是逐条补的。
+Tất cả các quy tắc dưới đây đều được suy ra từ câu này, không phải chắp vá từng điều một.
 
-## 一、模型：风格是一个轴空间
+## 1. Mô hình: Phong cách là một không gian trục
 
-任何画面，都在这十四个轴上有一个位置：
+Mọi khung hình đều có một vị trí trên mười bốn trục này:
 
-媒介与工艺 / 年代感 / 造型与线条 / 写实度 / 色板 / 光影 / 材质与纹理 / 形体比例 / 空间与构图 / 信息密度 / 镜头语言 / 调性 / 完成度 / 边界
+Chất liệu & kỹ nghệ / Cảm giác thời đại / Tạo hình & đường nét / Độ tả thực / Bảng màu / Ánh sáng & bóng đổ / Chất liệu bề mặt & kết cấu / Tỷ lệ hình thể / Không gian & bố cục / Mật độ thông tin / Ngôn ngữ ống kính / Tông điệu / Độ hoàn thiện / Ranh giới
 
-**边界**这一轴管“最容易跑偏到哪一侧”，但要写成正面：说清这一侧应该是什么样，不写“不要 X”。这段文字会原样贴在每张资产图提示词最前面，“不要三维”“不鲜艳”会把三维、鲜艳带进参考图，再跟着参考图进每一条视频。
+Trục **Ranh giới** quản lý "dễ bị lệch sang phía nào nhất", nhưng phải viết theo hướng khẳng định: nói rõ phía này cần trông như thế nào, không viết "không X". Đoạn văn bản này sẽ được dán nguyên văn lên đầu Prompt của mỗi ảnh tài nguyên; "không 3D", "không rực rỡ" sẽ kéo 3D và sự rực rỡ vào ảnh tham chiếu, rồi theo ảnh tham chiếu đi vào từng đoạn video.
 
-**镜头语言**这一轴只写全片的视角与景别习惯（平视为主、近景多、机位与人眼齐平），不写镜内运动：推、拉、摇、移每条在提示词里定，还要服从所选模型的规则。
+Trục **Ngôn ngữ ống kính** chỉ ghi thói quen góc nhìn và cỡ cảnh của toàn phim (chủ yếu ngang tầm mắt, nhiều cận cảnh, vị trí máy quay ngang tầm mắt người), không ghi chuyển động trong cảnh (camera movement): các động tác đẩy (`DOLLY` in), kéo (`DOLLY` out), lia ngang (`PAN`), dịch chuyển máy (`TRACK`) được định riêng trong từng Prompt, đồng thời phải tuân theo quy tắc của model đã chọn.
 
-**一部具体的片子，是这个空间里的一个点。** 一个风格词，是空间里的一大块区域。一句"要高级感"，是一个方向不明的区域。
+**Một bộ phim cụ thể là một điểm trong không gian này.** Một từ khóa phong cách là một vùng lớn trong không gian. Một câu "muốn cảm giác sang trọng cao cấp" là một vùng không rõ phương hướng.
 
-用户给的任何东西——词、作品名、图、形容词、一句"就那种感觉"——**都只是指针，不是取值。**
+Bất cứ thứ gì người dùng đưa ra — từ ngữ, tên tác phẩm, hình ảnh, tính từ, hay một câu "cứ cái cảm giác đó" — **đều chỉ là con trỏ (pointer), không phải giá trị.**
 
-于是任务就定死了：**照着指针，把区域收窄成一个点，再把那个点写成文字。**
+Do đó nhiệm vụ được ấn định rõ ràng: **dựa theo con trỏ, thu hẹp vùng đó lại thành một điểm, rồi viết điểm đó thành văn bản.**
 
-这一步不需要为"用户给的是图"或"用户给的是导演名"分别写规则。指针的精度不同，读法相同。
+Bước này không cần viết quy tắc riêng cho việc "người dùng đưa ảnh" hay "người dùng đưa tên đạo diễn". Độ chính xác của con trỏ khác nhau, nhưng cách đọc giống nhau.
 
-## 二、三条不变量
+## 2. Ba bất biến
 
-**单值律。** 每个轴只能落一个值。落两个，就是没落定。约数也是两个值：“七八头身”要落成“7 头身”。
+**Luật đơn trị.** Mỗi trục chỉ được chốt một giá trị. Chốt hai giá trị tức là chưa chốt xong. Số ước lượng cũng là hai giá trị: "tỷ lệ 7–8 đầu" phải chốt thành "tỷ lệ 7 đầu".
 
-**可观察律。** 每个值都要能被画面验证——说得出长什么样。说不出，就是还没落。“电影的分寸”“看着舒服”“国漫感”都说不出长什么样，要换成光从哪来、色板几个色、脸怎么画。
+**Luật khả kiến.** Mỗi giá trị đều phải kiểm chứng được trên khung hình — nói ra được nó trông như thế nào. Không nói ra được nghĩa là chưa chốt. "Chừng mực điện ảnh", "nhìn dễ chịu", "chất hoạt hình Trung Quốc" đều không nói ra được trông như thế nào, phải đổi thành ánh sáng chiếu từ đâu, bảng màu gồm mấy màu, khuôn mặt vẽ ra sao.
 
-**去指针律。** 定稿的文字，把原来那个指针拿掉，还得成立。拿掉就散，说明写的是指针，不是取值。
+**Luật khử con trỏ.** Văn bản chốt bản cuối, khi bỏ con trỏ ban đầu đi vẫn phải đứng vững. Bỏ đi mà rã ra thì chứng tỏ thứ được viết là con trỏ, không phải giá trị.
 
-三条不变量管着后面的一切。真遇到没见过的输入，拿这三条去套，比翻清单快。
+Ba bất biến này chi phối toàn bộ phần phía sau. Nếu thực sự gặp đầu vào chưa từng thấy, mang ba điều này ra đối chiếu sẽ nhanh hơn là lật danh sách.
 
-## 三、转译四步
+## 3. Bốn bước chuyển dịch
 
-**一、读数。** 顺着指针，把十四个轴能读出来的读出来。指针越具体，读得出的越多：图比作品名读得多，作品名比词读得多，形容词几乎读不出。
+**Một, Đọc giá trị.** Lần theo con trỏ, đọc ra toàn bộ những giá trị có thể đọc được từ mười bốn trục. Con trỏ càng cụ thể thì đọc được càng nhiều: hình ảnh đọc được nhiều hơn tên tác phẩm, tên tác phẩm đọc được nhiều hơn từ ngữ, tính từ hầu như không đọc được gì.
 
-**二、补空。** 读不出来的轴，要么按专业判断补一个最保守可执行的值，要么问（问的判据见下一节）。
+**Hai, Điền khuyết.** Các trục không đọc được thì hoặc bổ sung một giá trị an toàn, khả thi nhất theo phán đoán chuyên môn, hoặc hỏi (tiêu chí hỏi xem ở mục tiếp theo).
 
-**三、收敛。** 把活着的指针、读出来的值、补上的值合成一个点。合成完要回读一遍：这十四个值放在一起，能不能同时成立。
+**Ba, Hội tụ.** Hợp nhất con trỏ hiện hữu, các giá trị đọc được và các giá trị điền thêm thành một điểm. Hợp nhất xong phải đọc lại một lượt: mười bốn giá trị này đặt cạnh nhau có thể cùng đứng vững một lúc không.
 
-**四、去指针。** 把词、作品名、图、导演名从文字里全删掉，再读一遍。还成立，算转译完成。
+**Bốn, Khử con trỏ.** Xóa sạch từ khóa phong cách, tên tác phẩm, hình ảnh, tên đạo diễn khỏi văn bản rồi đọc lại một lượt. Vẫn đứng vững thì coi như chuyển dịch hoàn tất.
 
-读数是照抄，补空是判断，收敛是合成，去指针是验收。四步缺一，出来的一定是平均值或者大杂烩。
+Đọc giá trị là sao chép lại, điền khuyết là phán đoán, hội tụ là tổng hợp, khử con trỏ là nghiệm thu. Thiếu một trong bốn bước, thứ tạo ra chắc chắn là mức trung bình nhạt nhòa hoặc nồi lẩu thập cẩm.
 
-## 四、问什么
+## 4. Hỏi gì
 
-**只问一类问题：读不出来、而且答错会变成另一部片子的轴。**
+**Chỉ hỏi một loại câu hỏi: trục không đọc ra được và nếu trả lời sai sẽ biến thành một bộ phim khác.**
 
-判断标准只有一条：**这个轴答错，是"另一种片子"，还是"另一种细节"？**
+Tiêu chuẩn phán đoán chỉ có một: **trục này trả lời sai thì là "một bộ phim khác", hay chỉ là "một chi tiết khác"?**
 
-- 是另一种片子 → 问
-- 只是细节差别 → 自己定
+- Là một bộ phim khác → Hỏi
+- Chỉ là khác biệt chi tiết → Tự quyết định
 
-所以"给谁看"要问——给孩子的和给客户的，是两种片子。"色板第 3 个色是赭石还是砖红"不用问——那是细节。
+Vì vậy "làm cho ai xem" phải hỏi — làm cho trẻ em và làm cho khách hàng doanh nghiệp là hai bộ phim khác nhau. "Màu thứ 3 của bảng màu là màu đất son hay đỏ gạch" không cần hỏi — đó là chi tiết.
 
-这条判据不依赖轴的名字。以后轴加了、换了，判据不用改。
+Tiêu chí này không phụ thuộc vào tên trục. Sau này trục có thêm hay đổi, tiêu chí cũng không cần sửa.
 
-**写实还是非写实，几乎总会变成另一部片子。** 用户没说，就在这根轴上给两版（一版写实、一版非写实），不在画风之前替他猜。
+**Tả thực hay phi tả thực, hầu như lúc nào cũng biến thành một bộ phim khác.** Nếu người dùng chưa nói, hãy đưa ra hai phương án trên trục này (một bản tả thực, một bản phi tả thực), không đoán thay họ trước khi chốt phong cách hình ảnh.
 
-问的节奏和例外（默认一次一个、三种情况可以一次列三件、同一条问两次就落值）见 `references/responseStyle.md`。
+Nhịp độ đặt câu hỏi và các ngoại lệ (mặc định mỗi lần một câu, ba trường hợp có thể liệt kê ba mục một lúc, cùng một mục hỏi hai lần là chốt giá trị) xem tại `references/responseStyle.md`.
 
-**同一轴问两次还是"随便"：只是细节的轴，落一个最保守可行的值，说明理由，告诉他可以推翻；会变成另一部片子的轴，写两段不同的文字版本，各用一句话说看起来像什么，让他挑一段，挑完再出那 1 张确认图。** 不追第三次：追问到第三次，不是问信息，是在为难他。
+**Cùng một trục hỏi hai lần mà vẫn trả lời "tùy": đối với trục chỉ mang tính chi tiết, chốt một giá trị an toàn khả thi nhất, nêu rõ lý do và báo cho họ biết có thể bác bỏ; đối với trục sẽ biến thành một bộ phim khác, viết hai đoạn phiên bản văn bản khác nhau, mỗi đoạn dùng một câu mô tả trông giống cái gì để họ chọn một đoạn, chọn xong mới xuất 1 ảnh xác nhận đó.** Không hỏi dồn lần thứ ba: hỏi gặng đến lần thứ ba không còn là hỏi thông tin nữa, mà là làm khó họ.
 
-## 五、两种失败，两种药
+## 5. Hai kiểu thất bại, hai phương thuốc
 
-风格做砸，只有两种：
+Làm hỏng phong cách chỉ có hai kiểu:
 
-**抖。** 同一段文字跑几次，结果不一样。这是稳定性失败。
+**Rung (lệch pha).** Cùng một đoạn văn bản chạy vài lần cho ra kết quả khác nhau. Đây là thất bại về tính ổn định.
 
-**错。** 跑几次都一样，但不像用户要的。这是保真度失败。
+**Sai.** Chạy vài lần đều giống nhau, nhưng không giống thứ người dùng muốn. Đây là thất bại về độ trung thực.
 
-两种都要查，只查一种必然漏。
+Cả hai kiểu đều phải kiểm tra, chỉ kiểm tra một kiểu chắc chắn sẽ sót.
 
-**抖的病因也只有两种：**
+**Nguyên nhân gây rung cũng chỉ có hai loại:**
 
-- 某个轴还空着 → **补值**
-- 某个轴上落了两个值 → **删掉一个**
+- Một trục nào đó vẫn còn trống → **Điền giá trị**
+- Trên một trục nào đó chốt hai giá trị → **Xóa bớt một cái**
 
-怎么分？**看变的幅度。** 细节在变（色相偏一点、颗粒多少）是缺项；范式在变（这张写实那张卡通）是冲突。
+Phân biệt thế nào? **Nhìn biên độ biến đổi.** Chi tiết biến đổi (sắc độ lệch chút, độ hạt nhiều hay ít) là thiếu mục; hệ hình biến đổi (tấm này tả thực tấm kia hoạt hình) là xung đột.
 
-冲突的处方是减法。补，只会让两个值更硬，抖得更厉害。
+Đơn thuốc cho xung đột là phép trừ. Điền thêm chỉ làm hai giá trị đối đầu cứng hơn, rung càng dữ dội hơn.
 
-## 六、冲突与融合是同一件事
+## 6. Xung đột và dung hợp là cùng một việc
 
-因为风格是轴空间，所以：
+Vì phong cách là không gian trục, nên:
 
-**冲突** = 同一个轴上落了两个值。默认处置是选一个；选不出来，再走下面的分治三条。
+**Xung đột** = cùng một trục bị chốt hai giá trị. Cách xử lý mặc định là chọn một; không chọn được thì đi theo ba hướng chia để trị bên dưới.
 
-**融合** = 不同轴分别取值，再定主轴和比例。不是把两个风格"拼起来"，是**给每个轴分配来源**。
+**Dung hợp** = các trục khác nhau lấy giá trị riêng, rồi định trục chính và tỷ lệ. Không phải là "ghép" hai phong cách lại với nhau, mà là **phân bổ nguồn cho từng trục**.
 
-两者都不需要专门的方法论，它们是"轴空间"这个模型的直接推论。
+Cả hai đều không cần phương pháp luận chuyên biệt, chúng là hệ quả trực tiếp của mô hình "không gian trục".
 
-**融合必须写清比例。** 同一组轴，霓虹占一半和霓虹只出现在招牌上，是两个片子。比例写成可观察的句子，不写权重符号。
+**Dung hợp bắt buộc phải ghi rõ tỷ lệ.** Cùng một nhóm trục, neon chiếm một nửa và neon chỉ xuất hiện trên biển hiệu là hai bộ phim khác nhau. Tỷ lệ viết thành câu có thể quan sát được, không viết ký hiệu trọng số.
 
-**逐轴分配要落盘。** 哪个轴取自哪个来源，写进同一个文件，跟风格文字一起版本化。不落盘，下一镜就得靠记忆，而记忆会漂。
+**Phân bổ từng trục phải lưu ra tệp.** Trục nào lấy từ nguồn nào, viết vào cùng một tệp và quản lý phiên bản cùng với văn bản phong cách. Không lưu tệp thì sang cảnh sau phải dựa vào trí nhớ, mà trí nhớ sẽ bị trôi.
 
-**不可调和就走分治。** 三条路，从便宜到贵：
+**Không điều hòa được thì dùng chia để trị.** Ba con đường, từ rẻ đến đắt:
 
-- 切分：按时间（A 段 / B 段）或按元素（人物 / 环境）各自成段
-- 分层：主风格一段，指定镜号另贴例外段，例外段绝不混进主段
-- 两版：差异太大，出两版让用户挑，不硬拼成第三物
+- Chia tách: tách thành đoạn riêng theo thời gian (đoạn A / đoạn B) hoặc theo yếu tố (nhân vật / môi trường)
+- Phân tầng: phong cách chính một đoạn, số hiệu cảnh chỉ định dán thêm đoạn ngoại lệ riêng, đoạn ngoại lệ tuyệt đối không trộn vào đoạn chính
+- Hai phiên bản: khác biệt quá lớn thì làm hai phiên bản cho người dùng chọn, không gượng ép ghép thành thứ thứ ba
 
-## 七、写出来是什么样
+## 7. Viết ra sẽ trông như thế nào
 
-"迪士尼"翻完，大概是这样一段。每一项都落在值上，没有指针，也没有否定句（调性、年代感、写实度、信息密度这四项这里没写，实际交付时要按片补上）：
+"Disney" sau khi chuyển dịch xong đại khái sẽ thành một đoạn như thế này. Mỗi mục đều chốt vào giá trị cụ thể, không có con trỏ và không có câu phủ định (bốn mục tông điệu, cảm giác thời đại, độ tả thực, mật độ thông tin ở đây chưa viết, khi bàn giao thực tế phải bổ sung theo phim):
 
-**一律中文。** 定稿文字只用中文写：不夹英文术语、英文提示词、模型名、平台名。作品名在转译时已经删掉；画面要求一律用中文说清。
+**Thống nhất dùng tiếng Trung.** Văn bản chốt bản cuối chỉ viết bằng tiếng Trung: không xen thuật ngữ tiếng Anh, Prompt tiếng Anh, tên model, tên nền tảng. Tên tác phẩm đã bị xóa trong quá trình chuyển dịch; yêu cầu khung hình đều diễn đạt rõ ràng bằng tiếng Trung.
 
 ```
-经典二维手绘动画，赛璐璐上色。闭合的黑色描边，粗细均匀，转角圆润，线条连续。
-单主光从左后上方 45 度来；阴影柔和的渐变，最暗处停在中灰，边缘带暖色轮廓光。
-色板：暖琥珀与奶油色作底（约占画面 70%），青绿色作点缀，控制在 5% 以内；肤色浅而均匀。
-角色：眼睛约占脸的三分之一，每只虹膜两个高光，鼻子小而圆，四肢线条平顺简化，
-表情幅度约为真人的两倍；动物拟人、直立、手为人的手。身体 6.5 头身。
-背景用柔和的水彩画法，两个景深层次（前景清晰、远景朦胧），舞台式的平面调度。
-镜头：平视、正面，机位与人眼齐平，中景和近景为主。
-完成度：干净，线条单一清晰，色块平整，边缘整齐。
-边界：始终是平面的二维绘制；皮肤是平涂色块；色彩饱和而明亮；脸部五官简化、卡通比例；
-笔触平滑；明暗反差温和，暗部透亮。
+Hoạt hình vẽ tay 2D cổ điển, tô màu cel. Viền nét đen khép kín, độ dày đồng đều, góc chuyển bo tròn, nét vẽ liên tục.
+Một nguồn sáng chính chiếu từ phía trên bên trái chếch ra sau góc 45 độ; vùng tối chuyển sắc mềm mại, phần tối nhất dừng ở mức xám trung tính, rìa có ánh sáng viền ấm.
+Bảng màu: hổ phách ấm và màu kem làm nền (chiếm khoảng 70% khung hình), xanh ngọc lam làm điểm nhấn, khống chế trong phạm vi 5%; màu da nhạt và đồng đều.
+Nhân vật: mắt chiếm khoảng một phần ba khuôn mặt, mỗi mống mắt có hai điểm sáng, mũi nhỏ và tròn, đường nét tứ chi trơn tru đơn giản hóa,
+biên độ biểu cảm gấp khoảng hai lần người thật; động vật nhân hóa, đứng thẳng, bàn tay là tay người. Tỷ lệ cơ thể 6.5 đầu.
+Hậu cảnh vẽ bằng màu nước dịu nhẹ, hai tầng độ sâu trường ảnh (tiền cảnh rõ nét, viễn cảnh mờ ảo), bố cục dàn cảnh phẳng kiểu sân khấu.
+Ống kính: góc nhìn ngang tầm mắt, chính diện, máy quay ngang tầm mắt người, chủ yếu dùng trung cảnh và cận cảnh.
+Độ hoàn thiện: sạch sẽ, nét đơn rõ ràng, mảng màu phẳng mịn, ranh giới gọn gàng.
+Ranh giới: luôn là vẽ phẳng 2D; da là mảng màu tô phẳng; màu sắc bão hòa và tươi sáng; ngũ quan trên khuôn mặt đơn giản hóa, tỷ lệ hoạt hình;
+nét cọ mượt mà; tương phản sáng tối ôn hòa, vùng tối vẫn sáng thoáng.
 ```
 
-整段里没有"迪士尼"三个字，也没有"经典""高级"这种词——去指针律过了。原来想写的“不要三维、不要低饱和”都改成了“始终是平面的二维绘制”“色彩饱和而明亮”。
+Trong toàn bộ đoạn này không có chữ "Disney", cũng không có những từ kiểu "kinh điển", "cao cấp" — đã vượt qua luật khử con trỏ. Những câu ban đầu định viết như "không 3D, không độ bão hòa thấp" đều đã đổi thành "luôn là vẽ phẳng 2D" và "màu sắc bão hòa và tươi sáng".
 
-这段只对应手绘这一条路。要三维，整段换掉，不是改几个词。
+Đoạn này chỉ tương ứng với con đường vẽ tay. Nếu muốn 3D, phải thay toàn bộ đoạn văn, không phải sửa vài từ.
 
-## 八、验证
+## 8. Kiểm chứng
 
-**稳定性（可选）。** 同一段文字跑两三次，看是不是同一个点；不稳就回去改文字，不是多抽几次碰运气。
+**Tính ổn định (tùy chọn).** Cùng một đoạn văn bản chạy thử hai ba lần xem có ra cùng một điểm không; nếu không ổn định thì quay lại sửa văn bản, không chạy thử nhiều lần để cầu may.
 
-**一张图确认。** 定稿后只出 1 张给他看。不满意就改文字，再重出这一张，直到他说可以；不一次出多张让他挑，也不换参考图。
+**Xác nhận bằng một tấm ảnh.** Sau khi chốt văn bản chỉ xuất 1 ảnh cho họ xem. Không hài lòng thì sửa văn bản rồi xuất lại đúng 1 ảnh này, cho đến khi họ nói được; không xuất nhiều ảnh một lúc để họ chọn, cũng không đổi ảnh tham chiếu.
 
-**怎么出。** 同一段文字、同一个主体，出 1 张。改一轮只改文字，不改图。
+**Cách xuất.** Cùng một đoạn văn bản, cùng một chủ thể, xuất 1 ảnh. Mỗi vòng chỉnh sửa chỉ sửa văn bản, không sửa ảnh.
 
-**他看完这一张。** 认可，冻结；指出哪里不像，**改文字重出这一张，不换图**；说不上来，让他指一处不对，再改一句。
+**Sau khi họ xem xong tấm ảnh này.** Đồng ý thì đóng băng; chỉ ra chỗ nào chưa giống thì **sửa văn bản và xuất lại chính tấm này, không đổi ảnh**; nếu không nói rõ được, bảo họ chỉ ra một chỗ không ổn rồi sửa lại một câu.
 
-**可以跳过。** 他说不用看、赶时间、或者信你，就按文字版往下做，说清楚"后面看到图觉得不对随时说"，在 AGENTS.md 的 `## 生产偏好` 或项目工作稿里标一句"画风：用户未看图确认"；不写进 `## 画风`，那一节会原样贴进每条提示词。
+**Có thể bỏ qua.** Nếu họ nói không cần xem, đang vội hoặc tin tưởng bạn, cứ làm tiếp theo bản văn bản, nói rõ "sau này nhìn thấy ảnh có chỗ nào không ổn cứ báo bất cứ lúc nào", đồng thời ghi chú một câu "Phong cách vẽ: người dùng chưa xem ảnh xác nhận" vào mục `## 生产偏好` (Sở thích sản xuất) trong `AGENTS.md` hoặc bản nháp công việc của dự án; không ghi vào mục `## 画风` (Phong cách vẽ), vì mục đó sẽ được dán nguyên văn vào mọi Prompt.
 
-**判定前先排干扰。** 场景复杂度和随机性先统一，再判断是不是提示词的问题。
+**Loại trừ nhiễu trước khi phán đoán.** Thống nhất trước độ phức tạp bối cảnh và tính ngẫu nhiên rồi mới phán đoán xem có phải lỗi do Prompt hay không.
 
-## 九、冻结
+## 9. Đóng băng
 
-定稿之后，这段文字是全片常量。每次出资产图都原样贴在最前面，一个字不改；视频提示词不贴，风格由已经固定的参考图带进来。
+Sau khi chốt bản cuối, đoạn văn bản này là hằng số của toàn phim. Mỗi lần xuất ảnh tài nguyên đều dán nguyên văn lên đầu tiên, không sửa một chữ; Prompt video không dán đoạn này, phong cách được đưa vào thông qua ảnh tham chiếu đã cố định.
 
-同义改写会让约束漂移，不值得拿一整片赌。
+Viết lại bằng từ đồng nghĩa sẽ khiến ràng buộc bị trôi lệch, không đáng để đánh cược cả bộ phim.
 
-**"同一段"管的是别改，管不了这段本身是不是单值。**
-一段里两个答案，贴同一段照样抖，而且是整镜级别地抖。单值靠单值律保证，不靠冻结。
+**"Cùng một đoạn" chỉ quản lý việc không được sửa đổi, không quản lý được bản thân đoạn đó có đơn trị hay không.**
+Một đoạn chứa hai đáp án thì dù dán cùng một đoạn vẫn cứ rung như thường, hơn nữa còn rung ở cấp độ toàn bộ cảnh quay. Tính đơn trị dựa vào luật đơn trị để đảm bảo, không dựa vào đóng băng.
 
-两种语言只执行一份。并排贴出去，等于每一镜都在改写。
+Hai ngôn ngữ chỉ thực thi một bản. Dán song song cả hai bản ra chẳng khác nào cảnh nào cũng đang viết lại.
 
-## 十、落盘：写进项目目录的 AGENTS.md
+## 10. Lưu tệp: Ghi vào AGENTS.md trong thư mục dự án
 
-定稿之后，画风文字固定写进**项目目录的 AGENTS.md**（和画布同级），不散落在提示词或分镜卡里。
+Sau khi chốt bản cuối, văn bản phong cách vẽ được ghi cố định vào **tệp `AGENTS.md` trong thư mục dự án** (cùng cấp với canvas), không để rải rác trong các Prompt hay thẻ phân cảnh.
 
-- 在 AGENTS.md 里开一节 `## 画风`，正文只放这段定稿文字；不写故事、台词、分镜、资产、解释，也不写确认日期、用户原话、“文字确认”这类备注。
-- 画风只存文字：确认用的图不写进 AGENTS.md、不挂画布、不作参考图、不入素材库。
-- 一个项目一处。已有 `## 画风` 就替换这一节，不重复开节。
-- 落盘的就是他看过、认可的那段，一字不改。落盘前想改一句，先把改后的全文给他看，他点头再写。写完读回 `## 画风`，和他认可的那段逐字比对，一个字不同就重写。
-- 完全不生成画面的片子，这一节写字卡、字幕与包装的样式（字体、字号、颜色、位置），不出确认图。
-- 实拍为主、生成只补空镜的片子，这段文字照已有实拍素材写（光线、色调、颗粒、镜头质感），确认时拿生成的那一张和一张实拍截图并排对照。
-- 保留 AGENTS.md 里其他内容（模型、画幅、生产偏好，和用户自己写的内容），只改画风这一节。
-- 它是全片唯一来源：每张资产图提示词都从这一节原样复制，不另存、不重写。视频提示词不贴画风，画面风格由已经固定的参考图带进来；只有一条视频完全没有参考图时，才在开头贴画风文字。
-- 改风格只改这一节，再按影响范围重做；不要到几十条提示词里逐条改词。
-- 落盘前核六件事：是不是定稿版；有没有残留指针（作品名、导演名、参考图、“国漫感”这类词）；有没有混进分镜或台词；有没有否定句（以“不、无、别、避免、不要”起头的，改成正面）；有没有两可值或说不出样子的词（“七八头身”“电影感”）；有没有点名本片的地点、道具、角色（“卷帘门”“电动车”“猫毛”）——画风写的是怎么画，不写画什么，材质写成“金属有锈和划痕”这类通用说法；天气（雨、雪）、地点类型（街景、临街小店）、具体物件（纸箱、手机屏、灯箱）也算“画什么”，写进场景与提示词，不进画风。
+- Mở một mục `## 画风` (Phong cách vẽ) trong `AGENTS.md`, phần nội dung chính chỉ đặt đoạn văn bản đã chốt này; không ghi cốt truyện, lời thoại, phân cảnh, tài nguyên, giải thích, cũng không ghi ngày xác nhận, nguyên văn lời người dùng hay các ghi chú kiểu "xác nhận bằng văn bản".
+- Phong cách vẽ chỉ lưu văn bản: tấm ảnh dùng để xác nhận không ghi vào `AGENTS.md`, không treo lên canvas, không làm ảnh tham chiếu, không đưa vào thư viện tài nguyên.
+- Mỗi dự án một chỗ duy nhất. Nếu đã có `## 画风` thì thay thế mục này, không mở lặp lại.
+- Đoạn lưu xuống tệp phải là chính đoạn họ đã xem và đồng ý, không sửa một chữ. Trước khi lưu nếu muốn sửa một câu, phải đưa toàn văn bản đã sửa cho họ xem trước, họ gật đầu mới ghi. Ghi xong đọc lại mục `## 画风`, đối chiếu từng chữ với đoạn họ đã đồng ý, sai một chữ cũng viết lại.
+- Đối với phim hoàn toàn không tạo hình ảnh, mục này ghi kiểu dáng của thẻ chữ, phụ đề và đồ họa đóng gói (font chữ, cỡ chữ, màu sắc, vị trí), không xuất ảnh xác nhận.
+- Đối với phim quay thực tế là chính, tạo ảnh/video AI chỉ để bù cảnh trống, đoạn văn bản này viết theo tư liệu quay thực tế sẵn có (ánh sáng, tông màu, độ hạt, chất cảm ống kính), khi xác nhận thì đặt tấm ảnh được tạo cạnh một ảnh chụp màn hình cảnh quay thực tế để đối chiếu song song.
+- Giữ nguyên các nội dung khác trong `AGENTS.md` (model, khung hình, sở thích sản xuất và nội dung do người dùng tự viết), chỉ sửa mỗi mục phong cách vẽ.
+- Đây là nguồn duy nhất cho toàn bộ phim: Prompt của mọi ảnh tài nguyên đều sao chép nguyên văn từ mục này, không lưu bản khác, không viết lại. Prompt video không dán phong cách vẽ, phong cách khung hình được đưa vào qua ảnh tham chiếu đã cố định; chỉ khi một đoạn video hoàn toàn không có ảnh tham chiếu nào mới dán văn bản phong cách vẽ vào phần mở đầu.
+- Muốn đổi phong cách chỉ sửa mục này, sau đó làm lại theo phạm vi ảnh hưởng; không đi sửa từng từ trong hàng chục Prompt.
+- Trước khi lưu tệp phải kiểm tra sáu việc: có đúng là bản chốt cuối chưa; có còn sót con trỏ không (tên tác phẩm, tên đạo diễn, ảnh tham chiếu, những từ kiểu "chất hoạt hình Trung Quốc"); có bị lẫn phân cảnh hay lời thoại vào không; có câu phủ định không (những câu bắt đầu bằng "không", "chưa", "đừng", "tránh", "không được" thì đổi sang khẳng định); có giá trị nước đôi hay từ ngữ không mô tả được hình dáng không ("tỷ lệ 7–8 đầu", "chất điện ảnh"); có gọi tên cụ thể địa điểm, đạo cụ, nhân vật của phim này không ("cửa cuốn", "xe máy điện", "lông mèo") — phong cách vẽ viết về việc vẽ như thế nào, không viết vẽ cái gì, chất liệu viết theo cách nói tổng quát kiểu "kim loại có gỉ sét và vết xước"; thời tiết (mưa, tuyết), loại địa điểm (cảnh phố, tiệm nhỏ mặt phố), đồ vật cụ thể (thùng carton, màn hình điện thoại, hộp đèn) cũng tính là "vẽ cái gì", viết vào bối cảnh và Prompt, không đưa vào phong cách vẽ.
 
-## 十一、不做的事
+## 11. Những việc không làm
 
-- 不把指针原样写进提示词（词、作品名、导演名、平台名、文件名）
-- 不让一个轴落两个值
-- 不在画风文字里写否定句（它会原样贴进每张资产图提示词）
-- 不在画风里写镜内运动（推拉摇移在每条提示词里定）
-- 不用补值的方式修冲突
-- 不用图替代那段文字（图是取证和验收，不是载体）
-- 不用"同一段"代替"单值"
-- 不并排执行两种语言
-- 不靠多抽几次碰运气
-- 不把画风分散写进每张分镜卡（画布上只存一份，出资产图时从画风节点复制）
-- 不写英文风格词或英文提示词（要中文能说清）；模型要求的固定英文语法（如 MiniMax H3 的键名、标签、词表）不算风格词，照模型要求写
-- 不承诺 100% 一致
+- Không viết nguyên văn con trỏ vào Prompt (từ ngữ, tên tác phẩm, tên đạo diễn, tên nền tảng, tên tệp)
+- Không để một trục chốt hai giá trị
+- Không viết câu phủ định trong văn bản phong cách vẽ (nó sẽ được dán nguyên văn vào Prompt của mọi ảnh tài nguyên)
+- Không viết chuyển động trong cảnh vào phong cách vẽ (đẩy, kéo, lia, dịch chuyển máy được định trong từng Prompt)
+- Không dùng cách điền thêm giá trị để sửa xung đột
+- Không dùng hình ảnh để thay thế đoạn văn bản đó (hình ảnh là để lấy chứng cứ và nghiệm thu, không phải vật mang tin)
+- Không dùng "cùng một đoạn" để thay thế cho "đơn trị"
+- Không thực thi song song hai ngôn ngữ
+- Không dựa vào chạy nhiều lần để cầu may
+- Không viết phong cách vẽ tản mác vào từng thẻ phân cảnh (trên canvas chỉ lưu một bản, khi xuất ảnh tài nguyên thì sao chép từ node phong cách vẽ)
+- Không viết từ khóa phong cách tiếng Anh hoặc Prompt tiếng Anh (phải diễn đạt rõ được bằng tiếng Trung); cú pháp tiếng Anh cố định do model yêu cầu (như tên khóa, nhãn, bảng từ của MiniMax H3) không tính là từ khóa phong cách, viết theo đúng yêu cầu của model
+- Không cam kết nhất quán 100%

@@ -1,61 +1,61 @@
-# 基础资产清单
+# Danh mục tài sản cơ sở
 
-本阶段从已确认剧本提取角色、场景和道具，建立全项目唯一资产清单；不自动生成图片。
+Giai đoạn này trích xuất nhân vật, bối cảnh và đạo cụ từ kịch bản đã xác nhận để lập danh mục tài sản duy nhất cho toàn dự án; không tự động tạo hình ảnh.
 
-## 输入
+## Đầu vào
 
-- 本次纳入的已确认剧本节点，以及对应集号与场号。
-- 资产总画布已有资产、规范名称、别名、视觉设定及确认状态。
-- 已确认的画风、时代、画幅和用户提供的角色或场景参考。
+- Các node kịch bản đã xác nhận được đưa vào lần này, cùng với số tập và số cảnh tương ứng.
+- Tài sản hiện có trên canvas tổng tài sản, tên chuẩn hóa, biệt danh/tên gọi khác, thiết lập thị giác và trạng thái xác nhận.
+- Phong cách hội họa, thời đại, tỷ lệ khung hình đã xác nhận và tài liệu tham chiếu nhân vật hoặc bối cảnh do người dùng cung cấp.
 
-## 执行前加载知识
+## Nạp kiến thức trước khi thực hiện
 
-- 读取 [资产设计方法](knowledge/assetDesign.md) 的“设计依据与画布记录”，按待提取类别读取角色、场景或道具章节。
-- 读取 [画风与视觉规则](knowledge/visualStyles.md) 的共通规则和当前已确认画风小节；未选定画风时先提出有区别的方案，不默认为某种审美。
-- 将具体的媒介、色盘、角色造型边界、场景光源、材质表达写为资产画布的“项目视觉约定”；不能只登记一个画风名称。
+- Đọc mục “Căn cứ thiết kế và ghi chép canvas” trong [Phương pháp thiết kế tài sản](knowledge/assetDesign.md), đồng thời đọc chương nhân vật, bối cảnh hoặc đạo cụ theo hạng mục cần trích xuất.
+- Đọc quy tắc chung và tiểu mục phong cách hội họa đã xác nhận hiện tại trong [Phong cách hội họa và quy tắc thị giác](knowledge/visualStyles.md); khi chưa chọn phong cách thì đề xuất các phương án có sự khác biệt rõ rệt trước, không mặc định một gu thẩm mỹ nào.
+- Viết cụ thể chất liệu/phương tiện, bảng màu, giới hạn tạo hình nhân vật, nguồn sáng bối cảnh, biểu đạt chất liệu thành “Quy ước thị giác dự án” trên canvas tài sản; không được chỉ ghi mỗi một tên phong cách.
 
-## 执行方法
+## Phương pháp thực hiện
 
-1. 按 [画布操作](canvasOperations.md) 回读剧本与资产总画布，先识别现有资产，后补新项。
-2. 逐场识别实际出现的角色、地点与有独立剧情或视觉功能的道具。
-3. 对同一角色的多个称呼统一名称、登记别名；同名不同实体须明确区分，不能仅凭字符串合并。
-4. 新角色描述包含已知外貌、服装和气质；已明确的性别等信息忠于剧本，未知信息标为待定。
-5. 场景描述包含空间、光照、固定陈设和色调；同一地点的日夜等状态先登记为变化需求，不重复建基础资产。
-6. 道具描述包含形状、颜色、材质、尺寸或特殊效果；固定陈设和通用品仅在独立影响剧情时单列。
-7. 每项记录出场集、场号与剧本来源；同一资产跨集复用，新增剧本只补充关联和必要变体需求。
-8. 未有依据的外观选择列为设计提案，等待确认；不能把猜测当作剧本既定事实。
-9. 为各项补齐知识中的设计卡：核心辨识、展示方式、事实与提案、适用范围；角色避免同脸，场景可读布局，道具可读结构与功能。此处只写设计，不发起图片生成。
+1. Đọc lại kịch bản và canvas tổng tài sản theo [Thao tác Canvas](canvasOperations.md), nhận diện tài sản hiện có trước rồi mới bổ sung mục mới.
+2. Nhận diện theo từng phân cảnh những nhân vật, địa điểm thực sự xuất hiện và các đạo cụ có chức năng kịch bản hoặc thị giác độc lập.
+3. Thống nhất tên gọi cho các cách xưng hô khác nhau của cùng một nhân vật và đăng ký biệt danh; các thực thể khác nhau nhưng trùng tên phải phân biệt rõ ràng, không được gộp chỉ dựa trên chuỗi ký tự.
+4. Mô tả nhân vật mới bao gồm ngoại hình, trang phục và khí chất đã biết; các thông tin đã rõ như giới tính phải trung thành với kịch bản, thông tin chưa biết đánh dấu là chờ xác định.
+5. Mô tả bối cảnh bao gồm không gian, ánh sáng, bài trí cố định và tông màu; các trạng thái như ngày/đêm của cùng một địa điểm cần đăng ký trước thành nhu cầu biến đổi, không tạo lặp tài sản cơ sở.
+6. Mô tả đạo cụ bao gồm hình dáng, màu sắc, chất liệu, kích thước hoặc hiệu ứng đặc biệt; bài trí cố định và vật dụng thông thường chỉ tách mục riêng khi có tác động độc lập đến cốt truyện.
+7. Mỗi mục ghi rõ tập xuất hiện, số cảnh và nguồn kịch bản; cùng một tài sản được tái sử dụng xuyên suốt các tập, kịch bản bổ sung mới chỉ thêm liên kết và nhu cầu biến thể cần thiết.
+8. Các lựa chọn ngoại hình chưa có căn cứ phải liệt kê thành đề xuất thiết kế để chờ xác nhận; không được coi suy đoán là sự thật mặc định của kịch bản.
+9. Bổ sung đầy đủ thẻ thiết kế theo kiến thức cho từng mục: nhận diện cốt lõi, phương thức thể hiện, sự thật và đề xuất, phạm vi áp dụng; nhân vật tránh trùng khuôn mặt, bối cảnh đọc được bố cục, đạo cụ đọc được cấu trúc và công năng. Tại bước này chỉ viết thiết kế, không khởi tạo việc tạo ảnh.
 
-## 写入资产总画布
+## Ghi vào canvas tổng tài sản
 
-默认位置为工作区 `画布/资产.json`，全项目只维护这一资产总画布。
+Vị trí mặc định là `画布/资产.json` trong không gian làm việc, toàn dự án chỉ duy trì duy nhất canvas tổng tài sản này.
 
-- “基础资产索引”节点记录分类、名称、出场范围及实际资产节点定位。
-- 按角色、场景、道具分组保存资产说明节点；每项基础资产有唯一、可持续引用的记录。
-- 项目视觉约定与每项设计决定都保存在资产总画布，资产引用同一约定版本；把剧本事实、用户参考和待确认提案分开记录。
-- 已有资产原位更新出场关系，保留已确认视觉设定；不得因新集进入而重建同一资产。
-- 剧本画布保存资产清单的来源定位；每集制作画布只登记本集引用，不复制独立主版本。
-- 所有节点定位使用实际工具返回值，并按 [画布操作](canvasOperations.md) 回读核对。
+- Node “Chỉ mục tài sản cơ sở” ghi nhận phân loại, tên, phạm vi xuất hiện và định vị node tài sản thực tế.
+- Lưu các node mô tả tài sản theo nhóm nhân vật, bối cảnh, đạo cụ; mỗi tài sản cơ sở có một bản ghi duy nhất có thể tham chiếu lâu dài.
+- Quy ước thị giác dự án và mọi quyết định thiết kế đều lưu trên canvas tổng tài sản, các tài sản cùng tham chiếu một phiên bản quy ước; tách riêng ghi chép giữa sự thật kịch bản, tài liệu tham chiếu của người dùng và đề xuất chờ xác nhận.
+- Tài sản hiện có được cập nhật quan hệ xuất hiện tại chỗ, giữ nguyên thiết lập thị giác đã xác nhận; không được tạo lại cùng một tài sản khi có tập mới.
+- Canvas kịch bản lưu định vị nguồn của danh mục tài sản; canvas sản xuất từng tập chỉ đăng ký tham chiếu của tập đó, không sao chép phiên bản chính độc lập.
+- Mọi định vị node đều sử dụng giá trị trả về thực tế của công cụ, và đọc lại đối chiếu theo [Thao tác Canvas](canvasOperations.md).
 
-清单最少包含：
+Danh mục tối thiểu phải bao gồm:
 
-| 规范名称/别名 | 类别 | 视觉描述与依据 | 出场集/场 | 变化需求 | 确认状态 |
+| Tên chuẩn hóa/Biệt danh | Phân loại | Mô tả thị giác & căn cứ | Tập/Cảnh xuất hiện | Nhu cầu biến đổi | Trạng thái xác nhận |
 |---|---|---|---|---|---|
-| 唯一实体名称 | 角色/场景/道具 | 已知特征与待定项 | 真实剧本定位 | 日夜、换装等 | 待确认/已确认 |
+| Tên thực thể duy nhất | Nhân vật/Bối cảnh/Đạo cụ | Đặc trưng đã biết & mục chờ xác định | Định vị kịch bản thực tế | Ngày/đêm, thay trang phục v.v. | Chờ xác nhận/Đã xác nhận |
 
-## 质量门与确认
+## Cổng chất lượng và xác nhận
 
-- 清单全部来自本次已确认剧本；不把剧情文本本身列为资产，也不臆造未出场资产。
-- 关键角色、场景、剧情道具无遗漏；别名已归并，同名不同实体未误合并。
-- 基础资产与变化需求区分清楚；描述能服务后续视觉设计，已知事实与提案分开。
-- 已应用相应画风知识；角色、场景、道具的材质与展示方式不混用互斥媒介，视觉决定有具体内容可供确认。
-- 出场集、场号与剧本节点可追溯；已有资产被复用且未丢失已确认设定。
-- 写入后回读索引及资产节点，检查数量、分类、重复项和出场关联。
-- 展示新增资产、复用资产、变化需求和待定设计，等待用户明确确认。
-- 用户局部修改时只更新相关资产并检查受影响的集，不重建全部资产库。
+- Toàn bộ danh mục đều xuất phát từ kịch bản đã xác nhận lần này; không liệt kê bản thân văn bản cốt truyện làm tài sản, cũng không tự bịa ra tài sản không xuất hiện.
+- Không bỏ sót nhân vật, bối cảnh, đạo cụ cốt truyện quan trọng; các biệt danh đã được gộp về một mối, các thực thể khác nhau trùng tên không bị gộp nhầm.
+- Phân biệt rõ tài sản cơ sở và nhu cầu biến đổi; mô tả phục vụ được cho thiết kế thị giác tiếp theo, tách biệt sự thật đã biết và đề xuất.
+- Đã áp dụng kiến thức phong cách hội họa tương ứng; chất liệu và phương thức thể hiện của nhân vật, bối cảnh, đạo cụ không dùng lẫn các phương tiện xung khắc nhau, các quyết định thị giác có nội dung cụ thể để xác nhận.
+- Tập, số cảnh xuất hiện và node kịch bản có thể truy xuất ngược; tài sản hiện có được tái sử dụng và không làm mất thiết lập đã xác nhận.
+- Sau khi ghi xong cần đọc lại chỉ mục và các node tài sản, kiểm tra số lượng, phân loại, mục trùng lặp và liên kết xuất hiện.
+- Trình bày tài sản thêm mới, tài sản tái sử dụng, nhu cầu biến đổi và thiết kế chờ xác định, đợi người dùng xác nhận rõ ràng.
+- Khi người dùng chỉnh sửa cục bộ chỉ cập nhật tài sản liên quan và kiểm tra các tập bị ảnh hưởng, không dựng lại toàn bộ kho tài sản.
 
-确认后进入 [资产图片制作](generateAssets.md)；清单确认不等同于图片生成授权或图片验收通过。
+Sau khi xác nhận thì chuyển sang [Tạo hình ảnh tài sản](generateAssets.md); việc xác nhận danh mục không đồng nghĩa với cấp phép tạo ảnh hay nghiệm thu ảnh đạt yêu cầu.
 
-## 旧版依据
+## Căn cứ phiên bản cũ
 
-`src/routes/script/extractAssets.ts`、`src/lib/initDB.ts` 与 `src/lib/fixDB.ts` 中的 `scriptAssetExtraction`。
+`scriptAssetExtraction` trong `src/routes/script/extractAssets.ts`, `src/lib/initDB.ts` và `src/lib/fixDB.ts`.

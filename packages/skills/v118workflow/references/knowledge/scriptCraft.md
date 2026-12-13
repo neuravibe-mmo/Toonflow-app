@@ -1,195 +1,195 @@
-# 编剧与改编方法
+# Phương pháp biên kịch và chuyển thể
 
-本文件把故事骨架、改编策略、单集编剧及监督方法合并为可直接执行的知识。使用时先读本节，再读当前阶段对应章节；类型专属方法见 [叙事类型](narrativeGenres.md)。无需访问旧版目录或调用旧版技能。
+Tài liệu này hợp nhất khung sườn câu chuyện, chiến lược chuyển thể, biên kịch từng tập và phương pháp giám sát thành kiến thức có thể thực thi trực tiếp. Khi sử dụng, hãy đọc mục này trước, sau đó đọc chương tương ứng với giai đoạn hiện tại; phương pháp dành riêng cho từng thể loại xem tại [Thể loại tự sự](narrativeGenres.md). Không cần truy cập thư mục phiên bản cũ hoặc gọi skill phiên bản cũ.
 
-## 适用顺序
+## Thứ tự áp dụng
 
-1. 用户已确认的故事事实、改编边界、类型、结局、画幅、时长和发行要求优先。
-2. 按叙事类型选择方法：家庭的日常、青春的碎片、史诗的群像、仙侠的留白都有叙事价值，不能被商业短剧的快节奏模板统一删除。
-3. 本文件的短剧节奏、字数、卡点比例是制定方案的参考；采用哪些、为何采用，写入项目决策，不能冒充平台规则或效果保证。
-4. 文本创作不改变已确认剧情来迁就假定模型弱点。进入生成前读取真实模型能力，再决定是否拆镜、替代呈现或请用户调整。
-5. 方法必须变成具体人物、集数、场景和动作的决定；只写“加强冲突、提升密度”不算执行。
+1. Ưu tiên các dữ kiện câu chuyện, ranh giới chuyển thể, thể loại, cái kết, tỷ lệ khung hình, thời lượng và yêu cầu phát hành đã được người dùng xác nhận.
+2. Chọn phương pháp theo thể loại tự sự: đời thường gia đình, mảnh ghép thanh xuân, quần tượng sử thi, khoảng lặng tiên hiệp đều có giá trị tự sự riêng, không thể bị xóa bỏ đồng loạt theo khuôn mẫu nhịp nhanh của phim ngắn thương mại.
+3. Nhịp độ phim ngắn, số chữ và tỷ lệ điểm ngắt tập trong tài liệu này là tham chiếu để xây dựng phương án; áp dụng mục nào và lý do áp dụng phải được ghi vào quyết định dự án, không được mạo nhận là quy tắc nền tảng hay bảo chứng hiệu quả.
+4. Sáng tác văn bản không sửa đổi tình tiết đã xác nhận chỉ để chiều theo điểm yếu giả định của model. Trước khi bước vào khâu tạo sinh, hãy đọc năng lực thực tế của model rồi mới quyết định có cần tách cảnh, thể hiện thay thế hay đề nghị người dùng điều chỉnh.
+5. Phương pháp phải chuyển hóa thành quyết định cụ thể về nhân vật, số tập, bối cảnh và hành động; chỉ viết "tăng cường xung đột, nâng cao mật độ" không được tính là thực thi.
 
-## 事件判断与三种密度
+## Phán đoán sự kiện và ba loại mật độ
 
-先区分事件与情节：事件是发生了什么，情节还要说明为什么发生、怎样改变冲突、给人物造成什么不可逆的变化。
+Trước tiên cần phân biệt sự kiện và tình tiết: sự kiện là việc gì đã xảy ra, còn tình tiết phải giải thích được vì sao việc đó xảy ra, làm thay đổi xung đột như thế nào và gây ra biến đổi không thể đảo ngược gì cho nhân vật.
 
-| 判断维度 | 执行问题 | 应写入的证据 |
+| Chiều đánh giá | Câu hỏi thực thi | Bằng chứng cần ghi vào |
 |---|---|---|
-| 情绪密度 | 观众此刻感受什么？由什么可见行为触发？是否一直同一种强度？ | 情绪目标、触发动作、前后强度变化 |
-| 信息密度 | 新知道什么？为何现在必须知道？一句话能否同时塑造人物、传递冲突？ | 新信息、知情者、释放位置 |
-| 情节密度 | 上一事件的结果怎样成为本事件原因？冲突升级/反转了吗？处境改变了吗？ | 因果承接、行动、结果、下一步压力 |
+| Mật độ cảm xúc | Khán giả đang cảm nhận điều gì lúc này? Được kích hoạt bởi hành vi hữu hình nào? Có giữ mãi một mức cường độ hay không? | Mục tiêu cảm xúc, hành động kích hoạt, biến đổi cường độ trước và sau |
+| Mật độ thông tin | Biết thêm điều gì mới? Vì sao lúc này bắt buộc phải biết? Một câu thoại có thể đồng thời khắc họa nhân vật và truyền tải xung đột không? | Thông tin mới, người biết thông tin, vị trí tung thông tin |
+| Mật độ tình tiết | Kết quả của sự kiện trước trở thành nguyên nhân của sự kiện này như thế nào? Xung đột đã leo thang/đảo chiều chưa? Tình thế đã thay đổi chưa? | Tiếp nối nhân quả, hành động, kết quả, áp lực cho bước tiếp theo |
 
-- 事件表只记录来源实际有的内容，不为了满足密度而编造；需要强化的地方另列改编提案。
-- 主线关系：强＝直接推动主角目标或人物弧；中＝补充关系、规则或必要伏笔；弱＝过渡、气氛。弱不等于自动删除，须结合类型功能判断。
-- 信息取舍用“快、准、新、无”：及时给必要信息、表达准确、每段有增量、删去无叙事作用的重复。悬疑的延迟揭示和温情的沉默也可以承载增量。
-- 单集因果骨架：承接上集结果 → 新阻碍/冲突变化 → 做出选择并付出代价或得到收获 → 引出下一步或兑现终局。日常、过渡和留白段落可由关系/信息/情绪增量承接，不强造选择与冲突。终集按已确认结局闭合，只有用户要求开放结局或续季时才留后续悬念；不要以堆事件、堆反转替代推进。
+- Bảng sự kiện chỉ ghi chép nội dung thực sự có trong nguồn gốc, không tự bịa đặt để đáp ứng mật độ; những chỗ cần gia cố sẽ liệt kê riêng vào đề xuất chuyển thể.
+- Mối liên hệ tuyến chính: Mạnh = trực tiếp thúc đẩy mục tiêu của nhân vật chính hoặc cung phát triển nhân vật; Trung bình = bổ sung quan hệ, quy tắc hoặc chi tiết cài cắm cần thiết; Yếu = chuyển tiếp, tạo không khí. Yếu không đồng nghĩa với tự động xóa bỏ, phải đánh giá dựa trên chức năng thể loại.
+- Chọn lọc thông tin theo nguyên tắc "nhanh, chuẩn, mới, không thừa": cung cấp kịp thời thông tin cần thiết, diễn đạt chính xác, mỗi đoạn đều có lượng thông tin tăng thêm, xóa bỏ sự lặp lại không có tác dụng tự sự. Sự trì hoãn hé lộ trong phim trinh thám/giật gân hay sự im lặng trong phim tình cảm ấm áp cũng có thể mang lại lượng thông tin tăng thêm.
+- Khung nhân quả từng tập: Tiếp nối kết quả tập trước → Trở ngại mới / Biến đổi xung đột → Đưa ra lựa chọn và trả giá hoặc nhận thành quả → Dẫn ra bước tiếp theo hoặc hiện thực hóa kết cục. Các đoạn đời thường, chuyển tiếp và khoảng lặng có thể được tiếp nối bằng sự gia tăng về quan hệ/thông tin/cảm xúc, không gượng ép tạo ra lựa chọn và xung đột. Tập cuối khép lại theo cái kết đã xác nhận, chỉ để lại tình tiết treo nối tiếp khi người dùng yêu cầu kết mở hoặc phần tiếp theo; không dùng việc nhồi nhét sự kiện hay đảo chiều để thay thế cho sự tiến triển câu chuyện.
 
-## 故事核、矛盾与结构
+## Hạt nhân câu chuyện, mâu thuẫn và cấu trúc
 
-故事核先写成一句话：`谁为了什么，在什么阻碍下必须如何选择，观众为何在意`。再写人物内在问题，如复仇与原谅、自由与责任；外部冲突应不断迫使他面对这个问题。
+Hạt nhân câu chuyện trước tiên viết thành một câu: `Ai vì điều gì, dưới trở ngại nào bắt buộc phải lựa chọn ra sao, và vì sao khán giả lại quan tâm`. Sau đó viết vấn đề nội tâm của nhân vật, như báo thù và tha thứ, tự do và trách nhiệm; xung đột bên ngoài phải liên tục ép buộc nhân vật đối mặt với vấn đề này.
 
-矛盾是持续存在的欲望与阻碍，冲突是人物为解决矛盾采取的行动。用四级阶梯检查升级，而非只加吵架和打斗：
+Mâu thuẫn là khát vọng và trở ngại tồn tại dai dẳng, còn xung đột là hành động nhân vật thực hiện để giải quyết mâu thuẫn. Dùng thang bốn cấp để kiểm tra mức độ leo thang, chứ không chỉ thêm cãi vã và đánh đấm:
 
-1. 欲望与阻碍成立：想得到某物，但另一方控制它。
-2. 强化：欲望紧迫、阻碍有力，形成不能两全的选择。
-3. 深化：双方欲望都有可理解的理由，选择变难，而非把对手写成纯工具。
-4. 升级：主角行动引出更严重且不能轻易撤回的后果，新冲突来自前因。
+1. Khát vọng và trở ngại được xác lập: muốn có được thứ gì đó, nhưng bên kia kiểm soát nó.
+2. Cường hóa: khát vọng cấp bách, trở ngại đủ mạnh, tạo thành lựa chọn không thể vẹn cả đôi đường.
+3. Đào sâu: khát vọng của cả hai phía đều có lý do thấu tình đạt lý, lựa chọn trở nên khó khăn hơn, chứ không viết đối thủ thành công cụ thuần túy.
+4. Leo thang: hành động của nhân vật chính kéo theo hậu quả nghiêm trọng hơn và không thể dễ dàng rút lại, xung đột mới xuất phát từ nguyên nhân trước đó.
 
-- 集中的商业短剧可用“大三角”：主角、主要对手、关键关系/势力构成主矛盾；次矛盾逐个解决，再进入下一个。约 3–4 位核心角色便于聚焦，但群像项目按已确认人物线组织。
-- 三幕按功能编排：建立规则、欲望与危机；发展计划、对抗与代价；兑现选择、高潮和结局/新问题。每幕记录核心问题、来源范围、集数、幕末转折。
-- 情绪曲线避免无变化地拉满：积累 → 小释放 → 更强压力 → 关键兑现 → 消化余韵。核心情绪贯穿，辅助情绪服务它，不能因一个刺激桥段突然换成另一种剧。
-- 人物弧模板：`初始信念/状态 → 触发事件 → 以旧方式行动 → 代价迫使反思 → 新选择 → 最终状态`。各阶段需有行动证据，不能只在结尾宣称长大。
+- Phim ngắn thương mại tập trung cao độ có thể dùng "tam giác lớn": nhân vật chính, đối thủ chính, mối quan hệ/thế lực then chốt tạo thành mâu thuẫn chính; các mâu thuẫn phụ giải quyết dứt điểm từng cái một rồi mới bước sang cái tiếp theo. Khoảng 3–4 nhân vật cốt lõi giúp dễ tập trung, nhưng dự án quần tượng cần tổ chức theo các tuyến nhân vật đã xác nhận.
+- Sắp xếp ba hồi theo chức năng: thiết lập quy tắc, khát vọng và khủng hoảng; phát triển kế hoạch, đối đầu và cái giá phải trả; hiện thực hóa lựa chọn, cao trào và cái kết/vấn đề mới. Mỗi hồi ghi rõ vấn đề cốt lõi, phạm vi nguồn gốc, số tập, bước ngoặt cuối hồi.
+- Đường cong cảm xúc tránh đẩy căng hết mức mà không có biến đổi: Tích lũy → Giải tỏa nhỏ → Áp lực mạnh hơn → Hiện thực hóa then chốt → Dư vị lắng đọng. Cảm xúc cốt lõi xuyên suốt, cảm xúc phụ trợ phục vụ cho nó, không thể vì một phân đoạn kích thích mà đột ngột đổi sang một thể loại phim khác.
+- Mẫu cung phát triển nhân vật: `Niềm tin/trạng thái ban đầu → Sự kiện kích hoạt → Hành động theo cách cũ → Cái giá phải trả buộc phải suy ngẫm → Lựa chọn mới → Trạng thái cuối cùng`. Mỗi giai đoạn đều phải có bằng chứng hành động, không thể chỉ tuyên bố trưởng thành ở phần kết.
 
-## 人物小传、代入与关系
+## Tiểu sử nhân vật, sự nhập tâm và mối quan hệ
 
-每个核心人物先写五要素：身份（姓名、职业、关系、故事作用）；特征（能力、习惯、记忆点）；境遇（处境、目标、动机）；行动（动机驱动的做法）；结局方向（该行动通向哪里）。只写主线会用到的信息。
+Mỗi nhân vật cốt lõi trước tiên viết năm yếu tố: Thân phận (họ tên, nghề nghiệp, mối quan hệ, vai trò trong câu chuyện); Đặc điểm (năng lực, thói quen, điểm ghi nhớ); Hoàn cảnh (tình thế, mục tiêu, động cơ); Hành động (cách làm được thúc đẩy bởi động cơ); Hướng kết cục (hành động đó dẫn tới đâu). Chỉ viết những thông tin sẽ dùng đến ở tuyến chính.
 
-主角补充：
+Bổ sung cho nhân vật chính:
 
-- 代入入口：普通处境、外部压力、尊严、值得保护的情感及反差。人物有责任或灰度时保留真实复杂性，不套用“必须完全无责”的模板。
-- 反差两面：表面与内里是什么，各由何种事件触发；不能没有过渡地换性格。
-- 能力边界：能做什么、不能做什么、启动条件、次数/资源限制、使用代价；不存在特殊能力的故事不硬加“金手指”。
-- 说话方式：句长、用词、句式、回避方式、常用语，以及压力下口吻怎样变化。遮掉名字仍应能分辨主要人物。
-- 出场七种入口：局部细节、关键动作、配角反应、先闻声音、环境反差、标志道具、氛围铺垫。选最能暴露人物欲望和性格的一种，写出具体登场动作。
+- Lối vào nhập tâm: hoàn cảnh bình thường, áp lực bên ngoài, lòng tự trọng, tình cảm đáng bảo vệ và sự tương phản. Khi nhân vật có trách nhiệm hoặc vùng xám, cần giữ lại sự phức tạp chân thực, không rập khuôn theo mẫu "nhất thiết phải hoàn toàn vô can".
+- Hai mặt tương phản: bề ngoài và bên trong là gì, mỗi mặt được kích hoạt bởi loại sự kiện nào; không thể đổi tính cách mà không có sự chuyển tiếp.
+- Ranh giới năng lực: làm được gì, không làm được gì, điều kiện kích hoạt, giới hạn số lần/tài nguyên, cái giá khi sử dụng; câu chuyện không có năng lực đặc biệt thì không gượng ép thêm "bàn tay vàng".
+- Cách nói chuyện: độ dài câu, cách dùng từ, cấu trúc câu, cách né tránh, câu cửa miệng, và ngữ khí thay đổi như thế nào dưới áp lực. Khi che tên đi vẫn phải phân biệt được các nhân vật chính.
+- Bảy lối mở màn xuất hiện: chi tiết cục bộ, hành động then chốt, phản ứng của nhân vật phụ, nghe tiếng trước khi thấy người, tương phản môi trường, đạo cụ đặc trưng, dẫn dắt không khí. Chọn một cách phơi bày rõ nhất khát vọng và tính cách nhân vật, viết ra hành động xuất hiện cụ thể.
 
-对手需有合理动机、资源、底线和自己的损失；配角需说明其选择怎样推动主线。关系张力来自相互需要又互相阻碍，不能靠随意误会反复拖延。
+Đối thủ phải có động cơ hợp lý, tài nguyên, lằn ranh cuối cùng và tổn thất của riêng mình; nhân vật phụ cần làm rõ lựa chọn của họ thúc đẩy tuyến chính như thế nào. Sức căng mối quan hệ đến từ việc vừa cần nhau vừa cản trở nhau, không thể dựa vào hiểu lầm tùy tiện để kéo dài lặp đi lặp lại.
 
-情感搭档先选互补或冲突维度，再写互动：一人谨慎、一人冲动会怎样共同做决定；同一人物在公开场合和亲密关系里如何表现不同侧面。不要只贴流行人设标签。
+Cặp đôi tình cảm trước tiên chọn chiều bổ trợ hoặc xung đột, sau đó viết tương tác: một người thận trọng và một người bốc đồng sẽ cùng nhau ra quyết định ra sao; cùng một nhân vật ở chốn công khai và trong mối quan hệ thân mật thể hiện những khía cạnh khác nhau như thế nào. Không chỉ dán nhãn hình mẫu đang thịnh hành.
 
-旧版市场人物模型可作为角色选项：主动蛰伏、能力、义气、专属软肋；主动觉醒、自爱、敢争取、对外坚定对内柔软。按角色实际需求取用，不由性别强制分配。
+Mô hình nhân vật thị trường phiên bản cũ có thể dùng làm lựa chọn tham khảo cho vai diễn: chủ động ẩn mình, có năng lực, trọng nghĩa khí, điểm yếu riêng; chủ động thức tỉnh, tự yêu bản thân, dám tranh đấu, bên ngoài kiên định bên trong mềm mỏng. Lấy dùng theo nhu cầu thực tế của nhân vật, không phân bổ cứng nhắc theo giới tính.
 
-## 信息差、钩子与反转
+## Độ lệch thông tin, hook và đảo chiều
 
-每个关键段落填写：`真实事实｜主角知道什么｜对手知道什么｜观众知道/误以为什么｜本段揭示什么｜下段还欠什么`。
+Mỗi phân đoạn then chốt điền: `Sự thật thực tế｜Nhân vật chính biết gì｜Đối thủ biết gì｜Khán giả biết/hiểu nhầm gì｜Đoạn này hé lộ gì｜Đoạn sau còn nợ gì`.
 
-| 知情关系 | 主要作用 | 落地方式 |
+| Quan hệ nắm thông tin | Tác dụng chính | Cách triển khai thực tế |
 |---|---|---|
-| 主角与观众知道，对手不知道 | 等待行动兑现、身份或能力被承认 | 先给真实底牌，再看对手误判及后果 |
-| 对手与观众知道，主角不知道 | 担忧角色接近危险 | 让观众看到主角视线之外的陷阱 |
-| 观众知道，双方角色不知道 | 等待相认、解开关系 | 同一事实分散在双方行动中，观众先连起来 |
-| 观众跟随一方，只知局部 | 共同调查、共同受骗 | 每次增加可核对线索，不凭空补答案 |
+| Nhân vật chính và khán giả biết, đối thủ không biết | Chờ đợi hành động được hiện thực hóa, thân phận hoặc năng lực được thừa nhận | Tung quân bài tẩy thật trước, rồi xem đối thủ phán đoán sai và gánh hậu quả |
+| Đối thủ và khán giả biết, nhân vật chính không biết | Lo lắng nhân vật tiến gần nguy hiểm | Cho khán giả thấy cạm bẫy nằm ngoài tầm mắt của nhân vật chính |
+| Khán giả biết, cả hai phía nhân vật đều không biết | Chờ đợi nhận ra nhau, hóa giải nút thắt quan hệ | Cùng một sự thật phân tán trong hành động của hai phía, khán giả ghép nối trước |
+| Khán giả đi theo một phía, chỉ biết một phần | Cùng điều tra, cùng bị lừa | Mỗi lần bổ sung manh mối có thể kiểm chứng, không tự dưng điền đáp án |
 
-钩子可来自下一步行动、对手反击、第三方态度；功能上选择智识疑问、悬念、关系情感、世界观新规则。商业短剧也可用身份颠覆、胜负逆转、关系裂变或真相揭示。解决一个阶段问题后再提出主线新问题，不以永不兑现吊胃口。
+Hook có thể đến từ hành động tiếp theo, đòn phản kích của đối thủ, thái độ của bên thứ ba; về mặt chức năng chọn câu hỏi trí tuệ, tình tiết treo, tình cảm quan hệ, quy tắc mới của thế giới quan. Phim ngắn thương mại cũng có thể dùng lật ngược thân phận, đảo chiều thắng bại, rạn nứt quan hệ hoặc phơi bày sự thật. Sau khi giải quyết xong một vấn đề giai đoạn mới đưa ra vấn đề tuyến chính mới, không câu giờ bằng cách treo lơ lửng mà không bao giờ giải quyết.
 
-全局反转的三种方法：
+Ba phương pháp đảo chiều toàn cục:
 
-1. 预期误导：展示真实线索 → 利用常见理解建立错误结论 → 由另一真实细节推翻结论；回看时仍成立。
-2. 人设重释：建立角色标签 → 埋入不完全符合标签的行为 → 揭示另一面。改变主角已确认的核心价值必须获用户同意。
-3. 动机置换：行为同时符合表层和深层动机 → 提供双轨证据 → 揭示深层动机，使旧行动获得新解释。
+1. Đánh lạc hướng kỳ vọng: trưng ra manh mối thật → lợi dụng cách hiểu thông thường để tạo kết luận sai → dùng một chi tiết thật khác lật đổ kết luận; khi xem lại vẫn đứng vững hợp lý.
+2. Tái giải nghĩa thiết lập nhân vật: thiết lập nhãn nhận diện nhân vật → cài cắm hành vi không hoàn toàn khớp với nhãn đó → hé lộ mặt khác. Thay đổi giá trị cốt lõi đã được xác nhận của nhân vật chính bắt buộc phải được người dùng đồng ý.
+3. Hoán đổi động cơ: hành vi đồng thời phù hợp với động cơ bề mặt và động cơ tầng sâu → cung cấp bằng chứng song song hai tuyến → hé lộ động cơ tầng sâu, khiến hành động cũ có cách giải thích mới.
 
-单集反转的三种方法：常用道具的真实功能被重新理解；情绪预期落空后由人物行动完成回弹；真实局部画面产生误判、再以全貌揭示。别连续重复同一招，也别为反转改变已展示的客观事实。
+Ba phương pháp đảo chiều đơn tập: công năng thật của đạo cụ quen thuộc được hiểu lại; sau khi kỳ vọng cảm xúc rơi vào hụt hẫng thì hành động của nhân vật hoàn tất cú bật lại; khung hình cục bộ có thật gây phán đoán sai, sau đó hé lộ toàn cảnh. Đừng lặp lại liên tục cùng một chiêu, và cũng đừng vì tạo đảo chiều mà sửa đổi sự thật khách quan đã trình bày.
 
-伏笔登记模板：
+Mẫu đăng ký chi tiết cài cắm:
 
-| 反转/兑现 | 来源事实 | 观众初始理解 | 预埋集/场及细节 | 揭晓集/场 | 揭晓后如何解释旧细节 |
+| Đảo chiều/Hiện thực hóa | Sự thật nguồn | Cách hiểu ban đầu của khán giả | Tập/cảnh cài cắm trước và chi tiết | Tập/cảnh hé lộ | Sau khi hé lộ giải thích chi tiết cũ thế nào |
 |---|---|---|---|---|---|
-| 具体转变 | 可读来源 | 合理但不完整的判断 | 先于揭晓 | 实际位置 | 因果、道具及行为均相容 |
+| Biến chuyển cụ thể | Nguồn có thể đối chiếu | Phán đoán hợp lý nhưng chưa đầy đủ | Trước khi hé lộ | Vị trí thực tế | Nhân quả, đạo cụ và hành vi đều tương thích |
 
-重大反转先登记再写剧本；数量按篇幅与类型取舍。旧版约三个大反转、单集聚焦一个反转可用作减法参考，不强制无反转的温情戏制造骗局。
+Các cú đảo chiều lớn phải đăng ký trước rồi mới viết kịch bản; số lượng cân nhắc theo dung lượng và thể loại. Quy chuẩn cũ khoảng ba cú đảo chiều lớn và mỗi tập tập trung một cú đảo chiều có thể dùng làm tham chiếu cắt gọn, không ép buộc phim tình cảm ấm áp vốn không có đảo chiều phải tạo ra sự lừa dối.
 
-## 改编取舍与世界观
+## Chọn lọc chuyển thể và thế giới quan
 
-把旧版八项原则落实为可审查的决定：可视化表达、精简台词、有变化的节奏、主线贡献、可理解的信息、明确情绪、开篇期待、动作优先。情绪和节奏不能成为破坏已确认因果的借口。
+Biến tám nguyên tắc phiên bản cũ thành các quyết định có thể rà soát được: diễn đạt trực quan hóa thành hình ảnh, tinh giản lời thoại, nhịp độ có biến hóa, đóng góp cho tuyến chính, thông tin dễ hiểu, cảm xúc rõ ràng, kỳ vọng mở màn, ưu tiên hành động. Cảm xúc và nhịp độ không thể trở thành cái cớ để phá hủy logic nhân quả đã xác nhận.
 
-- 优先压缩：重复交代、相同手段重复冲突、无人物或关系增量的闲聊、无法直接呈现的大段说明。
-- 优先保留：人物关键选择、关系变化、高潮的因果铺垫、信息差线索、角色记忆点、兑现前的情绪积累，以及类型不可替代的日常/静默。
-- 替代方法：连续过程缩成蒙太奇；一次已知背景用一句自然对白补足；心理活动换成行为、视线、环境反馈；完全无功能的内容删除。
-- 原创改编可从元素、视角、有关联的类型融合、具体冲突机制寻找变化。忠实原著项目不为了“创新”私改设定。不能声称未核查的桥段在市场出现过多少次。
-- 世界观分段回答：本段需要哪个规则？怎样从行动后果看出？由谁引出？解释到暗示还是明确？观众跟随谁？下一次补充在哪一集？
-- 对话使用符合人物时代、职业和项目风格的语言。旧版泛化替换现实官职、夸张货币与禁用诗化语言的偏好，不当作事实或合规要求。
-- AI 制作约束记录具体困难和候选表达，如多人接触、频繁换装、复杂空间连续性；先保留剧情目标，再按当前模型选择制作方法。
+- Ưu tiên nén gọn: kể lể lặp đi lặp lại, lặp lại xung đột bằng cùng một thủ pháp, tán gẫu không tăng thêm giá trị cho nhân vật hay mối quan hệ, đoạn giải thích dài dòng không thể thể hiện trực tiếp.
+- Ưu tiên giữ lại: lựa chọn then chốt của nhân vật, biến đổi quan hệ, bước đệm nhân quả cho cao trào, manh mối tạo độ lệch thông tin, điểm ghi nhớ nhân vật, sự tích lũy cảm xúc trước khi bùng nổ, cũng như những cảnh đời thường/tĩnh lặng không thể thay thế của thể loại.
+- Phương pháp thay thế: chuỗi quá trình liên tục nén thành montage; bối cảnh đã biết một lần bổ sung bằng một câu đối thoại tự nhiên; hoạt động tâm lý chuyển thành hành vi, ánh mắt, phản hồi từ môi trường; nội dung hoàn toàn không có chức năng thì xóa bỏ.
+- Chuyển thể sáng tạo có thể tìm sự mới mẻ từ yếu tố, góc nhìn, sự dung hợp thể loại có liên quan, cơ chế xung đột cụ thể. Dự án trung thành với nguyên tác không tự ý sửa thiết lập chỉ để "đổi mới". Không được khẳng định một mô-típ chưa kiểm chứng đã xuất hiện bao nhiêu lần trên thị trường.
+- Thế giới quan trả lời theo từng phân đoạn: đoạn này cần quy tắc nào? Nhìn ra từ hậu quả hành động ra sao? Ai là người dẫn ra? Giải thích ở mức gợi ý hay nói rõ? Khán giả đi theo góc nhìn của ai? Lần bổ sung tiếp theo nằm ở tập nào?
+- Đối thoại sử dụng ngôn ngữ phù hợp với thời đại, nghề nghiệp của nhân vật và phong cách dự án. Thiên kiến của phiên bản cũ về việc thay thế chung chung chức quan thực tế, tiền tệ phóng đại và cấm dùng ngôn ngữ giàu chất thơ không được coi là sự thật hay yêu cầu tuân thủ.
+- Ràng buộc sản xuất AI ghi chép khó khăn cụ thể và phương án biểu đạt dự phòng, như tiếp xúc nhiều người, thay trang phục liên tục, tính liên tục không gian phức tạp; giữ lại mục tiêu kịch bản trước, rồi chọn phương pháp sản xuất theo model hiện tại.
 
-策略模板：
+Mẫu chiến lược:
 
 ```text
-原则：名称 / 优先级 / 正面做法 / 负面边界 / 对应集场
-取舍：来源章场 / 保留或压缩或合并或删除 / 理由 / 替代方式 / 对人物弧与伏笔的影响
-世界观：设定 / 首次出现 / 行动证据 / 解释程度 / 锚点角色 / 观众视点 / 后续补充
-连续性：人物口吻与行为 / 外观与道具状态 / 情绪基调 / 需要保留的类型方法
+Nguyên tắc: Tên / Mức ưu tiên / Cách làm tích cực / Ranh giới tiêu cực / Tập cảnh tương ứng
+Chọn lọc: Chương cảnh nguồn / Giữ lại hoặc nén gọn hoặc gộp hoặc xóa / Lý do / Cách thay thế / Ảnh hưởng đến cung nhân vật và chi tiết cài cắm
+Thế giới quan: Thiết lập / Lần đầu xuất hiện / Bằng chứng hành động / Mức độ giải thích / Nhân vật neo / Góc nhìn khán giả / Bổ sung tiếp theo
+Tính liên tục: Giọng điệu và hành vi nhân vật / Trạng thái ngoại hình và đạo cụ / Tông cảm xúc chủ đạo / Phương pháp thể loại cần giữ lại
 ```
 
-## 单集情绪、动作与台词
+## Cảm xúc, hành động và lời thoại từng tập
 
-- 情绪先定一个核心和一个辅助，再定结尾感受。爆点是意外改变认知，虐点是重要关系或目标遭受损失，爽点是积累后的能力/秩序/归属兑现；类型需要甜、温暖、惆怅时照样成立。
-- 情绪有四条表现通道：行动（握紧又松开的手）、语言（改口、停顿、节奏变化）、环境（声音或空间改变）、必要独白。优先写可见动作，不每句加情绪括号。
-- 商业爽感可用“受压/误判 → 主动反击 → 他人态度变化 → 实际收获”；感情戏可用“误会 → 关系疏离 → 真相与行动 → 修复”；家庭可用“困境 → 求助受阻 → 主动援手 → 关系靠近”。这些是因果模板，不是替代人物选择的套路。
-- 拉扯要有新依据：建立期待 → 暂时接近 → 新代价或误判打断 → 人物调整行动 → 更深兑现。反复原地误会不增加张力。
-- 开篇尽快让观众理解主角处境、目标、动机与类型承诺。商业快节奏项目可直接进入极端困境、身份反差或关系冲击；其他类型用一个有意义的异常、动作或日常变化建立期待。
+- Cảm xúc trước tiên chốt một cảm xúc cốt lõi và một cảm xúc phụ trợ, sau đó chốt cảm giác ở phần kết. Điểm bùng nổ là sự bất ngờ làm thay đổi nhận thức, điểm ngược là mối quan hệ hoặc mục tiêu quan trọng chịu tổn thất, điểm sảng là sự hiện thực hóa năng lực/trật tự/sự thuộc về sau quá trình tích lũy; khi thể loại cần sự ngọt ngào, ấm áp, man mác buồn thì vẫn giữ nguyên giá trị tương tự.
+- Cảm xúc có bốn kênh biểu hiện: hành động (bàn tay siết chặt rồi buông ra), ngôn ngữ (đổi lời, ngập ngừng, thay đổi nhịp nói), môi trường (âm thanh hoặc không gian thay đổi), độc thoại khi thực sự cần thiết. Ưu tiên viết hành động hữu hình, không câu nào cũng thêm ngoặc đơn chỉ dẫn cảm xúc.
+- Cảm giác sảng thương mại có thể dùng "chịu áp bức/bị phán đoán sai → chủ động phản kích → thái độ người khác thay đổi → thu hoạch thực tế"; cảnh tình cảm có thể dùng "hiểu lầm → quan hệ xa cách → sự thật và hành động → hàn gắn"; gia đình có thể dùng "nghịch cảnh → cầu cứu gặp trở ngại → chủ động chìa tay giúp đỡ → quan hệ xích lại gần nhau". Đây là các mẫu nhân quả, không phải công thức sáo rỗng để thay thế lựa chọn của nhân vật.
+- Kéo đẩy cảm xúc phải có căn cứ mới: tạo kỳ vọng → tạm thời xích lại gần → cái giá mới hoặc phán đoán sai làm gián đoạn → nhân vật điều chỉnh hành động → hiện thực hóa sâu sắc hơn. Hiểu lầm lặp đi lặp lại tại chỗ không làm tăng sức căng.
+- Mở màn nhanh chóng giúp khán giả hiểu hoàn cảnh, mục tiêu, động cơ của nhân vật chính và lời hứa thể loại. Dự án nhịp nhanh thương mại có thể đi thẳng vào nghịch cảnh cực đoan, tương phản thân phận hoặc cú sốc quan hệ; các thể loại khác dùng một điểm bất thường có ý nghĩa, một hành động hoặc một biến đổi đời thường để thiết lập kỳ vọng.
 
-画面化五法：
+Năm phép hình ảnh hóa:
 
-1. 写场景：时间、内外景、与人物剧情有关的光线和空间，而非家具清单。
-2. 写细节：不用“坚强”，写“听见孩子哭，抹掉泪挤出笑”。
-3. 写动作：动作触发台词，台词改变下一步行动，避免站桩交代设定。
-4. 写关键视觉：开场、兑现、情绪转折、真相揭示处说明观众必须看见什么；技术景别和运镜留给导演。
-5. 写必要视听：逆光轮廓、声音先到、画面叠化等用可实现的画面语言表达，不把制作参数夹进剧本文字。
+1. Viết bối cảnh: thời gian, nội/ngoại cảnh, ánh sáng và không gian liên quan đến nhân vật và tình tiết, chứ không phải bảng kê đồ đạc.
+2. Viết chi tiết: không dùng chữ "kiên cường", hãy viết "nghe tiếng con khóc, lau nước mắt rồi gượng cười".
+3. Viết hành động: hành động kích hoạt lời thoại, lời thoại làm thay đổi hành động tiếp theo, tránh đứng yên tại chỗ để thuyết minh thiết lập.
+4. Viết hình ảnh then chốt: ở chỗ mở màn, hiện thực hóa, chuyển ngoặt cảm xúc, hé lộ sự thật cần nêu rõ khán giả bắt buộc phải nhìn thấy gì; cỡ cảnh kỹ thuật và chuyển động máy quay để dành cho đạo diễn.
+5. Viết nghe nhìn cần thiết: viền sáng ngược sáng, âm thanh đến trước hình, chuyển cảnh chồng mờ, v.v. được diễn đạt bằng ngôn ngữ hình ảnh khả thi, không nhét thông số kỹ thuật sản xuất vào văn bản kịch bản.
 
-台词检查：
+Kiểm tra lời thoại:
 
-- 每句至少推动行动、塑造人物、形成信息差或改变情绪；删掉重复问答和自报身份式说明。
-- 表面话与真实意图可以不同，但观众需能从语境或反应读懂；心理博弈的多义性按类型方法控制。
-- 针对角色真正的软肋与欲望说话，不靠所有角色大喊同一种台词。
-- 重要沉默写清是谁不说、为什么不说、可见反应是什么；独白只补画面不能合理传达的信息。
-- 少写无法表演的小说修辞、长篇心理解释、每句括注和无后果的琐碎动作。
+- Mỗi câu ít nhất phải thúc đẩy hành động, khắc họa nhân vật, tạo độ lệch thông tin hoặc làm thay đổi cảm xúc; xóa bỏ hỏi đáp lặp lại và kiểu giải thích tự khai báo thân phận.
+- Lời nói bề ngoài và ý đồ thực sự có thể khác nhau, nhưng khán giả phải đọc hiểu được qua ngữ cảnh hoặc phản ứng; tính đa nghĩa trong đấu trí tâm lý được kiểm soát theo phương pháp của thể loại.
+- Nhắm vào điểm yếu và khát vọng thực sự của nhân vật để nói, không dựa vào việc tất cả nhân vật cùng gào lên một kiểu lời thoại giống nhau.
+- Sự im lặng quan trọng phải viết rõ ai không nói, vì sao không nói, phản ứng hữu hình là gì; độc thoại chỉ bổ sung những thông tin mà hình ảnh không thể truyền đạt hợp lý.
+- Hạn chế viết lối tu từ tiểu thuyết không thể diễn xuất được, giải thích tâm lý dài dòng, ngoặc đơn chú thích ở mọi câu và các hành động vụn vặt không tạo hệ quả.
 
-## 可直接填写的成果模板
+## Mẫu thành phẩm có thể điền trực tiếp
 
-骨架节点：`故事核 → 内在人物弧 → 核心人物小传 → 三幕结构 → 分集大纲 → 取舍记录 → 信息差与反转登记 → 适用的发行卡点`。
+Node khung sườn: `Hạt nhân câu chuyện → Cung phát triển nhân vật nội tâm → Tiểu sử nhân vật cốt lõi → Cấu trúc ba hồi → Đề cương phân tập → Ghi chép chọn lọc → Đăng ký độ lệch thông tin và đảo chiều → Điểm ngắt phát hành phù hợp`.
 
-分集大纲每集一行：`集号｜标题｜来源章段及片段｜戏剧功能｜目标/阻碍/选择/结果｜核心与辅助情绪｜新信息/知情差｜章节处理｜结尾期待`。一章可分多集，但片段不得混淆；长项目总览仍须恰好 N 行，另展开首集、幕末、高潮和用户指定集。
+Đề cương phân tập mỗi tập một dòng: `Số tập｜Tiêu đề｜Chương đoạn và phân cảnh nguồn｜Chức năng kịch tính｜Mục tiêu/Trở ngại/Lựa chọn/Kết quả｜Cảm xúc cốt lõi và phụ trợ｜Thông tin mới/Độ lệch thông tin｜Xử lý chương hồi｜Kỳ vọng cuối tập`. Một chương có thể chia thành nhiều tập, nhưng các phân đoạn không được nhầm lẫn; bảng tổng quan dự án dài vẫn phải đúng chính xác N dòng, đồng thời triển khai riêng tập đầu, cuối hồi, cao trào và các tập do người dùng chỉ định.
 
 ```text
-作品名 EP001：集标题
-目标时长 / 画幅 / 风格
-剧情梗概：主要冲突、关键转折、情感变化（通常约 200–300 字，随本集复杂度调整）
+Tên tác phẩm EP001: Tiêu đề tập
+Thời lượng mục tiêu / Tỷ lệ khung hình / Phong cách
+Tóm tắt cốt truyện: Xung đột chính, bước ngoặt then chốt, biến đổi tình cảm (thông thường khoảng 200–300 chữ, điều chỉnh theo độ phức tạp của tập này)
 
-1-1 场景名 日/内
-人物：只列本场实际出现的人物
-△与剧情有关的环境和动作，写清行为方式、表情、必要道具状态。
-人物名：台词。
-△对方的反应与随后行动。
-OS（角色）：确有必要的内心独白。
-VO：确有必要的画外说明。
-[硬切/淡入/闪白/闪黑/叠化：仅在叙事需要时注明]
+1-1 Tên bối cảnh Ngày/Nội
+Nhân vật: Chỉ liệt kê nhân vật thực sự xuất hiện trong cảnh này
+△Môi trường và hành động liên quan đến tình tiết, viết rõ cách hành xử, biểu cảm, trạng thái đạo cụ cần thiết.
+Tên nhân vật: Lời thoại.
+△Phản ứng của đối phương và hành động tiếp theo.
+OS (Nhân vật): Độc thoại nội tâm thực sự cần thiết.
+VO: Thuyết minh ngoài hình thực sự cần thiết.
+[Hard cut/Fade in/Chớp trắng/Chớp đen/Chồng mờ (dissolve): Chỉ ghi chú khi tự sự cần thiết]
 ---
-1-2 下一场景名 夜/外
+1-2 Tên bối cảnh tiếp theo Đêm/Ngoại
 ……
-本集结束点
+Điểm kết thúc tập này
 ```
 
-正式剧本只放正文与必要头部，不夹密度评分、节拍分析、模型参数、字数统计或审核报告。这些存入独立创作决策/审核文本节点；标题不因修改附加“v2/定稿”而变成新集。
+Kịch bản chính thức chỉ đặt phần chính văn và phần đầu cần thiết, không chèn điểm đánh giá mật độ, phân tích nhịp, tham số model, thống kê số chữ hoặc báo cáo kiểm duyệt. Những nội dung này lưu vào node văn bản quyết định sáng tác/kiểm duyệt độc lập; tiêu đề không vì chỉnh sửa thêm "v2/chốt" mà biến thành tập mới.
 
-## 商业短剧的可选量化参考
+## Tham chiếu định lượng tùy chọn cho phim ngắn thương mại
 
-以下保留旧版经验供已确认采用商业短剧节奏的项目选择，不覆盖 [类型方法](narrativeGenres.md) 或用户配置：
+Dưới đây giữ lại kinh nghiệm phiên bản cũ để các dự án đã xác nhận áp dụng nhịp độ phim ngắn thương mại lựa chọn, không ghi đè [Phương pháp theo thể loại](narrativeGenres.md) hoặc cấu hình của người dùng:
 
-| 参考 | 原方法与执行方式 |
+| Tham chiếu | Phương pháp gốc và cách thực thi |
 |---|---|
-| 台词和篇幅 | 约 150 字/分钟估算台词；短句约 20 字、单次发言约 50 字、紧凑正文约 1000 字以内可作删繁目标。动作与停顿独立估时，不为限字破坏目标时长或必要剧情。 |
-| 秒级节拍 | 3 秒情绪入口、15 秒出现变化、45 秒形成强期待；可以用“前置入口—中段变化—尾部选择”比例迁移。不是所有类型必须每隔固定秒数出冲突。 |
-| 早期结构 | 开篇段先有冲突与人物目标，再加多方压力，最后兑现一轮并提出更大主线问题；旧“前十集”对应长项目约前 10%–15%，短项目不得机械塞十集。 |
-| 付费卡点 | 旧版在约 10%/30%/50%/70%/90%给候选位置；具体位置按已确认发行策略。先给真实兑现，再拉高主线预期，最后留下关键未决选择。 |
-| 卡点手段 | 身份差、感情错位、命运巨变、环境剧变；检查关键瞬间、人物改变、好奇心、高潮强度，爱情项目再看关系阶段。宏大场面不是必需。 |
-| 投放片段 | 确有投放需求时标记可独立理解的约 30 秒片段及其冲突与兑现，不要求每集机械产出一个“爆点”。 |
-| 情绪占比 | 甜宠可参考甜60/微虐30/惊喜10，复仇压抑40/爽50/解气10，重生爽50/期待30/温暖20，家庭共情40/委屈30/和解30；只辅助判断基调，不能拿百分比替代实际剧情。 |
-| 压缩 | 旧版有“压缩比≤40%”但未定义口径；先确认按字数、时长还是事件计量，再登记取舍，不能据未定义比例宣布通过。 |
+| Lời thoại và dung lượng | Ước tính lời thoại khoảng 150 chữ/phút; câu ngắn khoảng 20 chữ, mỗi lượt phát biểu khoảng 50 chữ, chính văn súc tích trong khoảng 1000 chữ có thể dùng làm mục tiêu lược bớt rườm rà. Hành động và khoảng ngừng ước tính thời gian độc lập, không vì giới hạn chữ mà phá hỏng thời lượng mục tiêu hoặc tình tiết cần thiết. |
+| Nhịp độ theo giây | 3 giây mở lối vào cảm xúc, 15 giây xuất hiện biến chuyển, 45 giây hình thành kỳ vọng mạnh; có thể chuyển đổi áp dụng theo tỷ lệ "lối vào ở phần đầu — biến chuyển ở đoạn giữa — lựa chọn ở phần cuối". Không phải mọi thể loại đều bắt buộc cứ cách một số giây cố định lại phải có xung đột. |
+| Cấu trúc giai đoạn đầu | Đoạn mở màn có xung đột và mục tiêu nhân vật trước, sau đó tăng thêm áp lực từ nhiều phía, cuối cùng hiện thực hóa một vòng và đưa ra vấn đề tuyến chính lớn hơn; "mười tập đầu" ở bản cũ tương ứng với khoảng 10%–15% đầu của dự án dài, dự án ngắn không được nhồi nhét máy móc thành mười tập. |
+| Điểm ngắt trả phí | Phiên bản cũ đưa ra các vị trí ứng cử viên tại khoảng 10%/30%/50%/70%/90%; vị trí cụ thể tuân theo chiến lược phát hành đã xác nhận. Trước tiên trao phần hiện thực hóa chân thực, sau đó nâng cao kỳ vọng tuyến chính, cuối cùng để lại lựa chọn then chốt chưa ngã ngũ. |
+| Thủ pháp tạo điểm ngắt | Chênh lệch thân phận, lệch pha tình cảm, biến cố lớn của số phận, biến động dữ dội của hoàn cảnh; kiểm tra khoảnh khắc then chốt, sự thay đổi của nhân vật, sự tò mò, cường độ cao trào, với dự án tình cảm cần xem thêm giai đoạn quan hệ. Đại cảnh hoành tráng không phải là điều bắt buộc. |
+| Đoạn chạy quảng cáo | Khi thực sự có nhu cầu chạy quảng cáo, đánh dấu đoạn dài khoảng 30 giây có thể hiểu độc lập cùng xung đột và phần hiện thực hóa của nó, không yêu cầu mỗi tập phải sản xuất máy móc một "điểm bùng nổ". |
+| Tỷ trọng cảm xúc | Ngọt sủng có thể tham khảo ngọt 60/ngược nhẹ 30/bất ngờ 10, báo thù là dồn nén 40/sảng 50/hả giận 10, trọng sinh là sảng 50/kỳ vọng 30/ấm áp 20, gia đình là đồng cảm 40/tủi thân 30/hòa giải 30; chỉ hỗ trợ phán đoán tông chủ đạo, không thể lấy phần trăm thay thế cho tình tiết thực tế. |
+| Nén gọn | Phiên bản cũ có "tỷ lệ nén ≤ 40%" nhưng chưa định nghĩa tiêu chuẩn đo; cần xác nhận trước là tính theo số chữ, thời lượng hay số sự kiện rồi mới đăng ký chọn lọc, không thể căn cứ vào một tỷ lệ chưa định nghĩa để tuyên bố đạt. |
 
-旧版题材节拍选项：甜宠“绑定—拉扯—秘密—破冰—危机—关系确认”；虐恋“伤害—悔悟—修复受阻—有行动的和解”；萌宝“回归—发现关系—解开心结—联手应对—家庭重建”；战神“隐藏/受压—能力或身份兑现—解决核心危机”；重生“前次失败—带着信息重选—承担新后果—完成目标”。原故事不属于这些结构时不套用。
+Các lựa chọn nhịp điệu đề tài phiên bản cũ: ngọt sủng "ràng buộc — kéo đẩy — bí mật — phá băng — khủng hoảng — xác nhận quan hệ"; ngược luyến "tổn thương — hối ngộ — hàn gắn gặp trở ngại — hòa giải bằng hành động"; manh bảo "trở về — phát hiện quan hệ — tháo gỡ khúc mắc — chung tay ứng phó — tái thiết gia đình"; chiến thần "ẩn mình/chịu áp bức — hiện thực hóa năng lực hoặc thân phận — giải quyết khủng hoảng cốt lõi"; trọng sinh "thất bại lần trước — mang theo thông tin chọn lại — gánh chịu hậu quả mới — hoàn thành mục tiêu". Khi câu chuyện gốc không thuộc những cấu trúc này thì không áp dụng rập khuôn.
 
-## 审核方法与问题分级
+## Phương pháp kiểm duyệt và phân cấp vấn đề
 
-审核前回读本次真实成果及其前置节点，不能仅凭创作摘要自评。审核提出问题与方案，不替用户决定剧情方向；明确的漏字、错号等可按当前授权修正，故事变更遵守确认记录。
+Trước khi kiểm duyệt phải đọc lại thành phẩm thực tế lần này cùng các node tiền đề của nó, không thể chỉ tự đánh giá dựa trên tóm tắt sáng tác. Kiểm duyệt đưa ra vấn đề và phương án, không quyết định hướng đi cốt truyện thay cho người dùng; các lỗi rõ ràng như thiếu chữ, sai số hiệu có thể sửa theo quyền hạn hiện tại, việc thay đổi câu chuyện tuân theo ghi chép xác nhận.
 
-- 骨架：故事核与人物弧贯穿；实际集数等于配置；来源完整有去向；人物动机、幕末转折、信息差与结尾期待成立；反转能对照原文和预埋记录。
-- 策略：每条原则有正向做法与边界；删减与骨架一致；保留人物弧与关键记忆点；世界观渐进；没有暗改用户不许改的设定。
-- 单集：当前集范围准确；上一集状态衔接；动作、台词、时间地点、道具状态可执行；时长合理；类型方法实际落入场景；知识分析未混进正文。
-- 跨阶段：事件事实 → 骨架分配 → 策略取舍 → 剧本实现逐项相容；冲突定位到具体章、集、场、节点，不能用“整体不够好”代替证据。
+- Khung sườn: hạt nhân câu chuyện và cung phát triển nhân vật xuyên suốt; số tập thực tế bằng với cấu hình; nguồn gốc đầy đủ và có điểm đến rõ ràng; động cơ nhân vật, bước ngoặt cuối hồi, độ lệch thông tin và kỳ vọng cuối tập đều đứng vững; các cú đảo chiều có thể đối chiếu với nguyên văn và ghi chép cài cắm trước đó.
+- Chiến lược: mỗi nguyên tắc đều có cách làm tích cực và ranh giới; việc cắt giảm nhất quán với khung sườn; giữ được cung phát triển nhân vật và điểm ghi nhớ then chốt; thế giới quan triển khai tiệm tiến; không sửa ngầm các thiết lập mà người dùng không cho phép sửa.
+- Từng tập: phạm vi tập hiện tại chính xác; trạng thái tập trước được tiếp nối; hành động, lời thoại, thời gian địa điểm, trạng thái đạo cụ đều có thể thực thi; thời lượng hợp lý; phương pháp thể loại thực sự đi vào từng cảnh; phần phân tích kiến thức không bị trộn vào chính văn.
+- Liên giai đoạn: dữ kiện sự kiện → phân bổ khung sườn → chọn lọc chiến lược → hiện thực hóa kịch bản tương thích từng mục một; xung đột phải định vị chính xác đến chương, tập, cảnh, node cụ thể, không được dùng nhận xét "tổng thể chưa đủ tốt" để thay thế cho bằng chứng.
 
-| 等级 | 问题性质 | 处理 |
+| Cấp độ | Tính chất vấn đề | Xử lý |
 |---|---|---|
-| 严重 | 违背已确认意图、缺失来源范围、因果断裂、无依据改设定、反转推翻已展示事实 | 列出位置、影响与可选修法，等待用户决定 |
-| 中等 | 人物变化铺垫不足、信息释放不清、类型节奏失衡、时长不合配置 | 给可执行的局部调整方案 |
-| 轻微 | 冗余、口吻不一致、少量格式和表达问题 | 同类合并，按授权范围处理 |
+| Nghiêm trọng | Trái với ý định đã xác nhận, thiếu phạm vi nguồn gốc, đứt gãy nhân quả, sửa thiết lập không có căn cứ, đảo chiều lật đổ sự thật đã trình bày | Liệt kê vị trí, ảnh hưởng và cách sửa tùy chọn, chờ người dùng quyết định |
+| Trung bình | Bước đệm thay đổi nhân vật chưa đủ, tung thông tin chưa rõ ràng, mất cân bằng nhịp độ thể loại, thời lượng không khớp cấu hình | Đưa ra phương án điều chỉnh cục bộ có thể thực thi |
+| Nhẹ | Dư thừa, giọng điệu không nhất quán, một số ít lỗi định dạng và diễn đạt | Gộp các lỗi cùng loại, xử lý theo phạm vi được cấp quyền |
 
-报告模板：`对象与节点｜一句话总评｜严重度｜具体位置与证据｜问题｜方案｜需用户决定`。只列实际问题，已通过项不用逐条复述。可沿用 A/B/C/D：无严重且中等≤2为A、无严重且中等≤5为B、1–2严重为C、≥3严重为D；零严重但中等更多时按影响说明是否需较大修改，不机械遗漏。评级不是用户确认。
+Mẫu báo cáo: `Đối tượng và node｜Đánh giá tổng quan một câu｜Mức độ nghiêm trọng｜Vị trí cụ thể và bằng chứng｜Vấn đề｜Phương án｜Cần người dùng quyết định`. Chỉ liệt kê vấn đề thực tế, các mục đã đạt không cần nhắc lại từng mục. Có thể giữ nguyên thang A/B/C/D: không có lỗi nghiêm trọng và lỗi trung bình ≤ 2 đạt A, không có lỗi nghiêm trọng và lỗi trung bình ≤ 5 đạt B, có 1–2 lỗi nghiêm trọng đạt C, ≥ 3 lỗi nghiêm trọng đạt D; trường hợp không có lỗi nghiêm trọng nhưng có nhiều lỗi trung bình hơn thì giải trình theo mức độ ảnh hưởng xem có cần chỉnh sửa lớn hay không, không bỏ sót máy móc. Xếp hạng đánh giá không phải là sự xác nhận của người dùng.

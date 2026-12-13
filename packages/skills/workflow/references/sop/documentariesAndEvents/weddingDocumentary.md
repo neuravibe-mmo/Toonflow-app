@@ -1,141 +1,141 @@
-# 婚礼纪实
+# Phim tài liệu đám cưới
 
-交付**一天里不能再来的那几个瞬间**：现场不可控、时间线由流程决定、没有补拍机会，快剪当天就要在宴席上放。判据：新人父母看完，有没有一处让他们停下来不说话？主体是两家人的关系，最重的镜头往往不在新人身上。
+Bàn giao **những khoảnh khắc không thể quay lại trong một ngày**: hiện trường không thể kiểm soát, dòng thời gian do lịch trình quyết định, không có cơ hội quay bù, bản dựng nhanh phải phát ngay tại tiệc cưới trong ngày. Tiêu chí: khi cha mẹ cô dâu chú rể xem xong, có khoảnh khắc nào khiến họ lặng người không nói nên lời không? Chủ thể là mối quan hệ giữa hai gia đình, những khung hình đắt giá nhất thường không nằm trên người cô dâu chú rể.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：婚礼全天记录、订婚与回门、纪念日短片、当天快剪、给长辈看的完整版、暖场成长相册、恋爱回顾。
-- 不适用：婚纱照（不是视频）；企业活动 → `eventOpening.md`；单人故事 → `personalDocumentary.md`；虚构婚礼剧情 → `shortDrama/`。
-- **一句话判据：这条片里的每个瞬间都真实发生过吗？** 加入虚构剧情与表演，就不是纪实了。
+- Áp dụng: Ghi hình trọn ngày cưới, lễ đính hôn và lễ lại mặt, phim ngắn kỷ niệm ngày cưới, bản dựng nhanh (same-day edit) phát trong ngày, bản đầy đủ cho người lớn tuổi xem, album trưởng thành mở đầu tiệc, phim nhìn lại chặng đường yêu.
+- Không áp dụng: Chụp ảnh cưới (không phải video); sự kiện doanh nghiệp → `eventOpening.md`; câu chuyện cá nhân đơn lẻ → `personalDocumentary.md`; kịch bản đám cưới hư cấu → `shortDrama/`.
+- **Tiêu chí một câu: Mọi khoảnh khắc trong đoạn phim này đều đã thực sự xảy ra chứ?** Nếu đưa kịch bản hư cấu và diễn xuất vào thì không còn là phim tài liệu nữa.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc khi khởi động
 
-一次一个。
+Hỏi từng câu một.
 
-1. **当天流程几点到几点？** 要一张时间表：化妆、迎亲、仪式、敬酒、送客。
-2. **要不要当天快剪？**——要快剪，素材交付时间就得倒排。
-3. **几台机器、谁拍？**
-4. **要不要另做暖场相册或恋爱回顾？**
+1. **Lịch trình ngày hôm đó từ mấy giờ đến mấy giờ?** Xin một bảng thời gian biểu: trang điểm, rước dâu, làm lễ, mời rượu, tiễn khách.
+2. **Có cần bản dựng nhanh trong ngày không?**——Nếu có dựng nhanh, thời gian bàn giao tư liệu phải tính lùi ngược lại.
+3. **Mấy máy quay, ai quay?**
+4. **Có cần làm thêm album ảnh mở đầu tiệc hay video nhìn lại chặng đường yêu không?**
 
-"你看着办"就落：双机位、3 分钟快剪 + 15 分钟完整版，说明可推翻。
+Nếu trả lời "tùy bạn quyết định", chốt phương án: hai máy quay, bản dựng nhanh 3 phút + bản đầy đủ 15 phút, kèm ghi chú có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 版本 | 时长 | 什么时候放 | 备注 |
+| Phiên bản | Thời lượng | Phát khi nào | Ghi chú |
 |---|---|---|---|
-| 当天快剪 | 3–4 分钟 | 宴席开始前 | 超过 6 分钟台下开始说话、动筷子 |
-| 完整版 | 15–30 分钟 | 给家里人 | 按一天顺序，节奏可比快剪慢 |
-| 暖场 / 成长相册 | 3–4 分钟 | 宴席前循环 | 旧照片为主，用扫描件 |
-| 恋爱回顾 | 3–5 分钟 | 仪式前或二次场 | 需要两人各自的素材 |
+| Dựng nhanh trong ngày | 3–4 phút | Trước khi khai tiệc | Quá 6 phút khách bên dưới sẽ bắt đầu nói chuyện, gắp đũa |
+| Bản đầy đủ | 15–30 phút | Dành cho người nhà | Theo trình tự một ngày, nhịp điệu có thể chậm hơn bản dựng nhanh |
+| Mở đầu tiệc / Album trưởng thành | 3–4 phút | Phát lặp trước tiệc | Chủ yếu là ảnh cũ, dùng bản scan |
+| Nhìn lại chặng đường yêu | 3–5 phút | Trước nghi lễ hoặc tiệc tăng hai | Cần tư liệu riêng của cả hai người |
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 声音 | 同期声优先；誓言、长辈说话、笑声不许被音乐盖掉 | |
-| 字幕 | 誓言与受访全字幕；方言加注；人名称谓核对 | |
+| Âm thanh | Ưu tiên âm thanh đồng bộ hiện trường (sync sound); lời thề nguyện, lời phát biểu của bậc trưởng bối, tiếng cười không được để nhạc lấn át | |
+| Phụ đề | Phụ đề đầy đủ cho lời thề nguyện và phần phỏng vấn; chú thích tiếng địa phương; đối chiếu kỹ tên người và xưng hô | |
 
-## 四、结构
+## IV. Cấu trúc
 
-完整版 20 分钟基准，按"一天"排，不按"好看"排：
+Bản đầy đủ lấy mốc chuẩn 20 phút, sắp xếp theo "một ngày", không sắp xếp theo "cảnh đẹp":
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này cần hoàn thành điều gì |
 |---|---|---|---|
-| 序 | 0–2 分 | 0–10% | 一个物件或一个动作：戒指、信、系领带的手、母亲整理头纱；先声后人 |
-| 迎亲 | 2–6 分 | 10–30% | 门里门外两边的反应；给一个具体的人一个具体的表情 |
-| 仪式 | 6–13 分 | 30–65% | 入场、交接、誓言、交换、拥吻；誓言不剪碎，留完整一句 |
-| 宴席 | 13–17 分 | 65–85% | 敬酒、长辈说话、朋友起哄；挑一个"失控"的瞬间 |
-| 尾声 | 17–20 分 | 85–100% | 一个空镜收（椅背、花瓣、灯），加一行事实字幕：日期、地点 |
+| Mở đầu | 0–2 phút | 0–10% | Một vật kỷ niệm hoặc một hành động: nhẫn cưới, bức thư, bàn tay thắt cà vạt, mẹ chỉnh lại khăn voan; âm thanh đi trước hình ảnh |
+| Rước dâu | 2–6 phút | 10–30% | Phản ứng hai phía trong cửa và ngoài cửa; dành một biểu cảm cụ thể cho một con người cụ thể |
+| Nghi lễ | 6–13 phút | 30–65% | Tiến vào lễ đường, trao tay, thề nguyện, trao nhẫn, ôm hôn; lời thề không cắt vụn, giữ trọn vẹn một câu hoàn chỉnh |
+| Tiệc cưới | 13–17 phút | 65–85% | Mời rượu, lời dặn dò của người lớn, bạn bè trêu đùa; chọn một khoảnh khắc "vỡ òa ngoài kịch bản" |
+| Vĩ thanh | 17–20 phút | 85–100% | Kết bằng một cảnh tĩnh (B-roll lưng ghế, cánh hoa, ánh đèn), thêm một dòng phụ đề sự thật: ngày tháng, địa điểm |
 
-当天快剪 3 分 30 秒基准，素材按到手顺序剪，最后按表重排：
+Bản dựng nhanh trong ngày lấy mốc chuẩn 3 phút 30 giây, tư liệu về tới đâu dựng tới đó, cuối cùng sắp xếp lại theo bảng:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này cần hoàn thành điều gì |
 |---|---|---|---|
-| 先声 | 0–21 秒 | 0–10% | 一句誓言或一句笑声，先出声音 |
-| 三个快镜 | 21–84 秒 | 10–40% | 化妆、出门、入场，每个 15–20 秒 |
-| 情绪高点 | 84–178 秒 | 40–84.8% | 交接或拥吻，放慢，不加花字 |
-| 收尾 | 178–210 秒 | 84.8–100% | 送客、花絮、合影快切；最后 2–3 秒落一行日期地点，定格 |
+| Âm thanh mở trước | 0–21 giây | 0–10% | Một câu thề nguyện hoặc một tràng cười, cho âm thanh vang lên trước |
+| Ba nhịp cắt nhanh | 21–84 giây | 10–40% | Trang điểm, xuất phát, tiến vào lễ đường, mỗi phần 15–20 giây |
+| Cao trào cảm xúc | 84–178 giây | 40–84,8% | Khoảnh khắc trao tay hoặc ôm hôn, làm chậm nhịp, không chèn chữ màu mè |
+| Kết thúc | 178–210 giây | 84,8–100% | Tiễn khách, hậu trường, cắt nhanh ảnh chụp chung; 2–3 giây cuối hiện một dòng ngày tháng địa điểm rồi đóng khung (freeze frame) |
 
-快剪宁短勿长：宁可少一个环节，也不为凑长度放重复画面。暖场与恋爱回顾沿用完整版占比，只换素材。
+Bản dựng nhanh thà ngắn còn hơn dài: thà thiếu một khâu còn hơn ghép cảnh lặp lại cho đủ thời lượng. Video mở đầu tiệc và nhìn lại chặng đường yêu áp dụng nguyên tỷ trọng của bản đầy đủ, chỉ thay đổi nguồn tư liệu.
 
-## 五、资产清单
+## V. Danh mục tài nguyên
 
-| 资产 | 要不要 | 做板 | 说明 |
+| Tài nguyên | Có cần không | Làm bảng chuẩn (board) | Giải thích |
 |---|---|---|---|
-| 流程表 | 必须 | — | 时间、地点、负责人电话；拍摄清单挂在每段后面 |
-| 称谓与身份表 | 必须 | — | 谁是谁、怎么称呼；错一个字整片失礼 |
-| 地点主视图 | 有补拍空镜才要 | 是 | 化妆间、仪式厅、宴会厅 |
-| 人物 | 必须 | **不做板** | 真人只实拍，不进生成池 |
-| 旧照片与旧视频 | 暖场要 | 否 | 提前两周扫描 |
-| 双备份 | 必须 | — | 两份不同设备，格式能被现场播放器识别 |
+| Bảng lịch trình | Bắt buộc | — | Thời gian, địa điểm, số điện thoại người phụ trách; danh sách cảnh quay gắn sau từng phân đoạn |
+| Bảng xưng hô và vai vế | Bắt buộc | — | Ai là ai, xưng hô thế nào; sai một chữ là thất lễ cả bộ phim |
+| Ảnh tổng quan địa điểm | Chỉ cần khi có B-roll quay bù | Có | Phòng trang điểm, sảnh làm lễ, sảnh tiệc |
+| Nhân vật | Bắt buộc | **Không làm bảng chuẩn** | Người thật chỉ quay thực tế, không đưa vào kho tạo sinh AI |
+| Ảnh cũ và video cũ | Cần cho mở đầu tiệc | Không | Scan trước hai tuần |
+| Sao lưu kép | Bắt buộc | — | Hai bản trên hai thiết bị khác nhau, định dạng được đầu phát tại hiện trường nhận diện |
 
-**不做证明性画面**：结婚证、户口本、戒指内刻字、宾客名单用真实素材或不做。生成只补没拍到的空镜，并标"情景再现"。
+**Không tạo hình ảnh mang tính chứng minh**: giấy đăng ký kết hôn, sổ hộ khẩu, chữ khắc trong lòng nhẫn, danh sách khách mời phải dùng tư liệu thật hoặc bỏ qua. Tạo sinh AI chỉ dùng để bù những cảnh trung gian chưa quay được và phải ghi nhãn "Tái hiện bối cảnh".
 
-## 六、方法论调用
+## VI. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho thể loại này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 五、六 | 不写剧本，写"流程表 + 拍摄清单 + 问题清单"；"必须拍到"的 8 个镜头单独列一页 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 三（场景） | 只为补拍空镜做地点主视图；人物不做板 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 七；[光与色](../../methods/lightingAndColor.md) 七；[提示词写法](../../methods/promptWriting.md) 一 | 补空镜只写场景、空间、开场状态、光、声音，不写角色与表演；一场婚礼一种色温 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 主体是拍摄与剪辑：双机位对齐、同期声挑句、快剪先出 |
-| S6 | [声音](../../methods/sound.md) 二、九 | 誓言与长辈说话用原声，音乐压在下面让话出来；誓言段拉掉音乐 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) V, VI | Không viết kịch bản thoại, viết "Bảng lịch trình + Danh sách cảnh quay + Danh sách câu hỏi"; 8 cảnh "bắt buộc phải quay được" liệt kê riêng thành một trang |
+| S2–S3 | [Thiết kế tài nguyên](../../methods/assetDesign.md) III (Bối cảnh) | Chỉ làm ảnh tổng quan địa điểm khi cần bù B-roll; nhân vật không làm bảng chuẩn |
+| S4 | [Thiết kế góc quay](../../methods/shotDesign.md) VII; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) VII; [Cách viết Prompt](../../methods/promptWriting.md) I | Cảnh bù B-roll chỉ mô tả bối cảnh, không gian, trạng thái mở đầu, ánh sáng, âm thanh, không viết nhân vật và diễn xuất; một đám cưới giữ một nhiệt độ màu |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Trọng tâm là quay và dựng: đồng bộ hai máy quay, lọc câu từ âm thanh hiện trường, xuất bản dựng nhanh trước |
+| S6 | [Âm thanh](../../methods/sound.md) II, IX | Lời thề nguyện và lời người lớn dùng âm thanh gốc, nén nhạc nền xuống dưới để giọng nói nổi lên; đoạn thề nguyện tắt hẳn nhạc |
 
-本类目用不上：故事与剧作、表演与动作、分段与装配。
+Không dùng tới ở thể loại này: cốt truyện và biên kịch, diễn xuất và hành động, phân đoạn và lắp ráp.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Thể loại này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定版本与时间倒排表 | 规格表 |
-| S1 | 流程表 + 拍摄清单 + 问题清单 | 三张表 |
-| S2 | 机位、电池卡、旧素材、音乐；当天按清单点一遍再出门 | 盘点表 |
-| S3 | 补空镜需要的地点主视图（可空） | — |
-| S4 | 补拍空镜提示词，每条标"情景再现"（可空） | 补镜清单 |
-| S5 | 仪式结束即拷卡，边拷边剪快剪；之后剪完整版 | 快剪 + 完整版 |
-| S6 | 原声、音乐、方言字幕过一遍母语者 | 混音 |
-| S7 | 新人与父母看片；称谓逐项过；现场播放备份包 | 各版本 + 备份包 |
+| S0 | Chốt phiên bản và bảng tính lùi thời gian | Bảng quy cách |
+| S1 | Bảng lịch trình + Danh sách cảnh quay + Danh sách câu hỏi | Ba bảng biểu |
+| S2 | Kiểm tra máy quay, pin thẻ nhớ, tư liệu cũ, nhạc; ngày cưới đối chiếu từng mục theo danh sách trước khi xuất phát | Bảng kiểm kê |
+| S3 | Ảnh tổng quan địa điểm cần thiết cho cảnh bù B-roll (có thể trống) | — |
+| S4 | Prompt cho B-roll quay bù, mỗi mục ghi nhãn "Tái hiện bối cảnh" (có thể trống) | Danh sách cảnh bổ sung |
+| S5 | Kết thúc nghi lễ lập tức chép thẻ, vừa chép vừa dựng nhanh; sau đó dựng bản đầy đủ | Bản dựng nhanh + Bản đầy đủ |
+| S6 | Âm thanh gốc, nhạc, phụ đề tiếng địa phương qua một lượt kiểm duyệt của người bản xứ | Bản mix âm thanh |
+| S7 | Cô dâu chú rể và cha mẹ xem phim; kiểm tra từng mục xưng hô; gói sao lưu phát tại hiện trường | Các phiên bản + Gói sao lưu |
 
-## 八、验收清单
+## VIII. Danh sách kiểm tra nghiệm thu
 
-- [ ] 前 30 秒有一个具体的人在做一件具体的事
-- [ ] 誓言段至少保留一句完整原话，没被音乐盖掉
-- [ ] 有一个镜头拍的是父母
-- [ ] 全片有一处让人停下来的静默
-- [ ] 时长按版本表
-- [ ] 称谓逐条核对无误
-- [ ] 现场包：两份备份，提前在播放设备上完整试放
+- [ ] 30 giây đầu tiên có một con người cụ thể đang làm một việc cụ thể
+- [ ] Đoạn thề nguyện giữ lại ít nhất một câu nguyên văn hoàn chỉnh, không bị nhạc lấn át
+- [ ] Có ít nhất một khung hình quay cha mẹ
+- [ ] Toàn phim có một khoảng lặng khiến người xem dừng lại suy ngẫm
+- [ ] Thời lượng đúng theo bảng phiên bản
+- [ ] Tên gọi và xưng hô được đối chiếu từng mục không sai sót
+- [ ] Gói phát hiện trường: hai bản sao lưu, đã phát thử trọn vẹn trước trên thiết bị trình chiếu
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 像流程录像 | 按环节平均分配时长 | 按情绪重排：仪式与父母段加长，敬酒压缩 |
-| 快剪赶不出来 | 素材交付晚于宴席 | 倒排：仪式结束即拷卡，边拷边剪 |
-| 音乐盖住誓言 | 全程铺满配乐 | 誓言段拉掉音乐 |
-| 片子只有新人 | 机位都对着舞台 | 补父母、伴郎伴娘、宾客的反应镜 |
-| 长辈称谓错 | 没做身份表 | 建表让新人过一遍再上字幕 |
-| 新娘的脸被 LED 屏映得发红 | 屏幕光打到人身上 | 机位避开 LED 直射，白平衡按人脸定 |
-| 誓言被宾客的说话声盖住 | 只用了相机机头录音 | 新人身上别领夹麦，誓言单独收一轨 |
+| Trông như video ghi lại trình tự sự kiện | Chia đều thời lượng cho từng khâu | Sắp xếp lại theo cảm xúc: kéo dài đoạn nghi lễ và cha mẹ, nén ngắn đoạn mời rượu |
+| Không kịp ra bản dựng nhanh | Tư liệu giao muộn hơn giờ khai tiệc | Tính lùi thời gian: vừa xong nghi lễ là chép thẻ ngay, vừa chép vừa dựng |
+| Nhạc lấn át lời thề nguyện | Trải nhạc nền suốt cả phim | Tắt hẳn nhạc ở đoạn thề nguyện |
+| Phim chỉ toàn cô dâu chú rể | Các máy quay đều chĩa lên sân khấu | Quay bổ sung phản ứng của cha mẹ, phù dâu phù rể, khách mời |
+| Sai vai vế xưng hô của người lớn | Không lập bảng danh tính | Lập bảng để cô dâu chú rể duyệt qua một lượt rồi mới làm phụ đề |
+| Mặt cô dâu bị màn hình LED hắt ánh đỏ | Ánh sáng màn hình chiếu thẳng vào mặt người | Góc máy tránh ánh chiếu trực tiếp từ màn hình LED, cân bằng trắng (white balance) chỉnh theo sắc da mặt người |
+| Lời thề bị tiếng nói chuyện của khách mời át mất | Chỉ thu bằng micro gắn trên máy quay | Gắn micro cài áo lên người cô dâu chú rể, thu riêng một track cho lời thề |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định, nội dung dự án viết theo thực tế.
 
-- 需求："朋友下个月结婚，想要宴席开始前放一段当天的快剪。"
-- 落值：双机位；3 分 30 秒快剪 + 15 分钟完整版；仪式 10:30–11:15，宴席 12:00 开始。
-- 倒排时间：11:15 仪式结束立刻拷卡 → 11:20–11:50 剪快剪 → 11:55 交给现场播放，已提前一天在宴会厅设备上试放过。
+- Yêu cầu: "Tháng sau bạn tôi cưới, muốn phát một đoạn dựng nhanh trong ngày trước giờ khai tiệc."
+- Chốt phương án: hai máy quay; bản dựng nhanh 3 phút 30 giây + bản đầy đủ 15 phút; nghi lễ 10:30–11:15, tiệc bắt đầu lúc 12:00.
+- Tính lùi thời gian: 11:15 kết thúc nghi lễ lập tức chép thẻ → 11:20–11:50 dựng nhanh → 11:55 giao cho bộ phận phát hình tại hiện trường, đã thử phát trước một ngày trên thiết bị của sảnh tiệc.
 
-必须拍到的 8 个镜头（S1 的产物）：
-1. 母亲给新娘整理头纱的手
-2. 新郎父亲在门外等待的背影
-3. 交接时新娘父亲松手的那一秒
-4. 誓言里完整的一句
-5. 交换戒指的两只手
-6. 双方父母第一次同框
-7. 一个宾客笑出眼泪
-8. 送客后空下来的椅子
+8 cảnh bắt buộc phải quay được (sản phẩm của S1):
+1. Bàn tay mẹ chỉnh lại khăn voan cho cô dâu
+2. Bóng lưng cha chú rể đứng đợi ngoài cửa
+3. Khoảnh khắc cha cô dâu buông tay lúc trao dâu
+4. Một câu hoàn chỉnh trong lời thề nguyện
+5. Hai bàn tay lúc trao nhẫn
+6. Cha mẹ hai bên lần đầu đứng chung một khung hình
+7. Một vị khách cười đến rơi nước mắt
+8. Những chiếc ghế trống sau khi tiễn khách
 
-快剪落地：0–21 秒先出誓言里那一句的声音，再出画面；21–84 秒化妆、出门、入场各 20 秒左右；84–178 秒交接与拥吻，放慢，不加花字；178–210 秒送客、合影快切，最后 3 秒落"2026.12.20 某酒店"并定格。
+Triển khai bản dựng nhanh: 0–21 giây cho tiếng của một câu trong lời thề vang lên trước rồi mới hiện hình; 21–84 giây trang điểm, xuất phát, tiến vào lễ đường mỗi phần khoảng 20 giây; 84–178 giây trao tay và ôm hôn, làm chậm nhịp, không chèn chữ màu mè; 178–210 giây cắt nhanh tiễn khách, chụp ảnh kỷ niệm, 3 giây cuối hiện dòng "2026.12.20 Khách sạn X" rồi đóng khung tĩnh.
 
-最容易错的一处：机位都对着舞台，父母的反应一个没拍到。第二机位全程跟着双方父母。
+Chỗ dễ sai nhất: các máy quay đều hướng về sân khấu, không quay được phản ứng nào của cha mẹ. Máy quay thứ hai phải bám theo cha mẹ hai bên suốt buổi.

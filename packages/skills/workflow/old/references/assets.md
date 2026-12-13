@@ -1,91 +1,91 @@
-# 角色、场景与道具资产
+# Tài nguyên Nhân vật, Bối cảnh và Đạo cụ
 
-> **Seedance 使用边界：** 本文件不是 Seedance 分段/提示词规则。进入主 `SKILL.md` PART A 后，只有 A1.2/A4 明确需要补真实参考资产或必要设计提案时才按需读取本文件；只用于资产外观/结构/空间/材质，不得从本文件派生第二套时长、镜头、表演、运镜、连续性或模板规则。
+> **Ranh giới sử dụng Seedance:** Tài liệu này không phải là quy tắc phân đoạn / Prompt của Seedance. Sau khi vào `SKILL.md` chính PART A, chỉ đọc tài liệu này khi A1.2/A4 thực sự cần bổ sung tài nguyên tham chiếu thật hoặc đề xuất thiết kế cần thiết; chỉ dùng cho ngoại hình / cấu trúc / không gian / chất liệu của tài nguyên, không được suy diễn từ tài liệu này ra bộ quy tắc thứ hai về thời lượng, cảnh quay, diễn xuất, chuyển động máy, tính liên tục hoặc khuôn mẫu.
 
-在盘点本次剧本所需资产、单独设计资产或准备可复用视觉素材时读取。用户已授权同轮交剧本与资产方案时，可从剧本草案提取清单和设计提案，标明待确认；剧情制作中的正式资产依据已确认版本。独立资产任务以用户确认的设计需求及已有素材为依据，不要求剧本或场次；下面的出处和状态只填写本次实际需要的内容。剧本范围与改编方法见[故事与剧本](sourceAndScript.md)，节点配置和生成执行见[画布执行](canvasExecution.md)。
-资产固定身份、空间和物件；表演、运镜与对白写入视频提示词。先复用符合当前设定的已确认素材，再补真实缺项。
+Đọc khi kiểm kê tài nguyên cần thiết cho kịch bản lần này, thiết kế tài nguyên riêng lẻ hoặc chuẩn bị tư liệu hình ảnh có thể tái sử dụng. Khi người dùng đã phê duyệt việc nộp cả kịch bản và phương án tài nguyên trong cùng một lượt, có thể trích xuất danh sách và đề xuất thiết kế từ bản nháp kịch bản, ghi rõ trạng thái chờ xác nhận; tài nguyên chính thức trong sản xuất cốt truyện căn cứ theo phiên bản đã xác nhận. Nhiệm vụ tài nguyên độc lập căn cứ theo nhu cầu thiết kế đã được người dùng xác nhận và tư liệu hiện có, không yêu cầu phải có kịch bản hay phân cảnh; phần xuất xứ và trạng thái bên dưới chỉ điền nội dung thực sự cần cho lần này. Phạm vi kịch bản và phương pháp chuyển thể xem [Cốt truyện và kịch bản](sourceAndScript.md), cấu hình node và thực thi tạo sinh xem [Thực thi trên Canvas](canvasExecution.md).
+Tài nguyên cố định danh tính, không gian và đồ vật; diễn xuất, chuyển động máy và lời thoại viết vào Prompt video. Ưu tiên tái sử dụng tư liệu đã xác nhận phù hợp với thiết lập hiện tại, sau đó mới bổ sung phần thực sự còn thiếu.
 
-需要设计或修订外观、空间、道具和变体时读取[视觉设计方法](methods/visualDesign.md)，按剧情事实、行动约束和识别需求推导，再写进资产条目与提示词。需要定画风、配色、材质或灯光时读取[色彩与用光](methods/colorAndLight.md)，区分资产本色、场景受光和片段调色；已有适用素材只复用，不重新展开设计。
+Khi cần thiết kế hoặc chỉnh sửa ngoại hình, không gian, đạo cụ và biến thể, đọc [Phương pháp thiết kế thị giác](methods/visualDesign.md), suy luận từ dữ kiện cốt truyện, ràng buộc hành động và nhu cầu nhận diện, rồi mới ghi vào mục tài nguyên và Prompt. Khi cần định phong cách hình ảnh, phối màu, chất liệu hoặc ánh sáng, đọc [Màu sắc và ánh sáng](methods/colorAndLight.md), phân biệt màu gốc của tài nguyên, ánh sáng nhận được của bối cảnh và chỉnh màu đoạn phim; tư liệu hiện có phù hợp chỉ tái sử dụng, không triển khai thiết kế lại.
 
-## 按制作范围提取需求
+## Trích xuất nhu cầu theo phạm vi sản xuất
 
-- 剧情制作完整读取本次约定的一集、一场或其他范围，以及理解连续性必需的上下文；独立设计读取本次设计需求。不要求先另写策划、大纲或完整人物小传。
-- 按场次盘点角色、场景、关键道具和持续状态，合并同一身份的别名，记录出处及适用范围；不能只为首个视频准备资产便称全片齐备。
-- 剧情制作中的独立资产应实际入画或参与可见行动，并需要复用或单独引用。对白提及的人物、偶发装饰、纯声音角色不自动生成肖像或道具图。
-- 角色记录物种、年龄或生长阶段、轮廓、识别特征与必要服装；场景记录空间锚点、通道、时间和环境状态；道具记录形制、材质、尺寸关系、持有者与状态。
-- 换装、变身、持续伤势、道具破损等影响跨段识别的变化建立必要变体；瞬时表情、转身、局部特写不单独建资产。
-- 未提供的外观可作为设计提案，不能说成原文或参考图已有事实。关键身份、数量或剧情功能有冲突时，只澄清受影响项。
-- 真实可读且适用的旧图直接复用，不为统一版式重做。名称、提示词、占位路径和风格参考均不能冒充已存在的具体资产。
+- Sản xuất cốt truyện cần đọc trọn vẹn một tập, một cảnh hoặc phạm vi khác đã thỏa thuận lần này, cùng với ngữ cảnh bắt buộc để hiểu tính liên tục; thiết kế độc lập đọc nhu cầu thiết kế lần này. Không yêu cầu phải viết riêng bản kế hoạch, đề cương hay tiểu sử nhân vật đầy đủ trước.
+- Kiểm kê theo phân cảnh các nhân vật, bối cảnh, đạo cụ then chốt và trạng thái kéo dài, gộp các tên gọi khác của cùng một danh tính, ghi rõ xuất xứ và phạm vi áp dụng; không thể chỉ chuẩn bị tài nguyên cho video đầu tiên rồi báo cả phim đã đủ.
+- Tài nguyên độc lập trong sản xuất cốt truyện phải thực sự xuất hiện trong khung hình hoặc tham gia hành động nhìn thấy được, và cần tái sử dụng hoặc tham chiếu riêng. Nhân vật chỉ được nhắc trong lời thoại, vật trang trí ngẫu nhiên, nhân vật chỉ có giọng nói không tự động tạo ảnh chân dung hay ảnh đạo cụ.
+- Nhân vật ghi chép loài, độ tuổi hoặc giai đoạn phát triển, đường nét dáng (silhouette), đặc điểm nhận diện và trang phục cần thiết; bối cảnh ghi chép điểm neo không gian, lối đi, thời điểm và trạng thái môi trường; đạo cụ ghi chép hình dáng quy cách, chất liệu, tương quan kích thước, người sở hữu và trạng thái.
+- Các thay đổi ảnh hưởng đến nhận diện xuyên đoạn như đổi trang phục, biến hình, vết thương kéo dài, đạo cụ hư hỏng cần lập biến thể cần thiết; biểu cảm thoáng qua, xoay người, cận cảnh cục bộ không tách thành tài nguyên riêng.
+- Ngoại hình chưa được cung cấp có thể đưa làm đề xuất thiết kế, không được nói thành sự thật đã có trong nguyên tác hoặc ảnh tham chiếu. Khi danh tính then chốt, số lượng hoặc chức năng cốt truyện có xung đột, chỉ làm rõ các mục bị ảnh hưởng.
+- Ảnh cũ đọc được thực tế và phù hợp thì tái sử dụng trực tiếp, không làm lại chỉ để đồng bộ bố cục. Tên gọi, Prompt, đường dẫn giữ chỗ (placeholder) và tham chiếu phong cách đều không được giả làm tài nguyên cụ thể đã tồn tại.
 
-资产表可并入现有制作文档，不另造一套重复正文：
+Bảng tài nguyên có thể gộp vào tài liệu sản xuất hiện có, không tạo thêm một bộ văn bản trùng lặp:
 
-| 资产标识与名称 | 类型与状态 | 剧本或设计需求出处及使用范围 | 外观或结构锚点 | 已有节点与真实文件 | 本次处理 | 状态 |
+| Mã định danh và tên tài nguyên | Loại và trạng thái | Xuất xứ kịch bản hoặc nhu cầu thiết kế và phạm vi sử dụng | Điểm neo ngoại hình hoặc cấu trúc | Node hiện có và tệp thực tế | Xử lý lần này | Trạng thái |
 | --- | --- | --- | --- | --- | --- | --- |
-| {稳定标识、名称} | {角色／场景／道具，基础态或变体} | {场次、事件、片段或指定设计用途} | {保持项及允许变化} | {实际位置；缺失写缺失} | {复用／补图／变体} | {待设计／待生成／生成中／待验收／已采用} |
+| {Mã định danh ổn định, tên} | {Nhân vật / Bối cảnh / Đạo cụ, trạng thái cơ sở hoặc biến thể} | {Phân cảnh, sự kiện, đoạn hoặc mục đích thiết kế chỉ định} | {Hạng mục giữ nguyên và thay đổi cho phép} | {Vị trí thực tế; nếu thiếu ghi là thiếu} | {Tái sử dụng / Bổ sung ảnh / Biến thể} | {Chờ thiết kế / Chờ tạo / Đang tạo / Chờ nghiệm thu / Đã nghiệm thu} |
 
-## 角色：特写与完整三视图
+## Nhân vật: Cận cảnh và ba góc nhìn đầy đủ
 
-新建角色默认用一张参考板，横向排列**头部特写、正面全身、右侧 90° 全身、背面全身**。四个视角描述同一身份、同一状态，不是四个角色。
+Mặc định nhân vật tạo mới dùng một bảng tham chiếu (reference sheet), sắp xếp theo chiều ngang gồm **cận cảnh đầu, toàn thân chính diện, toàn thân cạnh phải 90°, toàn thân mặt sau**. Bốn góc nhìn mô tả cùng một danh tính, cùng một trạng thái, không phải bốn nhân vật.
 
-- 特写保留完整头部至锁骨附近；三个全身视角保留头顶、身体、四肢及脚部，不能裁头、截身或切脚。
-- 全身视角比例一致，特写可放大；身份、体型、发型、服装、配色和携带物一致，视图互不遮挡。
-- 使用自然静态姿态、中性表情与符合画风的简洁背景；不混入剧情场景、动作过程、其他角色或标注。
-- 动物按其既定身体结构和自然姿态适配；无腿、无翼或特殊生长阶段不因套模板长出额外器官。群体的外观样本数量与剧情出场数量分别记录。
-- 用户指定的版式及适用旧图继续保留。变体使用实际基础图，只改变有依据的部位、服装或物件，保留未变项。
-
-```text
-{已确认风格}角色参考板，同一角色为{名称、身份或物种、年龄或生长阶段}。
-外观锚点：{轮廓、体型、头部特征、表皮或毛发、配色、服装及必要识别物}。
-同一画面横向排列：头部特写、正面完整全身、右侧90°完整全身、背面完整全身。
-各视角身份与状态一致，全身尺度一致，完整保留{适用身体结构}，不裁切、不重叠。
-{自然静态姿态}，中性表情，{符合风格的简洁背景与光照或平涂方式}。
-{有真实参考才填写：使用 {{ref N}} 的某身份与状态，仅改变哪些已确认内容，保留哪些部分。}
-保留已确认服装、徽记等必要文字或图案；无剧情场景、额外角色、动作过程、无关说明字、水印或尺寸标注。
-```
-
-## 场景：可复用的空间主视图
-
-- 默认一张能说明场地的主视图，交代前中后层次、主要出入口、通道及稳定建筑或地形；保留人物行动所需空间。
-- 同一地点内，只有结构不同且独立承载剧情的空间才另拆资产。时间、天气或破坏状态改变时按实际需要补变体，不穷举方向。
-- 独立场景图不夹带人物、人影或故事动物；后续视频用角色参考加入主体，不把场景做成灰底物件展示。
-- 空间表达服从画风；扁平色块不必强加写实景深和复杂阴影。需要环视板时再采用用户确认的布局。
+- Cận cảnh giữ trọn vẹn phần đầu đến gần xương quai xanh; ba góc nhìn toàn thân giữ trọn đỉnh đầu, thân mình, tứ chi và bàn chân, không được cắt mất đầu, cắt ngang thân hoặc cụt chân.
+- Tỷ lệ các góc nhìn toàn thân đồng nhất, cận cảnh có thể phóng to; danh tính, vóc dáng, kiểu tóc, trang phục, phối màu và vật mang theo đồng nhất, các góc nhìn không che khuất lẫn nhau.
+- Sử dụng tư thế tĩnh tự nhiên, biểu cảm trung tính và nền đơn giản phù hợp phong cách; không lẫn bối cảnh cốt truyện, quá trình hành động, nhân vật khác hoặc chữ chú thích.
+- Động vật điều chỉnh thích ứng theo cấu trúc cơ thể và tư thế tự nhiên vốn có; trường hợp không chân, không cánh hoặc giai đoạn phát triển đặc biệt không được vì áp khuôn mẫu mà mọc thêm bộ phận thừa. Số lượng mẫu ngoại hình của quần thể và số lượng xuất hiện trong cốt truyện được ghi chép riêng.
+- Bố cục do người dùng chỉ định và ảnh cũ phù hợp tiếp tục được giữ nguyên. Biến thể sử dụng ảnh cơ sở thực tế, chỉ thay đổi bộ phận, trang phục hoặc đồ vật có căn cứ, giữ nguyên các phần không đổi.
 
 ```text
-{已确认风格}场景主视图：{场景名、室内外、地理或建筑类型、时段与天气}。
-前景{进入空间的元素}；中景{主要活动区与固定物件}；后景{边界及远处结构}。
-空间关系：{出入口、通道、稳定地标及必要的相对位置}，保留{剧情所需活动空间}。
-材质与视觉：{材质、配色及符合风格的光照或平涂方式}。
-单画面主视图，{观察高度和方向}，结构清楚；无人物、人影、故事动物、剧情动作或标注。
-{有真实参考才填写：使用 {{ref N}} 保持哪些布局和材质，仅改变哪个时段、状态或视角。}
+Bảng tham chiếu nhân vật {Phong cách đã xác nhận}, cùng một nhân vật là {Tên, danh tính hoặc loài, độ tuổi hoặc giai đoạn phát triển}.
+Điểm neo ngoại hình: {Đường nét dáng, vóc dáng, đặc điểm vùng đầu, da hoặc lông, phối màu, trang phục và vật nhận diện cần thiết}.
+Cùng một khung hình sắp xếp theo chiều ngang: cận cảnh đầu, toàn thân đầy đủ chính diện, toàn thân đầy đủ cạnh phải 90°, toàn thân đầy đủ mặt sau.
+Các góc nhìn đồng nhất về danh tính và trạng thái, tỷ lệ toàn thân đồng nhất, giữ trọn vẹn {Cấu trúc cơ thể áp dụng}, không cắt xén, không chồng lấn.
+{Tư thế tĩnh tự nhiên}, biểu cảm trung tính, {Nền đơn giản và cách chiếu sáng hoặc tô mảng phẳng phù hợp phong cách}.
+{Chỉ điền khi có tham chiếu thật: sử dụng danh tính và trạng thái nào của {{ref N}}, chỉ thay đổi những nội dung đã xác nhận nào, giữ nguyên những phần nào.}
+Giữ nguyên chữ hoặc hoa văn cần thiết như trang phục, huy hiệu đã xác nhận; không có bối cảnh cốt truyện, nhân vật phụ thêm, quá trình hành động, chữ giải thích không liên quan, watermark hoặc ghi chú kích thước.
 ```
 
-## 道具：按识别需要展示结构
+## Bối cảnh: Góc nhìn chính không gian có thể tái sử dụng
 
-- 只为剧情关键且现有资产无法完整覆盖的物件补图；普通装饰不逐件拆出，衣饰优先作为角色外观的一部分处理。
-- 新建道具默认采用当前 Toonflow 的一张 2×2 参考板：正面、右侧90°、背面、局部细节。已确认且能覆盖本次用途的独立静物图可直接复用；用户选择单图时沿用，不为版式补无用途图片。
-- 多视图始终为同一个物件，各视角结构、材质、尺寸关系和状态一致；局部特写只放大真实存在的结构。
-- 道具独立摆放，不附带人物、手臂或握持姿态。已有文字、符号或图案按剧情保留，不添加无关说明字或水印。
+- Mặc định một ảnh góc nhìn chính (master view) thể hiện rõ mặt bằng địa điểm, làm rõ các lớp tiền cảnh – trung cảnh – hậu cảnh, cửa ra vào chính, lối đi và công trình hoặc địa hình cố định; chừa đủ không gian cần thiết cho nhân vật hoạt động.
+- Trong cùng một địa điểm, chỉ những không gian có cấu trúc khác nhau và gánh vác cốt truyện độc lập mới tách thành tài nguyên riêng. Khi thời gian, thời tiết hoặc trạng thái hư hại thay đổi thì bổ sung biến thể theo nhu cầu thực tế, không liệt kê cạn kiệt mọi hướng.
+- Ảnh bối cảnh độc lập không kẹp theo nhân vật, bóng người hay động vật của cốt truyện; các video sau dùng tham chiếu nhân vật để đưa chủ thể vào, không biến bối cảnh thành ảnh trưng bày vật thể trên nền xám.
+- Cách thể hiện không gian tuân theo phong cách hình ảnh; mảng màu phẳng không nhất thiết phải ép thêm độ sâu trường ảnh (DOF) tả thực và bóng đổ phức tạp. Khi cần bảng nhìn vòng 360° (turnaround) mới dùng bố cục đã được người dùng xác nhận.
 
 ```text
-{已确认风格}道具资产，唯一物件为{名称、形制、用途、材质、配色、尺寸关系与状态}。
-关键结构：{功能部件、装饰、影响剧情识别的细节}。
-展示方式：{默认2×2：左上正面、右上右侧90°、左下背面、右下局部细节；用户另有已确认版式时替换本项}。
-各视角同一结构和状态，完整展示、不裁切，{符合画风的简洁背景与光照}。
-{有真实参考才填写：使用 {{ref N}} 保持哪些结构，仅改变哪个已确认状态。}
-无人物、手部、额外物件和剧情背景；{需要保留的实际文字或图案}，无无关标注或水印。
+Góc nhìn chính bối cảnh {Phong cách đã xác nhận}: {Tên bối cảnh, trong nhà hay ngoài trời, loại hình địa lý hoặc kiến trúc, thời điểm và thời tiết}.
+Tiền cảnh {Yếu tố dẫn vào không gian}; trung cảnh {Khu vực hoạt động chính và đồ vật cố định}; hậu cảnh {Ranh giới và cấu trúc phía xa}.
+Quan hệ không gian: {Cửa ra vào, lối đi, mốc địa điểm cố định và vị trí tương đối cần thiết}, chừa lại {Không gian hoạt động cần cho cốt truyện}.
+Chất liệu và thị giác: {Chất liệu, phối màu và cách chiếu sáng hoặc tô mảng phẳng phù hợp phong cách}.
+Góc nhìn chính một khung hình, {Độ cao và hướng quan sát}, cấu trúc rõ ràng; không có nhân vật, bóng người, động vật cốt truyện, hành động cốt truyện hoặc chữ chú thích.
+{Chỉ điền khi có tham chiếu thật: sử dụng {{ref N}} giữ nguyên bố cục và chất liệu nào, chỉ thay đổi thời điểm, trạng thái hoặc góc nhìn nào.}
 ```
 
-## 声音角色与视觉状态
+## Đạo cụ: Trình bày cấu trúc theo nhu cầu nhận diện
 
-仅以 OS、VO 或画外对白出现的角色保留声音身份、台词出处与声线描述，不为其生成无用途肖像。声线可用音区、音色、语速、口音和表达习惯描述，跨段沿用。
-当前视频模型支持原生声音时，可直接使用已确认的文字声线；真实音频只在确有素材且能力支持时作为声音参考，不假造引用，也不把取得外部音色样本设为前置。
-视觉资产变化不自动改变声音身份。持续变体记录“原状态 → 触发事件 → 新状态 → 适用场次”，保留旧状态供此前片段使用。
+- Chỉ bổ sung ảnh cho những đồ vật then chốt với cốt truyện mà tài nguyên hiện có không thể bao quát trọn vẹn; vật trang trí thông thường không tách lẻ từng món, trang sức quần áo ưu tiên xử lý như một phần ngoại hình nhân vật.
+- Mặc định đạo cụ tạo mới dùng một bảng tham chiếu 2×2 của Toonflow hiện tại: chính diện, cạnh phải 90°, mặt sau, chi tiết cục bộ. Ảnh tĩnh vật độc lập đã xác nhận và đáp ứng được mục đích sử dụng lần này có thể tái sử dụng trực tiếp; khi người dùng chọn ảnh đơn thì giữ nguyên, không tạo thêm ảnh vô ích chỉ cho đủ bố cục.
+- Nhiều góc nhìn luôn là cùng một đồ vật, cấu trúc, chất liệu, tương quan kích thước và trạng thái ở các góc nhìn đồng nhất; ảnh cận cảnh cục bộ chỉ phóng to cấu trúc thực sự tồn tại.
+- Đạo cụ đặt độc lập, không kèm nhân vật, cánh tay hay tư thế cầm nắm. Chữ viết, ký hiệu hoặc hoa văn có sẵn giữ nguyên theo cốt truyện, không thêm chữ giải thích thừa hoặc watermark.
 
-## 准备生成与验收
+```text
+Tài nguyên đạo cụ {Phong cách đã xác nhận}, đồ vật duy nhất là {Tên, hình dáng quy cách, công dụng, chất liệu, phối màu, tương quan kích thước và trạng thái}.
+Cấu trúc then chốt: {Bộ phận chức năng, trang trí, chi tiết ảnh hưởng đến nhận diện cốt truyện}.
+Cách trình bày: {Mặc định 2×2: trên-trái chính diện, trên-phải cạnh phải 90°, dưới-trái mặt sau, dưới-phải chi tiết cục bộ; thay thế mục này khi người dùng có bố cục khác đã xác nhận}.
+Các góc nhìn đồng nhất cấu trúc và trạng thái, hiển thị trọn vẹn, không cắt xén, {Nền đơn giản và ánh sáng phù hợp phong cách}.
+{Chỉ điền khi có tham chiếu thật: sử dụng {{ref N}} giữ nguyên cấu trúc nào, chỉ thay đổi trạng thái đã xác nhận nào.}
+Không có nhân vật, bàn tay, đồ vật thừa và bối cảnh cốt truyện; {Chữ viết hoặc hoa văn thực tế cần giữ lại}, không có chú thích thừa hoặc watermark.
+```
 
-- 先交可查看的全量清单与设计，按用户授权制作缺项；提示词准备完成与实际生成分开登记，生成授权依[画布执行](canvasExecution.md)统一处理。
-- 由实际 `node:getConfig` 能力选择模型、比例、分辨率和参考模式；横排参考板要能容纳完整身体，参数与文字布局一致，不绑定某个型号或固定画幅。
-- 真实素材接入后核对引用编号与用途。变体缺少所需基础图时标明待补参考，不假装完成图生图；可继续已授权的文字工作。
-- 检查身份、结构、完整身体、视图顺序、持续状态、空间布局、是否夹带主体及文件可读性；展示实际图和问题，按用户结果决定登记采用。
-- 视频只引用资产的身份、空间和结构，不复现参考板背景、网格或视图数量；剧情人数与物件数量由剧本决定。
-- 已采用素材与候选分开，变更只影响实际使用它的片段，版本和交付按[状态与交付](stateAndDelivery.md)记录。
+## Nhân vật âm thanh và trạng thái thị giác
+
+Nhân vật chỉ xuất hiện dưới dạng OS, VO hoặc lời thoại ngoài khung hình giữ lại danh tính âm thanh, xuất xứ lời thoại và mô tả chất giọng, không tạo ảnh chân dung vô ích cho họ. Chất giọng có thể mô tả bằng âm vực, âm sắc, tốc độ nói, giọng vùng miền và thói quen diễn đạt, duy trì xuyên suốt các đoạn.
+Khi model video hiện tại hỗ trợ âm thanh gốc (native audio), có thể sử dụng trực tiếp mô tả chất giọng bằng văn bản đã xác nhận; âm thanh thật chỉ dùng làm tham chiếu âm thanh khi thực sự có tư liệu và năng lực model hỗ trợ, không bịa đặt tham chiếu, cũng không đặt việc phải có mẫu âm sắc bên ngoài làm điều kiện tiên quyết.
+Thay đổi của tài nguyên thị giác không tự động làm thay đổi danh tính âm thanh. Biến thể kéo dài ghi chép theo dạng "Trạng thái gốc → Sự kiện kích hoạt → Trạng thái mới → Phân cảnh áp dụng", giữ lại trạng thái cũ để dùng cho các đoạn trước đó.
+
+## Chuẩn bị tạo sinh và nghiệm thu
+
+- Giao trước danh sách đầy đủ và thiết kế có thể xem xét được, tạo các phần còn thiếu theo phê duyệt của người dùng; việc hoàn thành chuẩn bị Prompt và thực thi tạo sinh thực tế được ghi nhận tách biệt, việc phê duyệt tạo sinh xử lý thống nhất theo [Thực thi trên Canvas](canvasExecution.md).
+- Dựa vào năng lực `node:getConfig` thực tế để chọn model, tỷ lệ, độ phân giải và chế độ tham chiếu; bảng tham chiếu xếp ngang phải chứa đủ toàn thân, tham số khớp với bố cục văn bản, không trói buộc vào một dòng model hay khổ khung cố định nào.
+- Sau khi đưa tư liệu thật vào, đối chiếu mã số tham chiếu và mục đích sử dụng. Khi biến thể thiếu ảnh cơ sở cần thiết thì ghi rõ chờ bổ sung tham chiếu, không giả vờ đã hoàn thành image-to-image; có thể tiếp tục các công việc văn bản đã được phê duyệt.
+- Kiểm tra danh tính, cấu trúc, toàn thân đầy đủ, thứ tự góc nhìn, trạng thái kéo dài, bố cục không gian, việc có bị lẫn chủ thể thừa hay không và khả năng đọc được của tệp; trình bày ảnh thực tế cùng vấn đề, quyết định ghi nhận nghiệm thu theo kết quả từ người dùng.
+- Video chỉ tham chiếu danh tính, không gian và cấu trúc của tài nguyên, không tái hiện lại nền bảng tham chiếu, lưới chia ô hay số lượng góc nhìn; số lượng người và đồ vật trong cốt truyện do kịch bản quyết định.
+- Tư liệu đã nghiệm thu và bản ứng viên tách riêng, thay đổi chỉ ảnh hưởng đến các đoạn thực tế sử dụng nó, phiên bản và bàn giao ghi chép theo [Trạng thái và bàn giao](stateAndDelivery.md).

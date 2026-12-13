@@ -1,29 +1,29 @@
 ---
 name: v118workflow
-description: 融合 Toonflow v1.1.8 的编剧方法、12 类叙事技法、11 种美术风格及资产、分镜、图像和视频提示词知识，将小说或剧本逐阶段制作并确认。统一维护剧本画布、资产画布和每集制作画布；用于旧版流程复现、分集制作或续作，讨论或编辑技能本身时不启动制作。
+description: Kết hợp phương pháp biên kịch của Toonflow v1.1.8, 12 thể loại kỹ pháp tự sự, 11 phong cách mỹ thuật cùng kiến thức về asset, Storyboard, hình ảnh và Prompt video để sản xuất và xác nhận tiểu thuyết hoặc kịch bản theo từng giai đoạn. Quản lý thống nhất Canvas kịch bản, Canvas asset và Canvas sản xuất từng tập; dùng cho việc tái hiện quy trình bản cũ, sản xuất theo tập hoặc làm tiếp phần dang dở, không khởi chạy sản xuất khi chỉ đang thảo luận hoặc chỉnh sửa chính Skill này.
 metadata:
   version: "1.1.0"
-  displayName: v1.1.8 分集制作流程
+  displayName: Quy trình sản xuất theo tập v1.1.8
   author: Toonflow
   github: https://github.com/HBAI-Ltd/Toonflow-app
 ---
 
-# v1.1.8 分集制作流程
+# Quy trình sản xuất theo tập v1.1.8
 
-把旧版的「编剧流水线 + 制作流水线 + 视频工作台」转换为当前 Toonflow 的画布操作。每步执行顺序是：**读已确认输入 → 完成本阶段 → 保存到指定画布 → 回读并检查 → 展示结果 → 等待用户确认**。聊天摘要不能代替画布成果，任务启动不能代替媒体成功。
+Chuyển đổi "quy trình biên kịch + quy trình sản xuất + bàn làm việc video" của phiên bản cũ sang thao tác trên Canvas của Toonflow hiện tại. Thứ tự thực hiện mỗi bước là: **Đọc đầu vào đã xác nhận → Hoàn thành giai đoạn hiện tại → Lưu vào Canvas chỉ định → Đọc lại và kiểm tra → Hiển thị kết quả → Chờ người dùng xác nhận**. Tóm tắt trong hội thoại không thể thay thế kết quả trên Canvas, việc khởi chạy tác vụ không đồng nghĩa với việc media đã tạo thành công.
 
-本技能同时包含子流程和完成它们所需的专业知识。先读当前阶段的 reference，再按其中要求读取 `references/knowledge/` 的通用方法与所选类型/风格；不能仅按流程表填几个摘要就宣布完成，也不一次套用全部类型与画风。旧版依据与迁移取舍见 [来源映射](references/sourceMap.md)；不调用旧版数据库、XML 写入或子 Agent 专用接口，不自动套用其他 workflow 的模型路由。
+Skill này đồng thời bao gồm các quy trình con và kiến thức chuyên môn cần thiết để hoàn thành chúng. Trước tiên đọc reference của giai đoạn hiện tại, sau đó đọc phương pháp chung và thể loại/phong cách đã chọn trong `references/knowledge/` theo đúng yêu cầu trong đó; không được chỉ điền vài dòng tóm tắt theo bảng quy trình rồi tuyên bố hoàn thành, cũng không áp dụng toàn bộ mọi thể loại và phong cách vẽ cùng một lúc. Căn cứ của phiên bản cũ và các lựa chọn điều chỉnh khi chuyển đổi xem tại [Ánh xạ nguồn](references/sourceMap.md); không gọi cơ sở dữ liệu bản cũ, không ghi XML hay gọi interface riêng cho sub-Agent, và không tự động áp dụng luồng định tuyến model của Workflow khác.
 
-阶段验收按 [产出契约对照](references/sourceMap.md#阶段产出契约对照) 核对内容、数量、来源映射与状态。这里保持旧版的核心产物及两条制作路线，画布存储、逐步确认和生成验收为迁移要求；不能把阶段名称相同或文件已创建当作产出一致，也不承诺两次 AI 生成逐字或逐帧相同。
+Việc nghiệm thu giai đoạn thực hiện đối chiếu nội dung, số lượng, ánh xạ nguồn và trạng thái theo [Đối chiếu giao ước đầu ra](references/sourceMap.md#đối-chiếu-giao-ước-đầu-ra-theo-giai-đoạn). Quy trình này giữ lại các sản phẩm cốt lõi cùng hai lộ trình sản xuất của phiên bản cũ, còn lưu trữ trên Canvas, xác nhận từng bước và nghiệm thu kết quả tạo sinh là các yêu cầu khi chuyển đổi; không được coi việc tên giai đoạn giống nhau hoặc tệp đã được tạo là đầu ra nhất quán, và cũng không cam kết hai lần tạo sinh AI sẽ giống nhau từng chữ hay từng khung hình.
 
-## 先定位进度与画布
+## Định vị tiến độ và Canvas trước tiên
 
-1. 确认当前项目、用户本次目标、已有输入与已确认结果。已有完整定稿剧本时，先按初始化步骤原样存入剧本总画布的正式节点，再进入基础资产或目标集制作，不倒推虚构小说、事件表或骨架；续作从首个未确认阶段继续。
-2. 先读 [项目初始化与归档](references/projectSetup.md) 和 [画布执行](references/canvasOperations.md)，核实工具、文件位置和当前节点。沿用已确认配置，只补影响当前步骤的缺项。
-3. 所有画布位于**用户选择的项目工作区**，不是技能安装目录。默认结构如下；已有项目可沿用用户确认的文件夹与名称，但仍保持一个剧本总画布、一个资产总画布、每集一个制作画布。
+1. Xác nhận dự án hiện tại, mục tiêu lần này của người dùng, đầu vào sẵn có và kết quả đã xác nhận. Khi đã có kịch bản chốt hoàn chỉnh, trước tiên lưu nguyên văn vào node chính thức trên Canvas kịch bản tổng theo các bước khởi tạo, rồi mới bước vào sản xuất asset cơ bản hoặc tập mục tiêu, không suy ngược ra tiểu thuyết hư cấu, bảng sự kiện hay khung xương; nếu làm tiếp phần dang dở thì tiếp tục từ giai đoạn đầu tiên chưa được xác nhận.
+2. Đọc [Khởi tạo dự án và lưu trữ vào thư mục](references/projectSetup.md) và [Thực thi Canvas](references/canvasOperations.md) trước để kiểm tra công cụ, vị trí tệp và các node hiện tại. Tiếp tục dùng các cấu hình đã xác nhận, chỉ bổ sung các mục còn thiếu có ảnh hưởng đến bước hiện tại.
+3. Tất cả Canvas đều nằm trong **workspace dự án do người dùng chọn**, không nằm trong thư mục cài đặt Skill. Cấu trúc mặc định như dưới đây; dự án có sẵn có thể tiếp tục dùng thư mục và tên đã được người dùng xác nhận, nhưng vẫn phải duy trì một Canvas kịch bản tổng, một Canvas asset tổng và mỗi tập một Canvas sản xuất.
 
 ```text
-项目工作区/
+Workspace dự án/
 └─ 画布/
    ├─ 剧本.json
    ├─ 资产.json
@@ -33,70 +33,70 @@ metadata:
       └─ …
 ```
 
-| 画布 | 唯一正式内容 |
+| Canvas | Nội dung chính thức duy nhất |
 | --- | --- |
-| 剧本 | 项目配置、来源索引、章节事件、故事骨架与分集大纲、改编策略、各集正式剧本、画布路径索引 |
-| 资产 | 全剧基础与衍生资产、父子关系、视觉设定、提示词、已选图片、使用集数 |
-| 第 N 集 | 本集剧本来源/工作快照、导演规划、分镜表、参考素材节点、分镜图、视频、选用与交付记录 |
+| Kịch bản | Cấu hình dự án, chỉ mục nguồn, sự kiện chương, khung xương câu chuyện và đề cương từng tập, chiến lược chuyển thể, kịch bản chính thức từng tập, chỉ mục đường dẫn Canvas |
+| Asset | Asset cơ bản và biến thể toàn phim, quan hệ cha-con, thiết lập thị giác, Prompt, hình ảnh đã chọn, số tập sử dụng |
+| Tập N | Nguồn kịch bản/ảnh chụp làm việc của tập này, hoạch định đạo diễn, bảng Storyboard, node tư liệu tham chiếu, ảnh Storyboard, video, bản ghi chọn dùng và bàn giao |
 
-分集画布里的图片是同一资产文件的本地引用，不是另一套正式资产库。跨画布不能直接连边；先切换读取真实资产输出，再在本集建立引用节点。素材文件保留宿主返回的位置，不能为了整理画布文件夹而搬动 `assets/` 中的生成结果。
+Hình ảnh trong Canvas từng tập là tham chiếu cục bộ tới cùng một tệp asset, không phải một kho asset chính thức khác. Không thể nối cạnh trực tiếp xuyên Canvas; trước tiên chuyển sang đọc đầu ra asset thực tế, rồi mới tạo node tham chiếu trong tập này. Tệp tư liệu giữ nguyên tại vị trí do host trả về, không được di chuyển kết quả tạo sinh trong `assets/` chỉ để sắp xếp thư mục Canvas.
 
-当前 `addCanvas` 没有目录参数。必须按 [画布归档办法](references/canvasOperations.md#画布创建与归档) 完成文件树归位、重新发现真实路径/ID后再填入成果，不能把所有画布留在根目录便宣布归档完成。
+`addCanvas` hiện tại không có tham số thư mục. Bắt buộc phải hoàn tất việc đưa vào đúng vị trí trên cây tệp, phát hiện lại đường dẫn/ID thực tế theo [Cách lưu trữ Canvas vào thư mục](references/canvasOperations.md#tạo-và-lưu-trữ-canvas) rồi mới điền sản phẩm vào, không thể để tất cả Canvas ở thư mục gốc mà đã tuyên bố lưu trữ hoàn tất.
 
-## 主流程与确认关口
+## Quy trình chính và các cổng xác nhận
 
-每行是独立阶段，执行前读取该行 reference 及其指定的知识。已有明确确认的产出可复用并记录来源；“跳过”必须有适用理由和用户明确选择。项目不涉及原著改编时，章节事件、骨架或策略可按已有输入缩短或跳过，不能凭空补造经历。
+Mỗi dòng là một giai đoạn độc lập, trước khi thực thi cần đọc reference của dòng đó cùng kiến thức được chỉ định. Sản phẩm đã có xác nhận rõ ràng có thể tái sử dụng và ghi nhận nguồn gốc; việc "bỏ qua" phải có lý do phù hợp và lựa chọn rõ ràng của người dùng. Khi dự án không liên quan đến chuyển thể nguyên tác, các phần sự kiện chương, khung xương hoặc chiến lược có thể rút gọn hoặc bỏ qua tùy theo đầu vào sẵn có, không được bịa đặt thêm diễn biến từ hư không.
 
-| 步骤 | 子流程 | 成果落点与本次需要确认的结果 |
+| Bước | Quy trình con | Điểm lưu sản phẩm và kết quả cần xác nhận đợt này |
 | --- | --- | --- |
-| 0 | [项目初始化](references/projectSetup.md) | 剧本画布：项目配置、范围、文件夹与画布索引 |
-| 1 | [来源与章节事件](references/sourceEvents.md) | 剧本画布：实际章节与事件表；确认来源覆盖与事实 |
-| 2 | [故事骨架](references/storySkeleton.md) | 剧本画布：故事核、人物弧、分集大纲、删减记录；确认分集方案 |
-| 3 | [改编策略](references/adaptationStrategy.md) | 剧本画布：改编原则与边界；确认取舍 |
-| 4 | [逐集剧本](references/episodeScript.md) | 剧本画布：本集完整剧本；默认一集一确认，再决定续写哪集 |
-| 5 | [基础资产提取](references/baseAssets.md) | 资产画布：角色/场景/道具及出场集；确认复用、新建与视觉设定 |
-| 6 | [资产图片制作](references/generateAssets.md) | 资产画布：基础资产提示词与图片；先确认生成方案，再确认采用图片 |
-| 7 | [导演规划](references/directorPlan.md) | 当前集画布：分场、台词统计、情绪、过渡与注意事项 |
-| 8 | [衍生资产分析](references/deriveAssets.md) | 资产画布：本集衍生清单与父资产；确认全部、部分、调整或跳过 |
-| 9 | [资产图片制作](references/generateAssets.md) | 资产画布：已选衍生图片；无衍生需求时明确记录跳过 |
-| 10 | [分镜表](references/storyboardTable.md) | 当前集画布：场→片段→镜头、真实资产映射及检查结果 |
-| 11 | [分镜面板落点](references/storyboardPanel.md) | 当前集画布：按实际模式建立文本、参考、图像/视频节点；确认数量、时长与连线 |
-| 12 | [分镜图片](references/storyboardImages.md) | 当前集画布：首帧模式的分镜图；纯文本多参模式可跳过，须记录原因 |
-| 13 | [视频与交付](references/videoProduction.md) | 当前集画布：视频提示词/配置 → 生成结果 → 选用与交付，三个独立确认关口 |
+| 0 | [Khởi tạo dự án](references/projectSetup.md) | Canvas kịch bản: cấu hình dự án, phạm vi, thư mục và chỉ mục Canvas |
+| 1 | [Nguồn và sự kiện chương](references/sourceEvents.md) | Canvas kịch bản: các chương thực tế và bảng sự kiện; xác nhận độ phủ nguồn và sự kiện thực tế |
+| 2 | [Khung xương câu chuyện](references/storySkeleton.md) | Canvas kịch bản: hạt nhân câu chuyện, vòng cung nhân vật, đề cương từng tập, bản ghi cắt giảm; xác nhận phương án chia tập |
+| 3 | [Chiến lược chuyển thể](references/adaptationStrategy.md) | Canvas kịch bản: nguyên tắc và ranh giới chuyển thể; xác nhận sự chọn lọc cắt giữ |
+| 4 | [Kịch bản từng tập](references/episodeScript.md) | Canvas kịch bản: kịch bản hoàn chỉnh của tập này; mặc định xác nhận từng tập một, rồi mới quyết định viết tiếp tập nào |
+| 5 | [Trích xuất asset cơ bản](references/baseAssets.md) | Canvas asset: nhân vật/bối cảnh/đạo cụ và tập xuất hiện; xác nhận tái sử dụng, tạo mới và thiết lập thị giác |
+| 6 | [Sản xuất ảnh asset](references/generateAssets.md) | Canvas asset: Prompt và hình ảnh asset cơ bản; xác nhận phương án tạo sinh trước, rồi mới xác nhận hình ảnh áp dụng |
+| 7 | [Hoạch định đạo diễn](references/directorPlan.md) | Canvas tập hiện tại: phân cảnh, thống kê lời thoại, cảm xúc, chuyển cảnh và lưu ý |
+| 8 | [Phân tích asset biến thể](references/deriveAssets.md) | Canvas asset: danh sách biến thể của tập này và asset cha; xác nhận toàn bộ, một phần, điều chỉnh hoặc bỏ qua |
+| 9 | [Sản xuất ảnh asset](references/generateAssets.md) | Canvas asset: ảnh biến thể đã chọn; khi không có nhu cầu biến thể thì ghi nhận rõ là bỏ qua |
+| 10 | [Bảng Storyboard](references/storyboardTable.md) | Canvas tập hiện tại: cảnh → đoạn → shot, ánh xạ asset thực tế và kết quả kiểm tra |
+| 11 | [Bố trí panel Storyboard](references/storyboardPanel.md) | Canvas tập hiện tại: tạo các node văn bản, tham chiếu, hình ảnh/video theo chế độ thực tế; xác nhận số lượng, thời lượng và nối dây |
+| 12 | [Hình ảnh Storyboard](references/storyboardImages.md) | Canvas tập hiện tại: ảnh Storyboard cho chế độ khung hình đầu; chế độ đa tham chiếu thuần văn bản có thể bỏ qua, phải ghi rõ lý do |
+| 13 | [Video và bàn giao](references/videoProduction.md) | Canvas tập hiện tại: Prompt/cấu hình video → kết quả tạo sinh → chọn dùng và bàn giao, ba cổng xác nhận độc lập |
 
-第 7–13 步每集循环。完成本集后让用户选择继续哪集；不要把“一集完成”理解为全剧已完成。基础资产可按已确认的剧本分批补齐，跨集仍在同一资产画布维护。
+Bước 7–13 lặp lại theo từng tập. Sau khi hoàn thành tập này hãy để người dùng chọn tiếp tục tập nào; không được hiểu nhầm "hoàn thành một tập" là toàn bộ phim đã hoàn thành. Asset cơ bản có thể bổ sung theo từng đợt dựa trên kịch bản đã xác nhận, vẫn quản lý thống nhất trên cùng một Canvas asset xuyên suốt các tập.
 
-## 知识如何随流程使用
+## Cách sử dụng kiến thức theo quy trình
 
-| 工作内容 | 必须读取的知识 | 必须落实的成果 |
+| Nội dung công việc | Kiến thức bắt buộc phải đọc | Kết quả bắt buộc phải cụ thể hóa |
 | --- | --- | --- |
-| 故事骨架、改编、逐集剧本 | [编剧方法](references/knowledge/scriptCraft.md) + [叙事类型](references/knowledge/narrativeGenres.md) 中本项目类型 | 剧本画布：人物欲望与阻碍、人物弧、情绪推进、信息释放、反转/伏笔及具体改编取舍 |
-| 基础/衍生资产设计与提示词 | [资产设计](references/knowledge/assetDesign.md) + [美术风格](references/knowledge/visualStyles.md) 中所选风格 | 资产画布：角色识别锚点、场景空间与色光、道具结构、变体差异、可执行提示词和采用版本 |
-| 导演规划与分镜 | [镜头设计](references/knowledge/shotCraft.md) + 本项目叙事类型；涉及视觉表达时读取所选美术风格 | 本集画布：镜头意图、信息可见范围、站位视轴、节奏和连续性，落入导演规划及具体镜头 |
-| 分镜图提示词与验收 | [图像提示词](references/knowledge/imagePromptCraft.md) + 所选美术风格 | 本集画布：首帧状态、景别/朝向、实际参考映射、适配模型的提示词与检查结果 |
-| 视频提示词与验收 | [视频提示词](references/knowledge/videoPromptCraft.md) + 所选美术风格的视频表现方法 | 本集画布：按所选模式编写的时序/动作/声音、真实参考绑定、动态连续性与逐段验收 |
+| Khung xương câu chuyện, chuyển thể, kịch bản từng tập | [Phương pháp biên kịch](references/knowledge/scriptCraft.md) + thể loại của dự án này trong [Loại hình tự sự](references/knowledge/narrativeGenres.md) | Canvas kịch bản: dục vọng và trở ngại của nhân vật, vòng cung nhân vật, tiến triển cảm xúc, cách nhả thông tin, cú ngoặt/phục bút và lựa chọn chuyển thể cụ thể |
+| Thiết kế và Prompt asset cơ bản/biến thể | [Thiết kế asset](references/knowledge/assetDesign.md) + phong cách đã chọn trong [Phong cách mỹ thuật](references/knowledge/visualStyles.md) | Canvas asset: điểm neo nhận diện nhân vật, không gian và ánh sáng-màu sắc bối cảnh, cấu trúc đạo cụ, khác biệt biến thể, Prompt thực thi được và phiên bản chọn dùng |
+| Hoạch định đạo diễn và Storyboard | [Thiết kế góc máy](references/knowledge/shotCraft.md) + loại hình tự sự của dự án này; khi liên quan đến biểu đạt thị giác thì đọc thêm phong cách mỹ thuật đã chọn | Canvas tập này: ý đồ góc máy, phạm vi thông tin hữu hình, vị trí đứng và trục nhìn, nhịp điệu và tính liên tục, đưa vào hoạch định đạo diễn và từng shot cụ thể |
+| Prompt và nghiệm thu ảnh Storyboard | [Prompt hình ảnh](references/knowledge/imagePromptCraft.md) + phong cách mỹ thuật đã chọn | Canvas tập này: trạng thái khung hình đầu, cỡ cảnh/hướng mặt, ánh xạ tham chiếu thực tế, Prompt tương thích với model và kết quả kiểm tra |
+| Prompt và nghiệm thu video | [Prompt video](references/knowledge/videoPromptCraft.md) + phương pháp thể hiện video của phong cách mỹ thuật đã chọn | Canvas tập này: trình tự thời gian/động tác/âm thanh viết theo chế độ đã chọn, gắn kết tham chiếu thực tế, tính liên tục động và nghiệm thu từng đoạn |
 
-叙事类型决定如何组织信息、情绪和镜头，美术风格决定形态、材质、色光和表现方式，两者独立选择，不把“悬疑”当画风或把“黏土”当剧情类型。用户已有明确选择就沿用；未选择时依据内容提出有理由的方案，确认后写入项目配置。
+Loại hình tự sự quyết định cách tổ chức thông tin, cảm xúc và góc máy; phong cách mỹ thuật quyết định hình thái, chất liệu, ánh sáng-màu sắc và cách thức biểu đạt. Hai yếu tố này được chọn độc lập, không đánh đồng "trinh thám giật gân" làm phong cách vẽ hoặc "đất sét" làm thể loại cốt truyện. Nếu người dùng đã có lựa chọn rõ ràng thì tiếp tục áp dụng; khi chưa chọn thì căn cứ vào nội dung để đề xuất phương án có lý do rõ ràng, sau khi xác nhận mới ghi vào cấu hình dự án.
 
-知识不是额外的剧情授权。编剧阶段可在用户允许的改编范围内使用结构与反转方法；剧本定稿后，类型技法只指导已确认事件的表现，不得新增红鲱鱼、改结局、交换事件顺序或自行加戏。风格示例也不能覆盖已确认角色身份、世界观和参考图。
+Kiến thức không phải là quyền bổ sung cốt truyện ngoài ý muốn. Trong giai đoạn biên kịch có thể sử dụng các phương pháp cấu trúc và cú ngoặt trong phạm vi chuyển thể được người dùng cho phép; sau khi kịch bản đã chốt bản cuối, kỹ pháp thể loại chỉ hướng dẫn cách thể hiện các sự kiện đã xác nhận, không được tự ý thêm manh mối đánh lạc hướng, đổi kết cục, hoán đổi thứ tự sự kiện hay tự ý thêm cảnh diễn. Ví dụ về phong cách cũng không thể ghi đè lên danh tính nhân vật, thế giới quan và ảnh tham chiếu đã xác nhận.
 
-通用方法、类型特例和历史模型模板冲突时，先满足用户已确认内容及当前工具真实能力，再采用匹配本项目的方法。旧版单线快节奏、固定镜长、肤色/身高模板等不强套所有项目；商业短剧、群像、留白和特殊变体的适用条件见各知识文件。
+Khi phương pháp chung, ngoại lệ theo thể loại và mẫu model lịch sử xảy ra xung đột, trước tiên phải đáp ứng nội dung người dùng đã xác nhận cùng năng lực thực tế của công cụ hiện tại, rồi mới áp dụng phương pháp phù hợp với dự án này. Không áp đặt cứng nhắc các mẫu như nhịp nhanh đơn tuyến của bản cũ, độ dài shot cố định, hay mẫu màu da/chiều cao cho mọi dự án; điều kiện áp dụng cho phim ngắn thương mại, dàn nhân vật tuyến tập thể, khoảng lặng và các biến thể đặc biệt xem trong từng tệp kiến thức.
 
-每次只把**本项目实际采用的方法及结果**写入对应画布：例如本场隐藏哪条线索、角色为何保持侧身、场景主光从哪来、父图哪些特征不变。不要把整本知识文档复制成节点，也不要仅记录“已参考某技能”而没有可审阅的制作决策。
+Mỗi lần chỉ ghi **phương pháp thực tế dự án này áp dụng cùng kết quả tương ứng** vào Canvas tương ứng: ví dụ cảnh này giấu manh mối nào, vì sao nhân vật giữ tư thế nhìn nghiêng, nguồn sáng chính của bối cảnh đến từ đâu, những đặc điểm nào của ảnh cha giữ nguyên không đổi. Không sao chép toàn bộ tài liệu kiến thức thành node, cũng không chỉ ghi chung chung là "đã tham khảo một Skill nào đó" mà thiếu các quyết định sản xuất có thể rà soát được.
 
-## 每一步如何确认
+## Cách xác nhận ở mỗi bước
 
-- 先把本阶段完整可审阅结果写入画布，通过工具回读确认已保存；文本较长可按章节、集、场拆节点，不截断正式内容。用 `fitCanvas` 展示本次结果。
-- 在当前画布的「阶段记录」文本节点写明阶段/集号、输入版本、产出节点 ID、检查结果、状态与待决策项。状态区分 `草稿`、`待确认`、`已确认`、`生成中`、`失败`、`待复核`、`已跳过`。
-- 展示画布名称及相对路径、成果摘要、具体问题、下一步内容。用可用的 `askUser` 让用户选择“确认进入下一步 / 修改指定项 / 重做当前步”；没有提问工具时在对话中提问并等待。用户回复之前结束本阶段，不提前创建下阶段制作节点或触发媒体生成。
-- 用户答复后记录其决定。只修改用户指定项，回读修订结果再确认；不要把检查通过、提问取消、跳过问答、超时或沉默视为批准。“继续”只推进当前待确认的下一阶段。
-- 用户已经明确确认的配置、资产或具体生成批次继续有效，不重复索取同一授权。若用户明确授权多集同阶段批次，可以按该范围执行并集中展示；没有这种授权时仍逐集确认，不把整项目目标当作全流程放行。
-- 生成方案应包含实际模型/模式、对象与数量、提示词、参考、时长/画幅/分辨率及已知费用；未知费用标明未知。仅在当前批次范围得到确认后调用生成。失败后先核对真实状态，额外候选、改模型或收费重试不得超出已确认范围。
+- Trước tiên ghi đầy đủ kết quả có thể rà soát của giai đoạn này vào Canvas, đọc lại qua công cụ để xác nhận đã lưu; văn bản dài có thể tách node theo chương, tập, cảnh, không cắt xén nội dung chính thức. Dùng `fitCanvas` để trình bày kết quả đợt này.
+- Trong node văn bản "Ghi chép giai đoạn" trên Canvas hiện tại, ghi rõ giai đoạn/số tập, phiên bản đầu vào, ID node đầu ra, kết quả kiểm tra, trạng thái và các mục chờ quyết định. Trạng thái phân biệt rõ: `Nháp`, `Chờ xác nhận`, `Đã xác nhận`, `Đang tạo sinh`, `Thất bại`, `Chờ rà soát lại`, `Đã bỏ qua`.
+- Trình bày tên Canvas cùng đường dẫn tương đối, tóm tắt sản phẩm, các vấn đề cụ thể và nội dung bước tiếp theo. Dùng `askUser` nếu khả dụng để người dùng chọn "Xác nhận chuyển sang bước tiếp theo / Chỉnh sửa mục chỉ định / Làm lại bước hiện tại"; khi không có công cụ đặt câu hỏi thì hỏi trực tiếp trong hội thoại và chờ. Kết thúc giai đoạn hiện tại trước khi người dùng phản hồi, không tạo trước node sản xuất của giai đoạn sau hay kích hoạt tạo sinh media.
+- Sau khi người dùng trả lời thì ghi nhận quyết định của họ. Chỉ chỉnh sửa các mục người dùng chỉ định, đọc lại kết quả đã chỉnh sửa rồi xác nhận lại; không được coi việc kiểm tra đạt, hủy đặt câu hỏi, bỏ qua hỏi đáp, hết thời gian chờ hay sự im lặng là đã phê duyệt. Lệnh "Tiếp tục" chỉ đẩy quy trình sang giai đoạn tiếp theo đang chờ xác nhận.
+- Cấu hình, asset hoặc đợt tạo sinh cụ thể đã được người dùng xác nhận rõ ràng vẫn tiếp tục có hiệu lực, không đòi cấp phép lặp lại cho cùng một quyền đó. Nếu người dùng ủy quyền rõ ràng cho nhiều tập thực hiện hàng loạt ở cùng một giai đoạn, có thể thực thi theo phạm vi đó và trình bày tập trung; khi không có sự ủy quyền này thì vẫn xác nhận từng tập một, không coi mục tiêu cả dự án là thông hành cho toàn bộ quy trình.
+- Phương án tạo sinh cần bao gồm model/chế độ thực tế, đối tượng và số lượng, Prompt, tham chiếu, thời lượng/tỷ lệ khung hình/độ phân giải cùng chi phí đã biết; chi phí chưa rõ thì ghi rõ là chưa rõ. Chỉ gọi tạo sinh sau khi phạm vi đợt hiện tại đã được xác nhận. Sau khi thất bại cần kiểm tra trạng thái thực tế trước, các phương án ứng viên bổ sung, đổi model hay thử lại có tính phí đều không được vượt quá phạm vi đã xác nhận.
 
-## 续作、修改与失败
+## Tiếp tục làm tiếp, chỉnh sửa và thất bại
 
-每次续作以画布内容及用户确认记录为准，不只依赖聊天记忆。已有结果缺少确认时，先展示已有结果补确认，不重新生成。
+Mỗi lần tiếp tục phần dang dở đều lấy nội dung trên Canvas và bản ghi xác nhận của người dùng làm chuẩn, không chỉ dựa vào trí nhớ hội thoại. Khi kết quả sẵn có bị thiếu xác nhận, trước tiên trình bày kết quả sẵn có để xác nhận bổ sung, không tạo sinh lại.
 
-改动上游后标出实际受影响的下游：剧本变化检查本集导演/分镜/视频，资产版本变化检查引用该资产的分镜/视频。将它们标为待复核，保留原成果与选用记录，不自动全剧重做。未受影响的确认继续有效。
+Sau khi chỉnh sửa thượng nguồn cần đánh dấu rõ các phần hạ nguồn bị ảnh hưởng thực tế: thay đổi kịch bản thì kiểm tra đạo diễn/Storyboard/video của tập này, thay đổi phiên bản asset thì kiểm tra các Storyboard/video có tham chiếu asset đó. Đánh dấu chúng thành chờ rà soát lại, giữ nguyên sản phẩm gốc cùng bản ghi chọn dùng, không tự động làm lại toàn bộ phim. Các xác nhận không bị ảnh hưởng vẫn tiếp tục có hiệu lực.
 
-来源缺失、目录未归位、工具缺失或写入失败时，说明具体未完成项和恢复步骤。不得将聊天文本、空节点、假文件路径、旧输出或任务已启动包装成阶段完成。只处理用户本次要求的范围；仅咨询或编辑技能时不创建制作项目。
+Khi thiếu nguồn, thư mục chưa đưa vào đúng vị trí, thiếu công cụ hoặc ghi thất bại, hãy nêu rõ cụ thể mục chưa hoàn thành và các bước khôi phục. Không được ngụy trang văn bản hội thoại, node trống, đường dẫn tệp giả, đầu ra cũ hoặc việc tác vụ đã khởi chạy thành đã hoàn thành giai đoạn. Chỉ xử lý phạm vi người dùng yêu cầu lần này; không tạo dự án sản xuất khi chỉ tư vấn hoặc chỉnh sửa Skill.

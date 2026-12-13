@@ -1,128 +1,128 @@
-# 赛事预告
+# Trailer trước trận đấu / sự kiện
 
-判据：**静音只看画面上的字，能不能说出"谁打谁、几号几点、在哪看"。** 三样缺一样就是废片。影视预告藏的是结局；赛事预告藏的是还没发生、而且可能变的东西——倾向、首发、伤情、结果。所以多一道工序：给什么、藏什么、怎么标"这是预测"。
+Tiêu chuẩn đánh giá: **Tắt tiếng và chỉ nhìn chữ trên màn hình, người xem có nói ra được "ai đấu với ai, ngày mấy giờ nào, xem ở đâu" hay không.** Thiếu một trong ba yếu tố đó thì là sản phẩm hỏng. Trailer phim truyện giấu kết cục; trailer sự kiện thể thao giấu những thứ chưa xảy ra và có thể thay đổi — xu hướng, đội hình xuất phát, tình hình chấn thương, kết quả. Vì vậy có thêm một công đoạn: đưa thông tin gì, giấu thông tin gì, và gắn nhãn "đây là dự đoán" như thế nào.
 
-## 一、适用 / 不适用
+## 1. Phù hợp / Không phù hợp
 
-- 适用：赛前 1–7 天的单场前瞻、系列赛与联赛轮次预告、开票与报名、赛事周预告；短版 30 秒、长版 60 秒。
-- 不适用：赛后回顾 → `eventHighlights.md`；球迷情绪向 → `fanSupport.md`；现场开场片 → `documentariesAndEvents/eventOpening.md`；影视、剧集预告 → `musicAndMotion/trailer.md`。
-- **赛程天天变**：对阵卡、赛程图、落版三件做成可替换图层，改期只换字不重做。
+- Phù hợp: Nhận định trước trận đơn lẻ trước 1–7 ngày diễn ra, trailer loạt trận (series) và vòng đấu giải vô địch, mở bán vé và đăng ký, trailer tuần lễ sự kiện; bản ngắn 30 giây, bản dài 60 giây.
+- Không phù hợp: Tổng kết sau trận đấu → `eventHighlights.md`; video hướng cảm xúc người hâm mộ → `fanSupport.md`; video mở màn tại hiện trường → `documentariesAndEvents/eventOpening.md`; trailer phim điện ảnh, phim bộ → `musicAndMotion/trailer.md`.
+- **Lịch thi đấu thay đổi hằng ngày**: Làm thẻ đối đầu, sơ đồ lịch thi đấu và end-card thành các layer có thể thay thế được, khi dời lịch chỉ cần đổi chữ chứ không làm lại từ đầu.
 
-## 二、开工必问
+## 2. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个。第 3 题决定边界——没确认的一律不给，给了又被证伪，比不给更伤。
+Hỏi từng câu một. Câu số 3 quyết định ranh giới — mọi thông tin chưa xác nhận tuyệt đối không đưa vào; đưa ra rồi bị chứng minh là sai còn hại hơn cả việc không đưa.
 
-1. 时间、地点、观看方式定了吗？会不会改期？——会改期就先只做"待定"版。
-2. 观众看完必须知道哪三件事？——写成三句。
-3. **哪些信息不能给**：首发、伤情、内部消息、交易传闻？
-4. 手上有哪些往期画面、队徽、球员图？——决定哪些用实拍、哪些用中性图形。
+1. Thời gian, địa điểm, cách thức theo dõi đã chốt chưa? Có khả năng bị dời lịch không? — Nếu có thể dời lịch thì trước mắt chỉ làm bản "Đang cập nhật / Chờ xác nhận".
+2. Ba điều khán giả bắt buộc phải biết sau khi xem xong là gì? — Viết thành ba câu.
+3. **Những thông tin nào không được phép tiết lộ**: đội hình xuất phát, tình hình chấn thương, tin nội bộ, tin đồn chuyển nhượng?
+4. Trong tay hiện có những tư liệu hình ảnh kỳ trước, logo đội bóng, ảnh cầu thủ nào? — Quyết định phần nào dùng cảnh quay thực tế, phần nào dùng đồ họa trung tính.
 
-答不上来落保守值：短版 30 秒、只给已确认的信息、队徽用自制中性图形，说明可推翻。
+Nếu không trả lời được thì chốt theo giá trị bảo thủ: bản ngắn 30 giây, chỉ đưa thông tin đã xác nhận, logo đội dùng đồ họa trung tính tự thiết kế, ghi chú có thể chỉnh sửa lại sau.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 短版 | 长版 |
+| Hạng mục | Bản ngắn | Bản dài |
 |---|---|---|
-| 时长 | 30 秒 | 60 秒 |
-| 首帧 | 0 秒即出现对阵或时间，不做台标动画 | 同左 |
-| 片段长度 | 1.5–3 秒 | 2–5 秒 |
-| 落版停留 | ≥ 2 秒 | ≥ 3 秒 |
-| 表述边界 | 预测带"预测""目前格局"限定词，只提问不下死结论 | |
+| Thời lượng | 30 giây | 60 giây |
+| Khung hình đầu tiên | Giây 0 xuất hiện ngay cặp đối đầu hoặc thời gian, không làm animation logo đài/kênh | Như bên trái |
+| Độ dài mỗi đoạn | 1.5–3 giây | 2–5 giây |
+| Thời gian giữ end-card | ≥ 2 giây | ≥ 3 giây |
+| Ranh giới diễn đạt | Dự đoán phải kèm từ giới hạn như "dự đoán", "cục diện hiện tại", chỉ đặt câu hỏi chứ không phán quyết chắc nịch | |
 
-## 四、结构
+## 4. Cấu trúc
 
-| 段落 | 短版 | 长版 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Bản ngắn | Bản dài | Tỷ trọng | Phân đoạn này phải hoàn thành việc gì |
 |---|---|---|---|---|
-| 引子 | 0–3 秒 | 0–6 秒 | 0–10% | 一个动作或一次对峙，配一句问题；不出台标 |
-| 对阵背景 | 3–9 秒 | 6–18 秒 | 10–30% | 谁打谁、什么赛事、什么阶段 |
-| 看点 | 9–21 秒 | 18–42 秒 | 30–70% | 短版 2 个、长版 3 个看点，每个 1–2 个片段作证据 |
-| 赛程与对阵图 | 21–27 秒 | 42–54 秒 | 70–90% | 时间、地点、观看方式、晋级路径；这一段必须可替换 |
-| 一个问题收尾 | 27–30 秒 | 54–60 秒 | 90–100% | 抛一个具体问题，不给答案 |
+| Mở dẫn | 0–3 giây | 0–6 giây | 0–10% | Một động tác hoặc một pha đối đầu, kèm một câu hỏi; không hiện logo kênh |
+| Bối cảnh đối đầu | 3–9 giây | 6–18 giây | 10–30% | Ai đấu với ai, giải đấu gì, giai đoạn nào |
+| Điểm đáng xem | 9–21 giây | 18–42 giây | 30–70% | Bản ngắn 2 điểm đáng xem, bản dài 3 điểm đáng xem, mỗi điểm có 1–2 đoạn clip làm bằng chứng |
+| Lịch thi đấu & sơ đồ đối đầu | 21–27 giây | 42–54 giây | 70–90% | Thời gian, địa điểm, kênh/cổng xem, nhánh đi tiếp; đoạn này bắt buộc phải thay thế được |
+| Khép lại bằng một câu hỏi | 27–30 giây | 54–60 giây | 90–100% | Tung ra một câu hỏi cụ thể, không đưa ra đáp án |
 
-三条硬约束：信息分三层——必知（时间、对阵、入口）、加分（状态、交手、已公开伤情）、不要（数据堆、长语录、未证实传闻）；只提问不下结论（"这套防守能在季后赛活下去吗"可以，"他们必输"不行）；得分连击用快剪，对阵图、数据对比给足时间读。
+Ba ràng buộc cứng: thông tin chia làm ba tầng — bắt buộc phải biết (thời gian, cặp đấu, cổng xem), cộng thêm (phong độ, lịch sử đối đầu, chấn thương đã công bố), không đưa (nhồi nhét số liệu, trích dẫn dài dòng, tin đồn chưa kiểm chứng); chỉ đặt câu hỏi không kết luận ("Hệ thống phòng ngự này có trụ nổi ở vòng play-off không?" thì được, "Họ chắc chắn thua" thì không); chuỗi ghi điểm liên tiếp dùng cắt nhanh, còn sơ đồ đối đầu và bảng so sánh số liệu phải cho đủ thời gian để người xem đọc.
 
-## 五、资产清单
+## 5. Danh sách tài nguyên
 
-| 资产 | 要不要 | 合格标准 |
+| Tài nguyên | Có cần không | Tiêu chuẩn đạt |
 |---|---|---|
-| 对阵卡与赛程图 | 必须 | 分层可替换，角落标"更新日期"；核心资产 |
-| 队徽与球队色 | 有就用 | 矢量图或自制中性图形 |
-| 球员图与历史画面 | 有就用 | 与对阵双方匹配 |
-| 数据表 | 必须 | 战绩、排名、交手记录，每项标核对日期 |
-| 时间地点与入口 | 必须 | 逐字校对 |
-| 落版模板 | 必须 | 日期、地点、入口三行 |
+| Thẻ đối đầu & sơ đồ lịch thi đấu | Bắt buộc | Phân layer thay thế được, ở góc ghi rõ "Ngày cập nhật"; tài nguyên cốt lõi |
+| Logo đội & màu áo đội | Có thì dùng | File vector hoặc đồ họa trung tính tự làm |
+| Ảnh cầu thủ & tư liệu lịch sử | Có thì dùng | Khớp với hai đội đối đầu |
+| Bảng số liệu | Bắt buộc | Thành tích, thứ hạng, lịch sử đối đầu, mỗi mục ghi ngày đối chiếu |
+| Thời gian, địa điểm & cổng xem | Bắt buộc | Soát lỗi từng chữ |
+| Template end-card | Bắt buộc | Ba dòng: ngày, địa điểm, cổng xem |
 
-必须做的是"信息清单"，不是气氛板。生成只补氛围、转场、数据条底；不生成比赛画面、球员脸、队徽。
+Thứ bắt buộc phải làm là "bảng kiểm thông tin", không phải moodboard tạo không khí. Tạo sinh AI chỉ dùng để bổ sung không khí, chuyển cảnh, nền thanh số liệu; không tạo sinh cảnh thi đấu, khuôn mặt cầu thủ hay logo đội bóng.
 
-## 六、方法论调用
+## 6. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Hạng mục này áp dụng như thế nào |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 七（悬念）；[脚本与口播](../../methods/scriptsAndNarration.md) 二、三 | 一句问题 + 看点，每个看点配 1–2 个片段作证据；问题越具体，观众越知道在等什么 |
-| S2–S3 | — | 盘"会变的东西"：赛程、排名、伤情、入口，逐项标核对日期；对阵卡、赛程图、落版做成可替换图层 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 四；[提示词写法](../../methods/promptWriting.md) 二 | 只写补镜，一条一句交付目标 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先搭骨架再填片段；片段不够就减看点，不拉长 |
-| S6 | [声音](../../methods/sound.md) 三；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 音效用来分段，不每个剪接都换一个；字幕卡一张一个概念 |
+| S1 | [Câu chuyện & Biên kịch](../../methods/storyDevelopment.md) mục 7 (Hồi hộp); [Kịch bản & Lời bình](../../methods/scriptsAndNarration.md) mục 2, 3 | Một câu hỏi + các điểm đáng xem, mỗi điểm đáng xem ghép 1–2 đoạn clip làm bằng chứng; câu hỏi càng cụ thể, khán giả càng biết mình đang chờ xem điều gì |
+| S2–S3 | — | Kiểm kê "những thứ hay thay đổi": lịch thi đấu, thứ hạng, chấn thương, cổng xem, từng mục ghi rõ ngày đối chiếu; làm thẻ đối đầu, sơ đồ lịch thi đấu và end-card thành layer thay thế được |
+| S4 | [Thiết kế cú máy](../../methods/shotDesign.md) mục 4; [Cách viết Prompt](../../methods/promptWriting.md) mục 2 | Chỉ viết cho cảnh quay/tạo bổ sung, mỗi dòng một câu mục tiêu bàn giao |
+| S5 | [Canvas & Bàn giao](../../methods/canvasAndDelivery.md) mục 3 | Dựng khung xương trước rồi mới điền clip vào; không đủ clip thì giảm bớt điểm đáng xem, không kéo giãn |
+| S6 | [Âm thanh](../../methods/sound.md) mục 3; [Kịch bản & Lời bình](../../methods/scriptsAndNarration.md) mục 6 | SFX dùng để phân đoạn, không phải cứ mỗi nhát cắt lại đổi một tiếng động; thẻ phụ đề mỗi thẻ một khái niệm |
 
-本类目用不上：资产设计、表演与动作、分段与装配。
+Hạng mục này không dùng tới: thiết kế tài nguyên, diễn xuất và chuyển động, phân đoạn và lắp ráp.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 信息三层表 + 时长版本 | 规格 |
-| S1 | 一句问题 + 看点 + 片段证据 | 脚本 |
-| S2 | 会变的东西逐项标核对日期与负责人 | 信息表 |
-| S3 | 对阵卡、赛程图、落版（可替换图层） | 图形资产 |
-| S4 | 补镜提示词（可空） | 补镜清单 |
-| S5 | 骨架 → 填片段 | 粗剪 |
-| S6 | 音效、音乐、字幕卡 | 混音版 |
-| S7 | 各比例排版；时间地点入口逐字校；改期预案 | 成片 + 可替换工程 |
+| S0 | Bảng thông tin ba tầng + phiên bản thời lượng | Quy cách |
+| S1 | Một câu hỏi + các điểm đáng xem + clip bằng chứng | Kịch bản |
+| S2 | Những thứ có thể thay đổi ghi từng mục ngày đối chiếu và người phụ trách | Bảng thông tin |
+| S3 | Thẻ đối đầu, sơ đồ lịch thi đấu, end-card (layer thay thế được) | Tài nguyên đồ họa |
+| S4 | Prompt cảnh bổ sung (có thể để trống) | Danh sách cảnh bổ sung |
+| S5 | Khung xương → điền clip | Bản dựng thô |
+| S6 | SFX, nhạc, thẻ chữ | Bản mix âm thanh |
+| S7 | Dàn trang theo các tỷ lệ khung hình; soát từng chữ thời gian, địa điểm, cổng xem; phương án dự phòng dời lịch | Thành phẩm + project thay thế được |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 时长按第三节
-- [ ] 时间、地点、对阵、观看方式逐字校对无误
-- [ ] 开头是动作或对峙，且已出现对阵或时间
-- [ ] 必知三件事说清，没有堆数据
-- [ ] 预测带限定词，无结论式判断；没有把传闻当事实
-- [ ] 对阵图有更新日期，是可替换图层
-- [ ] 无声可读；落版停留够
+- [ ] Thời lượng đúng theo mục 3
+- [ ] Thời gian, địa điểm, cặp đối đầu, cách thức theo dõi đã được soát từng chữ không sai sót
+- [ ] Mở đầu là hành động hoặc pha đối đầu, và đã xuất hiện cặp đối đầu hoặc thời gian
+- [ ] Ba điều bắt buộc phải biết được nói rõ ràng, không nhồi nhét số liệu
+- [ ] Dự đoán có từ ngữ giới hạn, không đưa ra phán xét mang tính kết luận; không biến tin đồn thành sự thật
+- [ ] Sơ đồ đối đầu có ngày cập nhật và là layer thay thế được
+- [ ] Tắt tiếng vẫn đọc hiểu được; thời gian giữ end-card đủ lâu
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp & Cách khắc phục
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách khắc phục |
 |---|---|---|
-| 把结果写进去了 | 想制造确定性 | 改成问句 |
-| 日期或开赛时间错 | 抄了旧截图 | 官方渠道复核 |
-| 做成了集锦 | 用高光当主体 | 删掉不支持看点的镜头 |
-| 发布时信息已过时 | 做完压了几天 | 落版标更新日期，改期只换图层 |
-| 30 秒版塞了三个看点 | 舍不得删 | 30 秒只留 2 个 |
-| 对阵卡上的队名用了简称 | 图省地方 | 用官方全称，简称只放在口播 |
-| 发布后赛程改了没人管 | 没有负责人 | 信息表里每一项写负责人，改期当天替换图层 |
+| Viết luôn cả kết quả vào | Muốn tạo cảm giác chắc chắn | Sửa thành câu hỏi |
+| Sai ngày hoặc giờ khai cuộc | Chép lại từ ảnh chụp màn hình cũ | Kiểm tra lại trên kênh chính thức |
+| Làm thành video highlight | Lấy các pha bóng đẹp làm nội dung chính | Xóa bỏ các cảnh không phục vụ cho điểm đáng xem |
+| Lúc đăng thì thông tin đã lỗi thời | Làm xong để ngâm mấy ngày | End-card ghi ngày cập nhật, dời lịch chỉ cần thay layer |
+| Bản 30 giây nhét ba điểm đáng xem | Tiếc không nỡ cắt bỏ | Bản 30 giây chỉ giữ lại 2 điểm |
+| Tên đội trên thẻ đối đầu dùng tên viết tắt | Muốn tiết kiệm chỗ | Dùng tên đầy đủ chính thức, tên viết tắt chỉ dùng trong lời bình |
+| Sau khi đăng lịch thi đấu đổi mà không ai xử lý | Không có người phụ trách | Trong bảng thông tin mỗi mục đều ghi người phụ trách, thay layer ngay trong ngày dời lịch |
 
-## 十、示例
+## 10. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu; nội dung dự án viết theo thực tế.
 
-- 需求："城市业余篮球联赛半决赛，周六晚上打，做个预告。"
-- 落值：短版 30 秒；画面用两队往期比赛的自拍素材；队徽用自制的色块编号。
-- 信息三层表（S0 的产物）：
+- Yêu cầu: "Bán kết giải bóng rổ nghiệp dư thành phố, tối thứ Bảy đấu, làm một trailer."
+- Chốt thông số: Bản ngắn 30 giây; hình ảnh dùng tư liệu tự quay các trận trước của hai đội; logo đội dùng khối màu đánh số tự thiết kế.
+- Bảng thông tin ba tầng (đầu ra của S0):
 
-| 层 | 内容 |
+| Tầng | Nội dung |
 |---|---|
-| 必知 | 12 月 13 日 19:00，某体育馆，A 队对 B 队，现场免费、线上同步直播 |
-| 加分 | 两队常规赛 1 比 1；A 队 3 号场均 25 分 |
-| 不要 | B 队主力伤情传闻（未证实）；任何比分预测 |
+| Bắt buộc biết | 19:00 ngày 13 tháng 12, nhà thi đấu X, Đội A đấu Đội B, vào cửa miễn phí, livestream đồng thời trên mạng |
+| Cộng thêm | Hai đội hòa 1-1 ở vòng bảng; cầu thủ số 3 của Đội A ghi trung bình 25 điểm/trận |
+| Không đưa | Tin đồn chấn thương của cầu thủ chủ lực Đội B (chưa kiểm chứng); mọi dự đoán tỷ số |
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Đưa vào nội dung gì |
 |---|---|---|
-| 0–3 秒 | 引子 | 两队上次交手的一次对抗；字幕"上次他们打到了加时" |
-| 3–9 秒 | 对阵背景 | A 队对 B 队，半决赛，赢的进决赛 |
-| 9–21 秒 | 看点 | 两个：A 队 3 号的突破；B 队的联防 |
-| 21–27 秒 | 赛程与对阵图 | 时间、地点、直播入口（可替换图层，角落标更新日期） |
-| 27–30 秒 | 一个问题 | "这次谁能撑过加时？" |
+| 0–3 giây | Mở dẫn | Một pha tranh chấp trong lần gặp trước của hai đội; phụ đề "Lần trước họ đã phải đấu tới hiệp phụ" |
+| 3–9 giây | Bối cảnh đối đầu | Đội A gặp Đội B, vòng bán kết, đội thắng vào chung kết |
+| 9–21 giây | Điểm đáng xem | Hai điểm: Pha đột phá của số 3 Đội A; hàng phòng ngự khu vực (zone defense) của Đội B |
+| 21–27 giây | Lịch thi đấu & sơ đồ đối đầu | Thời gian, địa điểm, cổng xem livestream (layer thay thế được, góc ghi ngày cập nhật) |
+| 27–30 giây | Một câu hỏi | "Lần này ai sẽ trụ vững qua hiệp phụ?" |
 
-最容易错的一处：把伤情传闻当看点。没证实的不说，问题留给比赛。
+Chỗ dễ sai nhất: lấy tin đồn chấn thương làm điểm đáng xem. Chuyện chưa xác thực thì không nói, câu hỏi cứ để lại cho trận đấu trả lời.

@@ -1,127 +1,127 @@
-# 政务宣传片
+# Phim tuyên truyền cơ quan nhà nước (Chính vụ)
 
-主体是党政机关、事业单位、国央企、开发区、街道乡镇，目的是报工作、树形象、讲政策、报项目。周期通常是同规模商业片的 1.5–2 倍。
+Chủ thể là cơ quan Đảng - chính quyền, đơn vị sự nghiệp, doanh nghiệp nhà nước, khu phát triển, phường/xã/thị trấn, nhằm mục đích báo cáo công tác, xây dựng hình ảnh, phổ biến chính sách, báo cáo dự án. Chu kỳ sản xuất thường gấp 1,5–2 lần phim thương mại cùng quy mô.
 
-## 一、适用 / 不适用
+## Một, Áp dụng / Không áp dụng
 
-- 适用：**汇报片**（给上级、评审专家、同级单位看）、**形象公开片**（给公众看）、**政策解读片**（把一个新政策讲明白）；有明确验收人，要走审片流程。
-- 不适用：推动一个公益行为 → `publicServicePromo.md`；商业公司实力片 → `companyPromo.md`；产品、招聘、文旅 → 对应 SOP；会议记录、活动回顾 → `documentariesAndEvents/`。
-- **一句话判据：这条片是给"要作判断的人"看，还是给"要被说服的人"看？** 前者是政务片，后者才可能是公益片或形象片。
+- Áp dụng: **Phim báo cáo** (cho cấp trên, chuyên gia thẩm định, đơn vị ngang cấp xem), **Phim hình ảnh công khai** (cho công chúng xem), **Phim giải thích chính sách** (giải thích rõ ràng một chính sách mới); có người nghiệm thu rõ ràng, phải qua quy trình duyệt phim.
+- Không áp dụng: Thúc đẩy một hành vi công ích → `publicServicePromo.md`; phim năng lực doanh nghiệp thương mại → `companyPromo.md`; sản phẩm, tuyển dụng, văn hóa - du lịch → SOP tương ứng; ghi hình hội nghị, điểm lại sự kiện → `documentariesAndEvents/`.
+- **Tiêu chí phán đoán trong một câu: Bộ phim này làm cho "người cần đưa ra phán quyết" xem, hay cho "người cần được thuyết phục" xem?** Vế trước là phim chính vụ, vế sau mới có thể là phim công ích hoặc phim hình ảnh.
 
-## 二、开工必问
+## Hai, Những câu bắt buộc phải hỏi khi khởi công
 
-一次一个。这是交付型任务，可以在第一轮把场合、时长、审片人一次问齐。
+Mỗi lần một câu. Đây là tác vụ dạng bàn giao, có thể hỏi đủ bối cảnh sử dụng, thời lượng và người duyệt phim ngay trong lượt đầu tiên.
 
-1. 给谁看、在什么场合放：上级检查、评审会、人代会，还是公开发布？——决定汇报路数还是公开路数。
-2. 最想让对方记住**哪一件事**？——只准一件。
-3. 有哪些**能核的数**（投入、覆盖、增长、排名、办件量），出处是哪份材料？——数据是政务片的骨头。
-4. 谁拍板、要过几道审？——决定先出脚本还是先出粗剪，以及排期。
+1. Làm cho ai xem, phát trong dịp nào: cấp trên kiểm tra, hội đồng thẩm định, kỳ họp đại biểu nhân dân, hay công bố rộng rãi? — Quyết định đi theo hướng báo cáo hay hướng công khai.
+2. Muốn đối phương nhớ nhất **đúng một việc nào**? — Chỉ được phép chọn một việc.
+3. Có những **con số đối chiếu được nào** (vốn đầu tư, độ bao phủ, tăng trưởng, xếp hạng, số lượng hồ sơ giải quyết), trích từ tài liệu nào? — Số liệu là xương sống của phim chính vụ.
+4. Ai là người chốt cuối cùng, phải qua mấy vòng duyệt? — Quyết định nên ra kịch bản trước hay ra bản dựng thô trước, cũng như lập tiến độ.
 
-问两次还是"都行"，落保守值：汇报片、5 分钟、另出竖版切片与无解说版，说明可推翻。
+Hỏi hai lần vẫn trả lời "sao cũng được" thì chốt giá trị an toàn: phim báo cáo, 5 phút, làm thêm các đoạn cắt dọc và bản không lời bình, đồng thời nói rõ có thể sửa lại.
 
-## 三、规格
+## Ba, Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi điểm | Ghi chú |
 |---|---|---|
-| 汇报片 | 5–8 分钟 | 超过 10 分钟，领导大概率看不完 |
-| 形象公开片 | 1–3 分钟 | 对外发布、政务新媒体、大厅循环 |
-| 政策解读片 | 60–180 秒 | 一条只讲一个政策点 |
-| 解说密度 | 每分钟约 180–200 字 | 超了就是念稿 |
-| 版本矩阵 | 汇报版 + 公开版 + 竖版切片 3–5 条 + 无解说版 | |
-| 审片轮次 | 3–5 轮常态，每轮按 2–3 天排期 | 不按"一遍过"报交期 |
+| Phim báo cáo | 5–8 phút | Quá 10 phút, lãnh đạo rất dễ không xem hết |
+| Phim hình ảnh công khai | 1–3 phút | Công bố đối ngoại, truyền thông số cơ quan nhà nước, phát lặp tại sảnh tiếp dân |
+| Phim giải thích chính sách | 60–180 giây | Một clip chỉ nói một điểm chính sách |
+| Mật độ lời bình | Khoảng 180–200 chữ mỗi phút | Vượt quá là biến thành đọc văn bản |
+| Ma trận phiên bản | Bản báo cáo + bản công khai + 3–5 clip cắt dọc + bản không lời bình | |
+| Số vòng duyệt phim | 3–5 vòng là bình thường, mỗi vòng xếp lịch 2–3 ngày | Không báo hạn giao theo kiểu "một lần ăn ngay" |
 
-## 四、结构
+## Bốn, Cấu trúc
 
-汇报片 6 分钟：
+Phim báo cáo 6 phút:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này phải hoàn thành việc gì |
 |---|---|---|---|
-| 破题定位 | 0:00–0:30 | 0–8.3% | 一句话说清"你是谁、干了什么、干到什么程度"；不要航拍全景 + 大气音乐 |
-| 成果展示 | 0:30–5:00 | 8.3–83.3% | 数据线、场景线、人物线三线交织，一条一条往前推 |
-| 展望收尾 | 5:00–6:00 | 83.3–100% | 下一步方向 + 时间节点 + 量化目标；不喊口号 |
+| Mở đề định vị | 0:00–0:30 | 0–8.3% | Nói rõ trong một câu "bạn là ai, đã làm gì, làm đến mức độ nào"; không dùng flycam toàn cảnh + nhạc hào hùng |
+| Trình bày thành quả | 0:30–5:00 | 8.3–83.3% | Ba tuyến số liệu, bối cảnh, nhân vật đan xen nhau, đẩy tiến lên từng ý một |
+| Định hướng kết thúc | 5:00–6:00 | 83.3–100% | Phương hướng bước tiếp theo + mốc thời gian + mục tiêu định lượng; không hô khẩu hiệu |
 
-三线怎么交织：**数据线**只用对方书面确认过的数字，具体到个位；**场景线**说到产业园就拍车间生产线，说到民生就拍办事大厅，声画同步；**人物线**基层干部、受益群众各一句真话，给问题不给稿。
+Ba tuyến đan xen thế nào: **Tuyến số liệu** chỉ dùng con số đã được đối phương xác nhận bằng văn bản, chi tiết tới hàng đơn vị; **Tuyến bối cảnh** nói đến khu công nghiệp thì quay dây chuyền phân xưởng, nói đến dân sinh thì quay sảnh một cửa tiếp dân, hình và tiếng đồng bộ; **Tuyến nhân vật** cán bộ cơ sở và người dân thụ hưởng mỗi bên một câu nói thật lòng, đưa câu hỏi chứ không đưa sẵn kịch bản đọc theo.
 
-公开片 90 秒：0–10 秒一个结果或问题；10–30 秒"我们做了什么"；30–75 秒一件最有说服力的事；75–90 秒一个可去的入口（大厅、网站、热线）。
+Phim công khai 90 giây: 0–10 giây một kết quả hoặc một vấn đề; 10–30 giây "chúng tôi đã làm gì"; 30–75 giây một việc có sức thuyết phục nhất; 75–90 giây một cổng tiếp cận đến được ngay (sảnh giao dịch, trang web, đường dây nóng).
 
-三条硬约束：开场 30 秒内说清定位；解说与画面不重复；每个形容词后面跟一个可拍载体，跟不上的删掉。
+Ba ràng buộc cứng: nói rõ định vị trong 30 giây đầu; lời bình và hình ảnh không lặp lại nội dung nhau; sau mỗi tính từ phải đi kèm một vật thể/hình ảnh quay được cụ thể, không kèm được thì xóa bỏ tính từ đó.
 
-## 五、资产清单
+## Năm, Danh mục tài sản (Asset)
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng tham chiếu | Giải thích |
 |---|---|---|---|
-| 真实场景 | 6–10 | 核心 3–4 个（仅生成空镜时） | 政务大厅、车间、工地、田间、社区 |
-| 出镜人物 | 4–6 | 统一形象 | 负责人、经办人、一线员工、群众 |
-| 数据与图表 | 3–6 | 否 | 后期做；数字回到最新报表、公报核对 |
-| 证照与牌匾 | 按需 | 否 | 实拍，文字清晰可读 |
-| 地图 | 按需 | 否 | 只用官方标准地图，不自行绘制边界 |
-| 领导画面 | 按需 | 否 | 用单位提供的素材或按安排实拍 |
+| Bối cảnh thật | 6–10 | 3–4 bối cảnh cốt lõi (chỉ khi tạo cảnh trống bằng AI) | Sảnh hành chính công, phân xưởng, công trường, đồng ruộng, khu dân cư |
+| Nhân vật lên hình | 4–6 | Thống nhất tạo hình | Người phụ trách, cán bộ xử lý hồ sơ, nhân viên tuyến đầu, người dân |
+| Số liệu và biểu đồ | 3–6 | Không | Làm ở khâu hậu kỳ; con số phải đối chiếu lại báo cáo, công báo mới nhất |
+| Giấy phép và biển hiệu | Theo nhu cầu | Không | Quay thật, chữ viết rõ ràng dễ đọc |
+| Bản đồ | Theo nhu cầu | Không | Chỉ dùng bản đồ chuẩn chính thức, không tự vẽ đường biên giới |
+| Hình ảnh lãnh đạo | Theo nhu cầu | Không | Dùng tư liệu do đơn vị cung cấp hoặc quay thật theo sắp xếp |
 
-数据、公文、地图、证照、领导画面、群众面孔**全部实拍或用官方素材，不得生成，尤其不得生成读数与文字**。生成只做空镜、氛围、不含具体数字的示意动画。
+Số liệu, công văn, bản đồ, giấy phép, hình ảnh lãnh đạo, gương mặt người dân **toàn bộ phải quay thật hoặc dùng tư liệu chính thức, tuyệt đối không được tạo bằng AI, đặc biệt không được tạo chỉ số đọc và chữ viết bằng AI**. Công cụ tạo sinh chỉ làm cảnh trống, bầu không khí, và hoạt họa minh họa không chứa con số cụ thể.
 
-## 六、方法论调用
+## Sáu, Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Danh mục này dùng như thế nào |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一至八 | 先做证据链表（每条成果 → 一个数 → 一个场景 → 一个人），再写脚本；把"贯彻落实"翻成具体动作与可核事实；解说逐句过禁用词 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、二、四；[光与色](../../methods/lightingAndColor.md) 七 | 只给要生成的空镜场景做板；同一栋楼不同时段分开记状态 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、二；[分段与装配](../../methods/segmentationAndAssembly.md) 二；[光与色](../../methods/lightingAndColor.md) 四 | 只为空镜、转场写提示词，一条装 1–2 个空镜；空镜也要有信息（一条生产线、一个办件窗口），不要"云海 + 朝阳"；不生成任何带文字的界面 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 实拍为主线；审片意见逐轮落文字、保留修改对照表 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 解说、音乐、音效三层分开；字幕逐字核对专名与数字 |
+| S1 | [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) mục 1 đến 8 | Làm bảng chuỗi chứng cứ trước (mỗi thành quả → một con số → một bối cảnh → một con người), rồi mới viết kịch bản; dịch các cụm sáo rỗng kiểu "quán triệt thực hiện" thành hành động cụ thể và sự thật kiểm chứng được; rà soát từng câu lời bình qua danh sách từ cấm |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) mục 1, 2, 4; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) mục 7 | Chỉ làm bảng tham chiếu cho bối cảnh trống sẽ tạo bằng AI; cùng một tòa nhà ở các khung giờ khác nhau thì ghi tách trạng thái |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) mục 1, 2; [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) mục 2; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) mục 4 | Chỉ viết Prompt cho cảnh trống và cảnh chuyển tiếp, một dải ghép 1–2 cảnh trống; cảnh trống cũng phải có thông tin (một dây chuyền sản xuất, một quầy tiếp nhận hồ sơ), không làm kiểu "biển mây + bình minh"; không tạo bất kỳ giao diện nào có chữ |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) mục 3 | Lấy quay thật làm trục chính; ý kiến duyệt phim từng vòng ghi lại thành văn bản, giữ bảng đối chiếu chỉnh sửa |
+| S6 | [Âm thanh](../../methods/sound.md) mục 9; [Kịch bản và lời thoại](../../methods/scriptsAndNarration.md) mục 6 | Tách riêng 3 lớp lời bình, âm nhạc, SFX; phụ đề đối chiếu từng chữ đối với tên riêng và con số |
 
-本类目用不上：故事与剧作、表演与动作。
+Danh mục này không dùng tới: Cốt truyện và kịch tác, diễn xuất và động tác.
 
-## 七、制作流程
+## Bảy, Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定受众与场合、版本矩阵、审片链条与轮次 | 规格 + 版本表 |
-| S1 | 证据链表 → 脚本；数字请对方书面确认 | 证据链表 + 脚本 |
-| S2 | 场景与真人盘点；列必须实拍、可用官方素材的清单 | 资产表 + 实拍清单 |
-| S3 | 空镜场景做板；不做领导形象板 | 已采用资产 |
-| S4 | 空镜与示意镜写提示词 | 分镜 + 提示词 |
-| S5 | 实拍为主线，生成补空镜与转场 | 素材库 + 粗剪 |
-| S6 | 解说、音乐、音效、无解说版、字幕 | 混音母版 |
-| S7 | 逐轮审片对齐，各版本按第八节验收 | 各版本成片 + 修改对照表 |
+| S0 | Chốt đối tượng khán giả và bối cảnh phát, ma trận phiên bản, chuỗi và số vòng duyệt phim | Quy cách + Bảng phiên bản |
+| S1 | Bảng chuỗi chứng cứ → Kịch bản; số liệu nhờ đối phương xác nhận bằng văn bản | Bảng chuỗi chứng cứ + Kịch bản |
+| S2 | Kiểm kê bối cảnh và người thật; lập danh mục bắt buộc quay thật và phần có thể dùng tư liệu chính thức | Bảng tài sản + Danh mục quay thật |
+| S3 | Làm bảng tham chiếu cho bối cảnh cảnh trống; không làm bảng tạo hình cho lãnh đạo | Tài sản đã phê duyệt |
+| S4 | Viết Prompt cho cảnh trống và cảnh minh họa | Storyboard + Prompt |
+| S5 | Quay thật làm trục chính, tạo sinh bổ sung cảnh trống và chuyển cảnh | Kho tư liệu + Bản dựng thô |
+| S6 | Lời bình, âm nhạc, SFX, bản không lời bình, phụ đề | Bản master trộn âm |
+| S7 | Đối chiếu duyệt phim từng vòng, nghiệm thu từng phiên bản theo Mục Tám | Thành phẩm các phiên bản + Bảng đối chiếu chỉnh sửa |
 
-## 八、验收清单
+## Tám, Danh sách nghiệm thu
 
-- [ ] 30 秒内说清定位，没有航拍开场与 logo 动画
-- [ ] 每个数字有出处、有年份、口径全片一致
-- [ ] 称谓、机构简称、政策表述准确；地图用官方标准地图
-- [ ] 领导画面、群众面孔、证照、公文、数据屏全部实拍或官方素材，无生成内容
-- [ ] 审片意见逐轮对齐，最后一轮已合入
-- [ ] 无解说版无声也能看懂
+- [ ] Nói rõ định vị trong 30 giây đầu, không có mở đầu bằng flycam và hiệu ứng logo
+- [ ] Mỗi con số đều có nguồn trích, có năm, tiêu chuẩn thống kê thống nhất xuyên suốt cả phim
+- [ ] Danh xưng, tên viết tắt cơ quan, cách diễn đạt chính sách chính xác; bản đồ dùng bản đồ chuẩn chính thức
+- [ ] Hình ảnh lãnh đạo, gương mặt người dân, giấy phép, công văn, màn hình số liệu toàn bộ là quay thật hoặc tư liệu chính thức, không có nội dung tạo bằng AI
+- [ ] Ý kiến duyệt phim được đối chiếu từng vòng, vòng cuối cùng đã được gộp vào bản sửa
+- [ ] Bản không lời bình khi tắt tiếng vẫn xem hiểu được
 
-## 九、常见失败与修法
+## Chín, Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 开场 30 秒航拍 + 大楼 + 音乐 | 按"气势"套路写 | 一句话定位 + 一个具体结果；航拍挪去做转场 |
-| 解说写成工作报告 | 把材料直接抄进旁白 | 每句问一次"这句能拍吗"；回 S1 做证据链表 |
-| 时长失控 | 什么都想放 | 汇报片压到 5–8 分钟，放不下的进附件 |
-| 审片改了七八轮 | 红线没在 S0 划清 | 先列"不能碰"清单，脚本阶段就报 |
-| 群众镜头像摆拍 | 安排群众念台词 | 拍真实办事过程，只取一句他自己的话 |
-| 展望段画大饼 | 没有时间节点 | 每条展望写清时间节点与量化目标 |
+| Mở đầu 30 giây flycam + tòa nhà + nhạc | Viết theo lối mòn "tạo khí thế" | Định vị trong một câu + một kết quả cụ thể; đẩy cảnh flycam sang làm cảnh chuyển tiếp |
+| Lời bình viết như báo cáo công tác | Chép thẳng văn bản tài liệu vào lời bình (VO) | Mỗi câu tự hỏi một lần "câu này quay lên hình được không"; quay về S1 làm bảng chuỗi chứng cứ |
+| Thời lượng mất kiểm soát | Cái gì cũng muốn nhét vào | Phim báo cáo ép xuống 5–8 phút, phần không nhét vừa đưa vào phụ lục |
+| Duyệt phim sửa bảy tám vòng | Lằn ranh đỏ không vạch rõ ngay từ S0 | Lập trước danh sách "không được đụng vào", báo ngay ở giai đoạn kịch bản |
+| Cảnh người dân trông như diễn sắp đặt | Bố trí người dân học thuộc lời thoại | Quay quá trình làm thủ tục thật, chỉ lấy đúng một câu nói tự nhiên của họ |
+| Đoạn định hướng vẽ bánh vẽ | Không có mốc thời gian | Mỗi mục định hướng viết rõ mốc thời gian và mục tiêu định lượng |
 
-## 十、示例
+## Mười, Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写；表里的数字是示意，实际必须由对方书面确认。
+Ví dụ chỉ minh họa cách dùng, không phải mẫu cố định, nội dung dự án viết theo thực tế; các con số trong bảng là ví dụ tượng trưng, thực tế bắt buộc phải do đối phương xác nhận bằng văn bản.
 
-- 需求："街道要给区里汇报'一网通办'这两年做得怎么样。"
-- 落值：汇报片 6 分钟 + 90 秒公开版 + 无解说版；给区领导和评审看；最想让人记住"老人也能自己办"。
-- 一句话：30 秒内说清"某街道两年里把 80% 的证明事项搬到了线上，老人也能在自助机上自己办"。
+- Yêu cầu: "Phường muốn báo cáo lên quận xem hai năm qua mô hình 'một cửa trực tuyến' làm được đến đâu rồi."
+- Chốt giá trị: Phim báo cáo 6 phút + bản công khai 90 giây + bản không lời bình; chiếu cho lãnh đạo quận và hội đồng thẩm định xem; điều muốn người xem nhớ nhất là "người cao tuổi cũng tự làm thủ tục được".
+- Một câu tóm tắt: Trong 30 giây đầu nói rõ "một phường trong hai năm đã đưa 80% thủ tục xác nhận giấy tờ lên trực tuyến, người cao tuổi cũng tự thao tác được trên máy dịch vụ tự động".
 
-证据链表（S1 的产物）：
+Bảng chuỗi chứng cứ (đầu ra của S1):
 
-| 成果 | 一个数（出处） | 一个场景 | 一个人 |
+| Thành quả | Một con số (nguồn trích) | Một bối cảnh | Một con người |
 |---|---|---|---|
-| 少跑腿 | 线上办结 × 万件（街道年报，已书面确认） | 办事大厅，一位老人第一次自己在自助机上打出证明 | 窗口经办人："她试了三次，第三次是自己按的。" |
-| 办得快 | 平均办结时间从 × 天降到 × 天 | 后台审批界面的实拍 | 审批科科长 |
-| 老人不掉队 | 社区帮办点 × 个 | 帮办员在居民家里用平板办医保 | 帮办员与那位居民 |
+| Đi lại ít hơn | X0.000 hồ sơ giải quyết trực tuyến (Báo cáo năm của phường, đã xác nhận văn bản) | Sảnh tiếp dân, một cụ bà lần đầu tự mình bấm máy tự động để in giấy xác nhận | Cán bộ tiếp nhận hồ sơ tại quầy: "Bà cụ thử ba lần, đến lần thứ ba là tự bấm được luôn." |
+| Xử lý nhanh | Thời gian giải quyết trung bình giảm từ X ngày xuống còn X ngày | Quay thật giao diện phê duyệt trên hệ thống nội bộ | Trưởng phòng thẩm định hồ sơ |
+| Người cao tuổi không bị bỏ lại phía sau | X điểm hỗ trợ làm thủ tục tại khu dân cư | Nhân viên hỗ trợ đang dùng máy tính bảng làm thủ tục bảo hiểm y tế ngay tại nhà dân | Nhân viên hỗ trợ cùng người dân đó |
 
-生成只用于一条转场空镜：清晨街道主路的远景，不含任何文字、标识、数据屏。
+Tạo sinh chỉ dùng cho một cảnh trống chuyển tiếp: toàn cảnh đường trục chính khu phố vào sáng sớm, không chứa bất kỳ chữ viết, biển hiệu hay màn hình số liệu nào.
 
-最容易错的一处：数字还没书面确认就写进解说。没确认的数先空着，宁可这一条证据换成场景。
+Điểm dễ sai nhất: số liệu chưa được xác nhận bằng văn bản đã viết thẳng vào lời bình. Con số nào chưa xác nhận thì cứ để trống trước, thà đổi chứng cứ đó sang dùng bối cảnh còn hơn.

@@ -1,134 +1,134 @@
-# 企业宣传片
+# Phim giới thiệu doanh nghiệp
 
-让看的人**相信这家公司做得到**：有真实场景、真人、数据与客户可拍。主片 2–5 分钟，另出切片与竖版。
+Làm cho người xem **tin rằng công ty này làm được**: có bối cảnh thực tế, người thật, số liệu và khách hàng có thể quay được. Phim chính dài 2–5 phút, kèm thêm các bản cắt ngắn (clip) và bản khung dọc.
 
-## 一、适用 / 不适用
+## 1. Phù hợp / Không phù hợp
 
-- 适用：公司形象片、实力片、招商片、展会循环片、官网首屏片、政府或投资人汇报片。
-- 不适用：要证明某个产品的具体性能 → `productPromo.md`；要让人投简历 → `recruitmentPromo.md`；要让人来旅游 → `cityTourism.md`；纯活动纪录、年会回顾 → `documentariesAndEvents/`。
-- **一句话判据：看完能不能说出"这家公司干成过哪件事"？** 说不出，拍的是自我介绍，不是实力片。
+- Phù hợp: Phim hình ảnh công ty, phim năng lực, phim xúc tiến đầu tư/hợp tác, phim phát lặp tại triển lãm, phim màn hình đầu trang web chính thức, phim báo cáo chính quyền hoặc nhà đầu tư.
+- Không phù hợp: Cần chứng minh hiệu năng cụ thể của một sản phẩm → `productPromo.md`; cần thu hút người nộp hồ sơ xin việc → `recruitmentPromo.md`; cần thu hút người đến du lịch → `cityTourism.md`; thuần túy ghi hình sự kiện, nhìn lại tiệc tất niên → `documentariesAndEvents/`.
+- **Tiêu chí phán đoán trong một câu: Xem xong có nói được "công ty này từng làm thành công việc gì" không?** Nếu không nói được, thứ quay ra là bản tự giới thiệu, không phải phim chứng minh năng lực.
 
-## 二、开工必问
+## 2. Những câu hỏi bắt buộc trước khi khởi công
 
-一次一个。这类是交付型任务，给谁看、多长、谁点头三件可以一次问清。
+Mỗi lần hỏi một câu. Đây là loại tác vụ bàn giao thành phẩm, ba việc gồm cho ai xem, dài bao lâu, ai là người gật đầu duyệt có thể hỏi rõ trong một lượt.
 
-1. 给谁看：客户、政府、投资人、展会路人，还是新员工？——决定先讲结果还是先讲"我们是谁"。
-2. 多长：60 秒、3 分钟，还是 5 分钟以上？——决定能放几条证据。
-3. 最想让对方记住哪一件事？——只准一件，说不出就先做这个决定。
-4. 有哪些真实场景和真人可以拍（车间、实验室、门店、工地、客户）？——决定实拍与补镜的范围。
-5. 谁拍板看片：老板、市场部，还是甲方？——决定要不要先出脚本再拍。
+1. Cho ai xem: Khách hàng, chính quyền, nhà đầu tư, khách tham quan triển lãm, hay nhân viên mới? —— Quyết định kể kết quả trước hay kể "chúng tôi là ai" trước.
+2. Dài bao lâu: 60 giây, 3 phút, hay trên 5 phút? —— Quyết định đưa vào được bao nhiêu bằng chứng.
+3. Muốn đối phương nhớ nhất điều gì? —— Chỉ được chọn một điều; nếu chưa nói ra được thì phải chốt quyết định này trước.
+4. Có những bối cảnh thực tế và người thật nào quay được (nhà xưởng, phòng thí nghiệm, cửa hàng, công trường, khách hàng)? —— Quyết định phạm vi quay thực tế và quay bù.
+5. Ai là người chốt duyệt phim: Ông chủ, bộ phận marketing, hay bên khách hàng (bên A)? —— Quyết định có cần xuất kịch bản trước khi quay hay không.
 
-答不上来落保守值：3 分钟主片 + 3 条 60 秒切片 + 展会无声版，先出脚本再拍，说明可推翻。
+Nếu không trả lời được thì lấy giá trị bảo toàn: phim chính 3 phút + 3 clip cắt ngắn 60 giây + bản không tiếng cho triển lãm, xuất kịch bản trước rồi mới quay, kèm ghi chú có thể điều chỉnh lại.
 
-## 三、规格
+## 3. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị khởi đầu | Ghi chú |
 |---|---|---|
-| 主片时长 | 2–5 分钟，3 分钟常用 | 超过 5 分钟先问用途，通常该走专题片 |
-| 版本矩阵 | 1 条主片 + 3–5 条切片（30–90 秒，主推 60 秒）+ 展会无声循环版 | 一版通吃所有场合，必然每处都不合适 |
-| 证据 | 3 条能力，每条一个现场或一个人 | |
+| Thời lượng phim chính | 2–5 phút, thường dùng 3 phút | Vượt quá 5 phút phải hỏi mục đích sử dụng trước, thông thường nên chuyển sang phim chuyên đề |
+| Ma trận phiên bản | 1 phim chính + 3–5 clip cắt ngắn (30–90 giây, ưu tiên 60 giây) + bản phát lặp không tiếng cho triển lãm | Dùng một bản chung cho mọi hoàn cảnh thì chắc chắn chỗ nào cũng không hợp |
+| Bằng chứng | 3 năng lực, mỗi năng lực gắn với một hiện trường hoặc một con người | |
 
-## 四、结构
+## 4. Cấu trúc
 
-3 分钟主片：
+Phim chính 3 phút:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này cần hoàn thành điều gì |
 |---|---|---|---|
-| 结果先行 | 0:00–0:20 | 0–11.1% | 一个具体结果或一个真实问题；不要大楼航拍、不要 logo 开场 |
-| 我们是谁 | 0:20–0:50 | 11.1–27.8% | 一句话定位 + 一个可核的数字（年限、产能、覆盖、客户数） |
-| 能力证据 | 0:50–2:10 | 27.8–72.2% | 三条能力，每条约 26 秒，各配一个现场或一个人 |
-| 人 | 2:10–2:40 | 72.2–88.9% | 一线员工或客户说一句只有这里才有的话 |
-| 收束 | 2:40–3:00 | 88.9–100% | 回到开头那个结果，给一个行动（联系、参观、合作） |
+| Kết quả đi trước | 0:00–0:20 | 0–11.1% | Một kết quả cụ thể hoặc một vấn đề thực tế; không quay flycam tòa nhà, không mở đầu bằng logo |
+| Chúng tôi là ai | 0:20–0:50 | 11.1–27.8% | Một câu định vị + một con số có thể kiểm chứng (số năm hoạt động, sản lượng, độ phủ, số khách hàng) |
+| Bằng chứng năng lực | 0:50–2:10 | 27.8–72.2% | Ba năng lực, mỗi năng lực khoảng 26 giây, mỗi mục đi kèm một hiện trường hoặc một con người |
+| Con người | 2:10–2:40 | 72.2–88.9% | Nhân viên tuyến đầu hoặc khách hàng nói một câu mà chỉ nơi này mới có |
+| Thu gọn kết thúc | 2:40–3:00 | 88.9–100% | Quay lại kết quả ở phần mở đầu, đưa ra một hành động (liên hệ, tham quan, hợp tác) |
 
-60 秒切片：结果 0–5 秒、我们是谁 5–15 秒、一条能力证据 15–50 秒、行动 50–60 秒。90 秒切片：0–6 / 6–20 / 20–62 / 62–90 秒。
+Clip cắt ngắn 60 giây: Kết quả 0–5 giây, chúng tôi là ai 5–15 giây, một bằng chứng năng lực 15–50 giây, hành động 50–60 giây. Clip cắt ngắn 90 giây: 0–6 / 6–20 / 20–62 / 62–90 giây.
 
-三条硬约束：每个形容词后面跟一个可拍载体；数据带出处与年份；前 20 秒不出现"成立于 ×× 年"这类只有自己关心的信息。
+Ba ràng buộc cứng: Sau mỗi tính từ phải đi kèm một vật mang quay được thành hình; số liệu phải kèm nguồn gốc và năm; trong 20 giây đầu không xuất hiện những thông tin chỉ mình tự quan tâm như "thành lập vào năm ××".
 
-## 五、资产清单
+## 5. Danh mục tài sản
 
-| 类型 | 数量 | 必须做板 | 说明 |
+| Loại | Số lượng | Bắt buộc làm bảng | Giải thích |
 |---|---|---|---|
-| 真实场景 | 6–10 | 核心 3–4 个 | 车间、实验室、门店、仓库、工地；一张板一个地点 |
-| 出镜人物 | 4–6 | 统一形象 | 负责人、工程师、一线员工、客户；服装与工牌统一 |
-| 产品与设备 | 按需 | 是 | 型号、涂装、界面文字与实际一致 |
-| 数据与资质 | 3–5 | 否 | 证书、专利、检测报告、客户名单；要拍到原件 |
-| 历史素材 | 按需 | 否 | 老照片、旧影像 |
+| Bối cảnh thực tế | 6–10 | 3–4 bối cảnh cốt lõi | Nhà xưởng, phòng thí nghiệm, cửa hàng, kho bãi, công trường; một bảng cho một địa điểm |
+| Nhân vật xuất hiện trước ống kính | 4–6 | Thống nhất hình tượng | Người phụ trách, kỹ sư, nhân viên tuyến đầu, khách hàng; trang phục và thẻ nhân viên thống nhất |
+| Sản phẩm và thiết bị | Theo nhu cầu | Có | Mã hiệu, màu sơn, chữ trên giao diện khớp với thực tế |
+| Số liệu và chứng nhận | 3–5 | Không | Chứng chỉ, bằng sáng chế, báo cáo kiểm định, danh sách khách hàng; phải quay được bản gốc |
+| Tư liệu lịch sử | Theo nhu cầu | Không | Ảnh cũ, thước phim cũ |
 
-真实场景优先：能实拍就不生成。生成只做空镜、氛围、示意、转场，不用生成人脸替代员工或客户。
+Ưu tiên bối cảnh thực tế: Quay thật được thì không tạo sinh. Tạo sinh chỉ dùng cho cảnh trống (cảnh không người), không khí, minh họa mô phỏng, chuyển cảnh; không dùng khuôn mặt tạo sinh để thay thế nhân viên hoặc khách hàng.
 
-## 六、方法论调用
+## 6. Gọi phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Hạng mục này dùng thế nào |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一至五、七、八 | 那一句话是"我们干成过哪件事"；先列三条能力的证据表再写稿；采访给问题不给稿 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 一、二、四；[光与色](../../methods/lightingAndColor.md) 七 | 只给需要生成的空镜场景做板；同一栋楼不同时段分开记状态 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 一、二、七；[分段与装配](../../methods/segmentationAndAssembly.md) 二；[光与色](../../methods/lightingAndColor.md) 四 | 只为空镜、转场、氛围写提示词；证据镜头优先于美感镜头 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三；[生成与返修](../../methods/generationAndRevision.md) | 实拍为主线，生成只补缺口 |
-| S6 | [声音](../../methods/sound.md) 六、九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 解说、音乐、音效三层分开；展会版做无解说版 |
+| S1 | [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) phần 1 đến 5, 7, 8 | Câu cốt lõi là "chúng tôi từng làm thành công việc gì"; lập bảng bằng chứng cho ba năng lực trước rồi mới viết lời bình; phỏng vấn chỉ đưa câu hỏi không đưa văn bản mẫu |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) phần 1, 2, 4; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) phần 7 | Chỉ làm bảng cho các bối cảnh cảnh trống cần tạo sinh; cùng một tòa nhà ở các khung giờ khác nhau phải ghi riêng trạng thái |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) phần 1, 2, 7; [Phân đoạn và lắp ráp](../../methods/segmentationAndAssembly.md) phần 2; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) phần 4 | Chỉ viết Prompt cho cảnh trống, chuyển cảnh, tạo không khí; cảnh bằng chứng được ưu tiên hơn cảnh đẹp |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) phần 3; [Tạo sinh và sửa lại](../../methods/generationAndRevision.md) | Lấy cảnh quay thật làm trục chính, tạo sinh chỉ để bù phần thiếu |
+| S6 | [Âm thanh](../../methods/sound.md) phần 6, 9; [Kịch bản và lời dẫn](../../methods/scriptsAndNarration.md) phần 6 | Tách riêng ba lớp thuyết minh, nhạc nền, hiệu ứng âm thanh; bản triển lãm làm thêm phiên bản không thuyết minh |
 
-本类目用不上：故事与剧作、表演与动作的主档与群戏。
+Hạng mục này không dùng tới: Hồ sơ chính và cảnh quần chúng của phần Câu chuyện và kịch tác, Diễn xuất và động tác.
 
-## 七、制作流程
+## 7. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Hạng mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 先定用途与版本矩阵，再定时长 | 一页规格 + 版本表 |
-| S1 | 3–5 条能力的证据表 → 脚本；采访提纲 | 证据表 + 脚本 + 采访提纲 |
-| S2 | 盘点真实场景与真人，缺的列补拍清单；不虚构场景 | 资产表 + 补拍清单 |
-| S3 | 需要生成的空镜场景做板 | 已采用资产 |
-| S4 | 空镜、氛围镜写提示词 | 分镜 + 空镜提示词 |
-| S5 | 实拍素材为主线拼接；生成补空镜与转场 | 素材库 + 粗剪 |
-| S6 | 解说、音乐、音效、字幕 | 混音母版 |
-| S7 | 各版本按第八节分别验收 | 主片 + 切片 + 无声版 |
+| S0 | Chốt mục đích sử dụng và ma trận phiên bản trước, rồi mới chốt thời lượng | Quy cách 1 trang + bảng phiên bản |
+| S1 | Bảng bằng chứng cho 3–5 năng lực → kịch bản; đề cương phỏng vấn | Bảng bằng chứng + kịch bản + đề cương phỏng vấn |
+| S2 | Kiểm kê bối cảnh thực tế và người thật, phần thiếu lập danh sách quay bù; không bịa đặt bối cảnh | Bảng tài sản + danh sách quay bù |
+| S3 | Làm bảng cho các bối cảnh cảnh trống cần tạo sinh | Tài sản đã được duyệt dùng |
+| S4 | Viết Prompt cho cảnh trống, cảnh không khí | Storyboard + Prompt cảnh trống |
+| S5 | Lấy tư liệu quay thật làm trục chính để ghép nối; tạo sinh bù cảnh trống và chuyển cảnh | Kho tư liệu + dựng thô |
+| S6 | Thuyết minh, nhạc nền, hiệu ứng âm thanh, phụ đề | Bản master trộn âm |
+| S7 | Nghiệm thu từng phiên bản theo Mục 8 | Phim chính + clip cắt ngắn + bản không tiếng |
 
-## 八、验收清单
+## 8. Danh sách nghiệm thu
 
-- [ ] 1 条主片（2–5 分钟）+ 3–5 条切片，各版本单独成片
-- [ ] 20 秒内说清"这家公司做什么"，没有 logo 开场与大楼航拍
-- [ ] 每个形容词后面有可拍载体，删掉形容词画面仍成立
-- [ ] 三条能力各有一条证据，证据拍到原件或现场
-- [ ] 所有数字有出处与年份，口径全片一致
-- [ ] 展会循环版无声也能看懂
-- [ ] 竖版切片重新构过图，不是裁一刀
-- [ ] 员工与客户没有被生成人脸替代
+- [ ] 1 phim chính (2–5 phút) + 3–5 clip cắt ngắn, mỗi phiên bản đứng độc lập thành một phim hoàn chỉnh
+- [ ] Trong vòng 20 giây nói rõ "công ty này làm gì", không có mở đầu bằng logo và flycam tòa nhà
+- [ ] Sau mỗi tính từ đều có vật mang quay được thành hình, xóa tính từ đi thì khung hình vẫn đứng vững
+- [ ] Mỗi năng lực trong ba năng lực đều có một bằng chứng, bằng chứng quay rõ bản gốc hoặc hiện trường
+- [ ] Mọi con số đều có nguồn gốc và năm, chuẩn thống kê nhất quán toàn phim
+- [ ] Bản phát lặp tại triển lãm không bật tiếng vẫn xem hiểu được
+- [ ] Clip cắt ngắn khung dọc đã được bố cục lại khung hình, không phải cắt xén một nhát
+- [ ] Nhân viên và khách hàng không bị thay thế bằng khuôn mặt tạo sinh
 
-## 九、常见失败与修法
+## 9. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 开场 20 秒航拍 + 大楼 + logo | 按"气势"套路写 | 换成结果或问题：一条下线产品、一个交付现场、一句客户的话 |
-| 老板讲话占 2 分钟 | 把汇报当宣传 | 老板只留一句判断，其余给一线与客户 |
-| 员工像演员 | 给了稿子让他背 | 给三个问题，用自己的话说，留停顿与口音 |
-| 数据和实际对不上 | 沿用旧资料 | 每个数字回到最新报表或证书核对 |
-| 证据全是图表，没有人 | 怕现场乱、人难约 | 每条证据配一个现场或一个人，图表只作补充 |
-| 空镜比证据还多 | 生成方便就多放 | 先排证据镜，空镜只放在段落之间当标点 |
+| Mở đầu 20 giây flycam + tòa nhà + logo | Viết theo lối mòn "khí thế hoành tráng" | Đổi thành kết quả hoặc vấn đề: một sản phẩm vừa xuất xưởng, một hiện trường bàn giao, một câu nói của khách hàng |
+| Lãnh đạo phát biểu chiếm 2 phút | Biến phim quảng bá thành buổi báo cáo | Lãnh đạo chỉ giữ lại một câu nhận định, phần còn lại nhường cho tuyến đầu và khách hàng |
+| Nhân viên trông như diễn viên | Đưa sẵn kịch bản bắt học thuộc | Đưa ba câu hỏi, để họ nói bằng ngôn từ của mình, giữ lại khoảng ngừng và chất giọng địa phương |
+| Số liệu không khớp với thực tế | Dùng lại tài liệu cũ | Đối chiếu lại từng con số với báo cáo mới nhất hoặc chứng nhận |
+| Bằng chứng toàn biểu đồ, không có con người | Ngại hiện trường lộn xộn, khó hẹn người | Mỗi bằng chứng gắn với một hiện trường hoặc một con người, biểu đồ chỉ làm phần bổ trợ |
+| Cảnh trống nhiều hơn cả cảnh bằng chứng | Tạo sinh tiện nên nhét nhiều | Xếp cảnh bằng chứng trước, cảnh trống chỉ đặt giữa các phân đoạn như dấu ngắt câu |
 
-## 十、示例
+## 10. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写；表里的数字是示意。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế; các con số trong bảng là minh họa.
 
-- 需求："给我们冷链物流公司做个宣传片，展会和官网都要用。"
-- 落值：3 分钟主片 + 3 条 60 秒切片 + 展会无声版；给客户看；最想让人记住"生鲜 24 小时到店"。
-- 一句话：看完能说出"这家公司能把草莓 24 小时从产地送上货架"。
+- Yêu cầu: "Làm giúp một phim giới thiệu cho công ty logistics chuỗi lạnh của chúng tôi, triển lãm và trang web chính thức đều dùng."
+- Chốt thông số: Phim chính 3 phút + 3 clip cắt ngắn 60 giây + bản không tiếng cho triển lãm; cho khách hàng xem; muốn người xem nhớ nhất điều "nông sản tươi sống đến cửa hàng trong 24 giờ".
+- Một câu tóm gọn: Xem xong có thể nói ra được "công ty này có thể đưa dâu tây từ vùng trồng lên kệ hàng trong 24 giờ".
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Đưa vào gì |
 |---|---|---|
-| 0:00–0:20 | 结果先行 | 凌晨 4 点，超市店员打开冷柜门，草莓上还挂着冷凝水 |
-| 0:20–0:50 | 我们是谁 | 一句话定位 + "每天 300 家门店"（出处：年度运营报表） |
-| 0:50–2:10 | 能力证据 | 三条，见下表 |
-| 2:10–2:40 | 人 | 夜班司机："这条线我跑了六年，草莓比我先到。" |
-| 2:40–3:00 | 收束 | 回到那个冷柜，给联系方式 |
+| 0:00–0:20 | Kết quả đi trước | 4 giờ sáng, nhân viên siêu thị mở cửa tủ lạnh, trên quả dâu tây vẫn còn đọng hơi nước ngưng tụ |
+| 0:20–0:50 | Chúng tôi là ai | Một câu định vị + "300 cửa hàng mỗi ngày" (nguồn: báo cáo vận hành thường niên) |
+| 0:50–2:10 | Bằng chứng năng lực | Ba mục, xem bảng dưới |
+| 2:10–2:40 | Con người | Tài xế ca đêm: "Tuyến này tôi chạy sáu năm rồi, dâu tây còn đến trước cả tôi." |
+| 2:40–3:00 | Thu gọn kết thúc | Quay lại chiếc tủ lạnh đó, đưa thông tin liên hệ |
 
-证据表：
+Bảng bằng chứng:
 
-| 说法 | 载体（拍什么） | 来源 | 放在第几秒 |
+| Tuyên bố | Vật mang (quay gì) | Nguồn | Đặt ở giây thứ mấy |
 |---|---|---|---|
-| 生鲜 24 小时到店 | 一箱草莓从产地装车到上架的完整过程 | 实拍；时效取运营报表 | 0:50–1:16 |
-| 全程温控 | 车厢温度记录仪屏幕特写 + 一段温度曲线 | 实拍 + 报表 | 1:16–1:43 |
-| 覆盖 300 家门店 | 调度大屏 + 一位司机一天跑的路线 | 实拍 + 图形 | 1:43–2:10 |
+| Nông sản tươi sống đến cửa hàng trong 24 giờ | Toàn bộ quá trình một thùng dâu tây từ lúc bốc lên xe ở vùng trồng đến khi lên kệ | Quay thật; thời gian lấy từ báo cáo vận hành | 0:50–1:16 |
+| Kiểm soát nhiệt độ xuyên suốt | Cận cảnh màn hình thiết bị ghi nhiệt độ thùng xe + một đoạn đường cong nhiệt độ | Quay thật + báo cáo | 1:16–1:43 |
+| Phủ sóng 300 cửa hàng | Màn hình lớn điều độ + lộ trình một ngày chạy xe của một tài xế | Quay thật + đồ họa | 1:43–2:10 |
 
-需要生成的只有一条转场空镜：凌晨城市高架上冷链车队的远景，按 Seedance 结构写，不出现公司标识与车牌。
+Cảnh cần tạo sinh chỉ có một cảnh trống chuyển cảnh: cảnh toàn đoàn xe tải lạnh chạy trên cầu vượt đô thị lúc rạng sáng, viết theo cấu trúc Seedance, không xuất hiện logo công ty và biển số xe.
 
-最容易错的一处：把"24 小时到店"用生成画面演出来。这是全片的核心证据，必须实拍。
+Chỗ dễ sai nhất: Dùng hình ảnh tạo sinh để diễn lại cảnh "đến cửa hàng trong 24 giờ". Đây là bằng chứng cốt lõi của cả phim, bắt buộc phải quay thật.

@@ -1,134 +1,134 @@
-# 课程视频
+# Video khóa học
 
-交付**一套能被学完的结构**：章 → 节 → 知识点。最小单位是"一节课"。判据：学完这一节，能不能通过这一节的检查、并且接得上下一节。课程的死因是结构塌陷——一节塞三个知识点、长度超过注意力、没有回顾、没有检查点。
+Đầu ra là **một cấu trúc có thể học trọn vẹn**: Chương → Bài → Điểm kiến thức. Đơn vị nhỏ nhất là "một tiết học". Tiêu chí đánh giá: Học xong tiết này có vượt qua được bài kiểm tra của tiết này và nối tiếp được sang tiết sau hay không. Nguyên nhân chết yểu của khóa học là sụp đổ cấu trúc — một tiết nhồi ba điểm kiến thức, thời lượng vượt quá ngưỡng tập trung, không có ôn tập, không có điểm kiểm tra.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：有课时编排的系统课、MOOC、企业内训、付费课程、需要作业与测验的知识传递；单节 5–15 分钟。
-- 不适用：单条讲一个原理 → `scienceExplainer.md`；单条教一个操作 → `skillTutorial.md`；把已讲完的直播重新切开 → `lectureClips.md`；招生宣传 → `promotionalVideos/`。
-- **前提：先有一句"学完能做什么"。** 写不出来，章节一定按教材目录排，学员一定掉队。
+- Áp dụng: Khóa học hệ thống có sắp xếp giáo trình theo tiết, MOOC, đào tạo nội bộ doanh nghiệp, khóa học trả phí, truyền đạt kiến thức cần bài tập và kiểm tra; mỗi tiết 5–15 phút.
+- Không áp dụng: Một video riêng lẻ giải thích một nguyên lý → `scienceExplainer.md`; một video riêng lẻ dạy một thao tác → `skillTutorial.md`; cắt lại các buổi livestream đã giảng xong → `lectureClips.md`; quảng bá tuyển sinh → `promotionalVideos/`.
+- **Tiền đề: Trước tiên phải có một câu "học xong làm được gì".** Nếu không viết ra được, chương mục chắc chắn sẽ xếp theo mục lục sách giáo khoa và học viên chắc chắn sẽ rơi rụng.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi công
 
-一次一个，每个给两个具体选项。
+Mỗi lần hỏi một câu, mỗi câu đưa ra hai lựa chọn cụ thể.
 
-1. **学完能做什么？** "独立做一张资产负债表，还是通过某个考试的第 2 章？"——决定章节顺序与验收方式。
-2. **一节多长、一共几节？** "6–8 分钟的微课，还是 12–15 分钟的系统课？"——决定每节装几个知识点。
-3. **有没有现成讲义或课件？**——决定 S2 从哪起步。
-4. **要不要出镜？** "讲师全程出镜，还是只出声音 + 课件？"——决定资产与后期量级。
-5. **怎么检查学会没有？** "随堂测、作业，还是实操录屏？"——没有检查点，只是长视频合集。
+1. **Học xong làm được gì?** "Tự lập được một bảng cân đối kế toán, hay vượt qua chương 2 của một kỳ thi nào đó?" — Quyết định thứ tự chương mục và cách thức nghiệm thu.
+2. **Một tiết dài bao nhiêu, tổng cộng mấy tiết?** "Bài giảng siêu nhỏ 6–8 phút, hay khóa học hệ thống 12–15 phút?" — Quyết định mỗi tiết chứa mấy điểm kiến thức.
+3. **Đã có sẵn giáo trình hoặc slide bài giảng chưa?** — Quyết định S2 bắt đầu từ đâu.
+4. **Có cần lên hình không?** "Giảng viên lên hình xuyên suốt, hay chỉ dùng giọng nói + slide bài giảng?" — Quyết định khối lượng tài sản và hậu kỳ.
+5. **Kiểm tra xem đã học hiểu chưa bằng cách nào?** "Kiểm tra nhanh trên lớp, bài tập về nhà, hay quay màn hình thực hành?" — Không có điểm kiểm tra thì chỉ là một tuyển tập video dài.
 
-"你看着办"就落：8 分钟一节、讲师 + 课件、每节 2–3 个知识点、每 6 分钟一个检查点，说明可推翻。
+Nếu người dùng trả lời "tùy bạn" thì chốt: 8 phút một tiết, giảng viên + slide bài giảng, mỗi tiết 2–3 điểm kiến thức, mỗi 6 phút một điểm kiểm tra, đồng thời nêu rõ có thể điều chỉnh lại.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 出发值 | 备注 |
+| Hạng mục | Giá trị xuất phát | Ghi chú |
 |---|---|---|
-| 单节时长 | 5–15 分钟（示例 8 分钟） | 超 15 分钟必须拆节 |
-| 每周总量 | 1–2 小时 | 超过就分周 |
-| 课程周期 | ≤ 15 周 | 超了拆成两门课 |
-| 片头 / 片尾 | 各 ≤ 10 秒 | 片头含课程名、讲次、主讲；片尾含制作单位 |
-| 检查点 | 间隔 ≤ 6 分钟 | 8 分钟版放在 3:00（提问）与 6:00（小测） |
-| 字幕 | 独立字幕文件，一屏一行，横版每行 ≤ 20 字，错字率 ≤ 1% | 不烧进画面 |
+| Thời lượng một tiết | 5–15 phút (ví dụ 8 phút) | Vượt 15 phút bắt buộc tách tiết |
+| Tổng lượng mỗi tuần | 1–2 giờ | Vượt quá thì chia theo tuần |
+| Chu kỳ khóa học | ≤ 15 tuần | Vượt quá thì tách thành hai khóa học |
+| Mở đầu / Kết thúc (Intro / Outro) | Mỗi phần ≤ 10 giây | Intro gồm tên khóa học, số thứ tự bài giảng, giảng viên; Outro gồm đơn vị sản xuất |
+| Điểm kiểm tra | Khoảng cách ≤ 6 phút | Bản 8 phút đặt ở 3:00 (đặt câu hỏi) và 6:00 (kiểm tra nhanh) |
+| Phụ đề | Tệp phụ đề rời, một dòng mỗi màn hình, bản ngang mỗi dòng ≤ 20 chữ, tỷ lệ lỗi chính tả ≤ 1% | Không gắn cứng vào khung hình |
 
-## 四、结构
+## IV. Cấu trúc
 
-8 分钟一节：
+Bản 8 phút một tiết:
 
-| 段落 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Thời lượng | Tỷ trọng | Phân đoạn này cần hoàn thành việc gì |
 |---|---|---|---|
-| 本节目标 | 0:00–0:24 | 0–5% | 一句话说清"这节学完你能做什么" |
-| 上节回顾 | 0:24–0:48 | 5–10% | 一句钩回上节结论；新学员也能听懂 |
-| 知识点 1–3 | 0:48–4:48 | 10–60% | 每点 80 秒：是什么 → 为什么 → 例子；点与点之间用"所以我们能…"过渡 |
-| 演示 / 例题 | 4:48–6:00 | 60–75% | 用一次完整过程走一遍；"会做"和"听过"的分界 |
-| 检查点 | 6:00–6:24 | 75–80% | 一道题或一个提问，给思考时间 |
-| 小结 | 6:24–7:36 | 80–95% | 三条以内，逐条对应本节目标，不引入新内容 |
-| 下节预告 | 7:36–8:00 | 95–100% | 下节解决什么，为什么需要它 |
+| Mục tiêu tiết học | 0:00–0:24 | 0–5% | Nói rõ trong một câu "học xong tiết này bạn làm được gì" |
+| Ôn lại tiết trước | 0:24–0:48 | 5–10% | Một câu móc nối lại kết luận tiết trước; học viên mới cũng nghe hiểu được |
+| Điểm kiến thức 1–3 | 0:48–4:48 | 10–60% | Mỗi điểm 80 giây: Là gì → Tại sao → Ví dụ; giữa các điểm dùng "vì vậy chúng ta có thể…" để chuyển tiếp |
+| Minh họa / Bài tập mẫu | 4:48–6:00 | 60–75% | Đi trọn một quy trình hoàn chỉnh từ đầu đến cuối; ranh giới giữa "làm được" và "đã nghe qua" |
+| Điểm kiểm tra | 6:00–6:24 | 75–80% | Một bài tập hoặc một câu hỏi, chừa thời gian suy nghĩ |
+| Tổng kết ngắn | 6:24–7:36 | 80–95% | Tối đa ba ý, đối ứng từng ý với mục tiêu tiết học, không đưa thêm nội dung mới |
+| Giới thiệu tiết sau | 7:36–8:00 | 95–100% | Tiết sau giải quyết vấn đề gì, tại sao lại cần nó |
 
-片头不占结构表时长，另加在本节目标之前。知识点少于 3 个时，每点仍 80 秒，空出的时间给演示。章级：每章第一节只做"地图"（这章解决什么、分几节），最后一节做串讲 + 章测。
+Intro không chiếm thời lượng của bảng cấu trúc, cộng thêm vào trước phần Mục tiêu tiết học. Khi số điểm kiến thức ít hơn 3, mỗi điểm vẫn giữ 80 giây, phần thời gian dư dành cho Minh họa. Cấp độ chương: Tiết đầu tiên của mỗi chương chỉ làm "bản đồ" (chương này giải quyết gì, chia làm mấy tiết), tiết cuối cùng làm tổng hợp chuỗi kiến thức + kiểm tra hết chương.
 
-三条硬约束：一节 2–3 个知识点；检查点间隔 ≤ 6 分钟；全课同一套课件模板、讲师形象、术语叫法。
+Ba ràng buộc cứng: Một tiết có 2–3 điểm kiến thức; khoảng cách giữa các điểm kiểm tra ≤ 6 phút; toàn bộ khóa học dùng thống nhất một bộ mẫu slide bài giảng, hình tượng giảng viên, cách gọi thuật ngữ.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 资产 | 要不要 | 必须做板 | 说明 |
+| Tài sản | Cần hay không | Bắt buộc làm bảng thiết kế | Giải thích |
 |---|---|---|---|
-| 讲师形象 | 出镜就要 | 是（角色板） | 真人讲师实拍；数字讲师做角色板，全课不换脸 |
-| 课件模板 | 必须 | 图形规范 | 标题位、页码、配色、字体、图示语言全部冻结 |
-| 图表 / 示意图 | 按知识点 | 图形规范 | 单位、标度、来源写在图上 |
-| 片头片尾模板 | 必须 | 图形 + 动效模板 | 一次做好，全课复用 |
-| 字幕样式 | 必须 | 规范 | 字号、行宽、位置 |
+| Hình tượng giảng viên | Lên hình là phải có | Có (bảng nhân vật) | Giảng viên người thật thì quay thực tế; giảng viên kỹ thuật số làm bảng nhân vật, không đổi khuôn mặt trong suốt khóa học |
+| Mẫu slide bài giảng | Bắt buộc | Quy chuẩn đồ họa | Vị trí tiêu đề, số trang, phối màu, phông chữ, ngôn ngữ đồ họa đều được đóng băng cố định |
+| Biểu đồ / Sơ đồ minh họa | Tùy theo điểm kiến thức | Quy chuẩn đồ họa | Đơn vị, thang đo, nguồn ghi trực tiếp trên biểu đồ |
+| Mẫu Intro / Outro | Bắt buộc | Mẫu đồ họa + motion graphics | Làm một lần dùng lại cho toàn bộ khóa học |
+| Kiểu phụ đề | Bắt buộc | Quy chuẩn | Cỡ chữ, độ rộng dòng, vị trí |
 
-课件、图示、公式、流程用图形动效做，不进生成通道；生成只负责讲师镜（数字讲师时）与实景、示意画面。
+Slide bài giảng, sơ đồ, công thức, quy trình được làm bằng đồ họa động (motion graphics), không đi qua luồng AI tạo sinh; AI tạo sinh chỉ phụ trách cảnh giảng viên (khi dùng giảng viên kỹ thuật số) cùng bối cảnh thực tế và hình ảnh minh họa.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [脚本与口播](../../methods/scriptsAndNarration.md) 一、二、四、五 | 先写课程地图（章、节、知识点三级目录），再写单节脚本；建术语表，全课一个叫法 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 二、四；[光与色](../../methods/lightingAndColor.md) 七 | 课件模板与片头片尾先冻结；全课共用一套色彩与明暗基底，不按节重调 |
-| S4 | [分段与装配](../../methods/segmentationAndAssembly.md) 二、八、十；[镜头设计](../../methods/shotDesign.md) 二、四；[声音](../../methods/sound.md) 四、五 | 讲师镜固定"中景、平视、柔光"，全课不变；初始站位写死；口播一个语义单元一镜；音色块全课一字不改 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 四、五 | 先做第一节完整版当模板验收，过了再批量 |
-| S6 | [声音](../../methods/sound.md) 九；[脚本与口播](../../methods/scriptsAndNarration.md) 六 | 独立字幕文件；片头片尾音量与正片对齐 |
+| S1 | [Kịch bản và thuyết minh](../../methods/scriptsAndNarration.md) I, II, IV, V | Viết bản đồ khóa học trước (mục lục 3 cấp: Chương, Tiết, Điểm kiến thức), sau đó mới viết kịch bản từng tiết; lập bảng thuật ngữ, toàn khóa học dùng một cách gọi thống nhất |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) II, IV; [Ánh sáng và màu sắc](../../methods/lightingAndColor.md) VII | Đóng băng mẫu slide bài giảng và Intro/Outro trước; toàn bộ khóa học dùng chung một nền tảng màu sắc và sáng tối, không chỉnh lại theo từng tiết |
+| S4 | [Phân đoạn và lắp ráp](../../methods/segmentationAndAssembly.md) II, VIII, X; [Thiết kế góc máy](../../methods/shotDesign.md) II, IV; [Âm thanh](../../methods/sound.md) IV, V | Cảnh giảng viên cố định "trung cảnh (MS), ngang tầm mắt, ánh sáng dịu", giữ nguyên suốt khóa học; chốt cứng vị trí đứng ban đầu; lời thuyết minh mỗi đơn vị ngữ nghĩa một cảnh; khối âm sắc không sửa một chữ trong suốt khóa học |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) IV, V | Làm bản hoàn chỉnh của tiết đầu tiên để nghiệm thu làm mẫu chuẩn trước, đạt rồi mới sản xuất hàng loạt |
+| S6 | [Âm thanh](../../methods/sound.md) IX; [Kịch bản và thuyết minh](../../methods/scriptsAndNarration.md) VI | Tệp phụ đề rời; âm lượng Intro/Outro cân bằng với nội dung chính |
 
-本类目用不上：故事与剧作、表演与动作的群戏。
+Danh mục này không dùng tới: Cảnh quần chúng của phần Cốt truyện & biên kịch, Diễn xuất & chuyển động.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 定"学完能做什么"、总节数、单节时长、检查方式，四项缺一不进 S1 | 规格 |
-| S1 | 课程地图 → 单节脚本 | 地图 + 第一节脚本 |
-| S2 | 讲师、课件、图表、模板盘点 | 资产表 |
-| S3 | 课件模板、片头片尾模板冻结；讲师板 | 已采用资产 |
-| S4 | 讲师镜与课件镜分开排，一节内机位不超过 2 种 | 分镜 |
-| S5 | 第一节完整版 → 验收 → 批量 | 第一节 + 其余节 |
-| S6 | 字幕文件、术语统一、响度对齐 | 字幕 + 混音 |
-| S7 | 第八节清单 + 连看两节测试（接不接得上、累不累） | 全课 |
+| S0 | Chốt "học xong làm được gì", tổng số tiết, thời lượng một tiết, hình thức kiểm tra; thiếu một trong bốn hạng mục thì chưa vào S1 | Quy cách |
+| S1 | Bản đồ khóa học → Kịch bản từng tiết | Bản đồ + Kịch bản tiết 1 |
+| S2 | Kiểm kê giảng viên, slide bài giảng, biểu đồ, mẫu thiết kế | Bảng tài sản |
+| S3 | Đóng băng mẫu slide bài giảng, mẫu Intro/Outro; bảng thiết kế giảng viên | Tài sản đã chốt dùng |
+| S4 | Cảnh giảng viên và cảnh slide bài giảng tách riêng để sắp xếp, trong một tiết không dùng quá 2 góc máy | Phân cảnh (Storyboard) |
+| S5 | Bản hoàn chỉnh tiết 1 → Nghiệm thu → Sản xuất hàng loạt | Tiết 1 + Các tiết còn lại |
+| S6 | Tệp phụ đề, thống nhất thuật ngữ, cân chỉnh độ lớn âm thanh (loudness) | Phụ đề + Mix âm thanh |
+| S7 | Danh sách Mục VIII + bài test xem liên tiếp hai tiết (có nối mạch được không, có bị mệt không) | Toàn bộ khóa học |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 全课有一句"学完能做什么"
-- [ ] 三级目录完整，无跳号
-- [ ] 每节 2–3 个知识点，七段齐全，落点与结构表一致
-- [ ] 检查点间隔 ≤ 6 分钟
-- [ ] 单节 5–15 分钟，超长已拆节
-- [ ] 片头片尾各 ≤ 10 秒；字幕是独立文件，错字率 ≤ 1%
-- [ ] 讲师形象、课件模板、配色字体、术语全课一致
-- [ ] 图表与引用标清来源
+- [ ] Toàn khóa học có một câu "học xong làm được gì"
+- [ ] Mục lục ba cấp đầy đủ, không nhảy số thứ tự
+- [ ] Mỗi tiết 2–3 điểm kiến thức, đủ bảy phân đoạn, điểm rơi khớp với bảng cấu trúc
+- [ ] Khoảng cách giữa các điểm kiểm tra ≤ 6 phút
+- [ ] Mỗi tiết 5–15 phút, tiết quá dài đã được tách tiết
+- [ ] Intro và Outro mỗi phần ≤ 10 giây; phụ đề là tệp rời, tỷ lệ lỗi chính tả ≤ 1%
+- [ ] Hình tượng giảng viên, mẫu slide bài giảng, bảng màu phông chữ, thuật ngữ thống nhất toàn khóa học
+- [ ] Biểu đồ và trích dẫn ghi rõ nguồn
 
-## 九、常见失败与修法
+## IX. Các lỗi thường gặp và cách khắc phục
 
-| 症状 | 原因 | 修法 |
+| Triệu chứng | Nguyên nhân | Cách khắc phục |
 |---|---|---|
-| 学员第 3 节掉队 | 没有回顾段，节与节不接 | 每节补回顾；章首补地图节 |
-| 一节塞了三件事 | 按教材目录切 | 拆节；每 6 分钟插检查点 |
-| 听懂了但不会做 | 缺演示或例题 | 补一次完整过程，含一个容易错的地方 |
-| 每节像不同的课 | 模板与配色没冻结 | 冻结模板与色板，只换内容 |
-| 术语一会一个叫法 | 没有术语表 | 建术语表，字幕与口播同步 |
-| 录屏里的字小得看不清 | 用原始分辨率录全屏 | 录制前把界面放大到 125–150%，关键操作区域给放大镜头 |
-| 例题和知识点用的不是同一份数据 | 临时找素材 | 全节用同一份练习文件，学员可以下载跟做 |
+| Học viên bị rớt lại ở tiết thứ 3 | Không có đoạn ôn lại, tiết trước và tiết sau không nối tiếp nhau | Bổ sung đoạn ôn lại cho mỗi tiết; đầu chương bổ sung tiết bản đồ |
+| Một tiết nhồi ba việc | Chia bài theo mục lục sách giáo khoa | Tách tiết; cứ mỗi 6 phút chèn một điểm kiểm tra |
+| Nghe hiểu nhưng không biết làm | Thiếu phần minh họa hoặc bài tập mẫu | Bổ sung một quy trình hoàn chỉnh từ đầu đến cuối, kèm theo một chỗ dễ làm sai |
+| Mỗi tiết trông như một khóa học khác nhau | Không đóng băng mẫu thiết kế và bảng màu | Đóng băng mẫu thiết kế và bảng màu, chỉ thay đổi nội dung |
+| Thuật ngữ lúc gọi thế này lúc gọi thế khác | Không có bảng thuật ngữ | Lập bảng thuật ngữ, đồng bộ giữa phụ đề và lời thuyết minh |
+| Chữ trong video quay màn hình nhỏ đến mức không đọc được | Quay toàn màn hình ở độ phân giải gốc | Phóng to giao diện lên 125–150% trước khi quay, vùng thao tác trọng tâm phải quay cận cảnh phóng đại |
+| Bài tập mẫu và điểm kiến thức không dùng chung một bộ dữ liệu | Tìm tư liệu tạm thời | Toàn bộ tiết học dùng chung một tệp thực hành, học viên có thể tải về làm theo |
 
-## 十、示例
+## X. Ví dụ minh họa
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách sử dụng, không phải mẫu cứng, nội dung dự án viết theo thực tế.
 
-- 需求："公司内训，给财务新人做 Excel 透视表的课，一共 6 节。"
-- 落值：8 分钟一节、讲师出镜 + 录屏课件、每节 2–3 个知识点；检查方式是随堂小测。
-- 课程地图：第一章 整理数据（第 1–2 节）/ 第二章 透视表（第 3–5 节）/ 第三章 串讲与章测（第 6 节）。
+- Yêu cầu: "Đào tạo nội bộ công ty, làm khóa học Pivot Table trong Excel cho nhân viên mới ngành tài chính, tổng cộng 6 tiết."
+- Giá trị chốt: 8 phút một tiết, giảng viên lên hình + slide quay màn hình, mỗi tiết 2–3 điểm kiến thức; hình thức kiểm tra là kiểm tra nhanh trên lớp.
+- Bản đồ khóa học: Chương 1 Dọn dẹp dữ liệu (Tiết 1–2) / Chương 2 Pivot Table (Tiết 3–5) / Chương 3 Tổng hợp chuỗi kiến thức và kiểm tra chương (Tiết 6).
 
-第 3 节《第一张透视表》：
+Tiết 3 "Bảng Pivot Table đầu tiên":
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Nội dung đưa vào |
 |---|---|---|
-| 0:00–0:24 | 本节目标 | "这节学完，你能 30 秒做出按部门汇总的报销表。" |
-| 0:24–0:48 | 上节回顾 | "上节我们把表整理成一行一条记录——今天就用这张表。" |
-| 0:48–4:48 | 知识点 1–3 | 插入透视表 / 把字段拖进行和值 / 改汇总方式，各 80 秒；3:00 口头提问："放进'值'和放进'行'有什么区别？" |
-| 4:48–6:00 | 演示 / 例题 | 用一份 200 行的报销记录完整走一遍，故意先把金额拖进"行"，再改回来 |
-| 6:00–6:24 | 检查点 | "要看每个人每月报销多少，字段该放哪？"停 10 秒 |
-| 6:24–7:36 | 小结 | 三条，对应本节目标 |
-| 7:36–8:00 | 下节预告 | "原始表更新了，透视表怎么跟着变？" |
+| 0:00–0:24 | Mục tiêu tiết học | "Học xong tiết này, bạn có thể tạo bảng tổng hợp chi phí thanh toán theo phòng ban trong 30 giây." |
+| 0:24–0:48 | Ôn lại tiết trước | "Tiết trước chúng ta đã dọn bảng thành định dạng mỗi dòng một bản ghi — hôm nay ta sẽ dùng chính bảng đó." |
+| 0:48–4:48 | Điểm kiến thức 1–3 | Chèn Pivot Table / Kéo trường dữ liệu vào Hàng (Rows) và Giá trị (Values) / Đổi phương thức tổng hợp, mỗi ý 80 giây; ở 3:00 hỏi miệng: "Kéo vào 'Values' và kéo vào 'Rows' khác nhau ở điểm nào?" |
+| 4:48–6:00 | Minh họa / Bài tập mẫu | Dùng một tệp dữ liệu thanh toán 200 dòng thực hiện trọn vẹn một lượt, cố tình kéo nhầm số tiền vào mục "Rows" trước rồi mới sửa lại |
+| 6:00–6:24 | Điểm kiểm tra | "Muốn xem mỗi người mỗi tháng thanh toán bao nhiêu, trường dữ liệu nên đặt vào đâu?" Dừng 10 giây |
+| 6:24–7:36 | Tổng kết ngắn | Ba ý, đối ứng với mục tiêu tiết học |
+| 7:36–8:00 | Giới thiệu tiết sau | "Bảng dữ liệu gốc cập nhật rồi, làm sao để Pivot Table tự cập nhật theo?" |
 
-最容易错的一处：顺手把条件格式和图表也讲了。那是另一节的知识点，塞进来这节就超了。
+Chỗ dễ sai nhất: Tiện tay giảng luôn cả định dạng có điều kiện (Conditional Formatting) và biểu đồ. Đó là điểm kiến thức của tiết khác, nhồi vào đây thì tiết học này sẽ bị quá tải.

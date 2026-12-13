@@ -1,132 +1,132 @@
-# 预告片
+# Trailer
 
-判据两条：**看完能复述"要发生什么事"，但说不出"结果是什么"。** 说了结果是剧透片，说不出要发生什么是氛围片。本类目只有一个动作：控制信息——给什么、藏什么、误导什么，先定死，再剪。
+Hai tiêu chí đánh giá: **Xem xong có thể thuật lại "chuyện gì sắp xảy ra", nhưng không nói được "kết quả là gì".** Nói ra kết quả là phim spoil nội dung, không nói được chuyện gì sắp xảy ra là phim tạo không khí. Danh mục này chỉ có một hành động: kiểm soát thông tin —— cho gì, giấu gì, đánh lạc hướng gì, chốt cứng trước rồi mới dựng.
 
-## 一、适用 / 不适用
+## I. Áp dụng / Không áp dụng
 
-- 适用：正片、剧集、短剧、活动、课程、游戏的上线预告；先导片、正式预告、社媒短版。长版 90–150 秒，短版 15–60 秒。
-- 不适用：正片本身 → `shortDrama/`、`promotionalVideos/`；幕后花絮 → `documentariesAndEvents/processDocumentary.md`；纯素材踩点 → `beatSyncedMontage.md`；赛事前瞻 → `sportsAndEvents/eventPreview.md`；游戏宣传片 → `gamingAndAnime/gamePromo.md`。
-- **三幕是所有版本的骨架**，短版也照三幕压：冷开场给氛围不给事件，升级把问题越问越具体，静默后落片名与日期。
+- Áp dụng: trailer ra mắt cho phim chính thức, series, phim ngắn, sự kiện, khóa học, game; teaser (nhá hàng), trailer chính thức, bản ngắn mạng xã hội. Bản dài 90–150 giây, bản ngắn 15–60 giây.
+- Không áp dụng: bản thân phim chính thức → `shortDrama/`, `promotionalVideos/`; hậu trường → `documentariesAndEvents/processDocumentary.md`; cắt ghép bắt nhịp thuần túy → `beatSyncedMontage.md`; nhận định trước giải đấu → `sportsAndEvents/eventPreview.md`; PV quảng bá game → `gamingAndAnime/gamePromo.md`.
+- **Ba hồi là bộ khung của mọi phiên bản**, bản ngắn cũng ép theo ba hồi: mở đầu lạnh (cold open) tạo không khí chứ chưa đưa sự kiện, phần leo thang đặt câu hỏi ngày càng cụ thể hơn, sau khoảng lặng thì rơi tên phim và ngày phát hành.
 
-## 二、开工必问
+## II. Câu hỏi bắt buộc trước khi khởi động
 
-一次一个。第 2 题比第 1 题重要——预告片卖的是问题，不是答案。
+Hỏi từng câu một. Câu số 2 quan trọng hơn câu số 1 —— trailer bán câu hỏi, không bán câu trả lời.
 
-1. 观众看完必须知道哪三件事？——写成三句。
-2. **哪一件事绝对不能给**：结局、凶手、反转，还是那个人是谁？
-3. 正片素材量够不够剪到 90 秒？——正片是本项目生成的，就从已采用片段里挑。
-4. 片名和上线日期定了吗？
+1. Khán giả xem xong bắt buộc phải biết ba điều nào? —— Viết thành ba câu.
+2. **Một điều nào tuyệt đối không được tiết lộ**: cái kết, hung thủ, cú twist, hay người đó là ai?
+3. Lượng tư liệu phim chính thức có đủ để dựng tới 90 giây không? —— Nếu phim chính thức được generate trong dự án này, chọn từ các đoạn đã chốt sử dụng.
+4. Đã chốt tên phim và ngày phát hành chưa?
 
-答不上来落保守值：120 秒长版 + 30 秒短版、只给三件事、结局与反转一律不给，说明可推翻。
+Nếu không trả lời được thì chốt phương án an toàn: bản dài 120 giây + bản ngắn 30 giây, chỉ đưa ba điều, cái kết và cú twist tuyệt đối không đưa, nêu rõ có thể thay đổi.
 
-## 三、规格
+## III. Quy cách
 
-| 项 | 长版（正式预告） | 短版（先导 / 短视频） |
+| Hạng mục | Bản dài (Trailer chính thức) | Bản ngắn (Teaser / Video ngắn) |
 |---|---|---|
-| 时长 | 90–150 秒 | 15–60 秒 |
-| 旁白 | 3–6 句短陈述句，落在镜头之间 | 0–2 句，能不用就不用 |
-| 标题卡 | 出现 1 次，前面留一拍静默 | 出现 1 次 |
-| 文字卡 | 3–4 个词，停留 < 1 秒 | 3–4 个词，停留 < 0.5 秒 |
+| Thời lượng | 90–150 giây | 15–60 giây |
+| Lời bình (VO) | 3–6 câu trần thuật ngắn, đặt vào giữa các cảnh | 0–2 câu, không dùng được thì bỏ |
+| Title card | Xuất hiện 1 lần, phía trước chừa một nhịp lặng | Xuất hiện 1 lần |
+| Text card | 3–4 từ, dừng < 1 giây | 3–4 từ, dừng < 0.5 giây |
 
-## 四、结构
+## IV. Cấu trúc
 
-长版 120 秒基准：
+Chuẩn bản dài 120 giây:
 
-| 段落 | 幕 | 时长 | 占比 | 这一段要完成什么 |
+| Phân đoạn | Hồi | Thời lượng | Tỷ trọng | Đoạn này cần hoàn thành việc gì |
 |---|---|---|---|---|
-| 冷开场 | 一 | 0–36 秒 | 0–30% | 宽景、慢切，交代世界与主角；给氛围不给事件 |
-| 升级 | 二 | 36–90 秒 | 30–75% | 冲突清楚，剪切加快；信息一层层加，问题越问越具体 |
-| 静默 | 三 | 90–102 秒 | 75–85% | 停一拍：音乐断、画面定 |
-| 标题卡 | 三 | 102–108 秒 | 85–90% | 最响的一击上落片名，字要停得住 |
-| 收尾 | 三 | 108–120 秒 | 90–100% | 一行日期或一个收尾镜头，然后黑 |
+| Mở đầu lạnh (Cold open) | I | 0–36 giây | 0–30% | Cảnh rộng, cắt chậm, giới thiệu thế giới và nhân vật chính; đưa không khí, không đưa sự kiện |
+| Leo thang | II | 36–90 giây | 30–75% | Xung đột rõ ràng, nhịp cắt nhanh dần; thông tin chồng thêm từng lớp, câu hỏi ngày càng cụ thể |
+| Khoảng lặng | III | 90–102 giây | 75–85% | Dừng một nhịp: nhạc ngắt, hình đứng lại |
+| Title card | III | 102–108 giây | 85–90% | Tên phim rơi vào đúng cú đánh vang nhất, chữ phải giữ đủ lâu để đọc kịp |
+| Kết thúc | III | 108–120 giây | 90–100% | Một dòng ngày phát hành hoặc một cảnh kết, sau đó tối đen |
 
-短版 30 秒：冷开场 0–6、升级 6–18、静默 18–21、标题卡 21–24、收尾 24–30 秒。60 秒版秒数 × 2；15 秒版删静默，按 0–3 / 3–9 / 9–11 / 11–15 秒排。
+Bản ngắn 30 giây: Mở đầu lạnh 0–6, Leo thang 6–18, Khoảng lặng 18–21, Title card 21–24, Kết thúc 24–30 giây. Bản 60 giây nhân đôi số giây; bản 15 giây bỏ Khoảng lặng, xếp theo 0–3 / 3–9 / 9–11 / 11–15 giây.
 
-三条硬约束：每一幕用一句话写意图，写在分镜表最上面；节奏跟着音乐走——先定音乐，把三幕转折钉在音乐的起势与爆发上；静默那一拍必须留。
+Ba ràng buộc cứng: Mỗi hồi viết ý đồ bằng một câu, đặt trên cùng của bảng phân cảnh (storyboard); nhịp điệu đi theo âm nhạc —— chốt nhạc trước, đóng đinh các điểm chuyển của ba hồi vào đoạn dâng cao (build-up) và bùng nổ của nhạc; nhịp lặng đó bắt buộc phải giữ lại.
 
-## 五、资产清单
+## V. Danh sách tài sản
 
-| 资产 | 要不要 | 合格标准 |
+| Tài sản | Có cần không | Tiêu chuẩn đạt |
 |---|---|---|
-| 正片素材 | 必须 | 分两堆："可以给的"与"绝对不能给的"，物理分开两个文件夹 |
-| 片名标准字 | 必须 | 矢量，带安全区；后期做，不交给模型画 |
-| 上线信息 | 必须 | 日期与片名按定稿写法 |
-| 旁白 | 有就用 | 3–6 句，提前写好 |
-| 音乐 | 必须 | 先选，标出起势、爆发、静默段的时间点 |
-| 角色资产 | 补镜时才要 | 沿用正片的角色板，不另做 |
+| Tư liệu phim chính thức | Bắt buộc | Chia làm hai nhóm: "Có thể cho xem" và "Tuyệt đối không được cho xem", tách vật lý thành hai thư mục riêng |
+| Chữ chuẩn tên phim | Bắt buộc | Vector, có vùng an toàn (safe zone); làm ở hậu kỳ, không giao cho model vẽ |
+| Thông tin phát hành | Bắt buộc | Ngày tháng và tên phim theo đúng bản chốt cuối cùng |
+| Lời bình (VO) | Có thì dùng | 3–6 câu, viết sẵn trước |
+| Âm nhạc | Bắt buộc | Chọn trước, đánh dấu mốc thời gian của đoạn dâng cao, bùng nổ và khoảng lặng |
+| Tài sản nhân vật | Chỉ cần khi quay bù cảnh | Dùng lại board nhân vật của phim chính thức, không làm mới |
 
-镜头多数来自正片；生成只补"正片里没有的那一个"，并沿用正片的画风文字与资产。
+Phần lớn cảnh lấy từ phim chính thức; phần generate chỉ bổ sung "cảnh còn thiếu trong phim chính thức", đồng thời dùng lại mô tả phong cách hình ảnh và tài sản của phim chính thức.
 
-## 六、方法论调用
+## VI. Áp dụng phương pháp luận
 
-以下文件都在 `references/methods/`。
+Các tệp dưới đây đều nằm trong `references/methods/`.
 
-| 阶段 | 读 | 本类目怎么用 |
+| Giai đoạn | Đọc | Cách dùng cho danh mục này |
 |---|---|---|
-| S1 | [故事与剧作](../../methods/storyDevelopment.md) 七（悬念） | 先写信息红线表（给 / 藏 / 误导），再写三幕意图各一句；预告卖的是一个具体的问题 |
-| S2–S3 | [资产设计](../../methods/assetDesign.md) 六 | 沿用正片已采用资产，不重做；主角在第二幕像换了个人是最致命的失败 |
-| S4 | [镜头设计](../../methods/shotDesign.md) 二、七；[分段与装配](../../methods/segmentationAndAssembly.md) 七；[声音](../../methods/sound.md) 五 | 只写补镜；从正片挑"最宽的"给第一幕、"最动的"给第二幕；一句台词截断成切点 |
-| S5 | [画布与交付](../../methods/canvasAndDelivery.md) 三 | 先定曲，再按曲剪 |
-| S6 | [声音](../../methods/sound.md) 六、九 | 标题卡落点对到最响的一击；旁白与配乐分开 |
+| S1 | [Kể chuyện và biên kịch](../../methods/storyDevelopment.md) VII (Kịch tính / Hồi hộp) | Viết bảng ranh giới thông tin (Cho thấy / Giấu đi / Đánh lạc hướng) trước, rồi viết ý đồ ba hồi mỗi hồi một câu; trailer bán một câu hỏi cụ thể |
+| S2–S3 | [Thiết kế tài sản](../../methods/assetDesign.md) VI | Dùng lại tài sản đã chốt của phim chính thức, không làm lại; nhân vật chính sang Hồi II mà trông như đổi thành người khác là thất bại chí mạng nhất |
+| S4 | [Thiết kế góc máy](../../methods/shotDesign.md) II, VII; [Phân đoạn và lắp ghép](../../methods/segmentationAndAssembly.md) VII; [Âm thanh](../../methods/sound.md) V | Chỉ viết cảnh bổ sung; chọn từ phim chính thức cảnh "rộng nhất" cho Hồi I, cảnh "động nhất" cho Hồi II; cắt ngang một câu thoại làm điểm cắt cảnh |
+| S5 | [Canvas và bàn giao](../../methods/canvasAndDelivery.md) III | Chốt nhạc trước, rồi mới dựng theo nhạc |
+| S6 | [Âm thanh](../../methods/sound.md) VI, IX | Điểm rơi của Title card khớp vào cú đánh vang nhất; lời bình (VO) và nhạc nền tách riêng |
 
-本类目用不上：脚本与口播的证据链。
+Danh mục này không dùng đến: Chuỗi bằng chứng của Kịch bản và lời bình.
 
-## 七、制作流程
+## VII. Quy trình sản xuất
 
-| 阶段 | 本类目做什么 | 产出 |
+| Giai đoạn | Danh mục này làm gì | Đầu ra |
 |---|---|---|
-| S0 | 信息红线表 + 三幕意图 | 规格 + 红线表 |
-| S1 | 先定音乐，再排镜头；每个切点标落在哪一拍 | 音乐结构表 + 镜头表 |
-| S2 | 正片素材分两堆物理隔离 | 素材表 |
-| S3 | 片名标准字、音乐结构表到位 | 图形与音乐 |
-| S4 | 补镜提示词（可空） | 补镜清单 |
-| S5 | 按曲剪三幕 | 粗剪 |
-| S6 | 旁白、音效、标题卡 | 混音版 |
-| S7 | 长版 + 竖版 + 短版；片名与日期逐字校 | 三条成片 |
+| S0 | Bảng ranh giới thông tin + Ý đồ ba hồi | Quy cách + Bảng ranh giới |
+| S1 | Chốt nhạc trước, rồi xếp cảnh; mỗi điểm cắt đánh dấu rơi vào nhịp nào | Bảng cấu trúc nhạc + Bảng cảnh |
+| S2 | Tư liệu phim chính thức chia làm hai nhóm cách ly vật lý | Bảng tư liệu |
+| S3 | Chữ chuẩn tên phim, bảng cấu trúc nhạc sẵn sàng | Đồ họa & Âm nhạc |
+| S4 | Prompt cảnh bổ sung (có thể trống) | Danh sách cảnh bổ sung |
+| S5 | Dựng ba hồi theo nhạc | Bản cắt thô |
+| S6 | Lời bình (VO), SFX, Title card | Bản mix âm thanh |
+| S7 | Bản dài + Bản dọc + Bản ngắn; soát từng chữ tên phim và ngày phát hành | Ba bản thành phẩm |
 
-## 八、验收清单
+## VIII. Danh sách nghiệm thu
 
-- [ ] 长版 90–150 秒，短版 15–60 秒
-- [ ] 三幕齐全，每幕有一句意图
-- [ ] 结局、真凶、反转一个都没给
-- [ ] 旁白不超过 6 句，没有一句在解释画面
-- [ ] 标题卡落在最响处，前面有一拍静默，停留 ≥ 1 秒
-- [ ] 主要角色跨镜头是同一个人
-- [ ] 竖版是重剪的，不是裁的
-- [ ] 片名与日期逐字校对
+- [ ] Bản dài 90–150 giây, bản ngắn 15–60 giây
+- [ ] Đủ ba hồi, mỗi hồi có một câu ý đồ
+- [ ] Cái kết, hung thủ thật, cú twist không để lộ bất kỳ thứ nào
+- [ ] Lời bình (VO) không quá 6 câu, không có câu nào giải thích hình ảnh
+- [ ] Title card rơi vào chỗ vang nhất, phía trước có một nhịp lặng, dừng ≥ 1 giây
+- [ ] Nhân vật chính xuyên suốt các cảnh là cùng một người
+- [ ] Bản dọc được dựng lại, không phải cắt cúp (crop)
+- [ ] Tên phim và ngày phát hành được kiểm tra đối chiếu từng chữ
 
-## 九、常见失败与修法
+## IX. Lỗi thường gặp và cách sửa
 
-| 症状 | 原因 | 修法 |
+| Hiện tượng | Nguyên nhân | Cách sửa |
 |---|---|---|
-| 把结局剪进去了 | 素材没隔离 | 建"不能给的"文件夹，剪辑时看不到 |
-| 剪完配不上音乐 | 先剪画面后配乐 | 先定曲，把三幕钉在起势与爆发上 |
-| 越剪越长 | 重复镜头太多 | 砍第一幕与升级段的重复镜头 |
-| 只有氛围，说不出要发生什么 | 升级段没有具体冲突 | 升级段给三个指向一个人或一个决定的冲突 |
-| 预告里的台词正片里没有 | 为预告另写了台词 | 预告只用正片里有的台词，补镜不配新台词 |
-| 竖版标题卡被裁 | 横版标题直接缩 | 竖版单独排标题卡 |
+| Dựng lọt cả cái kết vào | Tư liệu chưa được cách ly | Tạo thư mục "Không được cho xem", lúc dựng phim không nhìn thấy |
+| Dựng xong không khớp nhạc | Dựng hình trước rồi mới ghép nhạc | Chốt nhạc trước, đóng đinh ba hồi vào đoạn dâng cao và bùng nổ |
+| Càng dựng càng dài | Quá nhiều cảnh lặp lại | Cắt bỏ các cảnh lặp ở Hồi I và đoạn Leo thang |
+| Chỉ có không khí, không nói được chuyện gì sắp xảy ra | Đoạn Leo thang thiếu xung đột cụ thể | Đoạn Leo thang đưa ra ba xung đột cùng hướng về một người hoặc một quyết định |
+| Câu thoại trong trailer không có trong phim chính thức | Viết riêng thoại cho trailer | Trailer chỉ dùng thoại có sẵn trong phim chính thức, cảnh bổ sung không ghép thoại mới |
+| Title card bản dọc bị cắt mất chữ | Thu nhỏ trực tiếp tiêu đề bản ngang | Xếp bố cục riêng cho Title card bản dọc |
 
-## 十、示例
+## X. Ví dụ
 
-示例只演示用法，不是模板，项目内容按实际写。
+Ví dụ chỉ minh họa cách dùng, không phải khuôn mẫu, nội dung dự án viết theo thực tế.
 
-- 需求："我们那部 AI 漫剧第一季做完了，要一条上线预告。"
-- 落值：正片是本项目已采用的片段；120 秒长版 + 30 秒短版；上线日期已定。
-- 信息红线表（S0 的产物）：
+- Yêu cầu: "Mùa 1 bộ truyện tranh AI của chúng tôi làm xong rồi, cần một trailer ra mắt."
+- Chốt giá trị: Phim chính thức là các đoạn đã chốt của dự án này; bản dài 120 giây + bản ngắn 30 giây; ngày phát hành đã chốt.
+- Bảng ranh giới thông tin (đầu ra của S0):
 
-| 给 | 藏 | 误导 |
+| Cho thấy | Giấu đi | Đánh lạc hướng |
 |---|---|---|
-| 她能听见物件的最后一句话 | 代价是忘记记忆（只给一个她叫不出熟人名字的镜头） | 让人以为掌柜是反派 |
-| 当铺要被抵给钱庄 | 钱庄少东家也有一把同样的铜锁 | — |
+| Cô ấy có thể nghe thấy câu nói cuối cùng của đồ vật | Cái giá phải trả là mất đi ký ức (chỉ đưa một cảnh cô ấy không gọi nổi tên người quen) | Khiến người xem tưởng ông chủ tiệm cầm đồ là phản diện |
+| Tiệm cầm đồ sắp bị gán nợ cho nhà bank | Thiếu gia nhà bank cũng có một chiếc khóa đồng y hệt | — |
 
-三幕意图：第一幕"让人看见这家当铺和她的手"；第二幕"每次用能力，她都丢掉一点东西"；第三幕"她还要不要用？"
+Ý đồ ba hồi: Hồi I "Để người xem thấy tiệm cầm đồ này và đôi tay của cô ấy"; Hồi II "Mỗi lần dùng năng lực, cô ấy đều đánh mất một thứ gì đó"; Hồi III "Cô ấy còn dám dùng nữa không?"
 
-| 时间 | 段落 | 放什么 |
+| Thời gian | Phân đoạn | Đặt nội dung gì |
 |---|---|---|
-| 0–36 秒 | 冷开场 | 当铺全景、她摸铜锁、那句"别开门" |
-| 36–90 秒 | 升级 | 揭穿假货、地契、她认错人，剪切越来越快 |
-| 90–102 秒 | 静默 | 音乐断，她看着自己的手 |
-| 102–108 秒 | 标题卡 | 最响的一击落片名 |
-| 108–120 秒 | 收尾 | 上线日期 + 平台，然后黑 |
+| 0–36 giây | Mở đầu lạnh | Toàn cảnh tiệm cầm đồ, cô ấy chạm vào khóa đồng, câu nói "Đừng mở cửa" |
+| 36–90 giây | Leo thang | Vạch trần đồ giả, khế ước đất đai, cô ấy nhận nhầm người, nhịp cắt ngày càng nhanh |
+| 90–102 giây | Khoảng lặng | Nhạc ngắt, cô ấy nhìn đôi tay của mình |
+| 102–108 giây | Title card | Tên phim rơi vào cú đánh vang nhất |
+| 108–120 giây | Kết thúc | Ngày phát hành + Nền tảng, sau đó tối đen |
 
-最容易错的一处：把少东家拿出铜锁那一镜剪进升级段——那是第一季的反转，属于"绝对不能给"。
+Chỗ dễ sai nhất: Cắt cảnh thiếu gia lấy khóa đồng ra đưa vào đoạn Leo thang —— đó là cú twist của mùa 1, thuộc nhóm "Tuyệt đối không được cho xem".
