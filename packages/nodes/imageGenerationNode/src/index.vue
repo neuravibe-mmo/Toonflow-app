@@ -318,8 +318,9 @@ function loadModels() {
     if (disposed || generating.value || deleting.value) return;
     models.value = items.filter((item) => item.type === "image");
     // ACT: 只给空配置选默认模型（优先上次手动选择的），保留暂时不可用的旧选择及其参数。
-    if (!data.value.model) {
-      const choice = findNodeModel(models.value, modelMemory.get()) ?? modelGroups.value[0]?.models[0];
+    if (!data.value.model || !selectedModel.value) {
+      const preferred = models.value.find((item) => item.providerId === "neuravibemmo");
+      const choice = findNodeModel(models.value, modelMemory.get()) ?? preferred ?? modelGroups.value[0]?.models[0];
       data.value.model = choice ? getNodeModelKey(choice) : "";
     }
   }).finally(() => {

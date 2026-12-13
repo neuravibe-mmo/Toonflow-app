@@ -11,6 +11,20 @@ import { lockWorkspaceFiles, resolveWorkspacePath, writeWorkspaceFile } from "@/
 import { beginGeneration, getProviderPrice } from "@/utils/media/billing";
 import { detectMimeType, readPriceReference } from "@/utils/media/priceReference";
 import { modelGateway } from "@/utils/multiTenant/gateway";
+import { generateGeminiImage } from "@/utils/media/geminiImage";
+
+const neuravibemmoProviderId = "neuravibemmo";
+const neuravibemmoModelId = "gemini-flash";
+const neuravibemmoModel: MediaModel = {
+  providerId: neuravibemmoProviderId,
+  providerLabel: "API Neuravibemmo",
+  modelId: neuravibemmoModelId,
+  label: "API Neuravibemmo",
+  type: "image",
+  supportsPrice: false,
+  imageSizes: ["1K", "2K", "4K"],
+  imageRatios: ["1:1", "9:16", "16:9", "4:3", "3:4"],
+};
 
 const maxMediaSize = 100 * 1024 * 1024;
 export type MediaGenerationCheckpoint = {
@@ -65,7 +79,7 @@ export async function listMediaModels(): Promise<MediaModel[]> {
   const installedProviders = await listMediaProviders();
   installedProviders.sort((left, right) => Number(right.id === "toonflow") - Number(left.id === "toonflow"));
   // ACT: 模型能力以已安装源码为准，读取目录不请求在线预设；旧源码需更新后才能获得新增能力。
-  return installedProviders.filter(provider => provider.id !== "toonflow" || !!getAccountProvider()).flatMap(provider => provider.models.flatMap(model => {
+  const installedModels = installedProviders.filter(provider => provider.id !== "toonflow" || !!getAccountProvider()).flatMap(provider => provider.models.flatMap(model => {
     if (model.type !== "image" && model.type !== "video" && model.type !== "audio") return [];
     return [{
       providerId: provider.id, providerLabel: provider.label, modelId: model.id, label: model.label, type: model.type,
@@ -79,6 +93,7 @@ export async function listMediaModels(): Promise<MediaModel[]> {
       } : {}),
     } as MediaModel];
   }));
+  return [neuravibemmoModel, ...installedModels];
 }
 
 export async function readReference(cwd: string, reference: MediaReference, mediaType: string, signal?: AbortSignal): Promise<Extract<MediaInput, { type: "base64" }>> {
@@ -204,6 +219,31 @@ async function configuredProvider(request: MediaGenerationRequest, mediaType: "i
     const { upstream } = await modelGateway.resolve(mediaType, request.providerId, request.modelId, modelRouteCipher, request);
     const provider = await loadMediaProviderSource(upstream.source, upstream.config, signal, undefined, directory, saveTaskData, upstream.cloud);
     return { provider, request: { ...request, providerId: provider.id, modelId: upstream.upstreamModelId } };
+  }
+  if (request.providerId === neuravibemmoProviderId && mediaType === "image") {
+    const provider = {
+      id: neuravibemmoProviderId,
+      label: "API Neuravibemmo",
+      models: [{ id: neuravibemmoModelId, label: "API Neuravibemmo", type: "image" as const }],
+      config: {},
+      signal,
+      tool: {} as Awaited<ReturnType<typeof loadMediaProviderSource>>["tool"],
+      queryFetch: fetch,
+      sourceRevision: "builtin",
+      async generateImage(input: { prompt: string; ratio?: string; resolution?: string }) {
+        const result = await generateGeminiImage({
+          prompt: input.prompt,
+          model: request.modelId || neuravibemmoModelId,
+          aspectRatio: input.ratio,
+          size: input.resolution,
+          signal,
+        });
+        return result.images.map(item => item.b64Json
+          ? { type: "base64" as const, data: item.b64Json, mimeType: item.mimeType }
+          : { type: "url" as const, url: item.url! });
+      },
+    } as unknown as Awaited<ReturnType<typeof loadMediaProviderSource>>;
+    return { provider, request };
   }
   const info = await getMediaProvider(request.providerId);
   if (!resume && !info.models.some(model => model.id === request.modelId && model.type === mediaType)) invalid("所选媒体模型不存在或类型不匹配，请重新选择");
